@@ -195,6 +195,10 @@ kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;bord
 .steps{list-style:none;margin:0 0 14px;padding:0;counter-reset:s}
 .steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin-bottom:8px}
 .steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.chg{margin:0 0 16px;padding:12px 16px;border-radius:4px;border:1px solid var(--line)}
+.chg h4{margin-bottom:6px}.chg ul{margin:0;padding-left:1.2em}.chg li{margin-bottom:4px}.chg li b{font-weight:700}
+.chg a{color:var(--teal);font-weight:600}
+.ilan.iptal h3{text-decoration:line-through;text-decoration-thickness:1px}
 .not{font-size:15px;border-left:3px solid var(--clar);padding:4px 0 4px 12px;margin:0 0 14px;max-width:70ch}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:4px;border:2px solid var(--ink);color:var(--ink);background:none;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;transition:transform .15s}
@@ -266,7 +270,7 @@ footer p{margin:0;max-width:75ch;font-size:15px}
 </style>
 <footer class="band">
 <div class="wrap">
-  <p><b id="fupd"></b> İlanlar her sabah ilan.memurlar.net'te yayımlanan Resmî Gazete ve kurum ilanlarından otomatik toplanır; bazıları elle eklenir. "Otomatik eklendi" etiketli ilanlarda puan, tarih ve şartlar ilan metninden makineyle çıkarıldığı için hatalı olabilir. Başvurmadan önce her ilanın "İlan metni" bağlantısından resmî metni oku.</p>
+  <p><b id="fupd"></b> İlanlar her sabah iki kaynaktan otomatik toplanır: Resmî Gazete'nin "Çeşitli İlânlar" bölümü ve ilan.memurlar.net. Açık ilanların sayfaları her gün yeniden kontrol edilir; süre uzatma, iptal ve düzeltme duyuruları ilgili ilanın altına eklenir. Bazı ilanlar elle eklenir. "Otomatik eklendi" etiketli ilanlarda puan, tarih ve şartlar ilan metninden makineyle çıkarıldığı için hatalı olabilir. Başvurmadan önce her ilanın "İlan metni" bağlantısından resmî metni oku.</p>
   <p class="small">Bu liste resmî bir kaynak değildir. Takip ettiğin ilanlar ve filtrelerin yalnızca bu cihazdaki tarayıcıda saklanır.</p>
 </div>
 </footer>
@@ -304,7 +308,7 @@ const st=x=>{const a=P(x.bas),b=P(x.bit,1);const t0=day(now);
   return{k:'open',g,p:Math.round((now-a)/(b-a)*100),t:g===0?'Son gün bugün'+ft(x.bit):g===1?'Yarın son gün':g+' gün kaldı',c:g<=3?'hot':''}};
 
 let PTS=[],TURS=[];
-const HIZ=[['hafta','Bu hafta bitiyor'],['acik','Şu an açık'],['yakin','Yakında açılıyor'],['sinavsiz','Sınavsız'],['fav','Takip ettiklerim']];
+const HIZ=[['hafta','Bu hafta bitiyor'],['acik','Şu an açık'],['yakin','Yakında açılıyor'],['sinavsiz','Sınavsız'],['degisen','Değişiklik olanlar'],['fav','Takip ettiklerim']];
 const DEF={q:'',tur:'Tümü',dur:'aktif',sort:'bit',ogr:'Tümü',pt:'',puan:'',uygun:false,hiz:[]};
 let F={...DEF},FAV=[];
 try{F={...DEF,...JSON.parse(localStorage.getItem('kpss-f')||'{}')};FAV=JSON.parse(localStorage.getItem('kpss-fav')||'[]')}catch(e){}
@@ -324,7 +328,7 @@ const fit=x=>{if(!F.pt)return null;const o=F.ogr!=='Tümü'?F.ogr:lvl();const v=
   if(rs.some(r=>r.min==null))return{k:'ok',t:'Taban puan yok, sıralamaya girersin'};
   const m=Math.min(...rs.map(r=>r.min));return v>=m?{k:'ok',t:'Puanın yetiyor ('+m+'+)'}:{k:'no',t:m+' gerekli'}};
 
-const hz=(x,h)=>{const s=st(x);return h==='hafta'?s.k==='open'&&s.g<=7:h==='acik'?s.k==='open':h==='yakin'?s.k==='soon':h==='sinavsiz'?NOEX.includes(x.sv):h==='fav'?FAV.includes(x.id):true};
+const hz=(x,h)=>{const s=st(x);return h==='hafta'?s.k==='open'&&s.g<=7:h==='acik'?s.k==='open':h==='yakin'?s.k==='soon':h==='sinavsiz'?NOEX.includes(x.sv):h==='fav'?FAV.includes(x.id):h==='degisen'?!!(x.degisim&&x.degisim.length):true};
 const base=(skipOgr)=>{const q=F.q.trim().toLocaleLowerCase('tr');return D.filter(x=>{
   if(F.dur!=='hepsi'&&st(x).k==='off')return false;
   if(F.tur!=='Tümü'&&x.tur!==F.tur)return false;
@@ -342,23 +346,25 @@ const flow=x=>{const s=st(x);const i=s.k==='off'?1:0;
   const it=[['Başvuru',s.k==='soon'?fd(x.bas)+'\'te açılıyor':fd(x.bas)+' – '+fd(x.bit)],['Seçim',x.sv],['Sonuç','Kurum sitesinde ve başvuru ekranında ilan edilir']];
   return `<ol class="flow" aria-label="Süreç">${it.map((t,j)=>`<li class="${j<i?'done':j===i?'now':''}"><b>${t[0]}</b>${esc(t[1])}</li>`).join('')}</ol>`};
 
+const yeniDeg=x=>Array.isArray(x.degisim)&&x.degisim.some(e=>e.t&&(day(now)-P(e.t))/864e5<=14);
+const chg=x=>Array.isArray(x.degisim)&&x.degisim.length?`<div class="chg"><h4>İlan yayımlandıktan sonra gelen değişiklikler</h4><ul>${x.degisim.map(e=>`<li><b>${fd(e.t)}</b> – ${esc(e.ozet||'')}${e.link&&/^https?:/.test(e.link)?` <a href="${esc(e.link)}" target="_blank" rel="noopener">Duyuru ↗</a>`:''}</li>`).join('')}</ul></div>`:'';
 const card=(x,n,anim)=>{const s=st(x),f=fit(x),fv=FAV.includes(x.id);const ogs=OG.filter(o=>x.req.some(r=>r.o===o));
   const pl=s.k==='open'?`Başvuru süresinin %${s.p} kadarı geçti`:s.k==='soon'?'Başvuru henüz başlamadı':'Başvuru süresi doldu';
-  return `<details class="ilan ${s.k==='off'?'kapali':''} ${anim?'in':''}" id="i-${esc(x.id)}" style="--i:${n}"><summary>
+  return `<details class="ilan ${s.k==='off'?'kapali':''} ${x.iptal?'iptal':''} ${anim?'in':''}" id="i-${esc(x.id)}" style="--i:${n}"><summary>
   <div class="when"><small>son gün</small><b>${fd(x.bit)}</b><span class="cd ${s.c}">${esc(s.t)}</span></div>
   <div class="what"><span class="kurum">${esc(x.kurum)}</span><h3>${esc(x.unvan)}</h3><div class="tags">
-  <span>${esc(x.tur)}</span>${ogs.map(o=>`<span>${o}</span>`).join('')}${minTxt(x)?`<span>${esc(minTxt(x))}</span>`:''}<span class="${NOEX.includes(x.sv)?'ex':''}">${esc(x.sv)}</span>${f&&f.t?`<span class="${f.k}">${esc(f.t)}</span>`:''}${x.oto?'<span>Otomatik eklendi</span>':''}${fv?'<span class="fv">Takipte</span>':''}</div></div>
+  <span>${esc(x.tur)}</span>${ogs.map(o=>`<span>${o}</span>`).join('')}${minTxt(x)?`<span>${esc(minTxt(x))}</span>`:''}<span class="${NOEX.includes(x.sv)?'ex':''}">${esc(x.sv)}</span>${f&&f.t?`<span class="${f.k}">${esc(f.t)}</span>`:''}${x.iptal?'<span class="no">İptal duyurusu var</span>':x.bitEski?'<span class="ok">Süre uzatıldı</span>':yeniDeg(x)?'<span class="ex">Güncellendi</span>':''}${x.oto?'<span>Otomatik eklendi</span>':''}${fv?'<span class="fv">Takipte</span>':''}</div></div>
   <div class="kac"><b>${x.kisi?nf(x.kisi):'?'}</b><span>${x.kisi?'kişi':'kılavuzda'}</span></div>
   <div class="pr ${s.c}" aria-label="${pl}"><i style="--w:${s.p}%"></i><span>${pl}</span></div></summary>
   <div class="body">${flow(x)}<dl>
-  <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}</dd>
+  <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}${x.bitEski?` <small>(ilk ilanda son gün ${fy(x.bitEski)})</small>`:''}</dd>
   <dt>Nereden</dt><dd>${esc(x.yer)}</dd>
   <dt>Puan şartı</dt><dd>${esc(x.puan)}</dd>
   <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd></dl>
   <div class="two"><div><h4>Aranan şartlar</h4><ul>${x.sartlar.map(t=>`<li>${esc(t)}</li>`).join('')}<li>657 sayılı Kanun'un 48. maddesindeki genel şartlar (sayfanın altında).</li></ul></div>
   <div><h4>Nasıl başvurulur?</h4><ol class="steps">${(STEPS[x.pl]||STEPS.diger).map(t=>`<li><span>${esc(t)}</span></li>`).join('')}</ol></div></div>
-  ${x.not?`<p class="not">${esc(x.not)}</p>`:''}
-  <div class="acts">${x.basvuru&&s.k!=='off'?`<a class="btn pri" href="${esc(x.basvuru)}" target="_blank" rel="noopener">Başvuru sayfası ↗</a>`:''}<a class="btn" href="${esc(x.kaynak)}" target="_blank" rel="noopener">İlan metni – ${esc(x.kAd)} ↗</a><button class="btn" type="button" data-fav="${esc(x.id)}" aria-pressed="${fv}">${fv?'Takipten çıkar':'Takip et'}</button></div>
+  ${chg(x)}${x.not?`<p class="not">${esc(x.not)}</p>`:''}
+  <div class="acts">${x.basvuru&&s.k!=='off'?`<a class="btn pri" href="${esc(x.basvuru)}" target="_blank" rel="noopener">Başvuru sayfası ↗</a>`:''}<a class="btn" href="${esc(x.kaynak)}" target="_blank" rel="noopener">İlan metni – ${esc(x.kAd)} ↗</a>${x.kaynak2?`<a class="btn" href="${esc(x.kaynak2)}" target="_blank" rel="noopener">${esc(x.k2Ad||'Resmî metin')} ↗</a>`:''}<button class="btn" type="button" data-fav="${esc(x.id)}" aria-pressed="${fv}">${fv?'Takipten çıkar':'Takip et'}</button></div>
   </div></details>`};
 
 const sync=()=>{$('q').value=F.q;$('tur').value=F.tur;$('sort').value=F.sort;$('pt').value=F.pt;$('puan').value=F.puan;$('uygun').checked=F.uygun;$('kap').checked=F.dur==='hepsi'};
@@ -427,7 +433,9 @@ const meta=()=>{const g=META.guncelleme?P(String(META.guncelleme)):null;const gu
   $('fupd').textContent=g?'Son güncelleme: '+fy(String(META.guncelleme))+'.':'';
   const s=$('stale');const ul=META.durum&&META.durum.ulasildi===false;
   if(gun!=null&&gun>=3){s.hidden=false;s.textContent='Bu liste '+gun+' gün önce güncellendi; o tarihten sonra çıkan ilanlar eksik olabilir.'}
-  else if(ul){s.hidden=false;s.textContent='Son otomatik taramada ilan sitesine ulaşılamadı; liste bir önceki taramadaki haliyle duruyor.'}else s.hidden=true};
+  else if(ul){s.hidden=false;s.textContent='Son otomatik taramada ilan kaynaklarına ulaşılamadı; liste bir önceki taramadaki haliyle duruyor.'}
+  else{const kk=META.durum&&META.durum.kaynaklar||{};const yok=Object.keys(kk).filter(k=>kk[k]===false);
+    if(yok.length){s.hidden=false;s.textContent='Son taramada '+yok.join(' ve ')+' sitesine ulaşılamadı; o kaynaktaki yeni ilanlar bir sonraki taramada eklenecek.'}else s.hidden=true}};
 const load=async()=>{$('list').innerHTML='<p class="empty">İlanlar yükleniyor…</p>';
   try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw new Error(r.status);const j=await r.json();
     META=j||{};D=(Array.isArray(j.ilanlar)?j.ilanlar:[]).filter(okI).map(x=>({sartlar:[],not:'',sv:'İlan metninde',pl:'diger',tur:'Diğer',puan:'',yer:'',sinav:'',kAd:'kaynak',...x,sartlar:Array.isArray(x.sartlar)?x.sartlar:[]}));
