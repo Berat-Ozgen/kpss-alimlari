@@ -118,6 +118,10 @@ a{color:var(--teal)}button,select,input{font:inherit;color:inherit}
 .say b{color:light-dark(#9ee3e8,#5cc0c8)}
 .chk{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
 .chk input{width:22px;height:22px;min-height:0;accent-color:var(--teal)}
+.prof{border-top:1px dashed color-mix(in srgb,var(--bg) 25%,transparent);padding-top:14px}
+.prof .ttl{font-weight:800;font-size:15px;flex-basis:100%}
+.prof .ttl span{font-weight:400;opacity:.75;font-size:13px}
+.ctl input[type=date]{min-width:10.5em}
 .lnk{background:none;border:0;color:var(--bg);text-decoration:underline;cursor:pointer;min-height:44px;font-size:15px;padding:0 4px}
 kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;border-radius:3px;opacity:.7}
 </style>
@@ -142,6 +146,14 @@ kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;bord
     <label class="chk"><input type="checkbox" id="uygun">Sadece başvurabileceklerim</label>
     <button class="lnk" id="reset" type="button">Filtreleri temizle</button>
     <p class="say" id="say" aria-live="polite"></p>
+  </div>
+  <div class="row prof">
+    <span class="ttl">Bilgilerim <span>– yaş, bölüm, cinsiyet ve sürücü belgesi şartlarını da kontrol etmek için. Yalnızca bu cihazda saklanır.</span></span>
+    <label class="fld">Doğum tarihi<input type="date" id="pDog" min="1950-01-01" max="2012-12-31"></label>
+    <label class="fld">Cinsiyet<select id="pCin"><option value="">Belirtme</option><option value="kadin">Kadın</option><option value="erkek">Erkek</option></select></label>
+    <label class="fld grow">Mezun olduğun bölüm<input id="pBol" list="bolList" autocomplete="off" placeholder="Yazmaya başla, listeden seç (ör. İşletme)"><datalist id="bolList"></datalist></label>
+    <label class="fld">Sürücü belgesi<select id="pEhl"><option value="">Belirtme</option><option value="var">Var</option><option value="yok">Yok</option></select></label>
+    <button class="lnk" id="pSil" type="button">Bilgilerimi sil</button>
   </div>
 </div>
 </section>
@@ -199,6 +211,13 @@ kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;bord
 .chg h4{margin-bottom:6px}.chg ul{margin:0;padding-left:1.2em}.chg li{margin-bottom:4px}.chg li b{font-weight:700}
 .chg a{color:var(--teal);font-weight:600}
 .ilan.iptal h3{text-decoration:line-through;text-decoration-thickness:1px}
+.uy{margin:0 0 16px;padding:12px 16px;border-radius:4px;background:var(--card)}
+.uy h4{margin-bottom:6px}.uy ul{list-style:none;margin:0;padding:0}
+.uy li{display:grid;grid-template-columns:22px 5.5em minmax(0,1fr);gap:6px;margin-bottom:5px;align-items:baseline}
+.uy li::before{content:"–";font-weight:800;color:var(--mut);text-align:center}
+.uy li.ok::before{content:"✓";color:var(--teal)}.uy li.no::before{content:"✗";color:var(--clar)}.uy li.bak::before{content:"?";color:#b7791f}
+.uy li b{font-size:14px}.uy .small{margin:6px 0 0}
+.tags .bak{background:none;color:#b7791f;border-color:#b7791f}
 .not{font-size:15px;border-left:3px solid var(--clar);padding:4px 0 4px 12px;margin:0 0 14px;max-width:70ch}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:4px;border:2px solid var(--ink);color:var(--ink);background:none;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;transition:transform .15s}
@@ -334,7 +353,7 @@ const base=(skipOgr)=>{const q=F.q.trim().toLocaleLowerCase('tr');return D.filte
   if(F.tur!=='Tümü'&&x.tur!==F.tur)return false;
   if(!skipOgr&&F.ogr!=='Tümü'&&!x.req.some(r=>r.o===F.ogr))return false;
   if(q&&!(x.kurum+' '+x.unvan+' '+x.sartlar.join(' ')+' '+x.tur+' '+x.sv).toLocaleLowerCase('tr').includes(q))return false;
-  if(F.uygun){const f=fit(x);if(!f||f.k==='no')return false}
+  if(F.uygun){const it=kontrol(x);if(!it.length||it.some(i=>i.k==='no'))return false}
   return true})};
 const filt=()=>base().filter(x=>F.hiz.every(h=>hz(x,h))).sort((a,b)=>{if(F.sort==='kisi')return(b.kisi||0)-(a.kisi||0);
   const ka=st(a).k==='off'?1:0,kb=st(b).k==='off'?1:0;if(ka!==kb)return ka-kb;
@@ -346,9 +365,56 @@ const flow=x=>{const s=st(x);const i=s.k==='off'?1:0;
   const it=[['Başvuru',s.k==='soon'?fd(x.bas)+'\'te açılıyor':fd(x.bas)+' – '+fd(x.bit)],['Seçim',x.sv],['Sonuç','Kurum sitesinde ve başvuru ekranında ilan edilir']];
   return `<ol class="flow" aria-label="Süreç">${it.map((t,j)=>`<li class="${j<i?'done':j===i?'now':''}"><b>${t[0]}</b>${esc(t[1])}</li>`).join('')}</ol>`};
 
+let PR={dogum:'',cins:'',bolum:'',ehl:''},BOL=[];
+try{PR={...PR,...JSON.parse(localStorage.getItem('kpss-profil')||'{}')}}catch(e){}
+const prSave=()=>{try{localStorage.setItem('kpss-profil',JSON.stringify(PR))}catch(e){}};
+const prOn=()=>!!(PR.dogum||PR.cins||PR.bolum||PR.ehl);
+const norm=v=>String(v||'').trim().toLocaleLowerCase('tr');
+const bolBul=v=>{const n=norm(v);if(!n)return '';const b=BOL.find(b=>norm(b.ad)===n)||(n.length>=4&&BOL.find(b=>norm(b.ad).startsWith(n)));return b?b.ad:v.trim()};
+const grupOf=ad=>(BOL.find(b=>b.ad===ad)||{}).grup||'';
+const yasAt=(dogum,ref)=>{const [y,m,d]=dogum.split('-').map(Number);const r=P(ref);let a=r.getFullYear()-y;if(r.getMonth()+1<m||(r.getMonth()+1===m&&r.getDate()<d))a--;return a};
+const GRUPAD={iibf:'iktisadi ve idari bilimler / siyasal bilgiler fakülteleri',muh:'mühendislik fakülteleri'};
+const kosulTxt=x=>{const c=x.kosul||{},t=[];
+  if(c.yasMax)t.push(`${c.yasMax} yaşını doldurmamış olmak${c.yasRefNot?' ('+c.yasRefNot+')':''}`);
+  if(c.yasMin&&c.yasMin!==18)t.push(`${c.yasMin} yaşını tamamlamış olmak`);
+  if(c.dogumSonra)t.push(`${fy(c.dogumSonra)} ve sonrasında doğmuş olmak`);
+  if(c.bolumAcik)t.push('Bölüm şartı yok');
+  else if(c.bolum&&c.bolum.length)t.push('Bölümler: '+c.bolum.map(b=>b[0]==='#'?GRUPAD[b.slice(1)]||b:b).join(', ')+(c.bolumKismi?' (liste eksik olabilir ya da kadroya göre değişir)':''));
+  if(c.cinsiyet)t.push((c.cinsiyetKismi?'Bazı kadrolar yalnızca ':'Yalnızca ')+(c.cinsiyet==='erkek'?'erkek':'kadın')+' adaylara açık');
+  if(c.ehliyet)t.push((c.ehliyet==='var'?'Sürücü belgesi':c.ehliyet+' sınıfı sürücü belgesi')+(c.ehliyetKismi?' (yalnızca ilgili kadrolar için)':''));
+  return t.join(' · ')};
+const kontrol=x=>{const c=x.kosul||{},out=[];const f=fit(x);
+  if(f)out.push({k:f.k==='no'?'no':f.k==='ok'?'ok':'',a:'Puan',t:f.t});
+  if(PR.dogum&&/^\d{4}-\d{2}-\d{2}$/.test(PR.dogum)){const yas=yasAt(PR.dogum,c.yasRef||x.bit);const rn=c.yasRefNot||'son başvuru günü itibarıyla';
+    if(c.dogumSonra&&PR.dogum<c.dogumSonra)out.push({k:'no',a:'Yaş',t:fy(c.dogumSonra)+' ve sonrasında doğmuş olmak gerekiyor.'});
+    else if(c.yasMax&&yas>=c.yasMax)out.push({k:'no',a:'Yaş',t:`${c.yasMax} yaşını doldurmamış olmak gerekiyor; ${rn} ${yas} yaşında oluyorsun.`});
+    else if(c.yasMin&&yas<c.yasMin)out.push({k:'no',a:'Yaş',t:`${c.yasMin} yaşını tamamlamış olmak gerekiyor; ${rn} ${yas} yaşında oluyorsun.`});
+    else if(yas<18)out.push({k:'no',a:'Yaş',t:'Genel şart: 18 yaşını tamamlamış olmak.'});
+    else if(c.yasMax||c.yasMin||c.dogumSonra)out.push({k:'ok',a:'Yaş',t:'Yaş şartına uyuyorsun'+(c.yasRefNot?' ('+c.yasRefNot+' hesaplandı)':'')+'.'});
+    else out.push({k:'',a:'Yaş',t:'İlan özetinde özel yaş sınırı bulunamadı.'})}
+  const ol=F.ogr!=='Tümü'?F.ogr:lvl();
+  if(PR.bolum&&ol!=='Lise'&&!x.tur.startsWith('Öğretmen')&&x.tur!=='Merkezi yerleştirme'){const b=c.bolum||[];const tan=BOL.some(z=>z.ad===PR.bolum);
+    if(c.bolumAcik)out.push({k:'ok',a:'Bölüm',t:'Bölüm şartı yok.'});
+    else if(!b.length)out.push({k:'',a:'Bölüm',t:'Bölüm şartları ilan metninde.'});
+    else if(!tan)out.push({k:'bak',a:'Bölüm',t:'Yazdığın bölümü tanıyamadım; ilan metninden kontrol et.'});
+    else{const g=grupOf(PR.bolum);const var_=b.includes(PR.bolum)||(g&&b.includes('#'+g));
+      if(var_)out.push({k:c.bolumKismi?'bak':'ok',a:'Bölüm',t:c.bolumKismi?'Bölümün ilanda geçiyor; hangi kadro için istendiğine bak.':'Bölümün kabul edilenler arasında.'});
+      else{const kesin=x.tur.startsWith('Uzman')&&!c.bolumKismi;out.push({k:kesin?'no':'bak',a:'Bölüm',t:kesin?'Bölümün kabul edilen bölümler arasında görünmüyor.':'Bölümün ilan özetinde geçmiyor; kadro tablosundan kontrol et.'})}}}
+  if(PR.cins&&c.cinsiyet&&c.cinsiyet!==PR.cins)out.push({k:c.cinsiyetKismi?'bak':'no',a:'Cinsiyet',t:c.cinsiyetKismi?'Bazı kadrolar yalnızca '+(c.cinsiyet==='erkek'?'erkek':'kadın')+' adaylara açık.':'Bu ilan yalnızca '+(c.cinsiyet==='erkek'?'erkek':'kadın')+' adaylara açık.'});
+  if(PR.ehl&&c.ehliyet){const s=c.ehliyet==='var'?'Sürücü belgesi':c.ehliyet+' sınıfı sürücü belgesi';
+    out.push(PR.ehl==='yok'?{k:c.ehliyetKismi?'bak':'no',a:'Ehliyet',t:s+(c.ehliyetKismi?' bazı kadrolar için isteniyor.':' isteniyor.')}:{k:'ok',a:'Ehliyet',t:s+' isteniyor'+(c.ehliyet!=='var'?'; sınıfının uyduğunu kontrol et.':'.')})}
+  return out};
+const ADI={Puan:'',Yaş:'Yaş sınırına takılıyorsun',Bölüm:'Bölümün uymuyor',Cinsiyet:'Cinsiyet şartı uymuyor',Ehliyet:'Sürücü belgesi gerekli'};
+const ozet=x=>{const it=kontrol(x);if(!it.length)return null;const no=it.find(i=>i.k==='no');
+  if(no)return{k:'no',t:no.a==='Puan'?no.t:ADI[no.a]};
+  const bak=it.filter(i=>i.k==='bak');if(bak.length)return{k:'bak',t:'Kontrol et: '+bak.map(i=>i.a.toLocaleLowerCase('tr')).join(', ')};
+  const ok=it.filter(i=>i.k==='ok');if(ok.length&&prOn())return{k:'ok',t:it.some(i=>i.k==='')?'Bilinen şartlara uyuyorsun':'Şartlara uyuyorsun'};
+  const f=it.find(i=>i.a==='Puan');return f&&f.t?{k:f.k,t:f.t}:null};
+const uyKutu=x=>{const it=kontrol(x);if(!it.length||(!prOn()&&!F.pt))return '';
+  return `<div class="uy"><h4>Senin durumun</h4><ul>${it.map(i=>`<li class="${i.k}"><b>${i.a}</b><span>${esc(i.t)}</span></li>`).join('')}</ul><p class="small">Bu kontrol ilan özetinden otomatik yapılır; başvurmadan önce şartları ilan metninden mutlaka oku.</p></div>`};
 const yeniDeg=x=>Array.isArray(x.degisim)&&x.degisim.some(e=>e.t&&(day(now)-P(e.t))/864e5<=14);
 const chg=x=>Array.isArray(x.degisim)&&x.degisim.length?`<div class="chg"><h4>İlan yayımlandıktan sonra gelen değişiklikler</h4><ul>${x.degisim.map(e=>`<li><b>${fd(e.t)}</b> – ${esc(e.ozet||'')}${e.link&&/^https?:/.test(e.link)?` <a href="${esc(e.link)}" target="_blank" rel="noopener">Duyuru ↗</a>`:''}</li>`).join('')}</ul></div>`:'';
-const card=(x,n,anim)=>{const s=st(x),f=fit(x),fv=FAV.includes(x.id);const ogs=OG.filter(o=>x.req.some(r=>r.o===o));
+const card=(x,n,anim)=>{const s=st(x),f=ozet(x),fv=FAV.includes(x.id);const ogs=OG.filter(o=>x.req.some(r=>r.o===o));
   const pl=s.k==='open'?`Başvuru süresinin %${s.p} kadarı geçti`:s.k==='soon'?'Başvuru henüz başlamadı':'Başvuru süresi doldu';
   return `<details class="ilan ${s.k==='off'?'kapali':''} ${x.iptal?'iptal':''} ${anim?'in':''}" id="i-${esc(x.id)}" style="--i:${n}"><summary>
   <div class="when"><small>son gün</small><b>${fd(x.bit)}</b><span class="cd ${s.c}">${esc(s.t)}</span></div>
@@ -360,7 +426,8 @@ const card=(x,n,anim)=>{const s=st(x),f=fit(x),fv=FAV.includes(x.id);const ogs=O
   <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}${x.bitEski?` <small>(ilk ilanda son gün ${fy(x.bitEski)})</small>`:''}</dd>
   <dt>Nereden</dt><dd>${esc(x.yer)}</dd>
   <dt>Puan şartı</dt><dd>${esc(x.puan)}</dd>
-  <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd></dl>
+  <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd>${kosulTxt(x)?`<dt>Kişisel şartlar</dt><dd>${esc(kosulTxt(x))}</dd>`:''}</dl>
+  ${uyKutu(x)}
   <div class="two"><div><h4>Aranan şartlar</h4><ul>${x.sartlar.map(t=>`<li>${esc(t)}</li>`).join('')}<li>657 sayılı Kanun'un 48. maddesindeki genel şartlar (sayfanın altında).</li></ul></div>
   <div><h4>Nasıl başvurulur?</h4><ol class="steps">${(STEPS[x.pl]||STEPS.diger).map(t=>`<li><span>${esc(t)}</span></li>`).join('')}</ol></div></div>
   ${chg(x)}${x.not?`<p class="not">${esc(x.not)}</p>`:''}
@@ -386,6 +453,8 @@ const render=()=>{now=new Date();
   if(!F.pt)$('say').innerHTML='Puan türünü seç; her ilanda başvurup başvuramayacağın etiketle görünsün.';
   else{const fs=act.map(fit);const ok=fs.filter(f=>f.k!=='no').length,no=fs.filter(f=>f.k==='no'&&!f.t.startsWith('Puan türün')).length;
     $('say').innerHTML=isNaN(v)?`<b>${F.pt}</b> ile başvurulabilen <b>${ok}</b> açık ya da yakında açılacak ilan var. Puanını da yazarsan yetip yetmediğini gösteririz.`:`<b>${F.pt} · ${esc(F.puan)}</b> puanla <b>${ok}</b> ilana başvurabilirsin${no?`; <b>${no}</b> ilanda puanın tabanın altında kalıyor`:''}.`}
+  if(prOn()){const its=act.map(kontrol);const nn=its.filter(i=>!i.some(z=>z.a==='Puan'&&z.k==='no')&&i.some(z=>z.k==='no'&&z.a!=='Puan')).length;
+    $('say').innerHTML+=` Bilgilerine göre <b>${nn}</b> ilanda ${F.pt?'puanın yetse de ':''}yaş, bölüm, cinsiyet ya da sürücü belgesi şartına takılıyorsun.`}
   save()};
 
 const hero=()=>{const act=D.filter(x=>st(x).k!=='off');const op=act.filter(x=>st(x).k==='open');
@@ -415,6 +484,12 @@ $('ogr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   $('pt').value=F.pt;render()});
 $('hiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const h=b.dataset.h;F.hiz=F.hiz.includes(h)?F.hiz.filter(i=>i!==h):[...F.hiz,h];render()});
 const reset=()=>{F={...DEF,hiz:[]};sync();render()};
+const prSync=()=>{$('pDog').value=PR.dogum||'';$('pCin').value=PR.cins||'';$('pBol').value=PR.bolum||'';$('pEhl').value=PR.ehl||''};
+$('pDog').addEventListener('change',e=>{PR.dogum=e.target.value;prSave();render()});
+$('pCin').addEventListener('change',e=>{PR.cins=e.target.value;prSave();render()});
+$('pEhl').addEventListener('change',e=>{PR.ehl=e.target.value;prSave();render()});
+$('pBol').addEventListener('change',e=>{PR.bolum=bolBul(e.target.value);e.target.value=PR.bolum;prSave();render()});
+$('pSil').addEventListener('click',()=>{PR={dogum:'',cins:'',bolum:'',ehl:''};prSave();prSync();render()});
 $('reset').addEventListener('click',reset);
 $('list').addEventListener('click',e=>{if(e.target.id==='reset2')return reset();const b=e.target.closest('[data-fav]');if(!b)return;const id=b.dataset.fav;FAV=FAV.includes(id)?FAV.filter(i=>i!==id):[...FAV,id];render()});
 $('list').addEventListener('toggle',e=>{const d=e.target;if(!d.id||!d.id.startsWith('i-'))return;const h='ilan-'+d.id.slice(2);
@@ -442,6 +517,8 @@ const load=async()=>{$('list').innerHTML='<p class="empty">İlanlar yükleniyor�
   }catch(e){$('list').innerHTML='<p class="empty">İlan verisi yüklenemedi. <button class="lnk" type="button" id="retry" style="color:var(--teal)">Tekrar dene</button></p>';$('retry').addEventListener('click',load);return}
   PTS=['P94','P93','P3','AGS',...[...new Set(D.flatMap(x=>x.req.flatMap(r=>r.pt||[])))].filter(p=>/^P\d+$/.test(p)&&!['P3','P93','P94'].includes(p)).sort((a,b)=>+a.slice(1)-+b.slice(1))];
   TURS=['Tümü',...new Set(D.map(x=>x.tur))];
+  BOL=Array.isArray(META.bolumler)?META.bolumler.filter(b=>b&&b.ad):[];
+  $('bolList').innerHTML=BOL.map(b=>`<option value="${esc(b.ad)}"></option>`).join('');if(PR.bolum)PR.bolum=bolBul(PR.bolum);prSync();
   $('tur').innerHTML=TURS.map(t=>`<option>${esc(t)}</option>`).join('');
   $('pt').innerHTML='<option value="">Seç</option>'+PTS.map(p=>`<option>${esc(p)}</option>`).join('');
   if(!TURS.includes(F.tur))F.tur='Tümü';if(F.pt&&!PTS.includes(F.pt))F.pt='';
