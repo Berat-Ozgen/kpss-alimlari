@@ -24,6 +24,9 @@ from pathlib import Path
 from urllib import robotparser
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kosullar  # noqa: E402  (yaş, bölüm, cinsiyet, ehliyet şartları)
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data.json"
 MANUAL = ROOT / "manual.json"
@@ -39,7 +42,8 @@ GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
 BEKLE = float(os.getenv("BEKLE", "1.5"))  # istekler arası saniye (siteyi yormamak için)
 RG_SURE = int(os.getenv("RG_SURE", "420"))  # Resmî Gazete'ye bir çalışmada ayrılan en fazla süre (sn)
-KONTROL = int(os.getenv("KONTROL", "30"))   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
+KONTROL = int(os.getenv("KONTROL", "30"))
+KONTROL_SURE = int(os.getenv("KONTROL_SURE", "240"))  # açık ilanların yeniden kontrolüne ayrılan en fazla süre (sn)   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
 KAPANAN_SAKLA = 10                        # kapanan ilan kaç gün daha listede kalsın
 OTO_NOT = "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et."
 PLAN = "Her sabah"
@@ -480,6 +484,7 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
         unvan = (u[:1].replace("i", "İ").upper() + u[1:]) if u else unvan
 
     alan = _ortak(baslik, tl, icerik, giris, bit, ags)
+    alan["kosul"] = kosullar.cikar(baslik + ".\n" + icerik, alan["bit"])
     return {"id": f"m{no}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
             "kaynak": f"{BASE}/ilan/{no}/", "kAd": "memurlar.net", "not": OTO_NOT, "oto": True}
 
@@ -602,6 +607,7 @@ def rg_ayristir(kod: str, baslik: str, metin: str, yayin: dt.date, url: str):
         kisi = None
 
     alan = _ortak(kurum + " " + bas_kisim, t, metin, yayin, bit, ags)
+    alan["kosul"] = kosullar.cikar(metin, alan["bit"])
     return {"id": f"rg-{kod}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
             "kaynak": url, "kAd": "Resmî Gazete", "not": OTO_NOT, "oto": True}
 
@@ -677,6 +683,7 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) ->
     yeni = [n for n in sorted(adaylar, key=int, reverse=True) if n not in gorulen]
     duz = [n for n in yeni if DUZ_BASLIK.search(kucuk(adaylar[n]))]
     ilan = [n for n in yeni if n not in duz and not ATLA.search(kucuk(adaylar[n]))]
+    durum["baglanti"] = len(adaylar)
     log(f"memurlar.net: {len(adaylar)} ilan bağlantısı, {len(ilan)} yeni aday, {len(duz)} duyuru")
     for no in (duz + ilan)[:EN_FAZLA]:
         html = ag.al(f"{BASE}/ilan/{no}/")
@@ -776,9 +783,13 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict):
         if n and acik:
             adaylar.append((izler.get(x["id"], {}).get("k", ""), x, n))
     adaylar.sort(key=lambda a: a[0])
-    say = 0
+    say, bas, ardisik = 0, time.monotonic(), 0
     for _, x, n in adaylar[:KONTROL]:
-        html = ag.al(f"{BASE}/ilan/{n}/")
+        if time.monotonic() - bas > KONTROL_SURE or ardisik >= 3:
+            log("Yeniden kontrol için ayrılan süre doldu ya da site yanıt vermiyor; kalanlar yarın kontrol edilecek.")
+            break
+        html = ag.al(f"{BASE}/ilan/{n}/", deneme_sayisi=2, zaman=(10, 30))
+        ardisik = 0 if html is not None else ardisik + 1
         if html is None:
             continue
         try:
@@ -873,9 +884,13 @@ def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None) -> dict:
     for id_, lst in dlar.items():
         birlesik.setdefault(takma.get(id_, id_), []).extend(lst)
     ilanlar = [y for y in (uygula(x, birlesik) for x in kabul) if bitis(y) >= sinir]
+    for x in ilanlar:
+        if "kosul" not in x:  # elle girilenler: şartlar metninden çıkar
+            metin = ".\n".join([x.get("unvan", "")] + list(x.get("sartlar") or []) + [x.get("puan", ""), x.get("sinav", "")])
+            x["kosul"] = kosullar.cikar(metin, x.get("bit", ""))
     ilanlar.sort(key=lambda x: str(x.get("bit")))
     return {"guncelleme": dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M"), "plan": PLAN,
-            "durum": durum, "ilanlar": ilanlar}
+            "durum": durum, "bolumler": kosullar.liste(), "ilanlar": ilanlar}
 
 
 def main():
@@ -924,6 +939,9 @@ def main():
                 bagli += 1
                 log(f"  = duyuru bağlandı -> {id_}: {dz['ozet']}")
         durum["duyuru"] = bagli
+        if durum["yeni"] or "sonYeni" not in takip:
+            takip["sonYeni"] = bugun().isoformat()
+        durum["sonYeni"] = takip["sonYeni"]
         durum["hata"] = ag.hata
 
     veri = birlestir(manuel, list(oto.values()), durum, dlar)
