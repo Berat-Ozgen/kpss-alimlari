@@ -410,7 +410,9 @@ const kontrolTek=(x,req,c,tek)=>{const out=[];const f=fitReq(req);const kn=c.kan
     else if(c.yasMax||c.yasMin||c.dogumSonra)out.push({k:'ok',a:'Yaş',t:'Yaş şartına uyuyorsun'+(c.yasRefNot?' ('+c.yasRefNot+' hesaplandı)':'')+'.'});
     else out.push({k:'',a:'Yaş',t:'İlan özetinde özel yaş sınırı bulunamadı.'})}
   const ol=F.ogr!=='Tümü'?F.ogr:lvl();
-  if(PR.bolum&&ol!=='Lise'&&!(tek&&req[0]&&req[0].o==='Lise')&&!x.tur.startsWith('Öğretmen')&&x.tur!=='Merkezi yerleştirme'){const b=c.bolum||[];const tan=BOL.some(z=>z.ad===PR.bolum);
+  const liseKd=tek&&req[0]&&req[0].o==='Lise';
+  if(PR.bolum&&liseKd&&(c.bolum||[]).length&&!c.bolumAcik)out.push({k:'bak',a:'Bölüm',t:'Bu kadro belirli lise alanlarından mezun istiyor; diplomanın alanını kontrol et.',kn:kn.bolum});
+  if(PR.bolum&&ol!=='Lise'&&!liseKd&&!x.tur.startsWith('Öğretmen')&&x.tur!=='Merkezi yerleştirme'){const b=c.bolum||[];const tan=BOL.some(z=>z.ad===PR.bolum);
     if(c.bolumAcik)out.push({k:'ok',a:'Bölüm',t:'Bölüm şartı yok.'});
     else if(!b.length)out.push({k:'',a:'Bölüm',t:'Bölüm şartları ilan metninde.'});
     else if(!tan)out.push({k:'bak',a:'Bölüm',t:'Yazdığın bölümü tanıyamadım; ilan metninden kontrol et.'});
@@ -436,7 +438,7 @@ const kadroTablo=x=>{const kd=Array.isArray(x.kadrolar)?x.kadrolar:[];if(kd.leng
   const sira=kd.map((k,i)=>({k,i,z:sn?sn[i].it:null})).sort((a,b)=>sn?((a.z.some(i=>i.k==='no')?1:0)-(b.z.some(i=>i.k==='no')?1:0)):0);
   const pt=k=>[k.o,(k.pt||[]).join('/'),k.min?k.min+'+':''].filter(Boolean).join(' · ');const ks=kd.some(k=>k.kisi);
   const durum=z=>{if(!z)return '';const no=z.find(i=>i.k==='no');if(no)return`<td class="no">✗ ${esc(no.a==='Puan'?no.t:no.t.split(';')[0])}</td>`;const bk=z.find(i=>i.k==='bak');return bk?`<td class="bak">? ${esc(bk.a)} kontrol et</td>`:`<td class="ok">✓ Uyuyorsun</td>`};
-  return `<details class="kd"><summary>${kd.length} kadro${sn?' – sana uyanlar üstte':''}</summary><table><thead><tr><th>Kadro</th>${ks?'<th>Kişi</th>':''}<th>Öğrenim · puan</th>${sn?'<th>Durumun</th>':''}</tr></thead><tbody>${sira.map(({k,z})=>`<tr><td>${esc(k.ad)}</td>${ks?`<td>${k.kisi?k.kisi+' kişi':''}</td>`:''}<td>${esc(pt(k))}</td>${sn?durum(z):''}</tr>`).join('')}</tbody></table><p class="small">Kadro bilgileri ilan metninden ve tablo resimlerinden otomatik okunur; hata olabilir.</p></details>`};
+  return `<details class="kd"><summary>${kd.length} kadro${sn?' – sana uyanlar üstte':''}</summary><table><thead><tr><th>Kadro</th>${ks?'<th>Kişi</th>':''}<th>Öğrenim · puan</th>${sn?'<th>Durumun</th>':''}</tr></thead><tbody>${sira.map(({k,z})=>`<tr><td>${esc(k.ad)}</td>${ks?`<td>${k.kisi?k.kisi+' kişi':''}</td>`:''}<td>${esc(pt(k))}</td>${sn?durum(z):''}</tr>`).join('')}</tbody></table><p class="small">${sn&&!(F.ogr!=='Tümü'||F.pt)?'Öğrenim düzeyini ya da puan türünü seçersen düzeyine uymayan kadrolar elenir. ':''}Kadro bilgileri ilan metninden ve tablo resimlerinden otomatik okunur; hata olabilir.</p></details>`};
 const yeniDeg=x=>Array.isArray(x.degisim)&&x.degisim.some(e=>e.t&&(day(now)-P(e.t))/864e5<=14);
 const chg=x=>Array.isArray(x.degisim)&&x.degisim.length?`<div class="chg"><h4>İlan yayımlandıktan sonra gelen değişiklikler</h4><ul>${x.degisim.map(e=>`<li><b>${fd(e.t)}</b> – ${esc(e.ozet||'')}${e.link&&/^https?:/.test(e.link)?` <a href="${esc(e.link)}" target="_blank" rel="noopener">Duyuru ↗</a>`:''}</li>`).join('')}</ul></div>`:'';
 const card=(x,n,anim)=>{const s=st(x),f=ozet(x),fv=FAV.includes(x.id);const ogs=OG.filter(o=>x.req.some(r=>r.o===o));
