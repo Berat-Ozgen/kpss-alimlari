@@ -1,14 +1,15 @@
 {
- "guncelleme": "2026-12-14 17:43",
+ "guncelleme": "2026-12-14 21:27",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-14 17:34",
+  "tarih": "2026-12-14 21:21",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
-   "Resmî Gazete": true
+   "Resmî Gazete": false
   },
+  "baglanti": 26,
   "sonErisim": {
    "memurlar.net": "2026-12-14",
    "Resmî Gazete": "2026-12-14"
@@ -16,8 +17,391 @@
   "kontrol": 17,
   "degisen": 0,
   "duyuru": 0,
+  "sonYeni": "2026-12-14",
   "hata": 3
  },
+ "bolumler": [
+  {
+   "ad": "Hukuk",
+   "grup": ""
+  },
+  {
+   "ad": "İktisat",
+   "grup": "iibf"
+  },
+  {
+   "ad": "İşletme",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Kamu Yönetimi",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Siyaset Bilimi",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Uluslararası İlişkiler",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Maliye",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Çalışma Ekonomisi",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Ekonometri",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Uluslararası Ticaret",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Bankacılık ve Finans",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Sigortacılık",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Aktüerya",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Sağlık Yönetimi",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Muhasebe ve Finans",
+   "grup": "iibf"
+  },
+  {
+   "ad": "Sosyal Hizmet",
+   "grup": ""
+  },
+  {
+   "ad": "Psikoloji",
+   "grup": ""
+  },
+  {
+   "ad": "Sosyoloji",
+   "grup": ""
+  },
+  {
+   "ad": "Tarih",
+   "grup": ""
+  },
+  {
+   "ad": "Türk Dili ve Edebiyatı",
+   "grup": ""
+  },
+  {
+   "ad": "Mütercim-Tercümanlık",
+   "grup": ""
+  },
+  {
+   "ad": "İngiliz Dili ve Edebiyatı",
+   "grup": ""
+  },
+  {
+   "ad": "İletişim",
+   "grup": ""
+  },
+  {
+   "ad": "İlahiyat",
+   "grup": ""
+  },
+  {
+   "ad": "Matematik",
+   "grup": ""
+  },
+  {
+   "ad": "İstatistik",
+   "grup": ""
+  },
+  {
+   "ad": "Fizik",
+   "grup": ""
+  },
+  {
+   "ad": "Kimya",
+   "grup": ""
+  },
+  {
+   "ad": "Biyoloji",
+   "grup": ""
+  },
+  {
+   "ad": "Moleküler Biyoloji ve Genetik",
+   "grup": ""
+  },
+  {
+   "ad": "Coğrafya",
+   "grup": ""
+  },
+  {
+   "ad": "Arkeoloji",
+   "grup": ""
+  },
+  {
+   "ad": "Sanat Tarihi",
+   "grup": ""
+  },
+  {
+   "ad": "Kütüphanecilik",
+   "grup": ""
+  },
+  {
+   "ad": "Arşivcilik",
+   "grup": ""
+  },
+  {
+   "ad": "Bilgisayar Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Yazılım Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Elektrik-Elektronik Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Elektronik ve Haberleşme Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Makine Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "İnşaat Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Endüstri Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Çevre Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Gıda Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Ziraat Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Harita Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Jeoloji Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Maden Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Kimya Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Metalurji ve Malzeme Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Orman Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Su Ürünleri Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Balıkçılık Teknolojisi Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Biyomedikal Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Mekatronik Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Enerji Sistemleri Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Jeofizik Mühendisliği",
+   "grup": "muh"
+  },
+  {
+   "ad": "Mimarlık",
+   "grup": ""
+  },
+  {
+   "ad": "İç Mimarlık",
+   "grup": ""
+  },
+  {
+   "ad": "Peyzaj Mimarlığı",
+   "grup": ""
+  },
+  {
+   "ad": "Şehir ve Bölge Planlama",
+   "grup": ""
+  },
+  {
+   "ad": "Hemşirelik",
+   "grup": ""
+  },
+  {
+   "ad": "Ebelik",
+   "grup": ""
+  },
+  {
+   "ad": "Tıp",
+   "grup": ""
+  },
+  {
+   "ad": "Diş Hekimliği",
+   "grup": ""
+  },
+  {
+   "ad": "Eczacılık",
+   "grup": ""
+  },
+  {
+   "ad": "Veteriner",
+   "grup": ""
+  },
+  {
+   "ad": "Fizyoterapi",
+   "grup": ""
+  },
+  {
+   "ad": "Beslenme ve Diyetetik",
+   "grup": ""
+  },
+  {
+   "ad": "Büro Yönetimi ve Yönetici Asistanlığı",
+   "grup": ""
+  },
+  {
+   "ad": "Bilgisayar Programcılığı",
+   "grup": ""
+  },
+  {
+   "ad": "Bilgisayar Teknolojisi",
+   "grup": ""
+  },
+  {
+   "ad": "Muhasebe ve Vergi Uygulamaları",
+   "grup": ""
+  },
+  {
+   "ad": "Adalet",
+   "grup": ""
+  },
+  {
+   "ad": "Tıbbi Dokümantasyon ve Sekreterlik",
+   "grup": ""
+  },
+  {
+   "ad": "Tıbbi Laboratuvar Teknikleri",
+   "grup": ""
+  },
+  {
+   "ad": "Tıbbi Görüntüleme Teknikleri",
+   "grup": ""
+  },
+  {
+   "ad": "Anestezi",
+   "grup": ""
+  },
+  {
+   "ad": "İlk ve Acil Yardım",
+   "grup": ""
+  },
+  {
+   "ad": "Elektrik",
+   "grup": ""
+  },
+  {
+   "ad": "Elektronik Teknolojisi",
+   "grup": ""
+  },
+  {
+   "ad": "Makine",
+   "grup": ""
+  },
+  {
+   "ad": "İnşaat Teknolojisi",
+   "grup": ""
+  },
+  {
+   "ad": "Harita ve Kadastro",
+   "grup": ""
+  },
+  {
+   "ad": "Yerel Yönetimler",
+   "grup": ""
+  },
+  {
+   "ad": "Pazarlama",
+   "grup": ""
+  },
+  {
+   "ad": "Özel Güvenlik ve Koruma",
+   "grup": ""
+  },
+  {
+   "ad": "Gıda Teknolojisi",
+   "grup": ""
+  },
+  {
+   "ad": "İklimlendirme ve Soğutma",
+   "grup": ""
+  },
+  {
+   "ad": "Otomotiv",
+   "grup": ""
+  },
+  {
+   "ad": "Aşçılık",
+   "grup": ""
+  },
+  {
+   "ad": "Çocuk Gelişimi",
+   "grup": ""
+  },
+  {
+   "ad": "Lojistik",
+   "grup": ""
+  },
+  {
+   "ad": "Grafik Tasarım",
+   "grup": ""
+  },
+  {
+   "ad": "Mekatronik",
+   "grup": ""
+  }
+ ],
  "ilanlar": [
   {
    "id": "gib138",
@@ -61,7 +445,8 @@
    ],
    "not": "Başvurular kapandı; sözlü sınav listesini takip et.",
    "pl": "kk",
-   "sv": "Sözlü sınav"
+   "sv": "Sözlü sınav",
+   "kosul": {}
   },
   {
    "id": "icisleri1170",
@@ -105,7 +490,8 @@
    ],
    "not": "Başvurular kapandı; sözlü sınav duyurularını takip et.",
    "pl": "edevlet",
-   "sv": "Sözlü sınav"
+   "sv": "Sözlü sınav",
+   "kosul": {}
   },
   {
    "id": "dkmp406",
@@ -149,7 +535,8 @@
    ],
    "not": "Başvurular kapandı.",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "yokak5",
@@ -182,7 +569,8 @@
    ],
    "not": "Ayrıntıları yalnızca bir ilan derleme sitesinden alabildim.",
    "pl": "diger",
-   "sv": "İlan metninde"
+   "sv": "İlan metninde",
+   "kosul": {}
   },
   {
    "id": "ab5",
@@ -219,7 +607,8 @@
    ],
    "not": "Ayrıntıları yalnızca bir ilan derleme sitesinden alabildim.",
    "pl": "diger",
-   "sv": "İlan metninde"
+   "sv": "İlan metninde",
+   "kosul": {}
   },
   {
    "id": "bandirma7",
@@ -250,7 +639,8 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "meb-ags",
@@ -286,7 +676,8 @@
     "etiket": "Öğretmen adayları",
     "baslik": "MEB Akademi: 15.000 öğretmen adayı",
     "ek": "MEB-AGS 50+"
-   }
+   },
+   "kosul": {}
   },
   {
    "id": "kgm14",
@@ -324,7 +715,8 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "hsk8",
@@ -372,7 +764,13 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Uygulamalı + sözlü"
+   "sv": "Uygulamalı + sözlü",
+   "kosul": {
+    "dogumSonra": "1991-01-01",
+    "bolum": [
+     "Adalet"
+    ]
+   }
   },
   {
    "id": "sgk50",
@@ -404,7 +802,20 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Yazılı sınav"
+   "sv": "Yazılı sınav",
+   "kosul": {
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "Bankacılık ve Finans",
+     "Sigortacılık",
+     "Aktüerya",
+     "Sağlık Yönetimi",
+     "Sosyal Hizmet",
+     "#iibf"
+    ]
+   }
   },
   {
    "id": "karatay9",
@@ -437,7 +848,16 @@
    ],
    "not": "",
    "pl": "sahsen",
-   "sv": "Sözlü + uygulamalı"
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "bolum": [
+     "Yerel Yönetimler",
+     "Pazarlama"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B"
+   }
   },
   {
    "id": "tob128",
@@ -484,7 +904,8 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "selcuk18",
@@ -529,7 +950,8 @@
    ],
    "not": "memurlar.net başlığında son gün 18 Aralık yazıyor; ilan ayrıntıları 21 Aralık 13.00 diyor.",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "rekabet55",
@@ -561,7 +983,10 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Yazılı + sözlü"
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35
+   }
   },
   {
    "id": "iuc59",
@@ -606,7 +1031,8 @@
    ],
    "not": "Bazı özetlerde son gün 19 Aralık yazıyor; ilana göre çevrim içi başvuru 22 Aralık 13.00'te kapanıyor.",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "alku23",
@@ -650,7 +1076,8 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "ktb20",
@@ -684,7 +1111,18 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sözlü sınav"
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "Makine Mühendisliği",
+     "Çevre Mühendisliği",
+     "Mimarlık",
+     "Şehir ve Bölge Planlama"
+    ],
+    "bolumKismi": true
+   }
   },
   {
    "id": "munzur10",
@@ -728,7 +1166,8 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {}
   },
   {
    "id": "kpss20262",
@@ -780,7 +1219,8 @@
     "baslik": "KPSS-2026/2 tercihleri 17 Ara – 24 Ara",
     "ek": "kılavuz henüz yayımlanmadı"
    },
-   "kisa": "KPSS-2026/2 tercih"
+   "kisa": "KPSS-2026/2 tercih",
+   "kosul": {}
   },
   {
    "id": "siber255",
@@ -828,7 +1268,13 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sözlü / uygulamalı"
+   "sv": "Sözlü / uygulamalı",
+   "kosul": {
+    "yasMax": 35,
+    "yasMin": 18,
+    "ehliyet": "B",
+    "ehliyetKismi": true
+   }
   },
   {
    "id": "comu2",
@@ -858,7 +1304,12 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sınavsız"
+   "sv": "Sınavsız",
+   "kosul": {
+    "bolum": [
+     "Psikoloji"
+    ]
+   }
   },
   {
    "id": "marmara3",
@@ -889,7 +1340,12 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Sözlü sınav"
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "2026-12-25",
+    "yasRefNot": "25.12.2026 tarihine göre"
+   }
   },
   {
    "id": "m87227",
@@ -920,7 +1376,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "pl": "kk",
    "sv": "Sınavsız",
-   "oto": true
+   "oto": true,
+   "kosul": {}
   },
   {
    "id": "tob24",
@@ -952,7 +1409,14 @@
    ],
    "not": "",
    "pl": "kk",
-   "sv": "Yazılı + sözlü"
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "bolum": [
+     "Bilgisayar Mühendisliği",
+     "Ziraat Mühendisliği"
+    ],
+    "bolumKismi": true
+   }
   },
   {
    "id": "saglik35",
@@ -985,7 +1449,16 @@
    ],
    "not": "Bazı sitelerin özetinde son gün 12 Aralık yazıyor; ilan metni 21–31 Aralık diyor.",
    "pl": "kk",
-   "sv": "Sözlü sınav"
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ]
+   }
   },
   {
    "id": "hmb10",
@@ -1015,7 +1488,8 @@
    ],
    "not": "",
    "pl": "diger",
-   "sv": "Yazılı + sözlü"
+   "sv": "Yazılı + sözlü",
+   "kosul": {}
   },
   {
    "id": "gib40",
@@ -1051,7 +1525,8 @@
    ],
    "not": "",
    "pl": "osym2",
-   "sv": "Yazılı + sözlü"
+   "sv": "Yazılı + sözlü",
+   "kosul": {}
   }
  ]
 }
