@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -42,6 +44,7 @@ jobs:
             echo "Değişiklik yok"
           else
             git commit -m "İlanlar güncellendi: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+            git pull --rebase origin main
             git push
           fi
 
