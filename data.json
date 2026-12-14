@@ -1,26 +1,26 @@
 {
- "guncelleme": "2026-12-14 22:15",
+ "guncelleme": "2026-12-14 22:22",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-14 22:08",
+  "tarih": "2026-12-14 22:16",
   "ulasildi": true,
-  "yeni": 27,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": false
   },
-  "baglanti": 262,
+  "baglanti": 26,
   "sonErisim": {
    "memurlar.net": "2026-12-14",
    "Resmî Gazete": "2026-12-14"
   },
   "kontrol": 30,
   "degisen": 0,
-  "tamOkunan": 17,
-  "ocrSayfa": 20,
+  "tamOkunan": 2,
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-14",
-  "hata": 2
+  "hata": 3
  },
  "bolumler": [
   {
@@ -1869,7 +1869,23 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
-   "kosul": {}
+   "mno": "87200",
+   "kosul": {
+    "yasMin": 18,
+    "bolum": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Mekatronik Mühendisliği",
+     "Makine",
+     "Mekatronik"
+    ],
+    "bolumKismi": true,
+    "cinsiyet": "erkek",
+    "cinsiyetKismi": true,
+    "kanit": {
+     "bolum": "a-Yükseköğretim Kurumlanmn Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği lisans…"
+    }
+   }
   },
   {
    "id": "kpss20262",
@@ -3112,7 +3128,23 @@
    "not": "",
    "pl": "diger",
    "sv": "Yazılı + sözlü",
-   "kosul": {}
+   "mno": "87208",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ],
+    "kanit": {
+     "yas": "d) Giriş Sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir).",
+     "bolum": "b) En az dört yıllık lisans eğitimi veren iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakültelerden birini bitirmiş olmak."
+    }
+   }
   },
   {
    "id": "m87174",

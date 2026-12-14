@@ -341,6 +341,76 @@
 "2026-12-14"
 ],
 "k": "2026-12-14"
+},
+"hmb10": {
+"p": "825e2064afd1",
+"ds": [
+"1992-01-01",
+"2026-12-11",
+"2026-12-28",
+"2027-01-08",
+"2027-04-11"
+],
+"k": "2026-12-14"
+},
+"munzur10": {
+"p": "21eb598bc372",
+"ds": [
+"1978-06-06",
+"2026-12-09",
+"2026-12-23",
+"2026-12-25",
+"2027-01-14"
+],
+"k": "2026-12-14"
+},
+"m87098": {
+"p": "d518c6d18405",
+"ds": [
+"1978-06-06",
+"2026-11-27",
+"2026-12-14"
+],
+"k": "2026-12-14"
+},
+"m87086": {
+"p": "95f4afaae243",
+"ds": [
+"2018-07-15",
+"2026-11-26",
+"2026-12-29"
+],
+"k": "2026-12-14"
+},
+"m87027": {
+"p": "45de6851a8fe",
+"ds": [
+"1992-01-01",
+"2012-09-26",
+"2026-11-19",
+"2026-12-01",
+"2026-12-07",
+"2026-12-08",
+"2026-12-16",
+"2026-12-21",
+"2026-12-22",
+"2026-12-29",
+"2027-01-01",
+"2027-01-31"
+],
+"k": "2026-12-14"
+},
+"m87022": {
+"p": "32d7f2ea0beb",
+"ds": [
+"1983-10-13",
+"2026-11-18",
+"2026-12-14",
+"2026-12-25",
+"2027-01-08",
+"2027-01-15"
+],
+"k": "2026-12-14"
 }
 },
 "oto": {
@@ -3013,6 +3083,44 @@
 "comu2": {
 "v": 3,
 "kosul": {}
+},
+"hmb10": {
+"v": 3,
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"#iibf"
+],
+"kanit": {
+"yas": "d) Giriş Sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir).",
+"bolum": "b) En az dört yıllık lisans eğitimi veren iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakültelerden birini bitirmiş olmak."
+}
+}
+},
+"munzur10": {
+"v": 3,
+"kosul": {
+"yasMin": 18,
+"bolum": [
+"Bilgisayar Mühendisliği",
+"Yazılım Mühendisliği",
+"Mekatronik Mühendisliği",
+"Makine",
+"Mekatronik"
+],
+"bolumKismi": true,
+"cinsiyet": "erkek",
+"cinsiyetKismi": true,
+"kanit": {
+"bolum": "a-Yükseköğretim Kurumlanmn Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği lisans…"
+}
+}
 }
 }
 }
