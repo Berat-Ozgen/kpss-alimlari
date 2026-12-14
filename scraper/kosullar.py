@@ -108,9 +108,9 @@ BOLUMLER = [
     ("Tıbbi Görüntüleme Teknikleri", "", r"tıbbi görüntüleme|radyoloji"),
     ("Anestezi", "", r"anestezi"),
     ("İlk ve Acil Yardım", "", r"ilk ve acil yardım|paramedik"),
-    ("Elektrik", "", r"\belektrik(?![- ]?elektronik| mühendis)"),
+    ("Elektrik", "", r"\belektrik(?= (programı|önlisans|ön lisans|teknikerliği|teknolojisi|ve enerji))"),
     ("Elektronik Teknolojisi", "", r"elektronik teknolojisi|elektronik haberleşme teknolojisi"),
-    ("Makine", "", r"\bmakine(?! mühendis)|makine resim"),
+    ("Makine", "", r"\bmakine(?= (programı|önlisans|ön lisans|teknikerliği|teknolojisi|resim))"),
     ("İnşaat Teknolojisi", "", r"inşaat teknolojisi"),
     ("Harita ve Kadastro", "", r"harita ve kadastro|harita kadastro"),
     ("Yerel Yönetimler", "", r"yerel yönetimler|mahalli idareler"),
@@ -136,6 +136,8 @@ _BAGLAM = re.compile(r"mezun|bölüm|fakülte|program|lisans|öğrenim|diploma|y
 
 
 def _cumleler(t: str):
+    # Satır sonunda bölünmüş cümleleri birleştir (tablo/OCR metinlerinde sık görülür)
+    t = re.sub(r"\n[ \t]*(?=[a-zçğıöşü(])", " ", t or "")
     return [c.strip() for c in re.split(r"(?<=[.;])\s+|\n+", t) if c.strip()]
 
 
@@ -163,20 +165,29 @@ def _tarihler(c: str):
     return out
 
 
-def cikar(metin: str, bit: str = "") -> dict:
-    """Metinden kişisel şartları çıkarır. Bulamadığı alanları koymaz."""
+def _kisa(c: str, n: int = 200) -> str:
+    c = " ".join(c.split())
+    return c if len(c) <= n else c[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
+    """Metinden kişisel şartları çıkarır. Bulamadığı alanları koymaz.
+    tek_kadro: metin yalnızca bir kadroya ait (bölüm listesi o kadro için kesin sayılır)."""
     t = " ".join(kucuk(metin).split())
     cs = _cumleler(kucuk(metin))
+    asil = {kucuk(c).strip(): c.strip() for c in _cumleler(metin)}  # kanıt için özgün yazımla cümle
+    kanit = {}
     k = {}
 
     # Yaş
     for c in cs:
-        mx = re.search(r"(\d{2})\s*yaşını (doldurmamış|bitirmemiş|geçmemiş|ikmal etmemiş)|(\d{2})\s*yaş sınırı|"
-                       r"(\d{2})\s*yaşından (gün almamış|büyük olmamak)", c)
+        mx = re.search(r"(\d{2})\)?\s*(?:\([a-zçğıöşü ]{2,20}\)\s*)?yaşını (doldurmamış|bitirmemiş|geçmemiş|ikmal etmemiş)|(\d{2})\)?\s*(?:\([a-zçğıöşü ]{2,20}\)\s*)?yaş sınırı|"
+                       r"(\d{2})\)?\s*(?:\([a-zçğıöşü ]{2,20}\)\s*)?yaşından (gün almamış|büyük olmamak)", c)
         if mx:
             n = int(next(g for g in (mx.group(1), mx.group(3), mx.group(4)) if g))
             if 18 <= n <= 70 and n < k.get("yasMax", 99):
                 k["yasMax"] = n
+                kanit["yas"] = _kisa(asil.get(c, c))
                 ds = _tarihler(c)
                 if "itibar" in c and ds:
                     k["yasRef"] = ds[0].isoformat()
@@ -189,11 +200,12 @@ def cikar(metin: str, bit: str = "") -> dict:
                         k["yasRef"] = dt.date(yil, 1, 1).isoformat()
                     except ValueError:
                         pass
-        mn = re.search(r"(\d{2})\s*yaşını (tamamlamış|doldurmuş olmak)", c)
+        mn = re.search(r"(\d{2})\)?\s*(?:\([a-zçğıöşü ]{2,20}\)\s*)?yaşını (tamamlamış|doldurmuş olmak)", c)
         if mn and 15 <= int(mn.group(1)) <= 30:
             k["yasMin"] = int(mn.group(1))
         if "doğ" in c and re.search(r"sonra|daha genç", c) and not re.search(r"önce doğ", c):
-            ds = _tarihler(c)
+            ds = [d for d in _tarihler(c) if d.year <= 2012]  # "1 Ocak 2026 itibarıyla" gibi referans tarihleri ele
+            kanit.setdefault("yas", _kisa(asil.get(c, c)))
             if ds:
                 k["dogumSonra"] = ds[0].isoformat()
             else:
@@ -209,19 +221,23 @@ def cikar(metin: str, bit: str = "") -> dict:
         if _ACIK.search(c):
             acik = True
         once = len(bulunan)
+        if _ACIK.search(c):
+            kanit.setdefault("bolum", _kisa(asil.get(c, c)))
         for ad, _, desen in BOLUMLER:
             if ad not in bulunan and re.search(desen, c):
                 bulunan.append(ad)
         for g, desen in GRUPLAR.items():
             if re.search(desen, c) and "#" + g not in bulunan:
                 bulunan.append("#" + g)
-        if len(bulunan) > once and _EKSIK.search(c):
-            eksik = True
+        if len(bulunan) > once:
+            kanit.setdefault("bolum", _kisa(asil.get(c, c), 300))
+            if _EKSIK.search(c):
+                eksik = True
     if bulunan:
         k["bolum"] = bulunan
     if acik:
         k["bolumAcik"] = True
-    if eksik or (bulunan and re.search(r"dağılım|pozisyon|unvanlar|kadrolar", t)):
+    if eksik or (not tek_kadro and bulunan and re.search(r"dağılım|pozisyon|unvanlar|kadrolar", t)):
         k["bolumKismi"] = True
 
     # Cinsiyet
@@ -230,6 +246,7 @@ def cikar(metin: str, bit: str = "") -> dict:
         if m:
             g = (m.group(2) or m.group(3))
             k["cinsiyet"] = "erkek" if g in ("erkek", "bay") else "kadin"
+            kanit.setdefault("cinsiyet", _kisa(asil.get(c, c)))
             if re.search(r"güvenlik görevli|koruma|şoför|bekçi|pozisyon|kadro(su)? için", c):
                 k["cinsiyetKismi"] = True
     if "cinsiyet" not in k and re.search(r"\((erkek|kadın|bay|bayan)\)", t):
@@ -244,9 +261,139 @@ def cikar(metin: str, bit: str = "") -> dict:
             sinif = m.group(1).upper() if len(m.group(1)) == 1 else "var"
             if "ehliyet" not in k or k["ehliyet"] == "var":
                 k["ehliyet"] = sinif
+                kanit["ehliyet"] = _kisa(asil.get(c, c))
             if re.search(r"şoför|sürücü (kadro|pozisyon|personel)|araç kullan", c):
                 k["ehliyetKismi"] = True
+    # cinsiyet şartı cümle değil başlıkta olabilir: "Koruma ve Güvenlik Görevlisi (Erkek)"
+    if "cinsiyet" not in k and tek_kadro and re.search(r"cinsiyeti (erkek|kadın) olmak", t):
+        g = re.search(r"cinsiyeti (erkek|kadın) olmak", t).group(1)
+        k["cinsiyet"] = "erkek" if g == "erkek" else "kadin"
+    if kanit:
+        k["kanit"] = kanit
     return k
+
+
+# ----------------------------------------------------------------- kadrolara ayırma
+_BASLIK_ICIN = re.compile(r"^\s*(?:[ivx]+\)|\d{1,2}\)|[a-zçğıöşü]\)|[-–•])?\s*(.{3,90}?)\s+pozisyon(?:u|ları)?\s+için\s*:?\s*$", re.I)
+_BASLIK_KOD = re.compile(r"^\s*([A-ZÇĞİÖŞÜ]{1,2}-?\d{1,3})\s+(?:İlan|Pozisyon|Kadro)\s+Kod(?:u|undan|lu)\b\s*[;:,]?", re.I)
+_NITELIK = re.compile(r"^\s*(nitelik|özel şart|aranan şart|aranan nitelik|genel ve özel)", re.I)
+_BOLUM_SONU = re.compile(r"^\s*(?:[IVX]+\s*[-–.)]\s*|\d+\)\s*)?(BAŞVURU|İSTENEN BELGE|SINAV(?:IN)? |DEĞERLENDİRME|GENEL AÇIKLAMA|DİĞER HUSUS)")
+
+
+def tr_baslik(s: str) -> str:
+    """'ELEKTRİK ELEKTRONİK MÜHENDİSİ' -> 'Elektrik Elektronik Mühendisi'"""
+    kelimeler = []
+    for w in kucuk(" ".join(s.split())).split(" "):
+        if not w:
+            continue
+        ilk = "İ" if w[0] == "i" else ("I" if w[0] == "ı" else w[0].upper())
+        kelimeler.append(ilk + w[1:] if len(w) > 2 or not w.isalpha() else w)
+    return " ".join(kelimeler)
+
+
+def _buyuk_baslik(satir: str) -> bool:
+    s = satir.strip()
+    harf = [c for c in s if c.isalpha()]
+    if not (4 <= len(s) <= 70) or len(harf) < 4 or sum(c.isdigit() for c in s) > 2:
+        return False
+    if re.search(r"nitelik|şart|birimi|kişi|toplam|açıklama|başvuru|ilan|alım|pozisyonları|müdürlüğü|başkanlığı|bakanlığı|rektörlüğü", kucuk(s)):
+        return False
+    return sum(c.isupper() for c in harf) / len(harf) >= 0.85
+
+
+def kadrolar_ayir(metin: str):
+    """Çok kadrolu ilan metnini kadrolara böler: [(kadro adı, o kadronun metni)].
+    Tanınan biçimler: "X pozisyonu için:" başlıkları, "A1 İlan Kodundan; ..." satırları ve tablo
+    sayfalarından okunan BÜYÜK HARFLİ kadro başlığı + "Nitelik ve Özel Şartlar" düzeni. 2'den az kadro bulunursa boş liste."""
+    satirlar = [s for s in (metin or "").split("\n")]
+    bas = []  # (satır no, ad, aynı satırdaki metin)
+    for i, s in enumerate(satirlar):
+        m = _BASLIK_ICIN.match(s)
+        if m and not re.search(r"başvuru yaptığı|tercih edilen|her bir|aşağıda", kucuk(m.group(1))):
+            bas.append((i, m.group(1).strip(" :-–"), ""))
+            continue
+        m = _BASLIK_KOD.match(s)
+        if m:
+            bas.append((i, m.group(1).upper(), s[m.end():]))
+            continue
+        if _buyuk_baslik(s):
+            sonraki = [x for x in satirlar[i + 1:i + 4] if x.strip()]
+            if sonraki and _NITELIK.search(sonraki[0]):
+                bas.append((i, tr_baslik(s), ""))
+    if len(bas) < 2:
+        return [], metin
+    out = []
+    for j, (i, ad, ilk) in enumerate(bas):
+        son = bas[j + 1][0] if j + 1 < len(bas) else min(len(satirlar), i + 60)
+        for z in range(i + 1, son):
+            if _BOLUM_SONU.match(satirlar[z]):
+                son = z
+                break
+        govde = "\n".join([ilk] + satirlar[i + 1:son]).strip()
+        out.append((ad[:90], govde[:4000]))
+    return out, "\n".join(satirlar[:bas[0][0]])
+
+
+def kadro_bilgisi(ad: str, govde: str, genel: dict, bit: str = "") -> dict:
+    """Bir kadronun puan türü, taban puanı, öğrenim düzeyi, kişi sayısı ve şartları."""
+    t = " ".join(kucuk(ad + "\n" + govde).split())
+    adaylar = re.findall(r"kpss\s*-?\s*\(?p\s*\(?\s*(\d{1,2})", t)
+    if "kpss" in t:
+        adaylar += re.findall(r"(?<![a-zçğıöşü0-9])p\s?(\d{1,2})(?![0-9])", t)
+    pts = sorted({f"P{int(n)}" for n in adaylar if 1 <= int(n) <= 48 or int(n) in (93, 94)}, key=lambda p: int(p[1:]))
+    mins = [int(x) for x in re.findall(r"(?:en az|asgari)\s*(\d{2})", t) if 40 <= int(x) <= 100]
+    o = None
+    if "P94" in pts or re.search(r"ortaöğretim|lise ve dengi|lise mezun", t):
+        o = "Lise"
+    if "P93" in pts or re.search(r"ön ?lisans", t):
+        o = "Önlisans"
+    if any(p not in ("P93", "P94") for p in pts) or re.search(r"(?<!ön )(?<!ön)lisans program|fakülte|mühendisliği|dört yıllık", t):
+        o = o if o and pts and all(p in ("P93", "P94") for p in pts) else "Lisans"
+    kisi = 0
+    for m in re.finditer(r"(?m)^\s*(?!.*(?:kpss|puan|yaş|19\d\d|20\d\d)).{3,80}?\s(\d{1,3})\s*$", govde):
+        kisi += int(m.group(1))
+    if not kisi:
+        m = re.search(r"(\d{1,4})\s*(?:\([a-zçğıöşü ]+\)\s*)?(?:kişi|adet)\b", t)
+        kisi = int(m.group(1)) if m else 0
+    if not mins and genel.get("_min"):
+        mins = [genel["_min"]]
+    kk = cikar(govde, bit, tek_kadro=True)
+    GEN = ("yasMax", "yasMin", "yasRef", "yasRefNot", "dogumSonra", "ehliyet", "cinsiyet")
+    birlesik = {a: b for a, b in genel.items() if a in GEN}
+    birlesik.update({a: b for a, b in kk.items() if a != "kanit"})
+    for a in ("ehliyetKismi", "cinsiyetKismi"):
+        birlesik.pop(a, None)
+    if "(erkek)" in kucuk(ad) or "- erkek" in kucuk(ad):
+        birlesik["cinsiyet"] = "erkek"
+    elif "(kadın)" in kucuk(ad) or "- kadın" in kucuk(ad):
+        birlesik["cinsiyet"] = "kadin"
+    kan = {a: b for a, b in genel.get("kanit", {}).items() if a in ("yas", "cinsiyet", "ehliyet")}
+    kan.update(kk.get("kanit", {}))
+    if kan:
+        birlesik["kanit"] = kan
+    d = {"ad": ad, "kosul": birlesik}
+    if kisi and kisi < 5000:
+        d["kisi"] = kisi
+    if o:
+        d["o"] = o
+    if pts:
+        d["pt"] = pts
+    if mins:
+        d["min"] = min(mins)
+    return d
+
+
+def kadrolar(metin: str, bit: str = ""):
+    """Metni kadrolara böler ve her kadronun bilgilerini döndürür (en fazla 60 kadro).
+    Kadro bölümlerinden önceki metindeki genel şartlar (yaş vb.) her kadroya uygulanır."""
+    bolum, onsoz = kadrolar_ayir(metin)
+    if not bolum:
+        return []
+    genel = cikar(onsoz, bit)
+    m = [int(x) for x in re.findall(r"(?:en az|asgari)\s*(\d{2})", " ".join(kucuk(onsoz).split())) if 40 <= int(x) <= 100]
+    if m:
+        genel["_min"] = min(m)
+    return [kadro_bilgisi(ad, g, genel, bit) for ad, g in bolum[:60]]
 
 
 def liste():

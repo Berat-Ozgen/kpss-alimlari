@@ -131,6 +131,62 @@ def calistir(kok: Path, sayfalar):
     return json.loads(k.DATA.read_text(encoding="utf-8")), ag
 
 
+def tablo_resmi() -> bytes:
+    """Resmî Gazete tablo sayfasına benzeyen bir resim (tablo okuma testi için)."""
+    from PIL import Image, ImageDraw, ImageFont
+    im = Image.new("L", (1226, 760), 255)
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf", 22)
+    fb = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", 22)
+    y = 40
+    for metin, font, x in [("İNŞAAT MÜHENDİSİ", fb, 450), ("Nitelik ve Özel Şartlar:", f, 150),
+                           ("İnşaat Mühendisliği lisans programından mezun olmak.", f, 150),
+                           ("2026 KPSS (B) grubunun KPSSP3 puan türünden en az 70 (yetmiş) puan almış olmak.", f, 150),
+                           ("Birimi: Kişi", f, 150), ("Genel Müdürlük (Ankara) 3", f, 150), ("", f, 150),
+                           ("BÜRO PERSONELİ", fb, 470), ("Nitelik ve Özel Şartlar:", f, 150),
+                           ("Herhangi bir ön lisans programından mezun olmak.", f, 150),
+                           ("2026 KPSS (B) grubunun KPSSP93 puan türünden en az 70 (yetmiş) puan almış olmak.", f, 150),
+                           ("Birimi: Kişi", f, 150), ("Genel Müdürlük (Ankara) 2", f, 150)]:
+        d.text((x, y), metin, fill=0, font=font)
+        y += 40
+    b = io.BytesIO()
+    im.save(b, "PNG")
+    return b.getvalue()
+
+
+def ocr_testi():
+    import os
+    import subprocess
+    try:
+        diller = subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True).stdout.split()
+    except Exception:
+        diller = []
+    if "tur" not in diller:
+        print("ATLANDI tablo okuma testi (tesseract ya da Türkçe dil dosyası yok)")
+        return
+    k.bugun = lambda: dt.date(2026, 12, 14)
+    kok = Path(tempfile.mkdtemp())
+    manuel = [{"id": "kgm14", "kurum": "Karayolları Genel Müdürlüğü", "unvan": "Sözleşmeli personel", "kisi": None,
+               "tur": "Sözleşmeli (4/B)", "req": [{"o": "Lisans", "pt": ["P3"], "min": 70}], "puan": "", "bas": "2026-12-03",
+               "bit": "2026-12-17", "yer": "", "basvuru": None, "kaynak": "https://www.kgm.gov.tr/ilan", "mno": "90003",
+               "kAd": "KGM", "sinav": "", "sartlar": [], "not": "", "pl": "kk", "sv": "Sınavsız"}]
+    (kok / "manual.json").write_text(json.dumps({"ilanlar": manuel}, ensure_ascii=False), encoding="utf-8")
+    sayfa = memurlar_sayfa("Karayolları Genel Müdürlüğü 5 sözleşmeli personel alacak", "17 Aralık 2026", "03 Aralık 2026 00:15",
+                           "<p>2026 KPSS (B) grubu puan sıralaması esas alınarak sözleşmeli personel alınacaktır.</p>"
+                           '<p><img src="/common/job/advert/documents/90003/1_000001.png"></p>')
+    sf = {"/arsiv/2026/12/14/": "<html></html>", "/ilan/90003/": sayfa, "/advert/documents/90003/1_000001.png": tablo_resmi()}
+    v, ag = calistir(kok, sf)
+    x = next(i for i in v["ilanlar"] if i["id"] == "kgm14")
+    kd = {z["ad"]: z for z in x.get("kadrolar", [])}
+    kontrol("Elle girilen ilan tablo resminden kadrolara ayrıldı",
+            set(kd) == {"İnşaat Mühendisi", "Büro Personeli"} and kd["İnşaat Mühendisi"].get("kisi") == 3
+            and kd["Büro Personeli"].get("o") == "Önlisans" and x.get("kisi") == 5, x.get("kadrolar"))
+    kontrol("Kadro şartı tablodan okundu", kd.get("İnşaat Mühendisi", {}).get("kosul", {}).get("bolum") == ["İnşaat Mühendisliği"])
+    v2, ag2 = calistir(kok, sf)
+    kontrol("Aynı sürümle ikinci çalışmada resim yeniden okunmadı", not any("documents" in u for u in ag2.istekler))
+    shutil.rmtree(kok)
+
+
 def main():
     # --- birim testleri
     y = dt.date(2026, 12, 14)
@@ -228,6 +284,7 @@ def main():
             and any("Gazi" in x["kurum"] for x in v["ilanlar"]) and v["durum"]["sonErisim"].get("memurlar.net"), v["durum"])
     shutil.rmtree(kok)
 
+    ocr_testi()
     print("\nSONUÇ:", "hepsi geçti" if all(SONUC) else f"{SONUC.count(False)} test başarısız")
     sys.exit(0 if all(SONUC) else 1)
 

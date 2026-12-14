@@ -41,6 +41,10 @@ KK = "https://kariyerkapisi.gov.tr/isealim"
 GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
 BEKLE = float(os.getenv("BEKLE", "1.5"))  # istekler arası saniye (siteyi yormamak için)
+AYRISTIRICI = 3                             # ayrıştırıcı sürümü: artınca açık ilanlar yeniden okunur
+GUN_ILK = int(os.getenv("GUN_ILK", "30"))   # ilk çalışmada geriye dönük taranacak gün (hâlâ açık ilanlar için)
+EN_FAZLA_ILK = int(os.getenv("EN_FAZLA_ILK", "200"))
+OCR_SURE = int(os.getenv("OCR_SURE", "300"))  # tablo resimlerini okumaya ayrılan en fazla süre (sn)
 RG_SURE = int(os.getenv("RG_SURE", "420"))  # Resmî Gazete'ye bir çalışmada ayrılan en fazla süre (sn)
 KONTROL = int(os.getenv("KONTROL", "30"))
 KONTROL_SURE = int(os.getenv("KONTROL_SURE", "240"))  # açık ilanların yeniden kontrolüne ayrılan en fazla süre (sn)   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
@@ -426,7 +430,7 @@ def _ortak(baslik_tur: str, tl: str, icerik: str, giris: dt.date, bit: dt.date, 
             "pl": pl, "sv": sv}
 
 
-def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
+def ilan_ayristir(no: str, html: str, baslik_ipucu: str = "", ek: str = ""):
     """Bir ilan sayfasını data.json kaydına çevirir. KPSS'li değilse None."""
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
@@ -445,7 +449,8 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
         return None
 
     icerik = _icerik(soup, tam)
-    tl = kucuk(baslik + "\n" + icerik)
+    tum = icerik + ("\n" + ek if ek else "")   # ek: ilan içindeki tablo resimlerinden okunan metin
+    tl = kucuk(baslik + "\n" + tum)
 
     # KPSS (ya da öğretmenlik için MEB-AGS) şartı var mı?
     ags = "akademi giriş sınavı" in tl
@@ -484,9 +489,85 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
         unvan = (u[:1].replace("i", "İ").upper() + u[1:]) if u else unvan
 
     alan = _ortak(baslik, tl, icerik, giris, bit, ags)
-    alan["kosul"] = kosullar.cikar(baslik + ".\n" + icerik, alan["bit"])
+    alan["kosul"] = kosullar.cikar(baslik + ".\n" + tum, alan["bit"])
+    kd = kosullar.kadrolar(tum, alan["bit"])
+    if kd:
+        alan["kadrolar"] = kd
+        alan["req"] = req_kadrolardan(kd, alan["req"])
+        if kisi is None and sum(k.get("kisi", 0) for k in kd):
+            kisi = sum(k.get("kisi", 0) for k in kd)
     return {"id": f"m{no}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
-            "kaynak": f"{BASE}/ilan/{no}/", "kAd": "memurlar.net", "not": OTO_NOT, "oto": True}
+            "kaynak": f"{BASE}/ilan/{no}/", "kAd": "memurlar.net", "not": OTO_NOT, "oto": True,
+            "ver": AYRISTIRICI, **({"ocr": True} if ek else {})}
+
+
+def req_kadrolardan(kd: list, eski: list) -> list:
+    """Kadro bazında bulunan puan türü ve taban puanlarından öğrenim düzeyi başına özet."""
+    sira = {"Lisans": 0, "Önlisans": 1, "Lise": 2}
+    duz = {}
+    for k in kd:
+        if not k.get("o"):
+            continue
+        d = duz.setdefault(k["o"], {"pt": set(), "min": []})
+        d["pt"].update(k.get("pt") or [])
+        if k.get("min"):
+            d["min"].append(k["min"])
+    if not duz:
+        return eski
+    out = []
+    for o in sorted(duz, key=lambda o: sira.get(o, 9)):
+        pts = sorted(duz[o]["pt"], key=lambda p: int(p[1:])) or ["*"]
+        out.append({"o": o, "pt": pts, "min": min(duz[o]["min"]) if duz[o]["min"] else None})
+    return out
+
+
+def memurlar_resimleri(html: str) -> list:
+    """İlanın kendi belge sayfaları (Resmî Gazete tablolarının resimleri)."""
+    from urllib.parse import urljoin
+    out = []
+    for m in re.finditer(r"""src=["']([^"']*/advert/documents/[^"']+\.(?:jpe?g|png|gif))["']""", html, re.I):
+        u = urljoin(BASE + "/", m.group(1))
+        if u not in out:
+            out.append(u)
+    return out[:10]
+
+
+class OCR:
+    """Tablo resimlerini tesseract ile metne çevirir (kuruluysa). Süre sınırlı."""
+    def __init__(self, ag):
+        import shutil
+        import subprocess
+        self.ag, self.bas, self.sp = ag, time.monotonic(), subprocess
+        self.var = shutil.which("tesseract") is not None
+        self.dil = "eng"
+        if self.var:
+            try:
+                d = subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True, timeout=20)
+                self.dil = "tur" if "tur" in (d.stdout + d.stderr).split() else "eng"
+            except Exception:
+                self.var = False
+        self.sayfa = 0
+
+    def oku(self, urls: list) -> str:
+        if not self.var or not urls:
+            return ""
+        parcalar = []
+        for u in urls:
+            if time.monotonic() - self.bas > OCR_SURE:
+                log("  Tablo okuma süresi doldu; kalan resimler sonraki çalışmada okunacak.")
+                break
+            b = self.ag.al(u, ikili=True, deneme_sayisi=2, zaman=(10, 40))
+            if not b:
+                continue
+            try:
+                r = self.sp.run(["tesseract", "stdin", "stdout", "-l", self.dil], input=b, capture_output=True, timeout=90)
+                metin = r.stdout.decode("utf-8", errors="replace")
+            except Exception as e:
+                log(f"  ! OCR hatası: {e}")
+                continue
+            self.sayfa += 1
+            parcalar.append(metin)
+        return "\n".join(parcalar)
 
 
 def memurlar_metin(html: str):
@@ -664,13 +745,16 @@ def duzeltme_esle(dz: dict, ilanlar: list):
 
 
 # ----------------------------------------------------------------- tarama adımları
-def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
+def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict,
+                  gun: int = None, en_fazla: int = None, ocr: "OCR" = None) -> bool:
+    gun = GUN if gun is None else gun
+    en_fazla = EN_FAZLA if en_fazla is None else en_fazla
     izin = robots_izin(ag)
     if not izin:
         durum["not"] = "memurlar.net erişimi reddetti" if izin is None else "memurlar.net robots.txt izin vermedi"
         return False
     adaylar, ulasti = {}, False
-    for i in range(GUN + 1):
+    for i in range(gun + 1):
         g = bugun() - dt.timedelta(days=i)
         url = f"{BASE}/arsiv/{g:%Y/%m/%d}/"
         log("Arşiv:", url)
@@ -685,26 +769,34 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) ->
     ilan = [n for n in yeni if n not in duz and not ATLA.search(kucuk(adaylar[n]))]
     durum["baglanti"] = len(adaylar)
     log(f"memurlar.net: {len(adaylar)} ilan bağlantısı, {len(ilan)} yeni aday, {len(duz)} duyuru")
-    for no in (duz + ilan)[:EN_FAZLA]:
+    for no in (duz + ilan)[:en_fazla]:
         html = ag.al(f"{BASE}/ilan/{no}/")
         if html is None:
             continue
         gorulen[no] = bugun().isoformat()
         try:
             if no in duz:
-                b, ic, giris = memurlar_metin(html)
+                b, ic, giris = memurlar_metin(html)[:3]
                 dz = duzeltme_ayristir(adaylar[no] or b, ic, f"{BASE}/ilan/{no}/", giris or bugun())
                 duyurular.append(dz)
                 log(f"  ~ duyuru ({dz['tip']}): {dz['kurum'][:90]}")
                 continue
             k = ilan_ayristir(no, html, adaylar.get(no, ""))
+            if k and ocr and tarih_str(k["bit"]) >= bugun():
+                res = memurlar_resimleri(html)
+                ek = ocr.oku(res) if res else ""
+                if ek.strip():
+                    k = ilan_ayristir(no, html, adaylar.get(no, ""), ek) or k
+                    log(f"    tablo resimleri okundu: {len(res)} sayfa, {len(ek)} karakter")
         except Exception as e:
             log(f"  ! {no} ayrıştırılamadı: {e}")
             continue
         if k:
+            if tarih_str(k["bit"]) < bugun() - dt.timedelta(days=KAPANAN_SAKLA):
+                continue  # geriye dönük taramada çoktan kapanmış ilanları ekleme
             oto[k["id"]] = k
             durum["yeni"] += 1
-            log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']})")
+            log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']}{', ' + str(len(k.get('kadrolar', []))) + ' kadro' if k.get('kadrolar') else ''})")
     return ulasti
 
 
@@ -770,21 +862,33 @@ def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
     return ulasti
 
 
-def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict):
-    """Açık ilanların memurlar.net sayfalarını yeniden okur; önemli bilgiler değiştiyse not düşer."""
-    izler, dlar = takip.setdefault("h", {}), takip.setdefault("d", {})
+def mno(x: dict):
+    """İlanın memurlar.net numarası (elle girilen ilanlarda "mno" alanı ya da kaynak bağlantısı)."""
+    return str(x["mno"]) if x.get("mno") else ilan_no(x.get("kaynak"))
+
+
+def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR" = None):
+    """Açık ilanların memurlar.net sayfalarını yeniden okur:
+    - önemli bilgiler (tarih, taban puan) değiştiyse değişiklik notu düşer,
+    - elle girilen ilanların tam metninden (ve tablo resimlerinden) kişisel şartları ve kadroları çıkarır,
+    - ayrıştırıcı sürümü yükseldiyse otomatik ilanları baştan okur."""
+    izler, dlar, tam = takip.setdefault("h", {}), takip.setdefault("d", {}), takip.setdefault("tam", {})
     adaylar = []
     for x in list(manuel) + list(oto.values()):
-        n = ilan_no(x.get("kaynak"))
+        n = mno(x)
         try:
             acik = tarih_str(x["bit"]) >= bugun()
         except (KeyError, ValueError):
             acik = False
-        if n and acik:
-            adaylar.append((izler.get(x["id"], {}).get("k", ""), x, n))
-    adaylar.sort(key=lambda a: a[0])
-    say, bas, ardisik = 0, time.monotonic(), 0
-    for _, x, n in adaylar[:KONTROL]:
+        if not (n and acik):
+            continue
+        yeniden = (x.get("oto") and x.get("ver") != AYRISTIRICI) or \
+                  (not x.get("oto") and tam.get(x["id"], {}).get("v") != AYRISTIRICI)
+        # Önce baştan okunması gerekenler, sonra en uzun süredir bakılmayanlar
+        adaylar.append(((0 if yeniden else 1), izler.get(x["id"], {}).get("k", ""), x, n, yeniden))
+    adaylar.sort(key=lambda a: (a[0], a[1]))
+    say, bas, ardisik, okunan = 0, time.monotonic(), 0, 0
+    for _, _, x, n, yeniden in adaylar[:KONTROL]:
         if time.monotonic() - bas > KONTROL_SURE or ardisik >= 3:
             log("Yeniden kontrol için ayrılan süre doldu ya da site yanıt vermiyor; kalanlar yarın kontrol edilecek.")
             break
@@ -793,14 +897,40 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict):
         if html is None:
             continue
         try:
-            _, ic, _ = memurlar_metin(html)
+            baslik, ic, _ = memurlar_metin(html)
             iz, ds = parmak_izi(ic)
         except Exception as e:
             log(f"  ! kontrol {x['id']}: {e}")
             continue
         eski = izler.get(x["id"])
         izler[x["id"]] = {"p": iz, "ds": ds, "k": bugun().isoformat()}
-        if not eski or eski.get("p") == iz:
+        degisti = bool(eski) and eski.get("p") != iz
+        if not (degisti or yeniden):
+            continue
+        # Tam okuma: metin + tablo resimleri
+        ek = ""
+        if ocr:
+            res = memurlar_resimleri(html)
+            ek = ocr.oku(res) if res else ""
+        try:
+            k = ilan_ayristir(n, html, ek=ek)
+        except Exception as e:
+            log(f"  ! {x['id']} yeniden okunamadı: {e}")
+            k = None
+        if x.get("oto"):
+            if k:
+                k["id"] = x["id"]
+                oto[x["id"]] = k
+        else:
+            tum = ic + ("\n" + ek if ek else "")
+            kd = kosullar.kadrolar(tum, str(x.get("bit", "")))
+            tam[x["id"]] = {"v": AYRISTIRICI, "kosul": kosullar.cikar(baslik + ".\n" + tum, str(x.get("bit", ""))),
+                            **({"kadrolar": kd} if kd else {})}
+        if yeniden:
+            okunan += 1
+            kd_say = len((k or {}).get("kadrolar", []) if x.get("oto") else tam[x["id"]].get("kadrolar", []))
+            log(f"  ~ tam okundu: {x['kurum'][:50]} ({kd_say} kadro{', tablo resmi okundu' if ek.strip() else ''})")
+        if not degisti:
             continue
         # Değişiklik var
         yeni_t = sorted(set(ds) - set(eski.get("ds", [])))
@@ -809,21 +939,15 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict):
             ozet += "; metne eklenen tarih: " + ", ".join(tr_tarih(d) for d in yeni_t[:3])
         ozet += ". Ayrıntıları ilan metninden kontrol et."
         e = {"t": bugun().isoformat(), "tip": "guncelleme", "ozet": ozet, "link": f"{BASE}/ilan/{n}/"}
-        try:
-            k = ilan_ayristir(n, html)
-        except Exception:
-            k = None
         if k and tarih_str(k["bit"]) > tarih_str(x["bit"]):
             e["tip"], e["yeniBit"] = "sure", k["bit"]
             e["ozet"] = f"Son başvuru tarihi değişti: yeni son gün {tr_tarih(k['bit'])}."
-        if x.get("oto") and k:
-            k["id"] = x["id"]
-            oto[x["id"]] = k
         dlar.setdefault(x["id"], []).append(e)
         say += 1
         log(f"  * değişti: {x['kurum']} – {e['ozet']}")
     durum["kontrol"] = min(len(adaylar), KONTROL)
     durum["degisen"] = say
+    durum["tamOkunan"] = okunan
 
 
 # ----------------------------------------------------------------- birleştirme
@@ -862,10 +986,10 @@ def uygula(x: dict, dlar: dict) -> dict:
     return x
 
 
-def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None) -> dict:
-    dlar = dlar or {}
+def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None, tam: dict = None) -> dict:
+    dlar, tam = dlar or {}, tam or {}
     sinir = bugun() - dt.timedelta(days=KAPANAN_SAKLA)
-    elle_no = {ilan_no(x.get("kaynak")) for x in manuel} - {None}
+    elle_no = {mno(x) for x in manuel} - {None}
     elle_id = {x.get("id") for x in manuel}
     kabul = [dict(x) for x in manuel]          # değişiklikler işlenmemiş (ilk ilandaki) halleri
     takma = {}                                  # aynı ilanın diğer kaynaktaki id'si -> kabul edilen id
@@ -885,6 +1009,14 @@ def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None) -> dict:
         birlesik.setdefault(takma.get(id_, id_), []).extend(lst)
     ilanlar = [y for y in (uygula(x, birlesik) for x in kabul) if bitis(y) >= sinir]
     for x in ilanlar:
+        t = tam.get(x["id"])
+        if t and not x.get("oto"):  # elle girilenler: ilanın tam metninden çıkarılan şartlar ve kadrolar
+            if "kosul" not in x and t.get("kosul"):
+                x["kosul"] = t["kosul"]
+            if "kadrolar" not in x and t.get("kadrolar"):
+                x["kadrolar"] = t["kadrolar"]
+                if not x.get("kisi") and sum(k.get("kisi", 0) for k in t["kadrolar"]):
+                    x["kisi"] = sum(k.get("kisi", 0) for k in t["kadrolar"])
         if "kosul" not in x:  # elle girilenler: şartlar metninden çıkar
             metin = ".\n".join([x.get("unvan", "")] + list(x.get("sartlar") or []) + [x.get("puan", ""), x.get("sinav", "")])
             x["kosul"] = kosullar.cikar(metin, x.get("bit", ""))
@@ -903,7 +1035,7 @@ def main():
     dlar = takip.setdefault("d", {})
     gorulen = oku(SEEN, {})
     for x in manuel:
-        n = ilan_no(x.get("kaynak"))
+        n = mno(x)
         if n:
             gorulen.setdefault(n, bugun().isoformat())
 
@@ -915,8 +1047,19 @@ def main():
         durum["sonErisim"] = onceki.get("durum", {}).get("sonErisim", {})
     else:
         ag = Ag()
+        ocr = OCR(ag)
+        log(f"Tablo okuma (OCR): {'açık, dil=' + ocr.dil if ocr.var else 'kurulu değil, atlanıyor'}")
         duyurular = []
-        durum["kaynaklar"]["memurlar.net"] = memurlar_tara(ag, oto, gorulen, duyurular, durum)
+        ilk = not takip.get("geriDoldurma")
+        if ilk:
+            log(f"İlk geniş tarama: son {GUN_ILK} günün arşivi (hâlâ açık ilanlar için)")
+        durum["kaynaklar"]["memurlar.net"] = memurlar_tara(ag, oto, gorulen, duyurular, durum,
+                                                           GUN_ILK if ilk else GUN, EN_FAZLA_ILK if ilk else EN_FAZLA, ocr)
+        if ilk and durum["kaynaklar"]["memurlar.net"]:
+            takip["geriDoldurma"] = bugun().isoformat()
+        global RG_SURE
+        if ilk:
+            RG_SURE = min(RG_SURE, 120)  # geniş tarama günü süreyi memurlar.net'e bırak
         durum["kaynaklar"]["Resmî Gazete"] = rg_tara(ag, oto, gorulen, duyurular, durum)
         durum["ulasildi"] = any(durum["kaynaklar"].values())
         son = takip.setdefault("erisim", {})
@@ -925,7 +1068,8 @@ def main():
                 son[k_] = bugun().isoformat()
         durum["sonErisim"] = dict(son)
         if durum["kaynaklar"]["memurlar.net"]:
-            kontrol_et(ag, manuel, oto, takip, durum)
+            kontrol_et(ag, manuel, oto, takip, durum, ocr)
+        durum["ocrSayfa"] = ocr.sayfa
         hepsi = list(manuel) + list(oto.values())
         bagli = 0
         for dz in duyurular:
@@ -944,7 +1088,7 @@ def main():
         durum["sonYeni"] = takip["sonYeni"]
         durum["hata"] = ag.hata
 
-    veri = birlestir(manuel, list(oto.values()), durum, dlar)
+    veri = birlestir(manuel, list(oto.values()), durum, dlar, takip.get("tam", {}))
     DATA.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # Takip dosyasını temizle: listeden çıkmış ilanların kayıtlarını at
@@ -953,6 +1097,7 @@ def main():
     gecerli = {x["id"] for x in manuel} | set(takip["oto"])
     takip["d"] = {k: v for k, v in dlar.items() if k in gecerli}
     takip["h"] = {k: v for k, v in takip.get("h", {}).items() if k in gecerli}
+    takip["tam"] = {k: v for k, v in takip.get("tam", {}).items() if k in gecerli}
     takip.setdefault("erisim", {})
     TAKIP.write_text(json.dumps(takip, ensure_ascii=False, indent=0), encoding="utf-8")
     eski = (bugun() - dt.timedelta(days=120)).isoformat()
