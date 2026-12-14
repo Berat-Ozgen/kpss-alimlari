@@ -1,0 +1,62 @@
+name: İlanları güncelle
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # her gün 07.17 (Türkiye saati)
+  workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
+  push:
+    branches: [main]        # manual.json ya da site dosyaları değişince yeniden yayımla
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bağımlılıkları kur
+        run: pip install -r scraper/requirements.txt
+
+      - name: İlanları topla
+        run: python scraper/kpss_scraper.py
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "kpss-bot"
+          git config user.email "kpss-bot@users.noreply.github.com"
+          git add data.json scraper/seen.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+          else
+            git commit -m "İlanlar güncellendi: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  yayimla:
+    needs: guncelle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
