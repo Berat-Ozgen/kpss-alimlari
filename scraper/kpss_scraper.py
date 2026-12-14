@@ -38,6 +38,7 @@ KK = "https://kariyerkapisi.gov.tr/isealim"
 GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
 BEKLE = float(os.getenv("BEKLE", "1.5"))  # istekler arası saniye (siteyi yormamak için)
+RG_SURE = int(os.getenv("RG_SURE", "420"))  # Resmî Gazete'ye bir çalışmada ayrılan en fazla süre (sn)
 KONTROL = int(os.getenv("KONTROL", "30"))   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
 KAPANAN_SAKLA = 10                        # kapanan ilan kaç gün daha listede kalsın
 OTO_NOT = "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et."
@@ -79,13 +80,13 @@ class Ag:
         self.sayac = 0
         self.hata = 0
 
-    def al(self, url: str, ikili: bool = False, sessiz404: bool = False):
+    def al(self, url: str, ikili: bool = False, sessiz404: bool = False, deneme_sayisi: int = 3, zaman=40):
         """Sayfayı metin (ikili=True ise bayt) olarak döndürür; alınamazsa None."""
-        for deneme in range(3):
+        for deneme in range(deneme_sayisi):
             try:
                 time.sleep(BEKLE if self.sayac else 0)
                 self.sayac += 1
-                r = self.s.get(url, timeout=40)
+                r = self.s.get(url, timeout=zaman)
                 if r.status_code == 200:
                     if ikili:
                         return r.content
@@ -102,7 +103,8 @@ class Ag:
                     break
             except Exception as e:  # ağ hatası
                 log(f"  ! {url} -> {type(e).__name__}: {e}")
-            time.sleep(3 * (deneme + 1))
+            if deneme + 1 < deneme_sayisi:
+                time.sleep(3 * (deneme + 1))
         self.hata += 1
         return None
 
@@ -507,9 +509,33 @@ def rg_kurum(baslik: str) -> str:
     return k
 
 
+class RGErisim:
+    """Resmî Gazete istekleri: kısa zaman aşımı, toplam süre sınırı, art arda hatada vazgeçme.
+    (Site yurt dışı sunuculara çoğu zaman çok yavaş yanıt veriyor; memurlar.net taramasını bekletmesin.)"""
+    def __init__(self, ag):
+        self.ag, self.bas, self.ardisik, self.basarili, self.vazgecti = ag, time.monotonic(), 0, 0, False
+
+    def al(self, url, **k):
+        if self.vazgecti or time.monotonic() - self.bas > RG_SURE:
+            if not self.vazgecti:
+                log(f"Resmî Gazete için ayrılan süre ({RG_SURE} sn) doldu; kalanı sonraki çalışmaya kaldı.")
+            self.vazgecti = True
+            return None
+        v = self.ag.al(url, deneme_sayisi=2, zaman=(10, 45), **k)
+        if v is None and not k.get("sessiz404"):
+            self.ardisik += 1
+            if self.ardisik >= 3:
+                log("Resmî Gazete art arda yanıt vermedi; bu çalışmada bırakıldı.")
+                self.vazgecti = True
+        elif v is not None:
+            self.ardisik = 0
+            self.basarili += 1
+        return v
+
+
 def rg_cesitli_url(ag, g: dt.date):
     """O günün 'Çeşitli İlânlar' sayfasının adresi. Gazete sayfasına ulaşılamazsa None."""
-    html = ag.al(f"{RG}/eskiler/{g:%Y/%m}/{g:%Y%m%d}.htm", sessiz404=True)
+    html = ag.al(f"{RG}/eskiler/{g:%Y/%m}/{g:%Y%m%d}.htm")
     if not html:
         return None
     from bs4 import BeautifulSoup
@@ -676,24 +702,28 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) ->
 
 
 def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
+    ag = RGErisim(ag)
     ulasti, sayac = False, 0
     for i in range(GUN + 1):
+        if ag.vazgecti:
+            break
         g = bugun() - dt.timedelta(days=i)
         url = rg_cesitli_url(ag, g)
         if url is None:
-            log(f"Resmî Gazete {g}: gazete sayfası alınamadı")
+            if not ag.vazgecti:
+                log(f"Resmî Gazete {g}: gazete sayfası alınamadı")
             continue
         ulasti = True
         if not url:
             continue
-        html = ag.al(url, sessiz404=True)
+        html = ag.al(url)
         if not html:
             continue
         linkler = rg_ilan_linkleri(html, url)
         yeni = [l for l in linkler if "rg:" + l[0] not in gorulen]
         log(f"Resmî Gazete {g}: {len(linkler)} çeşitli ilan, {len(yeni)} yeni")
         for kod, baslik, link in yeni:
-            if sayac >= EN_FAZLA:
+            if sayac >= EN_FAZLA or ag.vazgecti:
                 break
             sayac += 1
             veri = ag.al(link, ikili=link.lower().endswith(".pdf"))
@@ -867,12 +897,18 @@ def main():
         durum["not"] = "Çevrimdışı birleştirme"
         durum["ulasildi"] = onceki.get("durum", {}).get("ulasildi", True)
         durum["kaynaklar"] = onceki.get("durum", {}).get("kaynaklar", {})
+        durum["sonErisim"] = onceki.get("durum", {}).get("sonErisim", {})
     else:
         ag = Ag()
         duyurular = []
         durum["kaynaklar"]["memurlar.net"] = memurlar_tara(ag, oto, gorulen, duyurular, durum)
         durum["kaynaklar"]["Resmî Gazete"] = rg_tara(ag, oto, gorulen, duyurular, durum)
         durum["ulasildi"] = any(durum["kaynaklar"].values())
+        son = takip.setdefault("erisim", {})
+        for k_, v_ in durum["kaynaklar"].items():
+            if v_:
+                son[k_] = bugun().isoformat()
+        durum["sonErisim"] = dict(son)
         if durum["kaynaklar"]["memurlar.net"]:
             kontrol_et(ag, manuel, oto, takip, durum)
         hepsi = list(manuel) + list(oto.values())
@@ -899,6 +935,7 @@ def main():
     gecerli = {x["id"] for x in manuel} | set(takip["oto"])
     takip["d"] = {k: v for k, v in dlar.items() if k in gecerli}
     takip["h"] = {k: v for k, v in takip.get("h", {}).items() if k in gecerli}
+    takip.setdefault("erisim", {})
     TAKIP.write_text(json.dumps(takip, ensure_ascii=False, indent=0), encoding="utf-8")
     eski = (bugun() - dt.timedelta(days=120)).isoformat()
     SEEN.write_text(json.dumps({k: v for k, v in gorulen.items() if v >= eski}, ensure_ascii=False, indent=0),

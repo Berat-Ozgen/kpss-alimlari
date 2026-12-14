@@ -110,7 +110,7 @@ class SahteAg:
             status_code, text = 200, "User-agent: *\nDisallow: /ilan/yonet/\n"
         return R()
 
-    def al(self, url, ikili=False, sessiz404=False):
+    def al(self, url, ikili=False, sessiz404=False, deneme_sayisi=3, zaman=40):
         self.istekler.append(url)
         for anahtar, v in self.sayfalar.items():
             if url.endswith(anahtar):
@@ -216,6 +216,16 @@ def main():
     sgk = next(x for x in v["ilanlar"] if x["id"] == "sgk50")
     kontrol("Tekrar çalışınca değişiklikler korunuyor", gz.get("bit", "")[:10] == "2027-01-05" and len(gz.get("degisim", [])) == 1
             and len(sgk["degisim"]) == 1 and gz.get("kaynak2"), (gz.get("degisim"), sgk.get("degisim")))
+    shutil.rmtree(kok)
+
+    # --- Resmî Gazete hiç yanıt vermezse: 3 denemeden sonra vazgeçer, memurlar.net sonucu yine yazılır
+    kok = Path(tempfile.mkdtemp())
+    (kok / "manual.json").write_text(json.dumps({"ilanlar": manuel}, ensure_ascii=False), encoding="utf-8")
+    v, ag = calistir(kok, {"/arsiv/2026/12/13/": ARSIV_13, "/ilan/90001/": GAZI_M, "/ilan/90002/": IPTAL_M})
+    rg_istek = [u for u in ag.istekler if "resmigazete" in u]
+    kontrol("RG yanıt vermeyince 3 istekte bırakıldı", len(rg_istek) == 3, rg_istek)
+    kontrol("RG erişilemedi ama liste yazıldı", v["durum"]["kaynaklar"] == {"memurlar.net": True, "Resmî Gazete": False}
+            and any("Gazi" in x["kurum"] for x in v["ilanlar"]) and v["durum"]["sonErisim"].get("memurlar.net"), v["durum"])
     shutil.rmtree(kok)
 
     print("\nSONUÇ:", "hepsi geçti" if all(SONUC) else f"{SONUC.count(False)} test başarısız")
