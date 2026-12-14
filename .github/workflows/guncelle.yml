@@ -40,6 +40,7 @@ jobs:
           git config user.name "kpss-bot"
           git config user.email "kpss-bot@users.noreply.github.com"
           git add data.json scraper/seen.json
+          if [ -f scraper/takip.json ]; then git add scraper/takip.json; fi
           if git diff --cached --quiet; then
             echo "Değişiklik yok"
           else
