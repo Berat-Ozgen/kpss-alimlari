@@ -10,6 +10,7 @@ on:
 permissions:
   contents: write
   pages: write
+  issues: write             # tarama bozulursa sana bildirim kaydı açmak için
   id-token: write
 
 concurrency:
@@ -33,6 +34,9 @@ jobs:
         run: pip install -r scraper/requirements.txt
 
       - name: İlanları topla
+        id: topla
+        continue-on-error: true   # hata olsa da site eski verilerle yayında kalsın, bildirim gitsin
+        timeout-minutes: 22
         run: python scraper/kpss_scraper.py
 
       - name: Değişiklikleri kaydet
@@ -48,6 +52,15 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+
+      - name: Sağlık kontrolü ve bildirim
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SAHIP: ${{ github.repository_owner }}
+          CALISMA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TARAMA_SONUC: ${{ steps.topla.outcome }}
+        run: python scraper/saglik.py
 
       - uses: actions/configure-pages@v5
 
