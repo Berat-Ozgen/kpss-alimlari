@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-14 22:22",
+ "guncelleme": "2026-12-14 22:32",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-14 22:16",
+  "tarih": "2026-12-14 22:25",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -16,8 +16,8 @@
   },
   "kontrol": 30,
   "degisen": 0,
-  "tamOkunan": 2,
-  "ocrSayfa": 0,
+  "tamOkunan": 30,
+  "ocrSayfa": 33,
   "duyuru": 0,
   "sonYeni": "2026-12-14",
   "hata": 3
@@ -1172,7 +1172,12 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
-   "kosul": {}
+   "kosul": {
+    "cinsiyet": "erkek",
+    "kanit": {
+     "cinsiyet": "2- Cinsiyeti erkek olmak."
+    }
+   }
   },
   {
    "id": "meb-ags",
@@ -1249,11 +1254,169 @@
    "pl": "kk",
    "sv": "Sınavsız",
    "kosul": {
+    "bolum": [
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "İnşaat Mühendisliği",
+     "Harita Mühendisliği",
+     "Makine Mühendisliği",
+     "Metalurji ve Malzeme Mühendisliği",
+     "İnşaat Teknolojisi",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "İletişim",
+     "Matematik",
+     "İstatistik",
+     "Bilgisayar Teknolojisi",
+     "Muhasebe ve Vergi Uygulamaları",
+     "Pazarlama"
+    ],
+    "bolumKismi": true,
     "ehliyet": "B",
     "kanit": {
+     "bolum": "elektrik mühendisliği, elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, mikroelektronik mühendisliği, elektronik ve haberleşme mühendisliği, haberleşme mühendisliği, telekomünikasyon mühendisliği lisans programlarının herhangi",
      "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak"
     }
-   }
+   },
+   "kadrolar": [
+    {
+     "ad": "Elektrik Elektronik Mühendisi",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği",
+       "Elektronik ve Haberleşme Mühendisliği"
+      ],
+      "kanit": {
+       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
+       "bolum": "elektrik mühendisliği, elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, mikroelektronik mühendisliği, elektronik ve haberleşme mühendisliği, haberleşme mühendisliği, telekomünikasyon mühendisliği lisans programlarının herhangi"
+      }
+     },
+     "kisi": 2,
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "ad": "İnşaat Mühendisi",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "kanit": {
+       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
+       "bolum": "İnşaat Mühendisliği lisans programından mezun olmak."
+      }
+     },
+     "kisi": 4,
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "ad": "Harita Mühendisi",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Harita Mühendisliği"
+      ],
+      "kanit": {
+       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
+       "bolum": "Geomatik Mühendisliği lisans programlarının herhangi birinden mezun olmak."
+      }
+     },
+     "kisi": 2,
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "ad": "Makine Mühendisi",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Makine Mühendisliği",
+       "Metalurji ve Malzeme Mühendisliği"
+      ],
+      "kanit": {
+       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
+       "bolum": "makine mühendisliği, makine ve imalat mühendisliği, makine ve üretim mühendisliği, makine ve malzeme mühendisliği lisans programlarının birinden mezun olmak."
+      }
+     },
+     "kisi": 1,
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "ad": "İnşaat Teknikeri",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İnşaat Teknolojisi"
+      ],
+      "kanit": {
+       "ehliyet": "B Sınıfı sürücü belgesine sahip olmak.",
+       "bolum": "nitelik ve özel şartlar: inşaat, inşaat teknikerliği, inşaat teknolojisi, beton teknolojisi veya hazır beton teknolojisi ön lisans programlarının herhangi birinden mezun olmak."
+      }
+     },
+     "kisi": 1,
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70
+    },
+    {
+     "ad": "Büro Personeli (lisans Mezunu)",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans",
+       "İletişim",
+       "Matematik",
+       "İstatistik",
+       "Bilgisayar Teknolojisi",
+       "Muhasebe ve Vergi Uygulamaları",
+       "Pazarlama"
+      ],
+      "kanit": {
+       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
+       "bolum": "nitelik ve özel şartlar: ekonomi, iktisat, iş idaresi ve iktisat ekonomi ve idari bilimler, ekonomi-yönetim bilimleri, ekonomi politik ve toplum felsefesi, uluslararası ekonomi, çalışma ekonomisi ve endüstri ilişkileri veya çalışma ekonomisi, işletme, işletmecilik, işletme-maliye, iş idaresi,…"
+      }
+     },
+     "kisi": 4,
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    }
+   ]
   },
   {
    "id": "hsk8",
@@ -1563,7 +1726,15 @@
    "pl": "kk",
    "sv": "Sınavsız",
    "kosul": {
-    "yasMin": 18
+    "yasMin": 18,
+    "bolum": [
+     "Tıp",
+     "Beslenme ve Diyetetik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "1 Tiamişire düzeyinde eğitim (P3) Hnaz a Üniversitemiz Tıp Fakültesi ş veren ilgifi 60 puan Hastanesinde görev yapacaktır."
+    }
    }
   },
   {
@@ -1666,7 +1837,12 @@
    "sv": "Sınavsız",
    "kosul": {
     "yasMax": 35,
+    "bolum": [
+     "Makine",
+     "Hemşirelik"
+    ],
     "bolumAcik": true,
+    "bolumKismi": true,
     "kanit": {
      "yas": "14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
      "bolum": "12- Destek Personeli kadrolarına başvuran adaylar için 2026 KPSS-P94 puanı esas alındığından başvuru tarihi itibariyle herhangi bir önlisans veya lisans programlarında kayıtlı öğrenci ve…"
@@ -1716,7 +1892,31 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
-   "kosul": {}
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "Psikoloji",
+     "Makine Mühendisliği",
+     "Metalurji ve Malzeme Mühendisliği",
+     "Biyomedikal Mühendisliği",
+     "Tıbbi Laboratuvar Teknikleri",
+     "İlk ve Acil Yardım",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi"
+    ],
+    "bolumKismi": true,
+    "cinsiyet": "kadin",
+    "cinsiyetKismi": true,
+    "kanit": {
+     "yas": "- son başvuru tarihi itibariyle 35 yaşını doldurmamış olmak,",
+     "bolum": "- yükseköğretim kurumlarının psikoloji lisans mezunu olmak."
+    }
+   }
   },
   {
    "id": "m87194",
@@ -1766,7 +1966,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -1817,7 +2017,12 @@
      "Kamu Yönetimi",
      "Siyaset Bilimi",
      "Uluslararası İlişkiler",
-     "Sanat Tarihi"
+     "Sanat Tarihi",
+     "Hukuk",
+     "Sosyoloji",
+     "Maliye",
+     "Bankacılık ve Finans",
+     "Pazarlama"
     ],
     "bolumKismi": true,
     "kanit": {
@@ -2592,8 +2797,9 @@
     "bolum": [
      "Psikoloji"
     ],
+    "bolumKismi": true,
     "kanit": {
-     "bolum": "Psikoloji lisans mezunu olmak.."
+     "bolum": "ünvanı i puan açıklama aranan nitelikler adedi o türü epsikoloji lisans programından mezun olmak."
     }
    }
   },
@@ -2673,10 +2879,12 @@
    "sv": "Sözlü sınav",
    "kosul": {
     "yasMax": 35,
-    "yasRef": "2026-12-25",
-    "yasRefNot": "25.12.2026 tarihine göre",
+    "bolumAcik": true,
+    "ehliyet": "E",
     "kanit": {
-     "yas": "25 Aralık 2026 itibarıyla 35 yaşını doldurmamış olmak.."
+     "yas": "35 yaşını doldurmamış olmak.",
+     "bolum": "kurumlarında aktif veya pasif örgün (Lisans) eğitim öğrencisi kaydı bulunmamak ve herhangi bir lisans ve/veya önlisans mezuniyeti bulunmamak.",
+     "ehliyet": "2- b veya e sınıfı sürücü belgesine veya karayolları trafik yönetmeliğinde yapılan değişiklik ile 1 ocak 2016 tarihi itibariyle yeni tip d sınıfı sürücü belgesine sahip olmak."
     }
    }
   },
@@ -2725,7 +2933,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -2865,7 +3073,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 4
   },
   {
    "id": "m87203",
@@ -2918,7 +3126,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -2954,8 +3162,25 @@
    "sv": "Yazılı + sözlü",
    "kosul": {
     "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Ziraat Mühendisliği",
+     "Gıda Mühendisliği",
+     "Kimya",
+     "Biyoloji",
+     "Veteriner",
+     "İstatistik",
+     "İktisat",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Muhasebe ve Vergi Uygulamaları",
+     "Matematik",
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği"
+    ],
+    "bolumKismi": true,
     "kanit": {
-     "yas": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir)."
+     "yas": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir).",
+     "bolum": "alınacak kpss sıra sri si yarışma sınavı konuları eğitim niteliği personel puan p no on (mesleki alan) sayısı türü botanik, ekoloji, zooloji, toprak bilimi, bitki besleme, bahçe bitkileri (meyvecilik, sebzecilik, bağcılık), tarla n n bitkileri (baklagiller, tahıllar, endüstri bitkileri, çayır…"
     }
    }
   },
@@ -3046,7 +3271,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -3096,7 +3321,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -3188,7 +3413,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -3252,7 +3477,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -3362,7 +3587,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -3420,7 +3645,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   }
  ]
