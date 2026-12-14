@@ -84,13 +84,20 @@ class Ag:
         return None
 
 
-def robots_izin() -> bool:
-    rp = robotparser.RobotFileParser(BASE + "/robots.txt")
+def robots_izin(ag):
+    """robots.txt'yi kendi bot kimliğimizle okur. True: izinli, False: yasak, None: site erişimi reddetti."""
+    rp = robotparser.RobotFileParser()
     try:
-        rp.read()
+        r = ag.s.get(BASE + "/robots.txt", timeout=25)
     except Exception as e:
         log("robots.txt okunamadı, devam ediliyor:", e)
         return True
+    if r.status_code in (401, 403, 429):
+        log(f"memurlar.net bu sunucudan gelen isteği reddetti (HTTP {r.status_code}); tarama atlandı.")
+        return None
+    if r.status_code != 200:
+        return True
+    rp.parse(r.text.splitlines())
     ok = rp.can_fetch(UA, BASE + "/ilan/1/") and rp.can_fetch(UA, BASE + "/arsiv/2026/01/01/")
     if not ok:
         log("robots.txt bu sayfaların taranmasına izin vermiyor; tarama atlandı.")
@@ -373,8 +380,7 @@ def main():
     if cevrimdisi:
         durum["not"] = "Çevrimdışı birleştirme"
         durum["ulasildi"] = onceki.get("durum", {}).get("ulasildi", True)
-    elif robots_izin():
-        ag = Ag()
+    elif (izin := robots_izin(ag := Ag())):
         adaylar = {}
         for i in range(GUN + 1):
             g = bugun() - dt.timedelta(days=i)
@@ -405,7 +411,7 @@ def main():
                 log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']})")
         durum["hata"] = ag.hata
     else:
-        durum["not"] = "robots.txt izin vermedi"
+        durum["not"] = "Site erişimi reddetti" if izin is None else "robots.txt izin vermedi"
 
     veri = birlestir(manuel, list(oto.values()), durum)
     DATA.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
