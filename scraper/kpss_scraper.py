@@ -41,10 +41,10 @@ KK = "https://kariyerkapisi.gov.tr/isealim"
 GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
 BEKLE = float(os.getenv("BEKLE", "1.5"))  # istekler arası saniye (siteyi yormamak için)
-AYRISTIRICI = 3                             # ayrıştırıcı sürümü: artınca açık ilanlar yeniden okunur
+AYRISTIRICI = 4                             # ayrıştırıcı sürümü: artınca açık ilanlar yeniden okunur
 GUN_ILK = int(os.getenv("GUN_ILK", "30"))   # ilk çalışmada geriye dönük taranacak gün (hâlâ açık ilanlar için)
 EN_FAZLA_ILK = int(os.getenv("EN_FAZLA_ILK", "200"))
-OCR_SURE = int(os.getenv("OCR_SURE", "300"))  # tablo resimlerini okumaya ayrılan en fazla süre (sn)
+OCR_SURE = int(os.getenv("OCR_SURE", "600"))  # tablo resimlerini okumaya ayrılan en fazla süre (sn)
 RG_SURE = int(os.getenv("RG_SURE", "420"))  # Resmî Gazete'ye bir çalışmada ayrılan en fazla süre (sn)
 KONTROL = int(os.getenv("KONTROL", "30"))
 KONTROL_SURE = int(os.getenv("KONTROL_SURE", "240"))  # açık ilanların yeniden kontrolüne ayrılan en fazla süre (sn)   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
@@ -547,17 +547,21 @@ class OCR:
             except Exception:
                 self.var = False
         self.sayfa = 0
+        self.eksik = False   # son okumada okunamayan resim kaldı mı (süre doldu / indirilemedi)
 
     def oku(self, urls: list) -> str:
+        self.eksik = False
         if not self.var or not urls:
             return ""
         parcalar = []
         for u in urls:
             if time.monotonic() - self.bas > OCR_SURE:
                 log("  Tablo okuma süresi doldu; kalan resimler sonraki çalışmada okunacak.")
+                self.eksik = True
                 break
             b = self.ag.al(u, ikili=True, deneme_sayisi=2, zaman=(10, 40))
             if not b:
+                self.eksik = True
                 continue
             try:
                 r = self.sp.run(["tesseract", "stdin", "stdout", "-l", self.dil], input=b, capture_output=True, timeout=90)
@@ -784,10 +788,12 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict,
             k = ilan_ayristir(no, html, adaylar.get(no, ""))
             if k and ocr and tarih_str(k["bit"]) >= bugun():
                 res = memurlar_resimleri(html)
-                ek = ocr.oku(res) if res else ""
+                ek = ocr.oku(res)
                 if ek.strip():
                     k = ilan_ayristir(no, html, adaylar.get(no, ""), ek) or k
                     log(f"    tablo resimleri okundu: {len(res)} sayfa, {len(ek)} karakter")
+                if ocr.eksik:
+                    k["ver"] = 0  # resimler tam okunamadı: sonraki çalışmada yeniden okunsun
         except Exception as e:
             log(f"  ! {no} ayrıştırılamadı: {e}")
             continue
@@ -910,21 +916,23 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
         # Tam okuma: metin + tablo resimleri
         ek = ""
         if ocr:
-            res = memurlar_resimleri(html)
-            ek = ocr.oku(res) if res else ""
+            ek = ocr.oku(memurlar_resimleri(html))
         try:
             k = ilan_ayristir(n, html, ek=ek)
         except Exception as e:
             log(f"  ! {x['id']} yeniden okunamadı: {e}")
             k = None
+        tamam = not (ocr and ocr.eksik)   # resimler okunamadıysa sürüm işaretlenmez, yarın yeniden denenir
         if x.get("oto"):
             if k:
                 k["id"] = x["id"]
+                if not tamam:
+                    k["ver"] = 0
                 oto[x["id"]] = k
         else:
             tum = ic + ("\n" + ek if ek else "")
             kd = kosullar.kadrolar(tum, str(x.get("bit", "")))
-            tam[x["id"]] = {"v": AYRISTIRICI, "kosul": kosullar.cikar(baslik + ".\n" + tum, str(x.get("bit", ""))),
+            tam[x["id"]] = {"v": AYRISTIRICI if tamam else 0, "kosul": kosullar.cikar(baslik + ".\n" + tum, str(x.get("bit", ""))),
                             **({"kadrolar": kd} if kd else {})}
         if yeniden:
             okunan += 1

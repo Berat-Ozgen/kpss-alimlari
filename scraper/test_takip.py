@@ -186,6 +186,21 @@ def ocr_testi():
     kontrol("Aynı sürümle ikinci çalışmada resim yeniden okunmadı", not any("documents" in u for u in ag2.istekler))
     shutil.rmtree(kok)
 
+    # Süre dolduğu için resimler okunamazsa ilan "okundu" sayılmaz, sonraki çalışmada yeniden denenir
+    kok = Path(tempfile.mkdtemp())
+    (kok / "manual.json").write_text(json.dumps({"ilanlar": manuel}, ensure_ascii=False), encoding="utf-8")
+    eski_sure = k.OCR_SURE
+    k.OCR_SURE = -1
+    v3, ag3 = calistir(kok, sf)
+    x3 = next(i for i in v3["ilanlar"] if i["id"] == "kgm14")
+    k.OCR_SURE = eski_sure
+    v4, ag4 = calistir(kok, sf)
+    x4 = next(i for i in v4["ilanlar"] if i["id"] == "kgm14")
+    kontrol("Süre dolunca kadro yok, ertesi çalışmada resim okunup kadrolar geldi",
+            not x3.get("kadrolar") and any("documents" in u for u in ag4.istekler) and len(x4.get("kadrolar", [])) == 2,
+            (x3.get("kadrolar"), x4.get("kadrolar")))
+    shutil.rmtree(kok)
+
 
 def main():
     # --- birim testleri
