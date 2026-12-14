@@ -434,8 +434,8 @@ const meta=()=>{const g=META.guncelleme?P(String(META.guncelleme)):null;const gu
   const s=$('stale');const ul=META.durum&&META.durum.ulasildi===false;
   if(gun!=null&&gun>=3){s.hidden=false;s.textContent='Bu liste '+gun+' gün önce güncellendi; o tarihten sonra çıkan ilanlar eksik olabilir.'}
   else if(ul){s.hidden=false;s.textContent='Son otomatik taramada ilan kaynaklarına ulaşılamadı; liste bir önceki taramadaki haliyle duruyor.'}
-  else{const kk=META.durum&&META.durum.kaynaklar||{};const yok=Object.keys(kk).filter(k=>kk[k]===false);
-    if(yok.length){s.hidden=false;s.textContent='Son taramada '+yok.join(' ve ')+' sitesine ulaşılamadı; o kaynaktaki yeni ilanlar bir sonraki taramada eklenecek.'}else s.hidden=true}};
+  else{const kk=META.durum&&META.durum.kaynaklar||{};const se=META.durum&&META.durum.sonErisim||{};const yok=Object.keys(kk).filter(k=>kk[k]===false&&(!se[k]||(day(now)-P(se[k]))/864e5>=3));
+    if(yok.length){s.hidden=false;s.textContent='Birkaç gündür '+yok.join(' ve ')+' sitesine ulaşılamıyor; o kaynaktaki yeni ilanlar ulaşılınca eklenecek.'}else s.hidden=true}};
 const load=async()=>{$('list').innerHTML='<p class="empty">İlanlar yükleniyor…</p>';
   try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw new Error(r.status);const j=await r.json();
     META=j||{};D=(Array.isArray(j.ilanlar)?j.ilanlar:[]).filter(okI).map(x=>({sartlar:[],not:'',sv:'İlan metninde',pl:'diger',tur:'Diğer',puan:'',yer:'',sinav:'',kAd:'kaynak',...x,sartlar:Array.isArray(x.sartlar)?x.sartlar:[]}));
