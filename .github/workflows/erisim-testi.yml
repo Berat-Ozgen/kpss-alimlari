@@ -1,0 +1,26 @@
+name: Erişim testi
+on:
+  push:
+    paths: ['.github/workflows/erisim-testi.yml']
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Kaynaklara erişim süreleri
+        run: |
+          echo "== Kariyer Kapısı ilan listesi"
+          curl -s -o /tmp/o.json -w "%{http_code} %{time_total}s %{size_download}B\n" --max-time 60 -X POST \
+            -H 'Content-Type: application/json' -A 'kpss-alimlari-bot/1.0 (kisisel ilan takibi; gunde bir kez calisir)' \
+            -d '{"krM_ID":0,"searchText":"","il":"0","ilanTuru":"0"}' https://api.kariyerkapisi.gov.tr/api/ilan/SearchIlanPublic
+          head -c 200 /tmp/o.json; echo
+          echo "== Kariyer Kapısı ilan ayrıntısı"
+          curl -s -o /tmp/d.json -w "%{http_code} %{time_total}s %{size_download}B\n" --max-time 60 -X POST \
+            -H 'Content-Type: application/json' -A 'kpss-alimlari-bot/1.0' \
+            -d '{"ilanGuid":"501d5938-7861-4c13-85d7-08c4109e5ed3"}' https://api.kariyerkapisi.gov.tr/api/altilan/GetAltIlanInfoByIlanIdPublic
+          head -c 150 /tmp/d.json; echo
+          echo "== memurlar.net"
+          curl -s -o /dev/null -w "%{http_code} %{time_total}s %{size_download}B\n" --max-time 60 -A 'kpss-alimlari-bot/1.0' https://ilan.memurlar.net/arsiv/2026/12/14/
+          echo "== Resmî Gazete"
+          curl -s -o /dev/null -w "%{http_code} %{time_total}s %{size_download}B\n" --max-time 90 -A 'kpss-alimlari-bot/1.0' https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm || echo "zaman aşımı"
