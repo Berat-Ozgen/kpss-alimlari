@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
 """KPSS alımları – otomatik ilan toplayıcı.
 
-ilan.memurlar.net'in günlük arşiv sayfalarından (Resmî Gazete ve kurum ilanlarının
-kopyaları) KPSS şartı geçen kamu personel ilanlarını bulur, temel bilgileri çıkarır
-ve manual.json'daki elle girilmiş ilanlarla birleştirip data.json'ı üretir.
+İki kaynaktan KPSS şartı geçen kamu personel ilanlarını toplar:
+  1. ilan.memurlar.net günlük arşiv sayfaları (kurum ilanlarının kopyaları)
+  2. Resmî Gazete "Çeşitli İlânlar" bölümü (resmî PDF metinleri)
+Ayrıca açık ilanların sayfalarını yeniden kontrol eder; süre uzatma, iptal ve düzeltme
+duyurularını ilgili ilana bağlar. Sonucu manual.json'daki elle girilmiş ilanlarla
+birleştirip data.json'ı üretir. Takip bilgileri scraper/takip.json'da tutulur.
 
 Çalıştırma:  python scraper/kpss_scraper.py          (son 3 günü tarar)
              GUN=7 python scraper/kpss_scraper.py    (son 7 günü tarar)
              python scraper/kpss_scraper.py --cevrimdisi   (ağa çıkmadan sadece birleştirir)
 """
 import datetime as dt
+import hashlib
+import io
 import json
 import os
 import re
@@ -23,15 +28,19 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data.json"
 MANUAL = ROOT / "manual.json"
 SEEN = ROOT / "scraper" / "seen.json"
+TAKIP = ROOT / "scraper" / "takip.json"
 
 TZ = ZoneInfo("Europe/Istanbul")
 BASE = "https://ilan.memurlar.net"
+RG = "https://www.resmigazete.gov.tr"
 UA = "kpss-alimlari-bot/1.0 (kisisel ilan takibi; gunde bir kez calisir)"
 KK = "https://kariyerkapisi.gov.tr/isealim"
 GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
 BEKLE = float(os.getenv("BEKLE", "1.5"))  # istekler arası saniye (siteyi yormamak için)
+KONTROL = int(os.getenv("KONTROL", "30"))   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
 KAPANAN_SAKLA = 10                        # kapanan ilan kaç gün daha listede kalsın
+OTO_NOT = "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et."
 PLAN = "Her sabah"
 
 AYLAR = {"ocak": 1, "şubat": 2, "subat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "mayis": 5,
@@ -39,6 +48,11 @@ AYLAR = {"ocak": 1, "şubat": 2, "subat": 2, "mart": 3, "nisan": 4, "mayıs": 5,
          "ekim": 10, "kasım": 11, "kasim": 11, "aralık": 12, "aralik": 12}
 AY_RE = "|".join(sorted(AYLAR, key=len, reverse=True))
 
+# Başlıkta geçerse ilan değil, önceki bir ilana ait duyuru sayılır (memurlar.net başlıkları)
+DUZ_BASLIK = re.compile(r"düzelt|iptal|süre(si)? uzat|uzatıl|ertele|değişiklik|zeyilname")
+# Resmî Gazete metninin başında geçerse duyuru sayılır
+DUZ_METIN = re.compile(r"düzeltme ilan|ilan(ı|ımız|ımızın)? iptal|iptal edil|süre(si)? uzat|uzatılmıştır|"
+                       r"ertelen|değişiklik ilan|zeyilname")
 ATLA = re.compile(r"öğretim (üyesi|elemanı|görevlisi)|araştırma görevlisi|yüksek ?lisans|doktora|"
                   r"işçi alacak|geçici .*işçi|ihale|satış|kiraya|burs|staj ilanı|lisansüstü")
 
@@ -65,15 +79,24 @@ class Ag:
         self.sayac = 0
         self.hata = 0
 
-    def al(self, url: str):
+    def al(self, url: str, ikili: bool = False, sessiz404: bool = False):
+        """Sayfayı metin (ikili=True ise bayt) olarak döndürür; alınamazsa None."""
         for deneme in range(3):
             try:
                 time.sleep(BEKLE if self.sayac else 0)
                 self.sayac += 1
-                r = self.s.get(url, timeout=25)
+                r = self.s.get(url, timeout=40)
                 if r.status_code == 200:
-                    r.encoding = r.apparent_encoding or "utf-8"
-                    return r.text
+                    if ikili:
+                        return r.content
+                    m = re.search(rb"charset=[\"']?([\w-]+)", r.content[:3000])
+                    enc = m.group(1).decode("ascii") if m else (r.encoding or r.apparent_encoding or "utf-8")
+                    try:
+                        return r.content.decode(enc, errors="replace")
+                    except LookupError:
+                        return r.content.decode("utf-8", errors="replace")
+                if r.status_code == 404 and sessiz404:
+                    return None
                 log(f"  ! {url} -> HTTP {r.status_code}")
                 if r.status_code in (403, 404, 410):
                     break
@@ -164,63 +187,124 @@ def _kisalt(s: str, n=220) -> str:
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
-def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
-    """Bir ilan sayfasını data.json kaydına çevirir. KPSS'li değilse None."""
-    from bs4 import BeautifulSoup
-    soup = BeautifulSoup(html, "html.parser")
-    for t in soup(["script", "style", "noscript"]):
-        t.decompose()
-    tam = soup.get_text("\n")
-    tam = re.sub(r"[ \t\xa0]+", " ", tam)
 
-    h1 = soup.find("h1")
-    baslik = " ".join((h1.get_text(" ", strip=True) if h1 else "").split())
-    if not baslik:
-        tt = soup.title.get_text(strip=True) if soup.title else baslik_ipucu
-        baslik = re.split(r"\s+[-|–]\s+Memurlar", tt)[0].strip()
-    baslik = baslik or baslik_ipucu
-    if not baslik:
-        return None
 
-    icerik = _icerik(soup, tam)
-    tl = kucuk(baslik + "\n" + icerik)
+# ----------------------------------------------------------------- yardımcılar (tarih, kurum adı)
+def tarihler(t: str):
+    """Metindeki tarihleri (tarih, konum) olarak sırayla döndürür. '15-29 Aralık 2026' iki tarih sayılır."""
+    out = []
+    for m in re.finditer(r"(\d{1,2})[./](\d{1,2})[./](\d{4})", t):
+        d = tarih_sayi(*m.groups())
+        if d:
+            out.append((d, m.start()))
+    for m in re.finditer(rf"(\d{{1,2}})(?:\s*[-–]\s*(\d{{1,2}}))?\s+({AY_RE})\s+(\d{{4}})", t):
+        g1, g2, ay, y = m.groups()
+        for g in (g1, g2):
+            if g:
+                d = tarih_kelime(g, ay, y)
+                if d:
+                    out.append((d, m.start()))
+    return sorted(out, key=lambda x: x[1])
 
-    # KPSS (ya da öğretmenlik için MEB-AGS) şartı var mı?
-    ags = "akademi giriş sınavı" in tl
-    if not (re.search(r"kpss|kamu personel[i]? seçme sınav", tl) or ags):
-        return None
-    if ATLA.search(kucuk(baslik)):
-        return None
 
-    # Son başvuru tarihi (memurlar.net özet satırı) ve ilan giriş tarihi
-    bit = None
-    m = re.search(rf"son başvuru tarihi\s*:?\s*(\d{{1,2}})\s*({AY_RE})\s*(\d{{4}})", kucuk(tam))
+def _cumleler(t: str):
+    return [c for c in re.split(r"(?<=[.;])\s+|\n\s*\n", t) if c.strip()]
+
+
+def bitis_bul(metin: str, yayin: dt.date):
+    """İlan metninden son başvuru gününü bulur (yayın tarihine göre makul aralıkta)."""
+    t = " ".join(kucuk(metin).split())
+    ok = lambda d: d and yayin - dt.timedelta(days=3) <= d <= yayin + dt.timedelta(days=90)
+    # 1) "son başvuru tarihi ..."
+    for m in re.finditer(r"son başvuru (tarihi|günü)", t):
+        for d, _ in tarihler(t[m.end(): m.end() + 90]):
+            if ok(d):
+                return d
+    # 2) "ilanın Resmî Gazete'de yayımı tarihinden itibaren 15 (on beş) gün içinde"
+    m = re.search(r"yayı[mn]\w*\s+(?:tarih|gün)\w*\s+(?:itibaren|başlamak üzere)\s+(\d{1,2})\s*(?:\([^)]{1,25}\)\s*)?(iş\s+)?gün", t)
     if m:
-        bit = tarih_kelime(*m.groups())
-    if not bit:
-        m = re.search(r"son başvuru tarihi[^\d]{0,30}(\d{1,2})[./](\d{1,2})[./](\d{4})", kucuk(tam))
-        if m:
-            bit = tarih_sayi(*m.groups())
-    if not bit:
-        return None
-    giris = None
-    m = re.search(rf"ilan giriş\s*:\s*(\d{{1,2}})\s*({AY_RE})\s*(\d{{4}})", kucuk(tam))
-    if m:
-        giris = tarih_kelime(*m.groups())
-    giris = giris or bugun()
+        n = int(m.group(1))
+        if m.group(2):  # iş günü: hafta sonlarını atla
+            d, say = yayin, 0
+            while say < n:
+                d += dt.timedelta(days=1)
+                if d.weekday() < 5:
+                    say += 1
+            return d
+        return yayin + dt.timedelta(days=n)
+    # 3) Başvuru tarihlerini veren cümlelerdeki en geç tarih
+    adaylar = []
+    for c in _cumleler(t):
+        if "başvuru" in c and re.search(r"arasında|kadar|tarihleri|son gün|bitiş|sona er|bitecek", c) and "sınav" not in c:
+            adaylar += [d for d, _ in tarihler(c) if ok(d)]
+    return max(adaylar) if adaylar else None
 
-    # Kurum, kişi sayısı, unvan (başlıktan)
-    kurum, kisi, unvan = baslik, None, "Ayrıntılar ilan metninde"
-    m = re.match(r"(.+?)[,]?\s+(\d{1,3}(?:\.\d{3})*|\d+)\s+(.+?)\s+(alacak|alımı yapacak|istihdam edecek|alım ilanı)\b",
-                 baslik, re.I)
-    if m:
-        kurum = m.group(1).strip(" ,")
-        kisi = int(m.group(2).replace(".", ""))
-        u = m.group(3).strip()
-        unvan = (u[:1].replace("i", "İ").upper() + u[1:]) if u else unvan
 
+GENEL = set("""t.c tc genel müdürlüğü başkanlığı bakanlığı rektörlüğü üniversitesi il ili ilçe belediye belediyesi
+kurumu kurulu işletmesi ajansı cumhurbaşkanlığı ve bölge daire dairesi kamu personel personeli alımı alım alımında
+alacak ilanı ilanında ilanının ilanları sözleşmeli türkiye türk aş merkezi idaresi valiliği kaymakamlığı
+komutanlığı iptal edildi süre süresi uzatıldı uzatıldığı düzeltme ertelendi erteleme değişiklik yapıldı duyuru
+duyurusu kadro kadrolu memur yapacak ilişkin hakkında sınav sınavı tarihi tarihleri başvuru başvuruları son yeni
+kişi istihdam edecek için olarak ile""".split())
+
+
+def anahtar(s: str) -> set:
+    """Kurum adından karşılaştırma için ayırt edici kelimeler."""
+    out = set()
+    for w in re.sub(r"[^\wçğıöşü]+", " ", kucuk(s or "")).split():
+        if w.isdigit() or len(w) < 3:
+            continue
+        if len(w) > 6:
+            w = re.sub(r"(n?(dan|den)|nın|nin|nun|nün)$", "", w)
+        if w not in GENEL:
+            out.add(w)
+    return out
+
+
+def benzer(a: str, b: str, esik: float = 0.75) -> bool:
+    """Kısa olan adın kelimelerinin çoğu uzun olanda da geçiyorsa aynı kurum sayılır."""
+    A, B = anahtar(a), anahtar(b)
+    return bool(A and B) and len(A & B) / min(len(A), len(B)) >= esik
+
+
+def cok_benzer(a: str, b: str) -> bool:
+    """Duyuru eşleştirmesi için daha sıkı ölçü (Jaccard)."""
+    A, B = anahtar(a), anahtar(b)
+    return bool(A and B) and len(A & B) / len(A | B) >= 0.6
+
+
+def tarih_str(s) -> dt.date:
+    return dt.date.fromisoformat(str(s)[:10])
+
+
+def ayni_ilan(x: dict, y: dict) -> bool:
+    """Farklı kaynaklardan gelen aynı ilan mı? (aynı kurum, son günleri ve başlangıçları yakın)"""
+    try:
+        yakin = abs((tarih_str(x["bit"]) - tarih_str(y["bit"])).days) <= 2 and \
+                abs((tarih_str(x["bas"]) - tarih_str(y["bas"])).days) <= 7
+    except (KeyError, ValueError):
+        return False
+    return yakin and benzer(x.get("kurum", ""), y.get("kurum", ""))
+
+
+def parmak_izi(metin: str):
+    """Metindeki önemli bilgilerin (tarihler, taban puanlar) özeti; değişiklik tespiti için."""
+    t = kucuk(metin)
+    ds = sorted({d.isoformat() for d, _ in tarihler(t)})
+    mins = sorted(set(re.findall(r"en az\s*(\d{2})", t)))
+    return hashlib.sha1(json.dumps([ds, mins]).encode()).hexdigest()[:12], ds
+
+
+def tr_tarih(d) -> str:
+    d = tarih_str(d)
+    ad = [k for k, v in AYLAR.items() if v == d.month and not k.isascii()] or [k for k, v in AYLAR.items() if v == d.month]
+    return f"{d.day} {ad[0].capitalize()} {d.year}"
+
+
+def _ortak(baslik_tur: str, tl: str, icerik: str, giris: dt.date, bit: dt.date, ags: bool) -> dict:
+    """İki kaynak için ortak alanlar: tür, puan, öğrenim, başvuru yeri, seçim, tarihler, şartlar."""
     # Tür
-    kb = kucuk(baslik)
+    kb = kucuk(baslik_tur)
     if ags:
         tur = "Öğretmen (MEB-AGS)"
     elif re.search(r"(uzman|müfettiş|denetçi|denetmen|kontrolör|stajyer)\w*\s+(yardımcı|kontrolör)|kontrolör", kb):
@@ -331,14 +415,374 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
     if ags:
         puan = f"MEB-AGS'de en az {enaz or 50} puan."
 
-    return {
-        "id": f"m{no}", "kurum": kurum, "unvan": unvan, "kisi": kisi, "tur": tur, "req": req,
-        "puan": puan, "bas": bas.isoformat(), "bit": bit_s, "yer": yer, "basvuru": basvuru,
-        "kaynak": f"{BASE}/ilan/{no}/", "kAd": "memurlar.net", "sinav": sinav or sv,
-        "sartlar": sartlar or ["Şartlar için ilan metnini oku."],
-        "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-        "pl": pl, "sv": sv, "oto": True,
-    }
+    return {"tur": tur, "req": req, "puan": puan, "bas": bas.isoformat(), "bit": bit_s, "yer": yer,
+            "basvuru": basvuru, "sinav": sinav or sv, "sartlar": sartlar or ["Şartlar için ilan metnini oku."],
+            "pl": pl, "sv": sv}
+
+
+def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
+    """Bir ilan sayfasını data.json kaydına çevirir. KPSS'li değilse None."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    tam = soup.get_text("\n")
+    tam = re.sub(r"[ \t\xa0]+", " ", tam)
+
+    h1 = soup.find("h1")
+    baslik = " ".join((h1.get_text(" ", strip=True) if h1 else "").split())
+    if not baslik:
+        tt = soup.title.get_text(strip=True) if soup.title else baslik_ipucu
+        baslik = re.split(r"\s+[-|–]\s+Memurlar", tt)[0].strip()
+    baslik = baslik or baslik_ipucu
+    if not baslik:
+        return None
+
+    icerik = _icerik(soup, tam)
+    tl = kucuk(baslik + "\n" + icerik)
+
+    # KPSS (ya da öğretmenlik için MEB-AGS) şartı var mı?
+    ags = "akademi giriş sınavı" in tl
+    if not (re.search(r"kpss|kamu personel[i]? seçme sınav", tl) or ags):
+        return None
+    if ATLA.search(kucuk(baslik)):
+        return None
+
+    # Son başvuru tarihi (memurlar.net özet satırı) ve ilan giriş tarihi
+    bit = None
+    m = re.search(rf"son başvuru tarihi\s*:?\s*(\d{{1,2}})\s*({AY_RE})\s*(\d{{4}})", kucuk(tam))
+    if m:
+        bit = tarih_kelime(*m.groups())
+    if not bit:
+        m = re.search(r"son başvuru tarihi[^\d]{0,30}(\d{1,2})[./](\d{1,2})[./](\d{4})", kucuk(tam))
+        if m:
+            bit = tarih_sayi(*m.groups())
+    giris = None
+    m = re.search(rf"ilan giriş\s*:\s*(\d{{1,2}})\s*({AY_RE})\s*(\d{{4}})", kucuk(tam))
+    if m:
+        giris = tarih_kelime(*m.groups())
+    giris = giris or bugun()
+    if not bit:
+        bit = bitis_bul(icerik, giris)
+    if not bit:
+        return None
+
+    # Kurum, kişi sayısı, unvan (başlıktan)
+    kurum, kisi, unvan = baslik, None, "Ayrıntılar ilan metninde"
+    m = re.match(r"(.+?)[,]?\s+(\d{1,3}(?:\.\d{3})*|\d+)\s+(.+?)\s+(alacak|alımı yapacak|istihdam edecek|alım ilanı)\b",
+                 baslik, re.I)
+    if m:
+        kurum = m.group(1).strip(" ,")
+        kisi = int(m.group(2).replace(".", ""))
+        u = m.group(3).strip()
+        unvan = (u[:1].replace("i", "İ").upper() + u[1:]) if u else unvan
+
+    alan = _ortak(baslik, tl, icerik, giris, bit, ags)
+    return {"id": f"m{no}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
+            "kaynak": f"{BASE}/ilan/{no}/", "kAd": "memurlar.net", "not": OTO_NOT, "oto": True}
+
+
+def memurlar_metin(html: str):
+    """memurlar.net ilan sayfasından (başlık, ilan metni, giriş tarihi)."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    tam = re.sub(r"[ \t\xa0]+", " ", soup.get_text("\n"))
+    h1 = soup.find("h1")
+    baslik = " ".join((h1.get_text(" ", strip=True) if h1 else "").split())
+    giris = None
+    m = re.search(rf"ilan giriş\s*:\s*(\d{{1,2}})\s*({AY_RE})\s*(\d{{4}})", kucuk(tam))
+    if m:
+        giris = tarih_kelime(*m.groups())
+    return baslik, _icerik(soup, tam), giris
+
+
+# ----------------------------------------------------------------- Resmî Gazete
+def rg_kurum(baslik: str) -> str:
+    """'Gazi Üniversitesi Rektörlüğünden:' -> 'Gazi Üniversitesi'"""
+    k = " ".join(baslik.replace(":", " ").split())
+    k = re.sub(r"(ndan|nden|dan|den)$", "", k)
+    k = re.sub(r"\s+Rektörlüğü$", "", k)
+    return k
+
+
+def rg_cesitli_url(ag, g: dt.date):
+    """O günün 'Çeşitli İlânlar' sayfasının adresi. Gazete sayfasına ulaşılamazsa None."""
+    html = ag.al(f"{RG}/eskiler/{g:%Y/%m}/{g:%Y%m%d}.htm", sessiz404=True)
+    if not html:
+        return None
+    from bs4 import BeautifulSoup
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        if "çeşitli" in kucuk(a.get_text(" ", strip=True)):
+            m = re.search(r"(\d{8}-\d+)\.htm", a["href"])
+            if m:
+                return f"{RG}/ilanlar/eskiilanlar/{g:%Y/%m}/{m.group(1)}.htm"
+    return ""  # gazete var ama o gün çeşitli ilan yok
+
+
+def rg_ilan_linkleri(html: str, sayfa_url: str):
+    """Çeşitli İlânlar sayfasındaki ilanlar: [(kod, başlık, tam adres)]"""
+    from bs4 import BeautifulSoup
+    from urllib.parse import urljoin
+    out, gor = [], set()
+    for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
+        m = re.search(r"(\d{8}-\d+-\d+)\.(pdf|htm)$", a["href"].strip(), re.I)
+        if not m or m.group(1) in gor:
+            continue
+        gor.add(m.group(1))
+        out.append((m.group(1), " ".join(a.get_text(" ", strip=True).split()), urljoin(sayfa_url, a["href"].strip())))
+    return out
+
+
+def pdf_metin(b: bytes) -> str:
+    from pypdf import PdfReader
+    r = PdfReader(io.BytesIO(b))
+    return "\n".join((p.extract_text() or "") for p in r.pages[:40])
+
+
+def rg_ayristir(kod: str, baslik: str, metin: str, yayin: dt.date, url: str):
+    """Resmî Gazete ilan metnini data.json kaydına çevirir. KPSS'li personel ilanı değilse None."""
+    t = " ".join(kucuk(metin).split())
+    bas_kisim = t[:900]
+    ags = "akademi giriş sınavı" in t
+    if not (re.search(r"kpss|kamu personel[i]? seçme sınav", t) or ags):
+        return None
+    if "ihale" in bas_kisim or "satış" in bas_kisim[:300]:
+        return None
+    if re.search(r"öğretim (üyesi|elemanı|görevlisi)|araştırma görevlisi", bas_kisim) and \
+            not re.search(r"sözleşmeli personel|memur|personel alım|personel alın", bas_kisim):
+        return None
+    bit = bitis_bul(metin, yayin)
+    if not bit:
+        log(f"  ? {kod}: son başvuru tarihi bulunamadı -> {t[:160]}")
+        return None
+    kurum = rg_kurum(baslik) or "Resmî Gazete ilanı"
+
+    kisi, unvan = None, "Ayrıntılar ilan metninde"
+    m = re.search(r"toplam\s+(\d{1,4})\s*(?:\([^)]{1,30}\)\s*)?(?:adet\s+|kişi\s+)?(?:sözleşmeli\s+)?(personel|memur|kadro|pozisyon)", t)
+    if m:
+        kisi = int(m.group(1))
+    m2 = re.search(r"(\d{1,4})\s*(?:\([a-zçğıöşü ]{2,30}\)\s*)?(?:adet\s+|kişi\s+)?"
+                   r"((?:sözleşmeli\s+)?(?:[a-zçğıöşü]+\s+){0,3}?(?:personel|memur|memuru|yardımcısı|polis|bekçi|eri))"
+                   r"\w*\s+(?:alın|alım|istihdam)", t[:4000])
+    if m2:
+        kisi = kisi or int(m2.group(1))
+        u = m2.group(2).strip()
+        unvan = u[:1].upper() + u[1:]
+    elif "sözleşmeli personel" in bas_kisim:
+        unvan = "Sözleşmeli personel"
+    if kisi is not None and not (0 < kisi <= 20000):
+        kisi = None
+
+    alan = _ortak(kurum + " " + bas_kisim, t, metin, yayin, bit, ags)
+    return {"id": f"rg-{kod}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
+            "kaynak": url, "kAd": "Resmî Gazete", "not": OTO_NOT, "oto": True}
+
+
+# ----------------------------------------------------------------- değişiklik duyuruları
+def duzeltme_ayristir(baslik: str, metin: str, link: str, tarih: dt.date) -> dict:
+    """Süre uzatma / iptal / düzeltme / erteleme duyurusunun özeti."""
+    t = " ".join(kucuk(baslik + "\n" + metin).split())
+    if re.search(r"süre(si)? uzat|uzatıl", t):
+        tip = "sure"
+    elif "iptal" in t:
+        tip = "iptal"
+    elif "ertele" in t:
+        tip = "erteleme"
+    else:
+        tip = "duzeltme"
+    yeni = None
+    if tip in ("sure", "duzeltme", "erteleme"):
+        ds = []
+        for c in _cumleler(t):
+            if re.search(r"uzat|son başvuru|kadar|başvuru", c) and "sınav" not in c:
+                ds += [d for d, _ in tarihler(c) if tarih < d <= tarih + dt.timedelta(days=90)]
+        yeni = max(ds) if ds else None
+    ozet = {
+        "sure": "Başvuru süresi uzatıldı" + (f"; yeni son gün {tr_tarih(yeni)}." if yeni else "; yeni tarihi duyurudan kontrol et."),
+        "iptal": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
+        "erteleme": "Kurum ilandaki bir tarihi erteledi; yeni tarihleri duyurudan kontrol et.",
+        "duzeltme": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+    }[tip]
+    e = {"t": tarih.isoformat(), "tip": tip, "ozet": ozet, "link": link, "kurum": baslik[:160]}
+    if yeni and tip == "sure":
+        e["yeniBit"] = yeni.isoformat()
+    return e
+
+
+def duzeltme_esle(dz: dict, ilanlar: list):
+    """Duyuruyu ait olduğu ilana bağlar; ilan id'si ya da None."""
+    tarih = tarih_str(dz["t"])
+    aday = []
+    for x in ilanlar:
+        try:
+            bas, bit = tarih_str(x["bas"]), tarih_str(x["bit"])
+        except (KeyError, ValueError):
+            continue
+        if bas - dt.timedelta(days=3) <= tarih and bit >= tarih - dt.timedelta(days=45) and \
+                (cok_benzer(x.get("kurum", ""), dz["kurum"]) or benzer(x.get("kurum", ""), dz["kurum"], 1.0)
+                 and len(anahtar(dz["kurum"]) - anahtar(x.get("kurum", ""))) <= 1):
+            aday.append(x)
+    if not aday:
+        return None
+    # Duyurudan önceki en yakın tarihli ilan
+    aday.sort(key=lambda x: tarih_str(x["bas"]), reverse=True)
+    return aday[0]["id"]
+
+
+# ----------------------------------------------------------------- tarama adımları
+def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
+    izin = robots_izin(ag)
+    if not izin:
+        durum["not"] = "memurlar.net erişimi reddetti" if izin is None else "memurlar.net robots.txt izin vermedi"
+        return False
+    adaylar, ulasti = {}, False
+    for i in range(GUN + 1):
+        g = bugun() - dt.timedelta(days=i)
+        url = f"{BASE}/arsiv/{g:%Y/%m/%d}/"
+        log("Arşiv:", url)
+        html = ag.al(url)
+        if html:
+            ulasti = True
+            for no, t in arsiv_linkleri(html).items():
+                if len(t) > len(adaylar.get(no, "")):
+                    adaylar[no] = t
+    yeni = [n for n in sorted(adaylar, key=int, reverse=True) if n not in gorulen]
+    duz = [n for n in yeni if DUZ_BASLIK.search(kucuk(adaylar[n]))]
+    ilan = [n for n in yeni if n not in duz and not ATLA.search(kucuk(adaylar[n]))]
+    log(f"memurlar.net: {len(adaylar)} ilan bağlantısı, {len(ilan)} yeni aday, {len(duz)} duyuru")
+    for no in (duz + ilan)[:EN_FAZLA]:
+        html = ag.al(f"{BASE}/ilan/{no}/")
+        if html is None:
+            continue
+        gorulen[no] = bugun().isoformat()
+        try:
+            if no in duz:
+                b, ic, giris = memurlar_metin(html)
+                dz = duzeltme_ayristir(adaylar[no] or b, ic, f"{BASE}/ilan/{no}/", giris or bugun())
+                duyurular.append(dz)
+                log(f"  ~ duyuru ({dz['tip']}): {dz['kurum'][:90]}")
+                continue
+            k = ilan_ayristir(no, html, adaylar.get(no, ""))
+        except Exception as e:
+            log(f"  ! {no} ayrıştırılamadı: {e}")
+            continue
+        if k:
+            oto[k["id"]] = k
+            durum["yeni"] += 1
+            log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']})")
+    return ulasti
+
+
+def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
+    ulasti, sayac = False, 0
+    for i in range(GUN + 1):
+        g = bugun() - dt.timedelta(days=i)
+        url = rg_cesitli_url(ag, g)
+        if url is None:
+            log(f"Resmî Gazete {g}: gazete sayfası alınamadı")
+            continue
+        ulasti = True
+        if not url:
+            continue
+        html = ag.al(url, sessiz404=True)
+        if not html:
+            continue
+        linkler = rg_ilan_linkleri(html, url)
+        yeni = [l for l in linkler if "rg:" + l[0] not in gorulen]
+        log(f"Resmî Gazete {g}: {len(linkler)} çeşitli ilan, {len(yeni)} yeni")
+        for kod, baslik, link in yeni:
+            if sayac >= EN_FAZLA:
+                break
+            sayac += 1
+            veri = ag.al(link, ikili=link.lower().endswith(".pdf"))
+            if veri is None:
+                continue
+            gorulen["rg:" + kod] = bugun().isoformat()
+            try:
+                if isinstance(veri, bytes):
+                    metin = pdf_metin(veri)
+                else:
+                    from bs4 import BeautifulSoup
+                    metin = BeautifulSoup(veri, "html.parser").get_text("\n")
+            except Exception as e:
+                log(f"  ! {kod} okunamadı: {e}")
+                continue
+            if len(metin.strip()) < 200:
+                log(f"  ? {kod} ({baslik[:50]}): metin çıkarılamadı (taranmış PDF olabilir)")
+                continue
+            t0 = " ".join(kucuk(metin[:700]).split())
+            try:
+                if DUZ_METIN.search(t0):
+                    dz = duzeltme_ayristir(rg_kurum(baslik), metin, link, g)
+                    dz["kurum"] = rg_kurum(baslik)
+                    duyurular.append(dz)
+                    log(f"  ~ duyuru ({dz['tip']}): {dz['kurum'][:90]}")
+                    continue
+                k = rg_ayristir(kod, baslik, metin, g, link)
+            except Exception as e:
+                log(f"  ! {kod} ayrıştırılamadı: {e}")
+                continue
+            if k:
+                oto[k["id"]] = k
+                durum["yeni"] += 1
+                log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']})")
+            else:
+                log(f"  - {kod} {baslik[:50]}: KPSS'li personel ilanı değil")
+    return ulasti
+
+
+def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict):
+    """Açık ilanların memurlar.net sayfalarını yeniden okur; önemli bilgiler değiştiyse not düşer."""
+    izler, dlar = takip.setdefault("h", {}), takip.setdefault("d", {})
+    adaylar = []
+    for x in list(manuel) + list(oto.values()):
+        n = ilan_no(x.get("kaynak"))
+        try:
+            acik = tarih_str(x["bit"]) >= bugun()
+        except (KeyError, ValueError):
+            acik = False
+        if n and acik:
+            adaylar.append((izler.get(x["id"], {}).get("k", ""), x, n))
+    adaylar.sort(key=lambda a: a[0])
+    say = 0
+    for _, x, n in adaylar[:KONTROL]:
+        html = ag.al(f"{BASE}/ilan/{n}/")
+        if html is None:
+            continue
+        try:
+            _, ic, _ = memurlar_metin(html)
+            iz, ds = parmak_izi(ic)
+        except Exception as e:
+            log(f"  ! kontrol {x['id']}: {e}")
+            continue
+        eski = izler.get(x["id"])
+        izler[x["id"]] = {"p": iz, "ds": ds, "k": bugun().isoformat()}
+        if not eski or eski.get("p") == iz:
+            continue
+        # Değişiklik var
+        yeni_t = sorted(set(ds) - set(eski.get("ds", [])))
+        ozet = "İlan metninde önemli bir bilgi değişti (tarih ya da puan)"
+        if yeni_t:
+            ozet += "; metne eklenen tarih: " + ", ".join(tr_tarih(d) for d in yeni_t[:3])
+        ozet += ". Ayrıntıları ilan metninden kontrol et."
+        e = {"t": bugun().isoformat(), "tip": "guncelleme", "ozet": ozet, "link": f"{BASE}/ilan/{n}/"}
+        try:
+            k = ilan_ayristir(n, html)
+        except Exception:
+            k = None
+        if k and tarih_str(k["bit"]) > tarih_str(x["bit"]):
+            e["tip"], e["yeniBit"] = "sure", k["bit"]
+            e["ozet"] = f"Son başvuru tarihi değişti: yeni son gün {tr_tarih(k['bit'])}."
+        if x.get("oto") and k:
+            k["id"] = x["id"]
+            oto[x["id"]] = k
+        dlar.setdefault(x["id"], []).append(e)
+        say += 1
+        log(f"  * değişti: {x['kurum']} – {e['ozet']}")
+    durum["kontrol"] = min(len(adaylar), KONTROL)
+    durum["degisen"] = say
 
 
 # ----------------------------------------------------------------- birleştirme
@@ -358,16 +802,47 @@ def bitis(x) -> dt.date:
     return dt.date.fromisoformat(str(x.get("bit", "1970-01-01"))[:10])
 
 
-def birlestir(manuel: list, oto: list, durum: dict) -> dict:
+def uygula(x: dict, dlar: dict) -> dict:
+    """Takip edilen değişiklikleri ilana işler (süre uzatma, iptal duyurusu, değişiklik listesi)."""
+    x = dict(x)
+    dl = dlar.get(x["id"])
+    if not dl:
+        return x
+    tekil = {}
+    for e in dl:
+        tekil.setdefault((e.get("link"), e["tip"], e.get("yeniBit")), e)
+    dl = sorted(tekil.values(), key=lambda e: e["t"], reverse=True)
+    x["degisim"] = [{k: e[k] for k in ("t", "tip", "ozet", "link") if e.get(k)} for e in dl[:6]]
+    if any(e["tip"] == "iptal" for e in dl):
+        x["iptal"] = True
+    yb = max((e["yeniBit"] for e in dl if e.get("yeniBit")), default=None)
+    if yb and yb[:10] > str(x["bit"])[:10]:
+        x["bitEski"], x["bit"] = x["bit"], yb
+    return x
+
+
+def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None) -> dict:
+    dlar = dlar or {}
     sinir = bugun() - dt.timedelta(days=KAPANAN_SAKLA)
     elle_no = {ilan_no(x.get("kaynak")) for x in manuel} - {None}
     elle_id = {x.get("id") for x in manuel}
-    ilanlar = [x for x in manuel if bitis(x) >= sinir]
-    for x in oto:
+    kabul = [dict(x) for x in manuel]          # değişiklikler işlenmemiş (ilk ilandaki) halleri
+    takma = {}                                  # aynı ilanın diğer kaynaktaki id'si -> kabul edilen id
+    # memurlar.net kayıtları (m...) Resmî Gazete kayıtlarından (rg-...) önce gelsin
+    for x in sorted(oto, key=lambda x: x["id"]):
         if x["id"] in elle_id or ilan_no(x["kaynak"]) in elle_no:
             continue
-        if bitis(x) >= sinir:
-            ilanlar.append(x)
+        es = next((y for y in kabul if ayni_ilan(x, y)), None)
+        if es:  # aynı ilan başka kaynaktan zaten var: yalnızca resmî bağlantıyı ekle
+            takma[x["id"]] = es["id"]
+            if "resmigazete" in x["kaynak"] and "resmigazete" not in es["kaynak"] and not es.get("kaynak2"):
+                es["kaynak2"], es["k2Ad"] = x["kaynak"], "Resmî Gazete"
+            continue
+        kabul.append(dict(x))
+    birlesik = {}
+    for id_, lst in dlar.items():
+        birlesik.setdefault(takma.get(id_, id_), []).extend(lst)
+    ilanlar = [y for y in (uygula(x, birlesik) for x in kabul) if bitis(y) >= sinir]
     ilanlar.sort(key=lambda x: str(x.get("bit")))
     return {"guncelleme": dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M"), "plan": PLAN,
             "durum": durum, "ilanlar": ilanlar}
@@ -377,56 +852,59 @@ def main():
     cevrimdisi = "--cevrimdisi" in sys.argv
     manuel = oku(MANUAL, {"ilanlar": []}).get("ilanlar", [])
     onceki = oku(DATA, {"ilanlar": []})
-    oto = {x["id"]: x for x in onceki.get("ilanlar", []) if x.get("oto")}
+    takip = oku(TAKIP, {})
+    oto = takip.get("oto") or {x["id"]: {k: v for k, v in x.items() if k not in ("degisim", "iptal", "bitEski", "kaynak2", "k2Ad")}
+                               for x in onceki.get("ilanlar", []) if x.get("oto")}
+    dlar = takip.setdefault("d", {})
     gorulen = oku(SEEN, {})
     for x in manuel:
         n = ilan_no(x.get("kaynak"))
         if n:
             gorulen.setdefault(n, bugun().isoformat())
 
-    durum = {"tarih": dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M"), "ulasildi": False, "yeni": 0}
+    durum = {"tarih": dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M"), "ulasildi": False, "yeni": 0, "kaynaklar": {}}
     if cevrimdisi:
         durum["not"] = "Çevrimdışı birleştirme"
         durum["ulasildi"] = onceki.get("durum", {}).get("ulasildi", True)
-    elif (izin := robots_izin(ag := Ag())):
-        adaylar = {}
-        for i in range(GUN + 1):
-            g = bugun() - dt.timedelta(days=i)
-            url = f"{BASE}/arsiv/{g:%Y/%m/%d}/"
-            log("Arşiv:", url)
-            html = ag.al(url)
-            if html:
-                durum["ulasildi"] = True
-                for no, t in arsiv_linkleri(html).items():
-                    if len(t) > len(adaylar.get(no, "")):
-                        adaylar[no] = t
-        yeni_no = [n for n in sorted(adaylar, key=int, reverse=True)
-                   if n not in gorulen and not ATLA.search(kucuk(adaylar[n]))]
-        log(f"{len(adaylar)} ilan bağlantısı, {len(yeni_no)} yeni aday")
-        for no in yeni_no[:EN_FAZLA]:
-            html = ag.al(f"{BASE}/ilan/{no}/")
-            if html is None:
-                continue
-            gorulen[no] = bugun().isoformat()
-            try:
-                k = ilan_ayristir(no, html, adaylar.get(no, ""))
-            except Exception as e:
-                log(f"  ! {no} ayrıştırılamadı: {e}")
-                continue
-            if k:
-                oto[k["id"]] = k
-                durum["yeni"] += 1
-                log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']})")
-        durum["hata"] = ag.hata
+        durum["kaynaklar"] = onceki.get("durum", {}).get("kaynaklar", {})
     else:
-        durum["not"] = "Site erişimi reddetti" if izin is None else "robots.txt izin vermedi"
+        ag = Ag()
+        duyurular = []
+        durum["kaynaklar"]["memurlar.net"] = memurlar_tara(ag, oto, gorulen, duyurular, durum)
+        durum["kaynaklar"]["Resmî Gazete"] = rg_tara(ag, oto, gorulen, duyurular, durum)
+        durum["ulasildi"] = any(durum["kaynaklar"].values())
+        if durum["kaynaklar"]["memurlar.net"]:
+            kontrol_et(ag, manuel, oto, takip, durum)
+        hepsi = list(manuel) + list(oto.values())
+        bagli = 0
+        for dz in duyurular:
+            id_ = duzeltme_esle(dz, hepsi)
+            if not id_:
+                log(f"  ? duyuru eşleşmedi: {dz['kurum'][:90]}")
+                continue
+            lst = dlar.setdefault(id_, [])
+            if not any(e.get("link") == dz["link"] for e in lst):
+                lst.append({k: v for k, v in dz.items() if k != "kurum"})
+                bagli += 1
+                log(f"  = duyuru bağlandı -> {id_}: {dz['ozet']}")
+        durum["duyuru"] = bagli
+        durum["hata"] = ag.hata
 
-    veri = birlestir(manuel, list(oto.values()), durum)
+    veri = birlestir(manuel, list(oto.values()), durum, dlar)
     DATA.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # Takip dosyasını temizle: listeden çıkmış ilanların kayıtlarını at
+    sinir = bugun() - dt.timedelta(days=KAPANAN_SAKLA + 5)
+    takip["oto"] = {k: v for k, v in oto.items() if bitis(v) >= sinir}
+    gecerli = {x["id"] for x in manuel} | set(takip["oto"])
+    takip["d"] = {k: v for k, v in dlar.items() if k in gecerli}
+    takip["h"] = {k: v for k, v in takip.get("h", {}).items() if k in gecerli}
+    TAKIP.write_text(json.dumps(takip, ensure_ascii=False, indent=0), encoding="utf-8")
     eski = (bugun() - dt.timedelta(days=120)).isoformat()
     SEEN.write_text(json.dumps({k: v for k, v in gorulen.items() if v >= eski}, ensure_ascii=False, indent=0),
                     encoding="utf-8")
-    log(f"Bitti: {len(veri['ilanlar'])} ilan yazıldı, {durum['yeni']} yeni.")
+    log(f"Bitti: {len(veri['ilanlar'])} ilan yazıldı, {durum['yeni']} yeni, "
+        f"{durum.get('degisen', 0)} değişen, {durum.get('duyuru', 0)} duyuru bağlandı.")
 
 
 if __name__ == "__main__":
