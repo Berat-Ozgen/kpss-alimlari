@@ -257,7 +257,15 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
         ptl = {"Lise": ["P94"] if "P94" in pts else ["*"],
                "Önlisans": ["P93"] if "P93" in pts else ["*"],
                "Lisans": a_grup or ["*"]}
-        req = [{"o": o, "pt": ptl[o], "min": enaz} for o in ("Lisans", "Önlisans", "Lise") if o in lv]
+        cumleler = re.split(r"(?<=[.;])\s+|\n", tl)
+
+        def seviye_min(pl_):
+            v = []
+            for c in cumleler:
+                if any(re.search(r"kpss\s*-?\s*p\s*\(?\s*" + p[1:] + r"\b", c) for p in pl_ if p != "*"):
+                    v += [int(x) for x in re.findall(r"en az\s*(\d{2})", c) if 40 <= int(x) <= 100]
+            return min(v) if v else enaz
+        req = [{"o": o, "pt": ptl[o], "min": seviye_min(ptl[o])} for o in ("Lisans", "Önlisans", "Lise") if o in lv]
 
     # Başvuru yeri
     if "kariyer kapısı" in tl or "kariyerkapisi" in tl:
@@ -299,7 +307,7 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
     bas = min(adaylar) if adaylar else min(giris, bit)
     bit_s = bit.isoformat()
     for desen in (f"{bit.day:02d}[./]{bit.month:02d}[./]{bit.year}", f"{bit.day}[./]{bit.month}[./]{bit.year}"):
-        m = re.search(desen + r".{0,60}?saat\s*(\d{1,2})[:.](\d{2})", icerik, re.S)
+        m = re.search(desen + r"(?:(?!\d{1,2}[./]\d{1,2}[./]\d{4}).){0,30}?saat\s*(\d{1,2})[:.](\d{2})", icerik, re.S)
         if m and int(m.group(1)) < 24:
             bit_s += f" {int(m.group(1)):02d}:{m.group(2)}"
             break
@@ -309,7 +317,7 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = ""):
     for s in _satirlar(icerik):
         ks = kucuk(s)
         if (not sinav and "sınav" in ks and "başvuru" not in ks and "yaş" not in ks and
-                re.search(r"\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(-\d{1,2})?\s+(" + AY_RE + r")\s+\d{4}", ks)):
+                re.search(r"\d{1,2}[./]\d{1,2}[./]20[2-9]\d|\d{1,2}(-\d{1,2})?\s+(" + AY_RE + r")\s+20[2-9]\d", ks)):
             sinav = _kisalt(s)
         if re.search(r"yaşını (doldurmamış|tamamlamış)|doğumlu|en az \d{2}|sürücü belgesi|güvenlik soruşturması|\bboy\b|boy-kilo|mezun olmak", ks):
             k = _kisalt(s)
