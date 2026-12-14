@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KPSS alımları</title>
+<meta name="description" content="KPSS ile yapılan kamu personel alımları, şartları ve başvuru linkleri; her gün otomatik güncellenir.">
+<meta name="theme-color" content="#0d7680">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f4e9e4);--mut:light-dark(#5e504b,#bcaaa2);--line:light-dark(#f0c4b8,#3d2c26);--card:light-dark(#fff3ef,#261c18);--teal:light-dark(#0d7680,#5cc0c8);--clar:light-dark(#990f3d,#ef6a92);--deep:light-dark(#0d7680,#0b4d53)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0}
+a{color:var(--teal)}button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.small{font-size:13px;color:var(--mut)}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}@keyframes grow{from{transform:scaleX(0)}}@keyframes pulse{from{transform:scale(.7);opacity:.9}to{transform:scale(2.4);opacity:0}}@keyframes open{from{opacity:0;transform:translateY(-8px)}}
+.up{animation:up .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*90ms)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;gap:clamp(24px,4vw,48px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.hero h1{font-size:clamp(36px,6vw,52px);font-weight:800;letter-spacing:-.01em}
+.lead{font-size:17px;max-width:34em;margin:14px 0 22px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-top:2px solid var(--ink);padding-top:14px}
+.figs b{display:block;font-size:clamp(26px,3.6vw,40px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.figs span{font-size:13px;color:var(--mut);display:block;margin-top:6px}
+.figs .hot b{color:var(--clar)}
+.hl{display:grid;gap:10px;margin-top:22px}
+.hl button{display:grid;gap:2px;text-align:left;padding:14px 16px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer;min-height:44px;transition:transform .2s}
+.hl button:hover{transform:translateX(4px)}
+.hl button:nth-child(2){background:var(--teal);color:#fff}
+.hl small{font-size:13px;opacity:.85}.hl b{font-size:18px;line-height:1.2}.hl span{font-size:15px}
+.tl h2{font-size:17px;font-weight:800;margin-bottom:4px}
+.tl .small{margin:0 0 12px}
+.tlg{position:relative;border-top:2px solid var(--ink)}
+.tlr,.ticks{--lw:9.5rem}@media(max-width:520px){.tlr,.ticks{--lw:7.5rem}}
+.tlr{display:grid;grid-template-columns:minmax(0,var(--lw)) minmax(0,1fr);gap:10px;align-items:center;border:0;border-bottom:1px solid var(--line);cursor:pointer;background:none;width:100%;text-align:left;min-height:30px;padding:3px 0;transition:background .2s}
+.tlr:hover{background:var(--card)}
+.tlr .lb{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:18px}
+.bar{position:absolute;top:2px;height:14px;border-radius:2px;background:var(--teal);transform-origin:left;animation:grow .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(300ms + var(--i)*45ms)}
+.bar.hot{background:var(--clar)}.bar.soon{background:transparent;border:2px dashed var(--teal)}
+.today{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);opacity:.55;pointer-events:none}
+.ticks{display:grid;grid-template-columns:minmax(0,var(--lw)) minmax(0,1fr);gap:10px;font-size:13px;color:var(--mut)}
+.ticks div{position:relative;height:20px}.ticks div span{position:absolute;top:2px;transform:translateX(-50%);white-space:nowrap}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin-top:10px}
+.key i{display:inline-block;width:18px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--teal)}
+.key .h{background:var(--clar)}.key .s{background:none;border:2px dashed var(--teal)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px 28px;margin-top:clamp(28px,4vw,44px);border-top:2px solid var(--ink);padding-top:16px}
+.how div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.how svg{width:40px;height:40px;padding:9px;border-radius:50%;background:var(--teal);color:#fff;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.how b{display:block;font-size:15px}.how span{font-size:15px;color:var(--mut)}
+</style>
+<header class="band">
+<div class="wrap">
+<div class="hero">
+  <div>
+    <h1 class="up">KPSS alımları</h1>
+    <p class="lead up" style="--d:1">Merkezi yerleştirme, bakanlık ve üniversite ilanları tek listede: her ilanın aradığı şartlar, son başvuru tarihi ve başvuracağın sayfanın linki.</p>
+    <div class="figs up" style="--d:2">
+      <div><b id="fOpen">0</b><span>ilan şu an açık</span></div>
+      <div><b id="fKont">0</b><span>kişilik kontenjan (açık + yakında)</span></div>
+      <div class="hot"><b id="fWeek">0</b><span>ilanın son günü 7 gün içinde</span></div>
+    </div>
+    <div class="hl up" style="--d:3" id="hl"></div>
+    <p class="small up" style="--d:3;margin:14px 0 0" id="upd"></p>
+  </div>
+  <div class="tl up" style="--d:2">
+    <h2>Son başvuru takvimi</h2>
+    <p class="small">Çubuk, başvurunun açık olduğu günleri gösterir; dikey çizgi bugün. Bir satıra dokununca ilan açılır.</p>
+    <div class="ticks"><i></i><div id="tick"></div></div>
+    <div class="tlg" id="tl"></div>
+    <div class="key"><span><i></i>Başvuru açık</span><span><i class="h"></i>3 gün içinde kapanıyor</span><span><i class="s"></i>Henüz açılmadı</span></div>
+  </div>
+</div>
+<div class="how up" style="--d:4" aria-label="Nasıl kullanılır">
+  <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><p style="margin:0"><b>Süz</b><span>Öğrenim düzeyini seç, "Bu hafta bitiyor" ya da "Sınavsız" gibi hızlı filtrelere dokun.</span></p></div>
+  <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/></svg><p style="margin:0"><b>Puanını yaz</b><span>Puan türü ve puanınla, başvurabileceğin ilanlar yeşil etiketle işaretlenir.</span></p></div>
+  <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><p style="margin:0"><b>İlanı aç, başvur</b><span>Şartlar, süreç, adım adım başvuru ve resmî linkler tek kartta.</span></p></div>
+</div>
+</div>
+</header>
+
+<style>
+.ctl{background:var(--ink);color:var(--bg)}
+.ctl .wrap{display:grid;gap:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:end}
+.fld{display:grid;gap:4px;font-size:13px;font-weight:600}
+.fld.grow{flex:1 1 260px}
+.ctl input,.ctl select{min-height:44px;font-size:16px;border-radius:4px;border:1px solid transparent;background:var(--bg);color:var(--ink);padding:8px 12px}
+.ctl input[type=search]{width:100%}.ctl input[type=number]{width:7.5em}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{display:inline-flex;gap:8px;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--bg) 45%,transparent);background:none;color:var(--bg);cursor:pointer;font-weight:600;font-size:15px;transition:background .2s,color .2s,transform .15s}
+.seg button:active{transform:scale(.96)}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.seg em{font-style:normal;font-size:13px;min-width:1.6em;padding:0 6px;border-radius:999px;background:color-mix(in srgb,var(--bg) 18%,transparent);text-align:center}
+.seg button[aria-pressed=true] em{background:var(--teal);color:#fff}
+.seg button:disabled{opacity:.4;cursor:default}
+.me{border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);padding-top:14px}
+.me .ttl{font-weight:800;font-size:15px;flex-basis:100%}
+.say{flex-basis:100%;margin:0;font-size:16px;min-height:1.6em}
+.say b{color:light-dark(#9ee3e8,#5cc0c8)}
+.chk{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--teal)}
+.lnk{background:none;border:0;color:var(--bg);text-decoration:underline;cursor:pointer;min-height:44px;font-size:15px;padding:0 4px}
+kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;border-radius:3px;opacity:.7}
+</style>
+<section class="band ctl" aria-label="Filtreler" style="padding-block:22px">
+<div class="wrap">
+  <div class="row">
+    <label class="fld grow">Ara <span class="small" style="color:inherit;opacity:.7;font-weight:400">– kısayol <kbd>/</kbd></span><input type="search" id="q" placeholder="Kurum, unvan ya da bölüm (ör. hemşire, mühendis)"></label>
+    <label class="fld">Alım türü<select id="tur"></select></label>
+    <label class="fld">Sırala<select id="sort">
+      <option value="bit">Son başvuru tarihi</option>
+      <option value="kisi">Kontenjan (çoktan aza)</option>
+      <option value="bas">Başvuru başlangıcı</option>
+    </select></label>
+  </div>
+  <div class="row"><div class="fld">Öğrenim düzeyi<div class="seg" id="ogr" role="group" aria-label="Öğrenim düzeyi"></div></div></div>
+  <div class="row"><div class="fld">Hızlı filtre<div class="seg" id="hiz" role="group" aria-label="Hızlı filtre"></div></div>
+    <label class="chk"><input type="checkbox" id="kap">Kapananları da göster</label></div>
+  <div class="row me">
+    <span class="ttl">Puanım</span>
+    <label class="fld">Puan türü<select id="pt"></select></label>
+    <label class="fld">Puanım<input type="number" id="puan" inputmode="decimal" min="0" max="100" step="0.01" placeholder="ör. 72,4"></label>
+    <label class="chk"><input type="checkbox" id="uygun">Sadece başvurabileceklerim</label>
+    <button class="lnk" id="reset" type="button">Filtreleri temizle</button>
+    <p class="say" id="say" aria-live="polite"></p>
+  </div>
+</div>
+</section>
+
+<style>
+.list .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.list .head h2{font-size:clamp(24px,3vw,32px);font-weight:800;font-variant-numeric:tabular-nums}
+.ilan{border-bottom:1px solid var(--line)}
+.ilan.in{animation:up .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(min(var(--i),12)*35ms)}
+.ilan>summary{list-style:none;display:grid;grid-template-columns:5.6em minmax(0,1fr) auto;gap:10px 14px;align-items:start;padding:16px 8px 14px;margin:0 -8px;cursor:pointer;border-radius:4px;transition:background .2s}
+.ilan>summary:hover{background:var(--card)}
+.ilan>summary::-webkit-details-marker{display:none}
+.when b{display:block;font-size:22px;font-weight:800;line-height:1.05}
+.when small{display:block;font-size:13px;color:var(--mut)}
+.cd{display:inline-flex;gap:6px;align-items:center;margin-top:6px;font-size:13px;font-weight:600;color:var(--teal)}
+.cd.hot{color:var(--clar)}.cd.off{color:var(--mut)}
+.cd.hot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--clar);box-shadow:0 0 0 0 var(--clar);position:relative}
+.cd.hot::after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--clar);animation:pulse 1.6s ease-out infinite;pointer-events:none}
+.cd{position:relative}
+.kurum{font-size:13px;font-weight:600;color:var(--mut)}
+.what h3{font-size:clamp(17px,2vw,19px);font-weight:700;line-height:1.25;margin:2px 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:2px 8px;border-radius:3px;background:var(--card);border:1px solid var(--line)}
+.tags .ex{border-color:var(--teal);color:var(--teal);background:none}
+.tags .ok{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tags .no{background:none;color:var(--clar);border-color:var(--clar)}
+.tags .fv{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.kac{text-align:right}.kac b{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1}.kac span{font-size:13px;color:var(--mut)}
+.pr{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
+.pr i{display:block;height:5px;border-radius:3px;background:var(--line);overflow:hidden}
+.pr i::after{content:"";display:block;height:100%;width:var(--w);background:var(--teal);transform-origin:left;animation:grow 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:.2s}
+.pr.hot i::after{background:var(--clar)}.pr.off i::after{background:var(--mut)}
+.ilan.kapali .when b,.ilan.kapali h3,.ilan.kapali .kac b{color:var(--mut)}
+.body{padding:4px 0 24px calc(5.6em + 14px)}
+.ilan[open] .body{animation:open .35s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:640px){.ilan>summary{grid-template-columns:4.6em minmax(0,1fr)}.kac{grid-column:2;text-align:left;display:flex;gap:6px;align-items:baseline}.kac b{font-size:20px}.body{padding-left:0}}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 16px;padding:0;list-style:none;counter-reset:f}
+.flow li{position:relative;padding:22px 8px 0 0;font-size:13px;color:var(--mut)}
+.flow li::before{content:"";position:absolute;top:6px;left:0;right:0;height:3px;background:var(--line)}
+.flow li::after{content:"";position:absolute;top:0;left:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--line)}
+.flow li.done::before,.flow li.now::before{background:var(--teal)}
+.flow li.done::after{background:var(--teal);border-color:var(--teal)}
+.flow li.now::after{border-color:var(--teal);background:var(--bg);box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 25%,transparent)}
+.flow b{display:block;font-size:15px;color:var(--ink)}
+.body dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 16px;margin:0 0 16px;background:var(--card);padding:14px 16px;border-radius:4px}
+@media(max-width:520px){.body dl{grid-template-columns:minmax(0,1fr)}.body dd{margin-bottom:8px}}
+.body dt{font-size:13px;font-weight:600;color:var(--mut)}.body dd{margin:0}
+.two{display:grid;gap:8px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.body h4{font-size:15px;margin:0 0 8px}
+.body ul{margin:0 0 14px;padding-left:1.2em}.body li{margin-bottom:5px;max-width:70ch}
+.steps{list-style:none;margin:0 0 14px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin-bottom:8px}
+.steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.not{font-size:15px;border-left:3px solid var(--clar);padding:4px 0 4px 12px;margin:0 0 14px;max-width:70ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:4px;border:2px solid var(--ink);color:var(--ink);background:none;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--teal);border-color:var(--teal);color:#fff}
+.empty{padding:40px 0;font-size:17px}
+</style>
+<main class="band list">
+<div class="wrap">
+  <div class="head"><h2><span id="cntN">0</span> ilan</h2><span class="small" id="sub"></span></div>
+  <p class="not" id="stale" hidden style="margin-top:14px"></p>
+  <div id="list"></div>
+</div>
+</main>
+
+<style>
+.info{background:var(--deep);color:#fff}
+.info a{color:#fff}
+.info .wrap{display:grid;gap:clamp(24px,4vw,48px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.info .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.info h2{font-size:clamp(22px,2.5vw,28px);font-weight:800;margin-bottom:14px}
+.info ul{margin:0;padding:0;list-style:none}
+.info li{padding:10px 0;border-top:1px solid rgba(255,255,255,.25)}
+.info li b{display:block}.info li span{font-size:15px;opacity:.88}
+.info .pt li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px}
+.info .pt li b{font-size:17px}
+</style>
+<section class="band info" aria-label="Başvuru rehberi">
+<div class="wrap">
+  <div>
+    <h2>Nereden başvurulur?</h2>
+    <ul>
+      <li><b><a href="https://kariyerkapisi.gov.tr/isealim" target="_blank" rel="noopener">Kariyer Kapısı – Kamu İşe Alım</a></b><span>Sözleşmeli personel, memur, uzman ve müfettiş yardımcılığı ilanlarının çoğu. e-Devlet şifresiyle girilir.</span></li>
+      <li><b><a href="https://ais.osym.gov.tr" target="_blank" rel="noopener">ÖSYM Aday İşlemleri (AİS)</a></b><span>KPSS merkezi yerleştirme tercihleri ve ÖSYM'nin yaptığı giriş sınavlarına başvuru.</span></li>
+      <li><b><a href="https://www.turkiye.gov.tr" target="_blank" rel="noopener">e-Devlet</a></b><span>Bazı kurumlar kendi hizmetiyle başvuru alır (ör. "… Kariyer Kapısı Kamu İşe Alım").</span></li>
+      <li><b><a href="https://akademibasvuru.meb.gov.tr" target="_blank" rel="noopener">MEB Akademi başvuru</a></b><span>Öğretmen adayları; 2026'dan beri KPSS yerine MEB-AGS puanıyla.</span></li>
+      <li><b><a href="https://www.resmigazete.gov.tr" target="_blank" rel="noopener">Resmî Gazete ilanları</a></b><span>İlanların resmî metni. Şartlar konusunda son söz ilan metnindedir.</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Her ilanda aranan genel şartlar</h2>
+    <ul>
+      <li><b>Türk vatandaşı olmak</b><span>657 sayılı Kanun 48. madde; bazı sözleşmeli ilanlar Mavi Kart sahiplerini kabul etmez.</span></li>
+      <li><b>Kamu haklarından mahrum olmamak</b><span>İlanda sayılan suçlardan mahkûmiyet olmaması (adli sicil).</span></li>
+      <li><b>Askerlikle ilişiği olmamak</b><span>Erkek adaylar için: yapmış, ertelenmiş ya da muaf olmak.</span></li>
+      <li><b>Görevi sürekli yapmaya engel sağlık sorunu olmamak</b><span>Şoför, güvenlik gibi unvanlarda ayrıca rapor istenir.</span></li>
+      <li><b>Sözleşmeliler için 1 yıl kuralı</b><span>4/B sözleşmesini tek taraflı feshedenler, istisnalar dışında, bir yıl geçmeden yeni bir sözleşmeli pozisyona atanamaz.</span></li>
+    </ul>
+  </div>
+  <div class="pt">
+    <h2>Terimler ve puan türleri</h2>
+    <ul>
+      <li><b>P94</b><span>Ortaöğretim (lise) mezunları – KPSS B grubu.</span></li>
+      <li><b>P93</b><span>Önlisans mezunları – KPSS B grubu.</span></li>
+      <li><b>P3</b><span>Lisans mezunları – genel yetenek ve genel kültür.</span></li>
+      <li><b>P4–P48</b><span>Lisans, A grubu: alan bilgisi testleri de girer; uzman ve müfettiş yardımcılıklarında istenir.</span></li>
+      <li><b>AGS</b><span>MEB Akademi Giriş Sınavı; öğretmenlik için KPSS'nin yerini aldı.</span></li>
+      <li><b>4/B</b><span>Sözleşmeli personel: yıllık sözleşmeyle çalışılır, kurum değiştirmek kısıtlıdır.</span></li>
+      <li><b>Kadrolu</b><span>657 sayılı Kanun 4/A memur kadrosu.</span></li>
+      <li><b>Sınavsız</b><span>Ek sınav yok; KPSS puan sıralamasıyla yerleştirme.</span></li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<style>
+footer .wrap{display:grid;gap:8px;max-width:1240px}
+footer p{margin:0;max-width:75ch;font-size:15px}
+</style>
+<footer class="band">
+<div class="wrap">
+  <p><b id="fupd"></b> İlanlar her sabah ilan.memurlar.net'te yayımlanan Resmî Gazete ve kurum ilanlarından otomatik toplanır; bazıları elle eklenir. "Otomatik eklendi" etiketli ilanlarda puan, tarih ve şartlar ilan metninden makineyle çıkarıldığı için hatalı olabilir. Başvurmadan önce her ilanın "İlan metni" bağlantısından resmî metni oku.</p>
+  <p class="small">Bu liste resmî bir kaynak değildir. Takip ettiğin ilanlar ve filtrelerin yalnızca bu cihazdaki tarayıcıda saklanır.</p>
+</div>
+</footer>
+
+<script>
+{
+let D=[],META={};
+const NOEX=['Sınavsız','Puan sırası (tercih)','AGS puanıyla'];
+const STEPS={
+kk:['e-Devlet şifrenle Kariyer Kapısı\'na (kariyerkapisi.gov.tr/isealim) gir ya da e-Devlet\'te kurumun "Kariyer Kapısı Kamu İşe Alım" hizmetini aç.','İlanı kurum adıyla bul, başvuracağın pozisyonu seç.','Mezuniyet ve KPSS bilgilerin otomatik gelir; kontrol et, istenen belgeleri yükle.','Başvuruyu onayla ve başvuru listende tamamlandığını gör; belge teslimi isteniyorsa çıktısını al.'],
+osym:['ais.osym.gov.tr adresine T.C. kimlik numaran ve ÖSYM aday şifrenle gir.','Tercih kılavuzunu oku; kadroların öğrenim ve nitelik kodu şartlarını kontrol et.','Tercihlerini önem sırasına göre gir ve süre bitmeden onayla.'],
+osym2:['13–20 Ocak 2027\'de ais.osym.gov.tr üzerinden ön başvuru yap ve ücreti 21 Ocak\'a kadar öde.','Ön başvuru sonucu açıklanınca 29 Ocak – 3 Şubat arasında nihai başvuruyu tamamla.','27 Şubat 2027\'deki yazılı sınava gir; başarılı olursan sözlüye çağrılırsın.'],
+meb:['akademibasvuru.meb.gov.tr adresine e-Devlet bilgilerinle gir.','AGS puanının en az 50 olduğu alanı seç, bilgilerini kontrol et.','Başvuruyu 15 Aralık 16.00\'dan önce tamamla; 17 Aralık\'ta asıl ve yedek listelere bak.'],
+sahsen:['İlan metnindeki belgeleri hazırla (diploma, KPSS sonuç belgesi, ehliyet vb.).','İlanda yazan adrese mesai saatlerinde şahsen götür; posta ile başvuru kabul edilmez.','Sınava çağrı listesini kurumun sitesinden takip et.'],
+edevlet:['e-Devlet\'te kurumun başvuru hizmetini aç.','Formu doldur, bilgilerini kontrol edip onayla.','Sınav ve sonuç duyurularını kurumun sitesinden takip et.'],
+diger:['İlan metnini aç ve başvuru yöntemini oku.','İstenen belgeleri hazırla ve ilandaki adresten başvur.']};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+const OG=['Lise','Önlisans','Lisans'];
+const P=(s,end)=>{const [d,t]=s.split(' ');const [y,m,dd]=d.split('-').map(Number);let h=end?23:0,mi=end?59:0;if(t)[h,mi]=t.split(':').map(Number);return new Date(y,m-1,dd,h,mi)};
+const day=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const fd=s=>{const d=P(s);return d.getDate()+' '+AY[d.getMonth()]};
+const ft=s=>{const t=s.split(' ')[1];return t?' · '+t.replace(':','.'):''};
+const fy=s=>{const d=P(s);return d.getDate()+' '+AY[d.getMonth()]+' '+d.getFullYear()+ft(s)};
+const nf=n=>n.toLocaleString('tr-TR');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let now=new Date();
+const st=x=>{const a=P(x.bas),b=P(x.bit,1);const t0=day(now);
+  if(now<a){const g=Math.round((day(a)-t0)/864e5);return{k:'soon',p:0,t:g<=1?(g===1?'Yarın açılıyor':'Bugün açılıyor'):g+' gün sonra açılıyor',c:''}}
+  if(now>b)return{k:'off',p:100,t:'Kapandı',c:'off'};
+  const g=Math.round((day(b)-t0)/864e5);
+  return{k:'open',g,p:Math.round((now-a)/(b-a)*100),t:g===0?'Son gün bugün'+ft(x.bit):g===1?'Yarın son gün':g+' gün kaldı',c:g<=3?'hot':''}};
+
+let PTS=[],TURS=[];
+const HIZ=[['hafta','Bu hafta bitiyor'],['acik','Şu an açık'],['yakin','Yakında açılıyor'],['sinavsiz','Sınavsız'],['fav','Takip ettiklerim']];
+const DEF={q:'',tur:'Tümü',dur:'aktif',sort:'bit',ogr:'Tümü',pt:'',puan:'',uygun:false,hiz:[]};
+let F={...DEF},FAV=[];
+try{F={...DEF,...JSON.parse(localStorage.getItem('kpss-f')||'{}')};FAV=JSON.parse(localStorage.getItem('kpss-fav')||'[]')}catch(e){}
+if(!Array.isArray(F.hiz))F.hiz=[];
+if(F.dur==='acik'||F.dur==='fav'){F.hiz=[F.dur];F.dur='aktif'}
+const save=()=>{try{localStorage.setItem('kpss-f',JSON.stringify(F));localStorage.setItem('kpss-fav',JSON.stringify(FAV))}catch(e){}};
+
+
+const tween=(el,to)=>{const from=+(el.dataset.v||0);el.dataset.v=to;if(RM||from===to){el.textContent=nf(to);return}
+  const t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/700),e=1-(1-p)**3;el.textContent=nf(Math.round(from+(to-from)*e));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+
+const lvl=()=>F.pt==='P94'?'Lise':F.pt==='P93'?'Önlisans':F.pt?'Lisans':'';
+const fit=x=>{if(!F.pt)return null;const o=F.ogr!=='Tümü'?F.ogr:lvl();const v=parseFloat(String(F.puan).replace(',','.'));
+  const rs=x.req.filter(r=>(!o||r.o===o)&&(r.pt.includes(F.pt)||(r.pt.includes('*')&&F.pt!=='AGS')));
+  if(!rs.length)return{k:'no',t:'Puan türün uymuyor'};
+  if(isNaN(v))return{k:'',t:F.pt+' ile başvurulabilir'};
+  if(rs.some(r=>r.min==null))return{k:'ok',t:'Taban puan yok, sıralamaya girersin'};
+  const m=Math.min(...rs.map(r=>r.min));return v>=m?{k:'ok',t:'Puanın yetiyor ('+m+'+)'}:{k:'no',t:m+' gerekli'}};
+
+const hz=(x,h)=>{const s=st(x);return h==='hafta'?s.k==='open'&&s.g<=7:h==='acik'?s.k==='open':h==='yakin'?s.k==='soon':h==='sinavsiz'?NOEX.includes(x.sv):h==='fav'?FAV.includes(x.id):true};
+const base=(skipOgr)=>{const q=F.q.trim().toLocaleLowerCase('tr');return D.filter(x=>{
+  if(F.dur!=='hepsi'&&st(x).k==='off')return false;
+  if(F.tur!=='Tümü'&&x.tur!==F.tur)return false;
+  if(!skipOgr&&F.ogr!=='Tümü'&&!x.req.some(r=>r.o===F.ogr))return false;
+  if(q&&!(x.kurum+' '+x.unvan+' '+x.sartlar.join(' ')+' '+x.tur+' '+x.sv).toLocaleLowerCase('tr').includes(q))return false;
+  if(F.uygun){const f=fit(x);if(!f||f.k==='no')return false}
+  return true})};
+const filt=()=>base().filter(x=>F.hiz.every(h=>hz(x,h))).sort((a,b)=>{if(F.sort==='kisi')return(b.kisi||0)-(a.kisi||0);
+  const ka=st(a).k==='off'?1:0,kb=st(b).k==='off'?1:0;if(ka!==kb)return ka-kb;
+  return F.sort==='bas'?P(a.bas)-P(b.bas):P(a.bit,1)-P(b.bit,1)});
+
+const minTxt=x=>{const ms=x.req.map(r=>r.min).filter(m=>m!=null);if(!ms.length)return x.tur.startsWith('Öğretmen')?'':'KPSS sıralaması';const lo=Math.min(...ms),hi=Math.max(...ms);return(x.req[0].pt[0]==='AGS'?'AGS ':'KPSS ')+(lo===hi?lo:lo+'–'+hi)+'+'};
+
+const flow=x=>{const s=st(x);const i=s.k==='off'?1:0;
+  const it=[['Başvuru',s.k==='soon'?fd(x.bas)+'\'te açılıyor':fd(x.bas)+' – '+fd(x.bit)],['Seçim',x.sv],['Sonuç','Kurum sitesinde ve başvuru ekranında ilan edilir']];
+  return `<ol class="flow" aria-label="Süreç">${it.map((t,j)=>`<li class="${j<i?'done':j===i?'now':''}"><b>${t[0]}</b>${esc(t[1])}</li>`).join('')}</ol>`};
+
+const card=(x,n,anim)=>{const s=st(x),f=fit(x),fv=FAV.includes(x.id);const ogs=OG.filter(o=>x.req.some(r=>r.o===o));
+  const pl=s.k==='open'?`Başvuru süresinin %${s.p} kadarı geçti`:s.k==='soon'?'Başvuru henüz başlamadı':'Başvuru süresi doldu';
+  return `<details class="ilan ${s.k==='off'?'kapali':''} ${anim?'in':''}" id="i-${esc(x.id)}" style="--i:${n}"><summary>
+  <div class="when"><small>son gün</small><b>${fd(x.bit)}</b><span class="cd ${s.c}">${esc(s.t)}</span></div>
+  <div class="what"><span class="kurum">${esc(x.kurum)}</span><h3>${esc(x.unvan)}</h3><div class="tags">
+  <span>${esc(x.tur)}</span>${ogs.map(o=>`<span>${o}</span>`).join('')}${minTxt(x)?`<span>${esc(minTxt(x))}</span>`:''}<span class="${NOEX.includes(x.sv)?'ex':''}">${esc(x.sv)}</span>${f&&f.t?`<span class="${f.k}">${esc(f.t)}</span>`:''}${x.oto?'<span>Otomatik eklendi</span>':''}${fv?'<span class="fv">Takipte</span>':''}</div></div>
+  <div class="kac"><b>${x.kisi?nf(x.kisi):'?'}</b><span>${x.kisi?'kişi':'kılavuzda'}</span></div>
+  <div class="pr ${s.c}" aria-label="${pl}"><i style="--w:${s.p}%"></i><span>${pl}</span></div></summary>
+  <div class="body">${flow(x)}<dl>
+  <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}</dd>
+  <dt>Nereden</dt><dd>${esc(x.yer)}</dd>
+  <dt>Puan şartı</dt><dd>${esc(x.puan)}</dd>
+  <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd></dl>
+  <div class="two"><div><h4>Aranan şartlar</h4><ul>${x.sartlar.map(t=>`<li>${esc(t)}</li>`).join('')}<li>657 sayılı Kanun'un 48. maddesindeki genel şartlar (sayfanın altında).</li></ul></div>
+  <div><h4>Nasıl başvurulur?</h4><ol class="steps">${(STEPS[x.pl]||STEPS.diger).map(t=>`<li><span>${esc(t)}</span></li>`).join('')}</ol></div></div>
+  ${x.not?`<p class="not">${esc(x.not)}</p>`:''}
+  <div class="acts">${x.basvuru&&s.k!=='off'?`<a class="btn pri" href="${esc(x.basvuru)}" target="_blank" rel="noopener">Başvuru sayfası ↗</a>`:''}<a class="btn" href="${esc(x.kaynak)}" target="_blank" rel="noopener">İlan metni – ${esc(x.kAd)} ↗</a><button class="btn" type="button" data-fav="${esc(x.id)}" aria-pressed="${fv}">${fv?'Takipten çıkar':'Takip et'}</button></div>
+  </div></details>`};
+
+const sync=()=>{$('q').value=F.q;$('tur').value=F.tur;$('sort').value=F.sort;$('pt').value=F.pt;$('puan').value=F.puan;$('uygun').checked=F.uygun;$('kap').checked=F.dur==='hepsi'};
+
+let lastKey='';
+const render=()=>{now=new Date();
+  const bo=base(true);
+  $('ogr').innerHTML=['Tümü',...OG].map(o=>{const c=o==='Tümü'?bo.filter(x=>F.hiz.every(h=>hz(x,h))).length:bo.filter(x=>x.req.some(r=>r.o===o)&&F.hiz.every(h=>hz(x,h))).length;return `<button type="button" data-o="${o}" aria-pressed="${F.ogr===o}">${o}<em>${c}</em></button>`}).join('');
+  const b=base();
+  $('hiz').innerHTML=HIZ.map(([k,t])=>{const on=F.hiz.includes(k);const hs=on?F.hiz:[...F.hiz,k];const c=b.filter(x=>hs.every(h=>hz(x,h))).length;return `<button type="button" data-h="${k}" aria-pressed="${on}" ${!on&&!c?'disabled':''}>${t}<em>${c}</em></button>`}).join('');
+  const open=[...$('list').querySelectorAll('details[open]')].map(d=>d.id);
+  const L2=filt();const key=L2.map(x=>x.id).join();const anim=key!==lastKey;lastKey=key;
+  $('list').innerHTML=L2.length?L2.map((x,n)=>card(x,n,anim)).join(''):`<p class="empty">Bu filtrelere uyan ilan yok. <button class="lnk" type="button" id="reset2" style="color:var(--teal)">Filtreleri temizle</button></p>`;
+  for(const id of open){const d=document.getElementById(id);if(d)d.open=true}
+  tween($('cntN'),L2.length);
+  const k=L2.reduce((a,x)=>a+(x.kisi||0),0);
+  $('sub').textContent=nf(k)+' kişilik kontenjan · '+({bit:'son başvuru tarihine',kisi:'kontenjana',bas:'başlangıç tarihine'}[F.sort])+' göre';
+  const act=D.filter(x=>st(x).k!=='off');const v=parseFloat(String(F.puan).replace(',','.'));
+  if(!F.pt)$('say').innerHTML='Puan türünü seç; her ilanda başvurup başvuramayacağın etiketle görünsün.';
+  else{const fs=act.map(fit);const ok=fs.filter(f=>f.k!=='no').length,no=fs.filter(f=>f.k==='no'&&!f.t.startsWith('Puan türün')).length;
+    $('say').innerHTML=isNaN(v)?`<b>${F.pt}</b> ile başvurulabilen <b>${ok}</b> açık ya da yakında açılacak ilan var. Puanını da yazarsan yetip yetmediğini gösteririz.`:`<b>${F.pt} · ${esc(F.puan)}</b> puanla <b>${ok}</b> ilana başvurabilirsin${no?`; <b>${no}</b> ilanda puanın tabanın altında kalıyor`:''}.`}
+  save()};
+
+const hero=()=>{const act=D.filter(x=>st(x).k!=='off');const op=act.filter(x=>st(x).k==='open');
+  tween($('fOpen'),op.length);tween($('fKont'),act.reduce((a,x)=>a+(x.kisi||0),0));tween($('fWeek'),op.filter(x=>st(x).g<=7).length);
+  const t0=day(now),r0=new Date(t0.getTime()-2*864e5),r1=new Date(t0.getTime()+26*864e5),W=r1-r0;
+  const pc=d=>Math.max(0,Math.min(100,(d-r0)/W*100));
+  const rows=act.filter(x=>P(x.bit,1)<=r1).sort((a,b)=>P(a.bit,1)-P(b.bit,1)).slice(0,16);
+  $('tl').innerHTML=rows.map((x,n)=>{const s=st(x),a=pc(P(x.bas)),b=pc(P(x.bit,1));
+    return `<button class="tlr" type="button" data-go="${esc(x.id)}" title="${esc(x.kurum+' – '+x.unvan+' · '+s.t)}"><span class="lb">${esc(x.kisa||x.kurum.replace(' Üniversitesi',' Ü.').replace('Cumhurbaşkanlığı ','').replace(' Genel Müdürlüğü',' GM').replace(' Bakanlığı',' B.'))}</span><span class="track"><span class="bar ${s.k==='soon'?'soon':s.c}" style="left:${a}%;width:${Math.max(b-a,1.2)}%;--i:${n}"></span></span></button>`}).join('')+`<span class="today" id="tdy"></span>`;
+  const tk=[];for(let i=0;i<=3;i++){const d=new Date(t0.getTime()+i*7*864e5);tk.push(`<span style="left:${pc(d)}%">${i?d.getDate()+' '+AY[d.getMonth()]:'Bugün'}</span>`)}
+  $('tick').innerHTML=tk.join('');
+  $('hl').innerHTML=D.filter(x=>x.vurgu&&st(x).k!=='off').slice(0,2).map(x=>{const s=st(x),v=x.vurgu;
+    return `<button type="button" data-go="${esc(x.id)}"><small>${esc(v.etiket)}</small><b>${esc(v.baslik)}</b><span>${esc(s.t+(v.ek?' · '+v.ek:''))}</span></button>`}).join('');
+  const tl=$('tl'),lb=tl.querySelector('.track');if(lb){const td=$('tdy');const place=()=>{const r=lb.getBoundingClientRect(),g=tl.getBoundingClientRect();td.style.left=(r.left-g.left+r.width*pc(t0)/100)+'px'};place();const tro=new ResizeObserver(place);tro.observe(tl)}};
+
+const set=(k,v)=>{F[k]=v;render()};
+let tq;
+$('q').addEventListener('input',e=>{clearTimeout(tq);const v=e.target.value;tq=setTimeout(()=>set('q',v),140)});
+$('tur').addEventListener('change',e=>set('tur',e.target.value));
+$('sort').addEventListener('change',e=>{lastKey='';set('sort',e.target.value)});
+$('kap').addEventListener('change',e=>set('dur',e.target.checked?'hepsi':'aktif'));
+$('pt').addEventListener('change',e=>{F.pt=e.target.value;if(F.pt==='P94')F.ogr='Lise';else if(F.pt==='P93')F.ogr='Önlisans';else if(F.pt&&F.ogr!=='Tümü')F.ogr='Lisans';render()});
+$('puan').addEventListener('input',e=>set('puan',e.target.value));
+$('uygun').addEventListener('change',e=>set('uygun',e.target.checked));
+$('ogr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=b.dataset.o;F.ogr=o;
+  const ptb={Lise:'P94',Önlisans:'P93'};if(ptb[o]&&F.pt!==ptb[o]&&(!F.pt||['P3','P93','P94'].includes(F.pt)))F.pt=ptb[o];else if(o==='Lisans'&&(!F.pt||['P93','P94'].includes(F.pt)))F.pt='P3';
+  $('pt').value=F.pt;render()});
+$('hiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const h=b.dataset.h;F.hiz=F.hiz.includes(h)?F.hiz.filter(i=>i!==h):[...F.hiz,h];render()});
+const reset=()=>{F={...DEF,hiz:[]};sync();render()};
+$('reset').addEventListener('click',reset);
+$('list').addEventListener('click',e=>{if(e.target.id==='reset2')return reset();const b=e.target.closest('[data-fav]');if(!b)return;const id=b.dataset.fav;FAV=FAV.includes(id)?FAV.filter(i=>i!==id):[...FAV,id];render()});
+$('list').addEventListener('toggle',e=>{const d=e.target;if(!d.id||!d.id.startsWith('i-'))return;const h='ilan-'+d.id.slice(2);
+  try{if(d.open)location.replace('#'+h);else if(location.hash==='#'+h)location.replace('#')}catch(err){}},true);
+const openIlan=id=>{if(!D.some(x=>x.id===id))return;if(!filt().some(x=>x.id===id)){F={...DEF,hiz:[],dur:'hepsi'};sync();render()}
+  const d=document.getElementById('i-'+id);if(d){d.open=true;d.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}};
+const go=e=>{const b=e.target.closest('[data-go]');if(b)openIlan(b.dataset.go)};
+$('tl').addEventListener('click',go);$('hl').addEventListener('click',go);
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();$('q').focus()}});
+const fromHash=()=>{const h=location.hash.slice(1);if(h.startsWith('ilan-')){const id=h.slice(5);const d=document.getElementById('i-'+id);if(!d||!d.open)openIlan(id)}};
+window.addEventListener('hashchange',fromHash);
+
+const okI=x=>x&&typeof x.id==='string'&&typeof x.bas==='string'&&typeof x.bit==='string'&&Array.isArray(x.req)&&x.kurum&&x.unvan;
+const meta=()=>{const g=META.guncelleme?P(String(META.guncelleme)):null;const gun=g?Math.floor((day(now)-day(g))/864e5):null;
+  $('upd').textContent=g?'Son güncelleme: '+fy(String(META.guncelleme))+(META.plan?' · '+META.plan+' otomatik güncellenir':''):'';
+  $('fupd').textContent=g?'Son güncelleme: '+fy(String(META.guncelleme))+'.':'';
+  const s=$('stale');const ul=META.durum&&META.durum.ulasildi===false;
+  if(gun!=null&&gun>=3){s.hidden=false;s.textContent='Bu liste '+gun+' gün önce güncellendi; o tarihten sonra çıkan ilanlar eksik olabilir.'}
+  else if(ul){s.hidden=false;s.textContent='Son otomatik taramada ilan sitesine ulaşılamadı; liste bir önceki taramadaki haliyle duruyor.'}else s.hidden=true};
+const load=async()=>{$('list').innerHTML='<p class="empty">İlanlar yükleniyor…</p>';
+  try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw new Error(r.status);const j=await r.json();
+    META=j||{};D=(Array.isArray(j.ilanlar)?j.ilanlar:[]).filter(okI).map(x=>({sartlar:[],not:'',sv:'İlan metninde',pl:'diger',tur:'Diğer',puan:'',yer:'',sinav:'',kAd:'kaynak',...x,sartlar:Array.isArray(x.sartlar)?x.sartlar:[]}));
+  }catch(e){$('list').innerHTML='<p class="empty">İlan verisi yüklenemedi. <button class="lnk" type="button" id="retry" style="color:var(--teal)">Tekrar dene</button></p>';$('retry').addEventListener('click',load);return}
+  PTS=['P94','P93','P3','AGS',...[...new Set(D.flatMap(x=>x.req.flatMap(r=>r.pt||[])))].filter(p=>/^P\d+$/.test(p)&&!['P3','P93','P94'].includes(p)).sort((a,b)=>+a.slice(1)-+b.slice(1))];
+  TURS=['Tümü',...new Set(D.map(x=>x.tur))];
+  $('tur').innerHTML=TURS.map(t=>`<option>${esc(t)}</option>`).join('');
+  $('pt').innerHTML='<option value="">Seç</option>'+PTS.map(p=>`<option>${esc(p)}</option>`).join('');
+  if(!TURS.includes(F.tur))F.tur='Tümü';if(F.pt&&!PTS.includes(F.pt))F.pt='';
+  sync();meta();hero();render();fromHash()};
+load();
+setInterval(()=>{if(D.length){now=new Date();meta();hero();render()}},6e5);
+if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+}
+</script>
+</body>
+</html>
