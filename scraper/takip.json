@@ -411,6 +411,15 @@
 "2027-01-15"
 ],
 "k": "2026-12-14"
+},
+"ab5": {
+"p": "d518c6d18405",
+"ds": [
+"1978-06-06",
+"2026-11-27",
+"2026-12-14"
+],
+"k": "2026-12-14"
 }
 },
 "oto": {
@@ -1564,7 +1573,7 @@
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
-"ver": 3
+"ver": 4
 },
 "m87111": {
 "id": "m87111",
@@ -1612,7 +1621,7 @@
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
-"ver": 3,
+"ver": 4,
 "ocr": true
 },
 "m87106": {
@@ -1773,7 +1782,7 @@
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
-"ver": 3,
+"ver": 4,
 "ocr": true
 },
 "m87086": {
@@ -1820,7 +1829,7 @@
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
-"ver": 3
+"ver": 4
 },
 "m87065": {
 "id": "m87065",
@@ -2271,7 +2280,7 @@
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
-"ver": 3
+"ver": 4
 },
 "m87022": {
 "id": "m87022",
@@ -2314,7 +2323,7 @@
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
-"ver": 3,
+"ver": 4,
 "ocr": true
 }
 },
@@ -3358,6 +3367,15 @@
 "cinsiyetKismi": true,
 "kanit": {
 "bolum": "a-Yükseköğretim Kurumlanmn Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği lisans…"
+}
+}
+},
+"ab5": {
+"v": 4,
+"kosul": {
+"ehliyet": "B",
+"kanit": {
+"ehliyet": "Enaz B sınıfı sürücü belgesine son başvuru ği 4/(B SÖZLEŞMELİ KPSS PUAN ANKARA 5 ORTAÖĞRETİM P94 tarihi itibarıyla 3 yıldır sahip olmak."
 }
 }
 }

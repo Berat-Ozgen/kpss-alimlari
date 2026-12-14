@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-14 22:32",
+ "guncelleme": "2026-12-14 22:39",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-14 22:25",
+  "tarih": "2026-12-14 22:33",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -16,8 +16,8 @@
   },
   "kontrol": 30,
   "degisen": 0,
-  "tamOkunan": 30,
-  "ocrSayfa": 33,
+  "tamOkunan": 7,
+  "ocrSayfa": 7,
   "duyuru": 0,
   "sonYeni": "2026-12-14",
   "hata": 3
@@ -696,6 +696,7 @@
    "not": "Başvurular kapandı; sözlü sınav listesini takip et.",
    "pl": "kk",
    "sv": "Sözlü sınav",
+   "mno": "87106",
    "kosul": {}
   },
   {
@@ -832,149 +833,8 @@
    "not": "Başvurular kapandı; sözlü sınav duyurularını takip et.",
    "pl": "edevlet",
    "sv": "Sözlü sınav",
+   "mno": "87054",
    "kosul": {}
-  },
-  {
-   "id": "m87054",
-   "kurum": "İçişleri Bakanlığı",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 1170,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü: P3, P93, P94; en az 70 puan.",
-   "bas": "2026-11-23",
-   "bit": "2026-12-11 16:00",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "lisans mezunlan için KPSSP3, ön lisans mezunlan için KPSSP93 ve lise mezunlan için KPSSP94 puan türünden en az 60 ve üzerinde KPSS puanı almış olmak kaydıyla, adayların tercih sıralamasına göre ilan edilen pozisyon…",
-    "lisans mezunlan için KPSSP3, ön lisans mezunları için KPSSP93 ve lise mezunları için KPSSP94 puan türünden en az 60 ve üzerinde KPSS puanı almış olmak kaydıyla başvuruda bulunanlardan, adayların yapmış oldukları tercih…",
-    "a) Bilgi ve Belge Yönetimi, Arşivcilik, Arşiv, Dokümantasyon ve Enformasyon, Dokümantasyon ve Enformasyon veya Kütüphanecilik lisans programından ya da programında Osmanlı Paleografyası, Arapça, Farsça derslerinden en…",
-    "a) Hukuk Fakültesinden mezun olmak veya buna denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışındaki öğrenim kurumlanndan herhangi birisini bitirmiş olmak,",
-    "a) Fakültelerin Mimarlık programından mezun olmak veya buna denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışındaki öğrenim kurumlanndan birisini bitirmiş olmak, b) Kamu kurum ve kuruluşlarında Mimar…"
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "yasMin": 18,
-    "yasMax": 35,
-    "dogumSonra": "1992-01-01",
-    "bolum": [
-     "Kütüphanecilik",
-     "Arşivcilik",
-     "Hukuk",
-     "Matematik",
-     "İstatistik",
-     "Fizik",
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Elektrik-Elektronik Mühendisliği",
-     "Elektronik ve Haberleşme Mühendisliği",
-     "Endüstri Mühendisliği",
-     "Bilgisayar Teknolojisi",
-     "Mimarlık",
-     "Makine Mühendisliği",
-     "Metalurji ve Malzeme Mühendisliği",
-     "İnşaat Mühendisliği",
-     "Maden Mühendisliği",
-     "Çevre Mühendisliği",
-     "Psikoloji",
-     "Elektrik",
-     "Elektronik Teknolojisi",
-     "İklimlendirme ve Soğutma",
-     "Otomotiv",
-     "Grafik Tasarım",
-     "Maliye",
-     "Ekonometri",
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Çalışma Ekonomisi",
-     "Sosyoloji",
-     "Yerel Yönetimler",
-     "#iibf",
-     "Bankacılık ve Finans",
-     "Muhasebe ve Finans",
-     "Büro Yönetimi ve Yönetici Asistanlığı",
-     "Bilgisayar Programcılığı",
-     "Muhasebe ve Vergi Uygulamaları",
-     "Aşçılık",
-     "İnşaat Teknolojisi",
-     "Ziraat Mühendisliği",
-     "Peyzaj Mimarlığı"
-    ],
-    "bolumKismi": true,
-    "ehliyet": "B",
-    "kanit": {
-     "yas": "4- Sözlü sınavın yapıldığı yılın ocak ayının birinci günü itibanyla 35 yaşını doldurmamış olmak (01/01/1992 sonrasında doğanlar),",
-     "bolum": "a) Bilgi ve Belge Yönetimi, Arşivcilik, Arşiv, Dokümantasyon ve Enformasyon, Dokümantasyon ve Enformasyon veya Kütüphanecilik lisans programından ya da programında Osmanlı Paleografyası, Arapça, Farsça derslerinden en az birine yer veren lisans bölümlerinden mezun olmak veya bunlara denkliği…",
-     "ehliyet": "b) En az B sınıfı sürücü belgesine sahip olmak."
-    }
-   },
-   "kadrolar": [
-    {
-     "ad": "MÜHENDİS",
-     "kosul": {
-      "yasMin": 18,
-      "yasMax": 35,
-      "dogumSonra": "1992-01-01",
-      "ehliyet": "B",
-      "bolum": [
-       "Grafik Tasarım"
-      ],
-      "kanit": {
-       "yas": "4- Sözlü sınavın yapıldığı yılın ocak ayının birinci günü itibanyla 35 yaşını doldurmamış olmak (01/01/1992 sonrasında doğanlar),",
-       "ehliyet": "b) En az B sınıfı sürücü belgesine sahip olmak.",
-       "bolum": "uygulamalı olarak da, Adobe Program Bilgisi (Adobe InDesign programı kullamlarak sunum şablonu oluşturulması veya kitap kapağı tasanmı yapılması, Adobe Illustrator programı kullanılarak infografik bir tasanm hazırlanması, Adobe Illustrator programı kullanılarak infografik bir tasanm hazırlanması)…"
-      }
-     },
-     "min": 60
-    },
-    {
-     "ad": "TEKNİKER",
-     "kosul": {
-      "yasMin": 18,
-      "yasMax": 35,
-      "dogumSonra": "1992-01-01",
-      "ehliyet": "B",
-      "kanit": {
-       "yas": "4- Sözlü sınavın yapıldığı yılın ocak ayının birinci günü itibanyla 35 yaşını doldurmamış olmak (01/01/1992 sonrasında doğanlar),",
-       "ehliyet": "b) En az B sınıfı sürücü belgesine sahip olmak."
-      }
-     },
-     "min": 70
-    }
-   ],
-   "kaynak": "https://ilan.memurlar.net/ilan/87054/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3
   },
   {
    "id": "dkmp406",
@@ -1019,6 +879,7 @@
    "not": "Başvurular kapandı.",
    "pl": "kk",
    "sv": "Sınavsız",
+   "mno": "87158",
    "kosul": {}
   },
   {
@@ -1091,7 +952,13 @@
    "not": "Ayrıntıları yalnızca bir ilan derleme sitesinden alabildim.",
    "pl": "diger",
    "sv": "İlan metninde",
-   "kosul": {}
+   "mno": "87098",
+   "kosul": {
+    "ehliyet": "B",
+    "kanit": {
+     "ehliyet": "Enaz B sınıfı sürücü belgesine son başvuru ği 4/(B SÖZLEŞMELİ KPSS PUAN ANKARA 5 ORTAÖĞRETİM P94 tarihi itibarıyla 3 yıldır sahip olmak."
+    }
+   }
   },
   {
    "id": "m87111",
@@ -1139,7 +1006,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -1679,7 +1546,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 4
   },
   {
    "id": "selcuk18",
@@ -2844,7 +2711,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3,
+   "ver": 4,
    "ocr": true
   },
   {
@@ -2980,7 +2847,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 4
   },
   {
    "id": "m87125",
@@ -3031,7 +2898,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 4
   },
   {
    "id": "m87227",
