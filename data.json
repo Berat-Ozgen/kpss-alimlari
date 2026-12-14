@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-14 16:54",
+ "guncelleme": "2026-12-14 16:57",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-14 16:53",
+  "tarih": "2026-12-14 16:56",
   "ulasildi": true,
-  "yeni": 2,
+  "yeni": 0,
   "hata": 0
  },
  "ilanlar": [
@@ -805,8 +805,8 @@
    "bit": "2026-12-25",
    "yer": "Kariyer Kapısı ya da e-Devlet \"Kariyer Kapısı Kamu İşe Alım\"",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.isinolsa.com/cumhurbaskanligi-255-personel-alimi-yapacak-lise-on-lisans-ve-lisansa-60-ve-70-kpss/",
-   "kAd": "İşin Olsa",
+   "kaynak": "https://ilan.memurlar.net/ilan/87233/",
+   "kAd": "memurlar.net",
    "sinav": "Sözlü sınav; güvenlik, şoför ve aşçıda sözlü + uygulamalı. Kontenjanın 3 katı aday Ankara'da sınava çağrılır; başarı için en az 70.",
    "sartlar": [
     "18 yaşını tamamlamış, 35 yaşını doldurmamış olmak.",
@@ -815,7 +815,7 @@
     "Şoför en az B sınıfı ehliyet; aşçı mesleki belge ya da en az 2 yıl deneyim; avukatlar ruhsatname.",
     "Her aday yalnızca bir pozisyona başvurabilir."
    ],
-   "not": "Bu ilanı yalnızca bir haber kaynağından doğrulayabildim; başvurmadan önce Kariyer Kapısı'ndaki resmî ilanı kontrol et.",
+   "not": "",
    "pl": "kk",
    "sv": "Sözlü / uygulamalı"
   },
@@ -848,55 +848,6 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız"
-  },
-  {
-   "id": "m87233",
-   "kurum": "Siber Güvenlik Başkanlığı",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 255,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
-   "bas": "2026-12-14",
-   "bit": "2026-12-25",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87233/",
-   "kAd": "memurlar.net",
-   "sinav": "Başkanlığımız merkez teşkilatı hizmet birimleri ile İstanbul İl Temsilciliğinde istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanunu'nun 4'üncü maddesinin (B) fıkrası ve 06/06/1978 tarihli ve 7/15754 sayılı…",
-   "sartlar": [
-    "3) Son başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak.",
-    "11) 7/4/2021 tarihli ve 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştınnası Kanunu uyarınca yapılacak güvenlik soruşturması ve arşiv araştırmasının sonucunun atanmaya engel teşkil etmemesi.",
-    "13) Son başvuru tarihi itibanyla 35 (otuz beş) yaşını doldurmamış olmak.",
-    "a) Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
-    "b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak."
-   ],
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "pl": "kk",
-   "sv": "Sözlü + uygulamalı",
-   "oto": true
   },
   {
    "id": "marmara3",
