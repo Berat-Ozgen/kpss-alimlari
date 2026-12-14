@@ -20,7 +20,7 @@ concurrency:
 jobs:
   guncelle:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 38
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,10 +33,15 @@ jobs:
       - name: Bağımlılıkları kur
         run: pip install -r scraper/requirements.txt
 
+      - name: Tablo okuyucuyu kur (resim olarak yayımlanan kadro tabloları için)
+        continue-on-error: true   # kurulamazsa tarama resimsiz devam eder
+        timeout-minutes: 4
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-tur
+
       - name: İlanları topla
         id: topla
         continue-on-error: true   # hata olsa da site eski verilerle yayında kalsın, bildirim gitsin
-        timeout-minutes: 22
+        timeout-minutes: 28
         run: python scraper/kpss_scraper.py
 
       - name: Değişiklikleri kaydet
