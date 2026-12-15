@@ -120,6 +120,7 @@ class SahteAg:
 
 def calistir(kok: Path, sayfalar):
     k.DATA, k.MANUAL, k.SEEN, k.TAKIP = kok / "data.json", kok / "manual.json", kok / "seen.json", kok / "takip.json"
+    k.FEED, k.OCR_DIR = kok / "feed.xml", kok / "ocr"
     ag = SahteAg(sayfalar)
     k.Ag = lambda: ag
     eski_argv = sys.argv
@@ -181,6 +182,8 @@ def ocr_testi():
     kontrol("Elle girilen ilan tablo resminden kadrolara ayrıldı",
             set(kd) == {"İnşaat Mühendisi", "Büro Personeli"} and kd["İnşaat Mühendisi"].get("kisi") == 3
             and kd["Büro Personeli"].get("o") == "Önlisans" and x.get("kisi") == 5, x.get("kadrolar"))
+    kontrol("Tablo metni saklandı ve RSS beslemesi yazıldı", (kok / "ocr" / "90003.txt").exists()
+            and "<rss" in (kok / "feed.xml").read_text(encoding="utf-8") and "kgm14" in (kok / "feed.xml").read_text(encoding="utf-8"))
     kontrol("Kadro şartı tablodan okundu", kd.get("İnşaat Mühendisi", {}).get("kosul", {}).get("bolum") == ["İnşaat Mühendisliği"])
     v2, ag2 = calistir(kok, sf)
     kontrol("Aynı sürümle ikinci çalışmada resim yeniden okunmadı", not any("documents" in u for u in ag2.istekler))
@@ -263,6 +266,8 @@ def main():
     kr = next(x for x in v["ilanlar"] if x["id"] == "karatay9")
     kontrol("İptal duyurusu bağlandı", kr.get("iptal") and kr["degisim"][0]["tip"] == "iptal", kr)
     kontrol("Akademik ilan eklenmedi", not any("Balıkesir" in x["kurum"] for x in v["ilanlar"]))
+    kontrol("Yeni ilanlar bildirim için listelendi", set(v["durum"].get("yeniIdler", [])) >= {gz.get("id")} if gz.get("oto") else bool(v["durum"].get("yeniIdler")), v["durum"].get("yeniIdler"))
+    kontrol("Gazi'nin ili bulundu", gz.get("il") == "Ankara", gz.get("il"))
 
     # --- 2. gün (16 Aralık): SGK sayfası değişti, Gazi'ye süre uzatma geldi
     k.bugun = lambda: dt.date(2026, 12, 16)

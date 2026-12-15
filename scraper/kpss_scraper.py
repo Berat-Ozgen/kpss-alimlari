@@ -26,12 +26,16 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kosullar  # noqa: E402  (yaş, bölüm, cinsiyet, ehliyet şartları)
+import iller  # noqa: E402  (ilanın ili)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data.json"
 MANUAL = ROOT / "manual.json"
 SEEN = ROOT / "scraper" / "seen.json"
 TAKIP = ROOT / "scraper" / "takip.json"
+FEED = ROOT / "feed.xml"
+OCR_DIR = ROOT / "scraper" / "ocr"   # tablo resimlerinden okunan metinler (ayrıştırıcıyı geliştirmek için saklanır)
+SITE = "https://berat-ozgen.github.io/kpss-alimlari/"
 
 TZ = ZoneInfo("Europe/Istanbul")
 BASE = "https://ilan.memurlar.net"
@@ -41,7 +45,7 @@ KK = "https://kariyerkapisi.gov.tr/isealim"
 GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
 BEKLE = float(os.getenv("BEKLE", "1.5"))  # istekler arası saniye (siteyi yormamak için)
-AYRISTIRICI = 4                             # ayrıştırıcı sürümü: artınca açık ilanlar yeniden okunur
+AYRISTIRICI = 5                             # ayrıştırıcı sürümü: artınca açık ilanlar yeniden okunur
 GUN_ILK = int(os.getenv("GUN_ILK", "30"))   # ilk çalışmada geriye dönük taranacak gün (hâlâ açık ilanlar için)
 EN_FAZLA_ILK = int(os.getenv("EN_FAZLA_ILK", "200"))
 OCR_SURE = int(os.getenv("OCR_SURE", "600"))  # tablo resimlerini okumaya ayrılan en fazla süre (sn)
@@ -63,7 +67,10 @@ DUZ_BASLIK = re.compile(r"düzelt|iptal|süre(si)? uzat|uzatıl|ertele|değişik
 DUZ_METIN = re.compile(r"düzeltme ilan|ilan(ı|ımız|ımızın)? iptal|iptal edil|süre(si)? uzat|uzatılmıştır|"
                        r"ertelen|değişiklik ilan|zeyilname")
 ATLA = re.compile(r"öğretim (üyesi|elemanı|görevlisi)|araştırma görevlisi|yüksek ?lisans|doktora|"
-                  r"işçi alacak|geçici .*işçi|ihale|satış|kiraya|burs|staj ilanı|lisansüstü")
+                  r"işçi alacak|geçici .*işçi|ihale|satış|kiraya|burs|staj ilanı|lisansüstü|"
+                  r"uzman erbaş|sözleşmeli er\b|sözleşmeli erbaş|astsubay|subay|harp okulu|askeri öğrenci")
+# Metinde geçerse KPSS şartı yok demektir
+KPSS_YOK = re.compile(r"kpss (şartı|puanı|puan şartı) (aranmaz|aranmayacak|istenmez)")
 
 
 def kucuk(s: str) -> str:
@@ -430,6 +437,33 @@ def _ortak(baslik_tur: str, tl: str, icerik: str, giris: dt.date, bit: dt.date, 
             "pl": pl, "sv": sv}
 
 
+def ocr_kaydet(no: str, metin: str):
+    if metin and metin.strip():
+        OCR_DIR.mkdir(exist_ok=True)
+        (OCR_DIR / f"{no}.txt").write_text(metin, encoding="utf-8")
+
+
+def rss(veri: dict) -> str:
+    """Yeni ilanları takip etmek için RSS beslemesi (son 40 ilan, eklenme sırasına göre)."""
+    from email.utils import format_datetime
+    from xml.sax.saxutils import escape as e
+    ilanlar = sorted(veri.get("ilanlar", []), key=lambda x: (str(x.get("bas", "")), x["id"]), reverse=True)[:40]
+    ogeler = []
+    for x in ilanlar:
+        try:
+            t = dt.datetime.fromisoformat(str(x.get("bas"))[:10]).replace(hour=9, tzinfo=TZ)
+        except ValueError:
+            t = dt.datetime.now(TZ)
+        aciklama = (f"{x.get('kisi') or '?'} kişi · {x.get('tur', '')} · son başvuru {x.get('bit', '')[:10]}"
+                    + (f" · {x['il']}" if x.get("il") else "") + f" · {x.get('puan', '')}")
+        ogeler.append(f"<item><title>{e(x.get('kurum', '') + ' – ' + x.get('unvan', ''))}</title>"
+                      f"<link>{e(SITE + '#ilan-' + x['id'])}</link><guid isPermaLink=\"false\">{e(x['id'])}</guid>"
+                      f"<pubDate>{format_datetime(t)}</pubDate><description>{e(aciklama)}</description></item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>KPSS alımları</title>'
+            f"<link>{SITE}</link><description>Her gün güncellenen KPSS'li kamu personel ilanları</description>"
+            f"<language>tr</language>{''.join(ogeler)}</channel></rss>\n")
+
+
 def ilan_ayristir(no: str, html: str, baslik_ipucu: str = "", ek: str = ""):
     """Bir ilan sayfasını data.json kaydına çevirir. KPSS'li değilse None."""
     from bs4 import BeautifulSoup
@@ -456,7 +490,7 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = "", ek: str = ""):
     ags = "akademi giriş sınavı" in tl
     if not (re.search(r"kpss|kamu personel[i]? seçme sınav", tl) or ags):
         return None
-    if ATLA.search(kucuk(baslik)):
+    if ATLA.search(kucuk(baslik)) or KPSS_YOK.search(tl):
         return None
 
     # Son başvuru tarihi (memurlar.net özet satırı) ve ilan giriş tarihi
@@ -496,6 +530,7 @@ def ilan_ayristir(no: str, html: str, baslik_ipucu: str = "", ek: str = ""):
         alan["req"] = req_kadrolardan(kd, alan["req"])
         if kisi is None and sum(k.get("kisi", 0) for k in kd):
             kisi = sum(k.get("kisi", 0) for k in kd)
+    alan["il"] = iller.bul(kurum, tum)
     return {"id": f"m{no}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
             "kaynak": f"{BASE}/ilan/{no}/", "kAd": "memurlar.net", "not": OTO_NOT, "oto": True,
             "ver": AYRISTIRICI, **({"ocr": True} if ek else {})}
@@ -693,6 +728,7 @@ def rg_ayristir(kod: str, baslik: str, metin: str, yayin: dt.date, url: str):
 
     alan = _ortak(kurum + " " + bas_kisim, t, metin, yayin, bit, ags)
     alan["kosul"] = kosullar.cikar(metin, alan["bit"])
+    alan["il"] = iller.bul(kurum, metin)
     return {"id": f"rg-{kod}", "kurum": kurum, "unvan": unvan, "kisi": kisi, **alan,
             "kaynak": url, "kAd": "Resmî Gazete", "not": OTO_NOT, "oto": True}
 
@@ -789,6 +825,7 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict,
             if k and ocr and tarih_str(k["bit"]) >= bugun():
                 res = memurlar_resimleri(html)
                 ek = ocr.oku(res)
+                ocr_kaydet(no, ek)
                 if ek.strip():
                     k = ilan_ayristir(no, html, adaylar.get(no, ""), ek) or k
                     log(f"    tablo resimleri okundu: {len(res)} sayfa, {len(ek)} karakter")
@@ -802,6 +839,7 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict,
                 continue  # geriye dönük taramada çoktan kapanmış ilanları ekleme
             oto[k["id"]] = k
             durum["yeni"] += 1
+            durum.setdefault("yeniIdler", []).append(k["id"])
             log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']}{', ' + str(len(k.get('kadrolar', []))) + ' kadro' if k.get('kadrolar') else ''})")
     return ulasti
 
@@ -862,6 +900,7 @@ def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
             if k:
                 oto[k["id"]] = k
                 durum["yeni"] += 1
+                durum.setdefault("yeniIdler", []).append(k["id"])
                 log(f"  + {k['kurum']} – {k['unvan']} (son gün {k['bit']})")
             else:
                 log(f"  - {kod} {baslik[:50]}: KPSS'li personel ilanı değil")
@@ -917,6 +956,7 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
         ek = ""
         if ocr:
             ek = ocr.oku(memurlar_resimleri(html))
+            ocr_kaydet(n, ek)
         try:
             k = ilan_ayristir(n, html, ek=ek)
         except Exception as e:
@@ -1028,6 +1068,9 @@ def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None, tam: dict
         if "kosul" not in x:  # elle girilenler: şartlar metninden çıkar
             metin = ".\n".join([x.get("unvan", "")] + list(x.get("sartlar") or []) + [x.get("puan", ""), x.get("sinav", "")])
             x["kosul"] = kosullar.cikar(metin, x.get("bit", ""))
+    for x in ilanlar:
+        if not x.get("il"):
+            x["il"] = iller.bul(x.get("kurum", ""), " ".join([x.get("unvan", ""), x.get("yer", "")] + list(x.get("sartlar") or [])))
     ilanlar.sort(key=lambda x: str(x.get("bit")))
     return {"guncelleme": dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M"), "plan": PLAN,
             "durum": durum, "bolumler": kosullar.liste(), "ilanlar": ilanlar}
@@ -1040,6 +1083,7 @@ def main():
     takip = oku(TAKIP, {})
     oto = takip.get("oto") or {x["id"]: {k: v for k, v in x.items() if k not in ("degisim", "iptal", "bitEski", "kaynak2", "k2Ad")}
                                for x in onceki.get("ilanlar", []) if x.get("oto")}
+    oto = {k: v for k, v in oto.items() if not ATLA.search(kucuk(v.get("kurum", "") + " " + v.get("unvan", "")))}
     dlar = takip.setdefault("d", {})
     gorulen = oku(SEEN, {})
     for x in manuel:
@@ -1098,6 +1142,7 @@ def main():
 
     veri = birlestir(manuel, list(oto.values()), durum, dlar, takip.get("tam", {}))
     DATA.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
+    FEED.write_text(rss(veri), encoding="utf-8")
 
     # Takip dosyasını temizle: listeden çıkmış ilanların kayıtlarını at
     sinir = bugun() - dt.timedelta(days=KAPANAN_SAKLA + 5)
@@ -1107,6 +1152,11 @@ def main():
     takip["h"] = {k: v for k, v in takip.get("h", {}).items() if k in gecerli}
     takip["tam"] = {k: v for k, v in takip.get("tam", {}).items() if k in gecerli}
     takip.setdefault("erisim", {})
+    if OCR_DIR.exists():
+        acik_no = {mno(x) for x in veri["ilanlar"]}
+        for f in OCR_DIR.glob("*.txt"):
+            if f.stem not in acik_no:
+                f.unlink()
     TAKIP.write_text(json.dumps(takip, ensure_ascii=False, indent=0), encoding="utf-8")
     eski = (bugun() - dt.timedelta(days=120)).isoformat()
     SEEN.write_text(json.dumps({k: v for k, v in gorulen.items() if v >= eski}, ensure_ascii=False, indent=0),

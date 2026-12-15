@@ -21,6 +21,8 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 TZ = ZoneInfo("Europe/Istanbul")
 ETIKET = "tarama-sorunu"
+YENI_ETIKET = "yeni-ilan"
+SITE = "https://berat-ozgen.github.io/kpss-alimlari/"
 YENI_ILAN_GUN = int(os.getenv("YENI_ILAN_GUN", "10"))   # bu kadar gün yeni ilan gelmezse uyar
 ERISIM_GUN = 2                                           # memurlar.net'e bu kadar gün ulaşılamazsa uyar
 
@@ -102,6 +104,42 @@ class GitHub:
         return self._c("PATCH", f"/issues/{no}", json={"state": "closed", "state_reason": "completed"})
 
 
+def yeni_ilan_metni(veri: dict, sahip: str) -> str:
+    """Bu taramada eklenen ilanların bildirimi (yoksa boş)."""
+    ids = (veri.get("durum") or {}).get("yeniIdler") or []
+    ilanlar = {x["id"]: x for x in veri.get("ilanlar", [])}
+    bugun_s = bugun().isoformat()
+    yeni = [ilanlar[i] for i in ids if i in ilanlar and str(ilanlar[i].get("bit", ""))[:10] >= bugun_s]
+    if not yeni:
+        return ""
+    yeni.sort(key=lambda x: str(x.get("bit")))
+    satir = [f"@{sahip} " if sahip else "", f"**{len(yeni)} yeni ilan eklendi**", ""]
+    for x in yeni[:25]:
+        ek = " · ".join(t for t in [f"{x['kisi']} kişi" if x.get("kisi") else "", x.get("il") or "",
+                                     f"son gün {str(x.get('bit'))[:10]}"] if t)
+        satir.append(f"- [{x.get('kurum', '')} – {x.get('unvan', '')}]({SITE}#ilan-{x['id']}) ({ek})")
+    if len(yeni) > 25:
+        satir.append(f"- … ve {len(yeni) - 25} ilan daha: {SITE}")
+    return "\n".join(satir)
+
+
+def yeni_ilan_bildir(gh, veri: dict, sahip: str):
+    metin = yeni_ilan_metni(veri, sahip)
+    if not metin:
+        print("Yeni ilan yok, bildirim gönderilmedi.")
+        return
+    k = gh._c("GET", f"/issues?state=open&labels={YENI_ETIKET}&per_page=5")
+    if k:
+        gh.yorum(k[0]["number"], metin)
+    else:
+        gh._c("POST", "/labels", json={"name": YENI_ETIKET, "color": "0e8a16", "description": "Yeni ilan bildirimleri"})
+        gh._c("POST", "/issues", json={"title": "Yeni ilan bildirimleri", "labels": [YENI_ETIKET],
+                                       "body": "Her taramada yeni ilan çıkarsa bu kayda yorum eklenir ve sana bildirim gelir "
+                                               "(e-posta, GitHub mobil uygulaması kuruluysa telefon bildirimi). "
+                                               "Bildirim istemezsen bu kaydı kapatma; sağ taraftaki \"Unsubscribe\" düğmesine bas.\n\n" + metin})
+    print("Yeni ilan bildirimi gönderildi.")
+
+
 def govde(sorunlar, sahip, url, imz, ilk=True):
     satirlar = [f"@{sahip}" if (ilk and sahip) else "", "**Günlük ilan taramasında sorun var.**" if ilk else
                 "**Sorunlar değişti:**", ""]
@@ -123,9 +161,14 @@ def main():
     imz = imza(sorunlar) if sorunlar else ""
     print("Sorunlar:" if sorunlar else "Sorun yok.", *[f"\n- {s}" for s in sorunlar])
     if kuru or not os.getenv("GITHUB_TOKEN"):
+        print(yeni_ilan_metni(veri, os.getenv("SAHIP", "")) or "Yeni ilan yok.")
         return
     gh = GitHub(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"])
     url, sahip = os.getenv("CALISMA_URL", ""), os.getenv("SAHIP", "")
+    try:
+        yeni_ilan_bildir(gh, veri, sahip)
+    except Exception as e:
+        print("Yeni ilan bildirimi gönderilemedi:", e)
     kayit = gh.acik_kayit()
     if sorunlar and not kayit:
         k = gh.ac("Otomatik ilan taramasında sorun var", govde(sorunlar, sahip, url, imz))

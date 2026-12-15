@@ -167,6 +167,9 @@ def _tarihler(c: str):
 
 def _kisa(c: str, n: int = 200) -> str:
     c = " ".join(c.split())
+    w = c.split()
+    if "|" in c or not w or sum(len(re.sub(r"[^a-zçğıöşüâîûA-ZÇĞİÖŞÜ]", "", x)) <= 2 for x in w) / len(w) >= 0.3:
+        return ""   # tablo başlığı ya da okuma çöpü: kanıt olarak gösterme
     return c if len(c) <= n else c[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
@@ -205,7 +208,8 @@ def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
             k["yasMin"] = int(mn.group(1))
         if "doğ" in c and re.search(r"sonra|daha genç", c) and not re.search(r"önce doğ", c):
             ds = [d for d in _tarihler(c) if d.year <= 2012]  # "1 Ocak 2026 itibarıyla" gibi referans tarihleri ele
-            kanit.setdefault("yas", _kisa(asil.get(c, c)))
+            if not kanit.get("yas"):
+                kanit["yas"] = _kisa(asil.get(c, c))
             if ds:
                 k["dogumSonra"] = ds[0].isoformat()
             else:
@@ -222,7 +226,8 @@ def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
             acik = True
         once = len(bulunan)
         if _ACIK.search(c):
-            kanit.setdefault("bolum", _kisa(asil.get(c, c)))
+            if not kanit.get("bolum"):
+                kanit["bolum"] = _kisa(asil.get(c, c))
         for ad, _, desen in BOLUMLER:
             if ad not in bulunan and re.search(desen, c):
                 bulunan.append(ad)
@@ -230,7 +235,8 @@ def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
             if re.search(desen, c) and "#" + g not in bulunan:
                 bulunan.append("#" + g)
         if len(bulunan) > once:
-            kanit.setdefault("bolum", _kisa(asil.get(c, c), 300))
+            if not kanit.get("bolum"):
+                kanit["bolum"] = _kisa(asil.get(c, c), 300)
             if _EKSIK.search(c):
                 eksik = True
     if bulunan:
@@ -246,7 +252,8 @@ def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
         if m:
             g = (m.group(2) or m.group(3))
             k["cinsiyet"] = "erkek" if g in ("erkek", "bay") else "kadin"
-            kanit.setdefault("cinsiyet", _kisa(asil.get(c, c)))
+            if not kanit.get("cinsiyet"):
+                kanit["cinsiyet"] = _kisa(asil.get(c, c))
             if re.search(r"güvenlik görevli|koruma|şoför|bekçi|pozisyon|kadro(su)? için", c):
                 k["cinsiyetKismi"] = True
     if "cinsiyet" not in k and re.search(r"\((erkek|kadın|bay|bayan)\)", t):
@@ -268,6 +275,7 @@ def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
     if "cinsiyet" not in k and tek_kadro and re.search(r"cinsiyeti (erkek|kadın) olmak", t):
         g = re.search(r"cinsiyeti (erkek|kadın) olmak", t).group(1)
         k["cinsiyet"] = "erkek" if g == "erkek" else "kadin"
+    kanit = {a: v for a, v in kanit.items() if v}
     if kanit:
         k["kanit"] = kanit
     return k
@@ -280,14 +288,26 @@ _NITELIK = re.compile(r"^\s*(nitelik|özel şart|aranan şart|aranan nitelik|gen
 _BOLUM_SONU = re.compile(r"^\s*(?:[IVX]+\s*[-–.)]\s*|\d+\)\s*)?(BAŞVURU|İSTENEN BELGE|SINAV(?:IN)? |DEĞERLENDİRME|GENEL AÇIKLAMA|DİĞER HUSUS)")
 
 
+def roma(ad: str) -> str:
+    """Tablo okumasında Romen rakamı karışmalarını düzeltir: '(111. Grup)' -> '(III. Grup)'."""
+    harita = {"111": "III", "11": "II", "1": "I", "1V": "IV", "V1": "VI", "lll": "III", "ll": "II"}
+    return re.sub(r"(\(|\b)(111|11|1V|V1|lll|ll|1)(\.\s*grup)",
+                  lambda m: m.group(1) + harita[m.group(2)] + m.group(3), ad, flags=re.I)
+
+
 def tr_baslik(s: str) -> str:
     """'ELEKTRİK ELEKTRONİK MÜHENDİSİ' -> 'Elektrik Elektronik Mühendisi'"""
     kelimeler = []
     for w in kucuk(" ".join(s.split())).split(" "):
         if not w:
             continue
-        ilk = "İ" if w[0] == "i" else ("I" if w[0] == "ı" else w[0].upper())
-        kelimeler.append(ilk + w[1:] if len(w) > 2 or not w.isalpha() else w)
+        on = re.match(r'^[(\["“]*', w).group(0)   # "(lisans" -> "(Lisans"
+        g = w[len(on):]
+        if not g:
+            kelimeler.append(w)
+            continue
+        ilk = "İ" if g[0] == "i" else ("I" if g[0] == "ı" else g[0].upper())
+        kelimeler.append(on + ilk + g[1:] if len(g) > 2 or not g.isalpha() else w)
     return " ".join(kelimeler)
 
 
@@ -330,7 +350,7 @@ def kadrolar_ayir(metin: str):
                 son = z
                 break
         govde = "\n".join([ilk] + satirlar[i + 1:son]).strip()
-        out.append((ad[:90], govde[:4000]))
+        out.append((roma(ad)[:90], govde[:4000]))
     return out, "\n".join(satirlar[:bas[0][0]])
 
 
