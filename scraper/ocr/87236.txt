@@ -1,0 +1,15 @@
+VII. POZİSYONLAR VE ÜCRETLER
+
+AYLIK BRÜT
+ALINACAK SINAVA SÖZLEŞME
+POZİSYON PERSONEL | ÇAĞIRILACAK ÜCRETİ
+SAYISI ADAY SAYISI KATSAYI
+TAVANI
+Kıdemli Yazılım Geliştirme Uzmanı
+1 10 3 katına kadar
+(Java)
+Frontend Yazılım Gelişti
+Tomiene Yazım YeIŞUrMe 1 10 2 katına kadar
+Uzmanı
+Sistem Uzmanı 1 10 2 katına kadar
+
