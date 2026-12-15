@@ -51,6 +51,7 @@ EN_FAZLA_ILK = int(os.getenv("EN_FAZLA_ILK", "200"))
 OCR_SURE = int(os.getenv("OCR_SURE", "600"))  # tablo resimlerini okumaya ayrılan en fazla süre (sn)
 RG_SURE = int(os.getenv("RG_SURE", "420"))  # Resmî Gazete'ye bir çalışmada ayrılan en fazla süre (sn)
 KONTROL = int(os.getenv("KONTROL", "30"))
+ARALIK_SAAT = float(os.getenv("ARALIK_SAAT", "3"))  # açık ilan sayfaları ve Resmî Gazete en sık bu kadar saatte bir okunur
 KONTROL_SURE = int(os.getenv("KONTROL_SURE", "240"))  # açık ilanların yeniden kontrolüne ayrılan en fazla süre (sn)   # bir çalışmada en fazla kaç açık ilan yeniden kontrol edilsin
 KAPANAN_SAKLA = 10                        # kapanan ilan kaç gün daha listede kalsın
 OTO_NOT = "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et."
@@ -916,6 +917,21 @@ def mno(x: dict):
     return str(x["mno"]) if x.get("mno") else ilan_no(x.get("kaynak"))
 
 
+def sure_doldu(zaman: str, saat: float = None) -> bool:
+    """Verilen zamandan bu yana ARALIK_SAAT geçti mi? (eski kayıtlarda yalnızca tarih olabilir)"""
+    if not zaman:
+        return True
+    try:
+        t = dt.datetime.fromisoformat(zaman)
+    except ValueError:
+        return True
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=TZ)
+    if t.date() < bugun():
+        return True
+    return dt.datetime.now(TZ) - t >= dt.timedelta(hours=ARALIK_SAAT if saat is None else saat)
+
+
 def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR" = None):
     """Açık ilanların memurlar.net sayfalarını yeniden okur:
     - önemli bilgiler (tarih, taban puan) değiştiyse değişiklik notu düşer,
@@ -933,6 +949,8 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
             continue
         yeniden = (x.get("oto") and x.get("ver") != AYRISTIRICI) or \
                   (not x.get("oto") and tam.get(x["id"], {}).get("v") != AYRISTIRICI)
+        if not yeniden and not sure_doldu(izler.get(x["id"], {}).get("k", "")):
+            continue  # yakın zamanda kontrol edildi (tarama 20 dakikada bir çalışıyor, siteyi yormayalım)
         # Önce baştan okunması gerekenler, sonra en uzun süredir bakılmayanlar
         adaylar.append(((0 if yeniden else 1), izler.get(x["id"], {}).get("k", ""), x, n, yeniden))
     adaylar.sort(key=lambda a: (a[0], a[1]))
@@ -952,7 +970,7 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
             log(f"  ! kontrol {x['id']}: {e}")
             continue
         eski = izler.get(x["id"])
-        izler[x["id"]] = {"p": iz, "ds": ds, "k": bugun().isoformat()}
+        izler[x["id"]] = {"p": iz, "ds": ds, "k": dt.datetime.now(TZ).isoformat(timespec="minutes")}
         degisti = bool(eski) and eski.get("p") != iz
         if not (degisti or yeniden):
             continue
@@ -1124,7 +1142,11 @@ def main():
         global RG_SURE
         if ilk:
             RG_SURE = min(RG_SURE, 120)  # geniş tarama günü süreyi memurlar.net'e bırak
-        durum["kaynaklar"]["Resmî Gazete"] = rg_tara(ag, oto, gorulen, duyurular, durum)
+        if ilk or sure_doldu(takip.get("sonRG", "")):
+            durum["kaynaklar"]["Resmî Gazete"] = rg_tara(ag, oto, gorulen, duyurular, durum)
+            takip["sonRG"] = dt.datetime.now(TZ).isoformat(timespec="minutes")
+        else:  # Resmî Gazete günde bir kez yayımlanır; birkaç saatte bir bakmak yeter
+            durum["kaynaklar"]["Resmî Gazete"] = (onceki.get("durum", {}).get("kaynaklar") or {}).get("Resmî Gazete", False)
         durum["ulasildi"] = any(durum["kaynaklar"].values())
         son = takip.setdefault("erisim", {})
         for k_, v_ in durum["kaynaklar"].items():
