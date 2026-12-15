@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KPSS alımları</title>
+<link rel="alternate" type="application/rss+xml" title="KPSS alımları – yeni ilanlar" href="feed.xml">
 <meta name="description" content="KPSS ile yapılan kamu personel alımları, şartları ve başvuru linkleri; her gün otomatik güncellenir.">
 <meta name="theme-color" content="#0d7680">
 <link rel="manifest" href="manifest.webmanifest">
@@ -130,6 +131,7 @@ kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;bord
   <div class="row">
     <label class="fld grow">Ara <span class="small" style="color:inherit;opacity:.7;font-weight:400">– kısayol <kbd>/</kbd></span><input type="search" id="q" placeholder="Kurum, unvan ya da bölüm (ör. hemşire, mühendis)"></label>
     <label class="fld">Alım türü<select id="tur"></select></label>
+    <label class="fld">İl<select id="il"></select></label>
     <label class="fld">Sırala<select id="sort">
       <option value="bit">Son başvuru tarihi</option>
       <option value="kisi">Kontenjan (çoktan aza)</option>
@@ -148,7 +150,8 @@ kbd{font:inherit;font-size:12px;padding:0 5px;border:1px solid currentColor;bord
     <p class="say" id="say" aria-live="polite"></p>
   </div>
   <div class="row prof">
-    <span class="ttl">Bilgilerim <span>– yaş, bölüm, cinsiyet ve sürücü belgesi şartlarını da kontrol etmek için. Yalnızca bu cihazda saklanır.</span></span>
+    <span class="ttl">Bilgilerim <span>– öğrenim, yaş, bölüm, cinsiyet ve sürücü belgesi şartlarını da kontrol etmek için. Yalnızca bu cihazda saklanır.</span></span>
+    <label class="fld">Mezuniyetim<select id="pOgr"><option value="">Belirtme</option><option>Lise</option><option>Önlisans</option><option>Lisans</option></select></label>
     <label class="fld">Doğum tarihi<input type="date" id="pDog" min="1950-01-01" max="2012-12-31"></label>
     <label class="fld">Cinsiyet<select id="pCin"><option value="">Belirtme</option><option value="kadin">Kadın</option><option value="erkek">Erkek</option></select></label>
     <label class="fld grow">Mezun olduğun bölüm<input id="pBol" list="bolList" autocomplete="off" placeholder="Yazmaya başla, listeden seç (ör. İşletme)"><datalist id="bolList"></datalist></label>
@@ -294,7 +297,8 @@ footer p{margin:0;max-width:75ch;font-size:15px}
 </style>
 <footer class="band">
 <div class="wrap">
-  <p><b id="fupd"></b> İlanlar her sabah iki kaynaktan otomatik toplanır: Resmî Gazete'nin "Çeşitli İlânlar" bölümü ve ilan.memurlar.net. Açık ilanların sayfaları her gün yeniden kontrol edilir; süre uzatma, iptal ve düzeltme duyuruları ilgili ilanın altına eklenir. Kadro tabloları resim olarak yayımlandığında yazıya çevrilerek okunur ve birden çok kadrolu ilanlar kadro kadro ayrılır. Bazı ilanlar elle eklenir; bunların şartları da ilan metninden okunur. Puan, tarih, kadro ve şartlar makineyle çıkarıldığı için hatalı olabilir. Başvurmadan önce her ilanın "İlan metni" bağlantısından resmî metni oku.</p>
+  <p><b id="fupd"></b> İlanlar her gün (sabah, öğle ve akşam) iki kaynaktan otomatik toplanır: Resmî Gazete'nin "Çeşitli İlânlar" bölümü ve ilan.memurlar.net. Açık ilanların sayfaları her gün yeniden kontrol edilir; süre uzatma, iptal ve düzeltme duyuruları ilgili ilanın altına eklenir. Kadro tabloları resim olarak yayımlandığında yazıya çevrilerek okunur ve birden çok kadrolu ilanlar kadro kadro ayrılır. Bazı ilanlar elle eklenir; bunların şartları da ilan metninden okunur. Puan, tarih, kadro ve şartlar makineyle çıkarıldığı için hatalı olabilir. Başvurmadan önce her ilanın "İlan metni" bağlantısından resmî metni oku.</p>
+  <p class="small">Yeni ilanlardan haberdar olmak için: <a href="feed.xml">RSS beslemesi</a> (Feedly gibi bir okuyucuya ekle) ya da GitHub'daki <a href="https://github.com/Berat-Ozgen/kpss-alimlari/issues?q=label%3Ayeni-ilan" target="_blank" rel="noopener">"Yeni ilan bildirimleri"</a> kaydı (depo sahibine e-posta ve telefon bildirimi gider). İl bilgisi kurum adından ve ilan metninden tahmin edilir; birden çok ilde kadrosu olan ilanlar "Çeşitli iller" olarak gösterilir ve her il seçiminde listelenir.</p>
   <p class="small">Bu liste resmî bir kaynak değildir. Takip ettiğin ilanlar ve filtrelerin yalnızca bu cihazdaki tarayıcıda saklanır.</p>
 </div>
 </footer>
@@ -331,9 +335,9 @@ const st=x=>{const a=P(x.bas),b=P(x.bit,1);const t0=day(now);
   const g=Math.round((day(b)-t0)/864e5);
   return{k:'open',g,p:Math.round((now-a)/(b-a)*100),t:g===0?'Son gün bugün'+ft(x.bit):g===1?'Yarın son gün':g+' gün kaldı',c:g<=3?'hot':''}};
 
-let PTS=[],TURS=[];
+let PTS=[],TURS=[],ILS=[];
 const HIZ=[['hafta','Bu hafta bitiyor'],['acik','Şu an açık'],['yakin','Yakında açılıyor'],['sinavsiz','Sınavsız'],['degisen','Değişiklik olanlar'],['fav','Takip ettiklerim']];
-const DEF={q:'',tur:'Tümü',dur:'aktif',sort:'bit',ogr:'Tümü',pt:'',puan:'',uygun:false,hiz:[]};
+const DEF={q:'',tur:'Tümü',il:'Tümü',dur:'aktif',sort:'bit',ogr:'Tümü',pt:'',puan:'',uygun:false,hiz:[]};
 let F={...DEF},FAV=[];
 try{F={...DEF,...JSON.parse(localStorage.getItem('kpss-f')||'{}')};FAV=JSON.parse(localStorage.getItem('kpss-fav')||'[]')}catch(e){}
 if(!Array.isArray(F.hiz))F.hiz=[];
@@ -357,8 +361,9 @@ const hz=(x,h)=>{const s=st(x);return h==='hafta'?s.k==='open'&&s.g<=7:h==='acik
 const base=(skipOgr)=>{const q=F.q.trim().toLocaleLowerCase('tr');return D.filter(x=>{
   if(F.dur!=='hepsi'&&st(x).k==='off')return false;
   if(F.tur!=='Tümü'&&x.tur!==F.tur)return false;
+  if(F.il!=='Tümü'&&x.il!==F.il&&x.il!=='Çeşitli iller')return false;
   if(!skipOgr&&F.ogr!=='Tümü'&&!x.req.some(r=>r.o===F.ogr))return false;
-  if(q&&!(x.kurum+' '+x.unvan+' '+x.sartlar.join(' ')+' '+x.tur+' '+x.sv).toLocaleLowerCase('tr').includes(q))return false;
+  if(q&&!(x.kurum+' '+x.unvan+' '+x.sartlar.join(' ')+' '+x.tur+' '+x.sv+' '+(x.il||'')+' '+(x.kadrolar||[]).map(k=>k.ad).join(' ')).toLocaleLowerCase('tr').includes(q))return false;
   if(F.uygun){const it=kontrol(x);if(!it.length||it.some(i=>i.k==='no'))return false}
   return true})};
 const filt=()=>base().filter(x=>F.hiz.every(h=>hz(x,h))).sort((a,b)=>{if(F.sort==='kisi')return(b.kisi||0)-(a.kisi||0);
@@ -371,10 +376,18 @@ const flow=x=>{const s=st(x);const i=s.k==='off'?1:0;
   const it=[['Başvuru',s.k==='soon'?fd(x.bas)+'\'te açılıyor':fd(x.bas)+' – '+fd(x.bit)],['Seçim',x.sv],['Sonuç','Kurum sitesinde ve başvuru ekranında ilan edilir']];
   return `<ol class="flow" aria-label="Süreç">${it.map((t,j)=>`<li class="${j<i?'done':j===i?'now':''}"><b>${t[0]}</b>${esc(t[1])}</li>`).join('')}</ol>`};
 
-let PR={dogum:'',cins:'',bolum:'',ehl:''},BOL=[];
+let PR={dogum:'',cins:'',bolum:'',ehl:'',ogr:''},BOL=[];
 try{PR={...PR,...JSON.parse(localStorage.getItem('kpss-profil')||'{}')}}catch(e){}
 const prSave=()=>{try{localStorage.setItem('kpss-profil',JSON.stringify(PR))}catch(e){}};
-const prOn=()=>!!(PR.dogum||PR.cins||PR.bolum||PR.ehl);
+const prOn=()=>!!(PR.dogum||PR.cins||PR.bolum||PR.ehl||PR.ogr);
+const OGS=['Lise','Önlisans','Lisans'];const sira=o=>OGS.indexOf(o);
+const olAl=()=>F.ogr!=='Tümü'?F.ogr:(lvl()||PR.ogr||'');
+// Öğrenim karşılaştırması: düzey yetmiyorsa 'no'; yalnızca üst düzey mezunuysan 'bak' (ilan üst öğrenimi kabul ediyor mu?)
+const ogrKontrol=(gerek,kim)=>{const ol=olAl();if(!ol||!gerek.length||gerek.includes(ol))return null;
+  if(F.pt)return{k:'no',a:'Öğrenim',t:gerek.join(' / ')+' mezunlarına açık.'};
+  const alt=gerek.filter(o=>sira(o)>=0&&sira(o)<sira(ol));
+  if(alt.length===gerek.length)return{k:'bak',a:'Öğrenim',t:gerek.join(' / ')+' mezunlarına yönelik; '+ol.toLocaleLowerCase('tr')+' mezunlarının başvurup başvuramayacağını ilandan kontrol et.'};
+  return{k:'no',a:'Öğrenim',t:(kim||'Bu ilan')+' '+gerek.join(' / ')+' mezunlarına açık.'}};
 const norm=v=>String(v||'').trim().toLocaleLowerCase('tr');
 const bolBul=v=>{const n=norm(v);if(!n)return '';const b=BOL.find(b=>norm(b.ad)===n)||(n.length>=4&&BOL.find(b=>norm(b.ad).startsWith(n)));return b?b.ad:v.trim()};
 const grupOf=ad=>(BOL.find(b=>b.ad===ad)||{}).grup||'';
@@ -392,16 +405,18 @@ const kosulTxt=x=>{const c=x.kosul||{},t=[];
 const kadroReq=(x,k)=>k.o?[{o:k.o,pt:(k.pt&&k.pt.length)?k.pt:['*'],min:k.min==null?null:k.min}]:x.req;
 const kontrol=x=>{const kd=Array.isArray(x.kadrolar)?x.kadrolar:[];
   if(kd.length<2||!(prOn()||F.pt))return kontrolTek(x,x.req,x.kosul||{},false);
-  const ol=F.ogr!=='Tümü'?F.ogr:lvl();
-  const sn=kd.map(k=>({k,it:(ol&&k.o&&k.o!==ol)?[{k:'no',a:'Öğrenim',t:k.o+' mezunlarına açık.'}]:kontrolTek(x,kadroReq(x,k),k.kosul||{},true)}));
+  const sn=kd.map(k=>{const og=k.o?ogrKontrol([k.o],'Bu kadro'):null;return{k,it:og&&og.k==='no'?[og]:(og?[og]:[]).concat(kontrolTek(x,kadroReq(x,k),k.kosul||{},true))}});
   x._kd=sn;
   const uyan=sn.filter(z=>!z.it.some(i=>i.k==='no')),temiz=uyan.filter(z=>!z.it.some(i=>i.k==='bak'));
-  if(uyan.length)return[{k:temiz.length?'ok':'bak',a:'Kadrolar',t:`${kd.length} kadronun ${uyan.length} tanesine uyuyorsun: ${uyan.slice(0,4).map(z=>z.k.ad).join(', ')}${uyan.length>4?'…':''}${temiz.length?'':' (bazı şartları kontrol et)'}.`}];
+  const bakS=uyan.length-temiz.length;
+  if(temiz.length)return[{k:'ok',a:'Kadrolar',t:`${kd.length} kadronun ${temiz.length} tanesine uyuyorsun: ${temiz.slice(0,4).map(z=>z.k.ad).join(', ')}${temiz.length>4?'…':''}.${bakS?` ${bakS} kadroda da kontrol etmen gereken bir şart var.`:''}`}];
+  if(uyan.length)return[{k:'bak',a:'Kadrolar',t:`${kd.length} kadrodan ${uyan.length} tanesinde şartları kontrol etmen gerekiyor: ${uyan.slice(0,4).map(z=>z.k.ad).join(', ')}${uyan.length>4?'…':''}.`}];
   const say={};sn.forEach(z=>{const n=z.it.find(i=>i.k==='no');if(n)say[n.a]=(say[n.a]||0)+1});
   const en=Object.keys(say).sort((a,b)=>say[b]-say[a])[0];
   return[{k:'no',a:'Kadrolar',t:`${kd.length} kadronun hiçbirine uymuyorsun${en?' (en sık neden: '+en.toLocaleLowerCase('tr')+')':''}.`}]};
 const kontrolTek=(x,req,c,tek)=>{const out=[];const f=fitReq(req);const kn=c.kanit||{};
   if(f)out.push({k:f.k==='no'?'no':f.k==='ok'?'ok':'',a:'Puan',t:f.t});
+  if(!tek&&PR.ogr&&!F.pt&&!x.tur.startsWith('Öğretmen')){const og=ogrKontrol([...new Set((req||[]).map(r=>r.o).filter(o=>OGS.includes(o)))]);if(og)out.push(og)}
   if(PR.dogum&&/^\d{4}-\d{2}-\d{2}$/.test(PR.dogum)){const yas=yasAt(PR.dogum,c.yasRef||x.bit);const rn=c.yasRefNot||'son başvuru günü itibarıyla';
     if(c.dogumSonra&&PR.dogum<c.dogumSonra)out.push({k:'no',a:'Yaş',t:fy(c.dogumSonra)+' ve sonrasında doğmuş olmak gerekiyor.',kn:kn.yas});
     else if(c.yasMax&&yas>=c.yasMax)out.push({k:'no',a:'Yaş',t:`${c.yasMax} yaşını doldurmamış olmak gerekiyor; ${rn} ${yas} yaşında oluyorsun.`,kn:kn.yas});
@@ -409,7 +424,7 @@ const kontrolTek=(x,req,c,tek)=>{const out=[];const f=fitReq(req);const kn=c.kan
     else if(yas<18)out.push({k:'no',a:'Yaş',t:'Genel şart: 18 yaşını tamamlamış olmak.'});
     else if(c.yasMax||c.yasMin||c.dogumSonra)out.push({k:'ok',a:'Yaş',t:'Yaş şartına uyuyorsun'+(c.yasRefNot?' ('+c.yasRefNot+' hesaplandı)':'')+'.'});
     else out.push({k:'',a:'Yaş',t:'İlan özetinde özel yaş sınırı bulunamadı.'})}
-  const ol=F.ogr!=='Tümü'?F.ogr:lvl();
+  const ol=olAl();
   const liseKd=tek&&req[0]&&req[0].o==='Lise';
   if(PR.bolum&&liseKd&&(c.bolum||[]).length&&!c.bolumAcik)out.push({k:'bak',a:'Bölüm',t:'Bu kadro belirli lise alanlarından mezun istiyor; diplomanın alanını kontrol et.',kn:kn.bolum});
   if(PR.bolum&&ol!=='Lise'&&!liseKd&&!x.tur.startsWith('Öğretmen')&&x.tur!=='Merkezi yerleştirme'){const b=c.bolum||[];const tan=BOL.some(z=>z.ad===PR.bolum);
@@ -426,11 +441,12 @@ const kontrolTek=(x,req,c,tek)=>{const out=[];const f=fitReq(req);const kn=c.kan
 const ADI={Puan:'',Yaş:'Yaş sınırına takılıyorsun',Bölüm:'Bölümün uymuyor',Cinsiyet:'Cinsiyet şartı uymuyor',Ehliyet:'Sürücü belgesi gerekli',Kadrolar:'Hiçbir kadroya uymuyorsun',Öğrenim:'Öğrenim düzeyin uymuyor'};
 const ozet=x=>{const it=kontrol(x);if(!it.length)return null;const no=it.find(i=>i.k==='no');
   if(no)return{k:'no',t:no.a==='Puan'?no.t:ADI[no.a]};
-  const kd=it.find(i=>i.a==='Kadrolar');if(kd){const n=(x._kd||[]).filter(z=>!z.it.some(i=>i.k==='no')).length;return{k:kd.k,t:n+' kadroya uyuyorsun'+(kd.k==='bak'?' (kontrol et)':'')}}
+  const kd=it.find(i=>i.a==='Kadrolar');if(kd){const z=(x._kd||[]).filter(z=>!z.it.some(i=>i.k==='no'));const n=z.filter(z=>!z.it.some(i=>i.k==='bak')).length;return n?{k:'ok',t:n+' kadroya uyuyorsun'}:{k:'bak',t:z.length+' kadroda kontrol et'}}
   const bak=it.filter(i=>i.k==='bak');if(bak.length)return{k:'bak',t:'Kontrol et: '+bak.map(i=>i.a.toLocaleLowerCase('tr')).join(', ')};
   const ok=it.filter(i=>i.k==='ok');if(ok.length&&prOn())return{k:'ok',t:it.some(i=>i.k==='')?'Bilinen şartlara uyuyorsun':'Şartlara uyuyorsun'};
   const f=it.find(i=>i.a==='Puan');return f&&f.t?{k:f.k,t:f.t}:null};
-const knt=i=>(i.k==='no'||i.k==='bak')&&i.kn?`<q>İlanda: ${esc(i.kn)}</q>`:'';
+const okunur=t=>{if(!t||/[|]/.test(t))return false;const w=t.split(/\s+/);return w.length>=4&&w.filter(x=>x.replace(/[^\p{L}]/gu,'').length<=2).length/w.length<0.3};
+const knt=i=>(i.k==='no'||i.k==='bak')&&okunur(i.kn)?`<q>İlanda: ${esc(i.kn)}</q>`:'';
 const uyKutu=x=>{const it=kontrol(x);if(!it.length||(!prOn()&&!F.pt))return '';
   return `<div class="uy"><h4>Senin durumun</h4><ul>${it.map(i=>`<li class="${i.k}"><b>${i.a}</b><span>${esc(i.t)}${knt(i)}</span></li>`).join('')}</ul><p class="small">Bu kontrol ilan metninden otomatik yapılır; başvurmadan önce şartları ilan metninden mutlaka oku.</p></div>`};
 const kadroTablo=x=>{const kd=Array.isArray(x.kadrolar)?x.kadrolar:[];if(kd.length<2)return '';
@@ -438,7 +454,7 @@ const kadroTablo=x=>{const kd=Array.isArray(x.kadrolar)?x.kadrolar:[];if(kd.leng
   const sira=kd.map((k,i)=>({k,i,z:sn?sn[i].it:null})).sort((a,b)=>sn?((a.z.some(i=>i.k==='no')?1:0)-(b.z.some(i=>i.k==='no')?1:0)):0);
   const pt=k=>[k.o,(k.pt||[]).join('/'),k.min?k.min+'+':''].filter(Boolean).join(' · ');const ks=kd.some(k=>k.kisi);
   const durum=z=>{if(!z)return '';const no=z.find(i=>i.k==='no');if(no)return`<td class="no">✗ ${esc(no.a==='Puan'?no.t:no.t.split(';')[0])}</td>`;const bk=z.find(i=>i.k==='bak');return bk?`<td class="bak">? ${esc(bk.a)} kontrol et</td>`:`<td class="ok">✓ Uyuyorsun</td>`};
-  return `<details class="kd"><summary>${kd.length} kadro${sn?' – sana uyanlar üstte':''}</summary><table><thead><tr><th>Kadro</th>${ks?'<th>Kişi</th>':''}<th>Öğrenim · puan</th>${sn?'<th>Durumun</th>':''}</tr></thead><tbody>${sira.map(({k,z})=>`<tr><td>${esc(k.ad)}</td>${ks?`<td>${k.kisi?k.kisi+' kişi':''}</td>`:''}<td>${esc(pt(k))}</td>${sn?durum(z):''}</tr>`).join('')}</tbody></table><p class="small">${sn&&!(F.ogr!=='Tümü'||F.pt)?'Öğrenim düzeyini ya da puan türünü seçersen düzeyine uymayan kadrolar elenir. ':''}Kadro bilgileri ilan metninden ve tablo resimlerinden otomatik okunur; hata olabilir.</p></details>`};
+  return `<details class="kd"><summary>${kd.length} kadro${sn?' – sana uyanlar üstte':''}</summary><table><thead><tr><th>Kadro</th>${ks?'<th>Kişi</th>':''}<th>Öğrenim · puan</th>${sn?'<th>Durumun</th>':''}</tr></thead><tbody>${sira.map(({k,z})=>`<tr><td>${esc(k.ad)}</td>${ks?`<td>${k.kisi?k.kisi+' kişi':''}</td>`:''}<td>${esc(pt(k))}</td>${sn?durum(z):''}</tr>`).join('')}</tbody></table><p class="small">${sn&&!(F.ogr!=='Tümü'||F.pt||PR.ogr)?'"Bilgilerim"de mezuniyetini seçersen düzeyine uymayan kadrolar elenir. ':''}Kadro bilgileri ilan metninden ve tablo resimlerinden otomatik okunur; hata olabilir.</p></details>`};
 const yeniDeg=x=>Array.isArray(x.degisim)&&x.degisim.some(e=>e.t&&(day(now)-P(e.t))/864e5<=14);
 const chg=x=>Array.isArray(x.degisim)&&x.degisim.length?`<div class="chg"><h4>İlan yayımlandıktan sonra gelen değişiklikler</h4><ul>${x.degisim.map(e=>`<li><b>${fd(e.t)}</b> – ${esc(e.ozet||'')}${e.link&&/^https?:/.test(e.link)?` <a href="${esc(e.link)}" target="_blank" rel="noopener">Duyuru ↗</a>`:''}</li>`).join('')}</ul></div>`:'';
 const card=(x,n,anim)=>{const s=st(x),f=ozet(x),fv=FAV.includes(x.id);const ogs=OG.filter(o=>x.req.some(r=>r.o===o));
@@ -446,12 +462,12 @@ const card=(x,n,anim)=>{const s=st(x),f=ozet(x),fv=FAV.includes(x.id);const ogs=
   return `<details class="ilan ${s.k==='off'?'kapali':''} ${x.iptal?'iptal':''} ${anim?'in':''}" id="i-${esc(x.id)}" style="--i:${n}"><summary>
   <div class="when"><small>son gün</small><b>${fd(x.bit)}</b><span class="cd ${s.c}">${esc(s.t)}</span></div>
   <div class="what"><span class="kurum">${esc(x.kurum)}</span><h3>${esc(x.unvan)}</h3><div class="tags">
-  <span>${esc(x.tur)}</span>${ogs.map(o=>`<span>${o}</span>`).join('')}${minTxt(x)?`<span>${esc(minTxt(x))}</span>`:''}<span class="${NOEX.includes(x.sv)?'ex':''}">${esc(x.sv)}</span>${f&&f.t?`<span class="${f.k}">${esc(f.t)}</span>`:''}${x.iptal?'<span class="no">İptal duyurusu var</span>':x.bitEski?'<span class="ok">Süre uzatıldı</span>':yeniDeg(x)?'<span class="ex">Güncellendi</span>':''}${x.oto?'<span>Otomatik eklendi</span>':''}${fv?'<span class="fv">Takipte</span>':''}</div></div>
+  <span>${esc(x.tur)}</span>${x.il?`<span>${esc(x.il)}</span>`:''}${ogs.map(o=>`<span>${o}</span>`).join('')}${minTxt(x)?`<span>${esc(minTxt(x))}</span>`:''}<span class="${NOEX.includes(x.sv)?'ex':''}">${esc(x.sv)}</span>${f&&f.t?`<span class="${f.k}">${esc(f.t)}</span>`:''}${x.iptal?'<span class="no">İptal duyurusu var</span>':x.bitEski?'<span class="ok">Süre uzatıldı</span>':yeniDeg(x)?'<span class="ex">Güncellendi</span>':''}${x.oto?'<span>Otomatik eklendi</span>':''}${fv?'<span class="fv">Takipte</span>':''}</div></div>
   <div class="kac"><b>${x.kisi?nf(x.kisi):'?'}</b><span>${x.kisi?'kişi':'kılavuzda'}</span></div>
   <div class="pr ${s.c}" aria-label="${pl}"><i style="--w:${s.p}%"></i><span>${pl}</span></div></summary>
   <div class="body">${flow(x)}<dl>
   <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}${x.bitEski?` <small>(ilk ilanda son gün ${fy(x.bitEski)})</small>`:''}</dd>
-  <dt>Nereden</dt><dd>${esc(x.yer)}</dd>
+  <dt>Nereden</dt><dd>${esc(x.yer)}</dd>${x.il?`<dt>İl</dt><dd>${esc(x.il)}</dd>`:''}
   <dt>Puan şartı</dt><dd>${esc(x.puan)}</dd>
   <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd>${kosulTxt(x)?`<dt>Kişisel şartlar</dt><dd>${esc(kosulTxt(x))}</dd>`:''}</dl>
   ${uyKutu(x)}${kadroTablo(x)}
@@ -461,7 +477,7 @@ const card=(x,n,anim)=>{const s=st(x),f=ozet(x),fv=FAV.includes(x.id);const ogs=
   <div class="acts">${x.basvuru&&s.k!=='off'?`<a class="btn pri" href="${esc(x.basvuru)}" target="_blank" rel="noopener">Başvuru sayfası ↗</a>`:''}<a class="btn" href="${esc(x.kaynak)}" target="_blank" rel="noopener">İlan metni – ${esc(x.kAd)} ↗</a>${x.kaynak2?`<a class="btn" href="${esc(x.kaynak2)}" target="_blank" rel="noopener">${esc(x.k2Ad||'Resmî metin')} ↗</a>`:''}<button class="btn" type="button" data-fav="${esc(x.id)}" aria-pressed="${fv}">${fv?'Takipten çıkar':'Takip et'}</button></div>
   </div></details>`};
 
-const sync=()=>{$('q').value=F.q;$('tur').value=F.tur;$('sort').value=F.sort;$('pt').value=F.pt;$('puan').value=F.puan;$('uygun').checked=F.uygun;$('kap').checked=F.dur==='hepsi'};
+const sync=()=>{$('q').value=F.q;$('tur').value=F.tur;$('il').value=F.il;$('sort').value=F.sort;$('pt').value=F.pt;$('puan').value=F.puan;$('uygun').checked=F.uygun;$('kap').checked=F.dur==='hepsi'};
 
 let lastKey='';
 const render=()=>{now=new Date();
@@ -501,6 +517,8 @@ const set=(k,v)=>{F[k]=v;render()};
 let tq;
 $('q').addEventListener('input',e=>{clearTimeout(tq);const v=e.target.value;tq=setTimeout(()=>set('q',v),140)});
 $('tur').addEventListener('change',e=>set('tur',e.target.value));
+$('il').addEventListener('change',e=>set('il',e.target.value));
+$('pOgr').addEventListener('change',e=>{PR.ogr=e.target.value;prSave();render()});
 $('sort').addEventListener('change',e=>{lastKey='';set('sort',e.target.value)});
 $('kap').addEventListener('change',e=>set('dur',e.target.checked?'hepsi':'aktif'));
 $('pt').addEventListener('change',e=>{F.pt=e.target.value;if(F.pt==='P94')F.ogr='Lise';else if(F.pt==='P93')F.ogr='Önlisans';else if(F.pt&&F.ogr!=='Tümü')F.ogr='Lisans';render()});
@@ -511,12 +529,12 @@ $('ogr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   $('pt').value=F.pt;render()});
 $('hiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const h=b.dataset.h;F.hiz=F.hiz.includes(h)?F.hiz.filter(i=>i!==h):[...F.hiz,h];render()});
 const reset=()=>{F={...DEF,hiz:[]};sync();render()};
-const prSync=()=>{$('pDog').value=PR.dogum||'';$('pCin').value=PR.cins||'';$('pBol').value=PR.bolum||'';$('pEhl').value=PR.ehl||''};
+const prSync=()=>{$('pOgr').value=PR.ogr||'';$('pDog').value=PR.dogum||'';$('pCin').value=PR.cins||'';$('pBol').value=PR.bolum||'';$('pEhl').value=PR.ehl||''};
 $('pDog').addEventListener('change',e=>{PR.dogum=e.target.value;prSave();render()});
 $('pCin').addEventListener('change',e=>{PR.cins=e.target.value;prSave();render()});
 $('pEhl').addEventListener('change',e=>{PR.ehl=e.target.value;prSave();render()});
 $('pBol').addEventListener('change',e=>{PR.bolum=bolBul(e.target.value);e.target.value=PR.bolum;prSave();render()});
-$('pSil').addEventListener('click',()=>{PR={dogum:'',cins:'',bolum:'',ehl:''};prSave();prSync();render()});
+$('pSil').addEventListener('click',()=>{PR={dogum:'',cins:'',bolum:'',ehl:'',ogr:''};prSave();prSync();render()});
 $('reset').addEventListener('click',reset);
 $('list').addEventListener('click',e=>{if(e.target.id==='reset2')return reset();const b=e.target.closest('[data-fav]');if(!b)return;const id=b.dataset.fav;FAV=FAV.includes(id)?FAV.filter(i=>i!==id):[...FAV,id];render()});
 $('list').addEventListener('toggle',e=>{const d=e.target;if(!d.id||!d.id.startsWith('i-'))return;const h='ilan-'+d.id.slice(2);
@@ -544,11 +562,13 @@ const load=async()=>{$('list').innerHTML='<p class="empty">İlanlar yükleniyor�
   }catch(e){$('list').innerHTML='<p class="empty">İlan verisi yüklenemedi. <button class="lnk" type="button" id="retry" style="color:var(--teal)">Tekrar dene</button></p>';$('retry').addEventListener('click',load);return}
   PTS=['P94','P93','P3','AGS',...[...new Set(D.flatMap(x=>x.req.flatMap(r=>r.pt||[])))].filter(p=>/^P\d+$/.test(p)&&!['P3','P93','P94'].includes(p)).sort((a,b)=>+a.slice(1)-+b.slice(1))];
   TURS=['Tümü',...new Set(D.map(x=>x.tur))];
+  ILS=['Tümü',...[...new Set(D.map(x=>x.il).filter(i=>i&&i!=='Çeşitli iller'))].sort((a,b)=>a.localeCompare(b,'tr'))];
   BOL=Array.isArray(META.bolumler)?META.bolumler.filter(b=>b&&b.ad):[];
   $('bolList').innerHTML=BOL.map(b=>`<option value="${esc(b.ad)}"></option>`).join('');if(PR.bolum)PR.bolum=bolBul(PR.bolum);prSync();
   $('tur').innerHTML=TURS.map(t=>`<option>${esc(t)}</option>`).join('');
+  $('il').innerHTML=ILS.map(t=>`<option value="${esc(t)}">${t==='Tümü'?'Tüm iller':esc(t)}</option>`).join('');
   $('pt').innerHTML='<option value="">Seç</option>'+PTS.map(p=>`<option>${esc(p)}</option>`).join('');
-  if(!TURS.includes(F.tur))F.tur='Tümü';if(F.pt&&!PTS.includes(F.pt))F.pt='';
+  if(!TURS.includes(F.tur))F.tur='Tümü';if(!ILS.includes(F.il))F.il='Tümü';if(F.pt&&!PTS.includes(F.pt))F.pt='';
   sync();meta();hero();render();fromHash()};
 load();
 setInterval(()=>{if(D.length){now=new Date();meta();hero();render()}},6e5);
