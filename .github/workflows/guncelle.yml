@@ -2,10 +2,8 @@ name: İlanları güncelle
 
 on:
   schedule:
-    # GitHub zamanlanmış çalıştırmaları bazen atlıyor; günde üç kez denenir (Türkiye saatiyle 07.17, 13.47, 19.23)
-    - cron: "17 4 * * *"
-    - cron: "47 10 * * *"
-    - cron: "23 16 * * *"
+    # 20 dakikada bir (GitHub yoğunken birkaç dakika gecikebilir)
+    - cron: "*/20 * * * *"
   workflow_dispatch:        # Actions sekmesinden elle çalıştırmak için
   push:
     branches: [main]        # manual.json ya da site dosyaları değişince yeniden yayımla
@@ -55,8 +53,9 @@ jobs:
           if [ -f feed.xml ]; then git add feed.xml; fi
           git add -A scraper/ocr 2>/dev/null || true
           if [ -f scraper/takip.json ]; then git add scraper/takip.json; fi
-          if git diff --cached --quiet; then
-            echo "Değişiklik yok"
+          if git diff --cached --quiet || python scraper/kayit_gerekli_mi.py; then
+            git reset -q
+            echo "Kaydedilecek önemli değişiklik yok"
           else
             git commit -m "İlanlar güncellendi: $(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')"
             git pull --rebase origin main
