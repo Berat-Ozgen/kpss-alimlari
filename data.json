@@ -1,26 +1,26 @@
 {
- "guncelleme": "2026-12-15 20:17",
+ "guncelleme": "2026-12-15 20:29",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-15 20:08",
+  "tarih": "2026-12-15 20:18",
   "ulasildi": true,
-  "yeni": 4,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
-  "baglanti": 34,
+  "baglanti": 29,
   "sonErisim": {
    "memurlar.net": "2026-12-15",
    "Resmî Gazete": "2026-12-15"
   },
   "kontrol": 30,
   "degisen": 0,
-  "tamOkunan": 0,
-  "ocrSayfa": 2,
+  "tamOkunan": 30,
+  "ocrSayfa": 11,
   "duyuru": 0,
   "sonYeni": "2026-12-15",
-  "hata": 4
+  "hata": 5
  },
  "bolumler": [
   {
@@ -461,72 +461,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
-  },
-  {
-   "id": "m87055",
-   "kurum": "Jandarma",
-   "unvan": "Bin uzman erbaş",
-   "kisi": 9,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
-   "bas": "2026-11-19",
-   "bit": "2026-12-07",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "İlan metninde",
-   "sartlar": [
-    "KPSS, yaş ve boy şartları haberde.",
-    "Jandarma, muhabere, havacılık ve bando kontenjanlarında 2025 veya 2026 KPSS'den en az 60 puan aranacak.",
-    "Jandarma, muhabere, havacılık ve bando alt branşlarına başvuracak adayların 2025 veya 2026 KPSS'nin P3, P93 ya da P94 puan türlerinden birinden en az 60 almış olması gerekiyor.",
-    "Yaş ve boy şartı: Kimler başvurabilir?",
-    "Adayların boyu en az 167, en fazla 210 santimetre olmalı."
-   ],
-   "pl": "edevlet",
-   "sv": "İlan metninde",
-   "kosul": {
-    "yasMax": 27,
-    "yasRef": "2026-01-01",
-    "yasRefNot": "1.01.2026 tarihine göre",
-    "bolum": [
-     "Lojistik"
-    ],
-    "bolumKismi": true,
-    "cinsiyet": "erkek",
-    "kanit": {
-     "yas": "Düzeltilmemiş nüfus kaydına göre müracaat yapılan yılın Ocak ayının ilk günü (01 Ocak 2026) itibarıyla 20 (yirmi) yaşından gün almış olmak ve 27 (yirmi yedi) yaşını bitirmemiş olmak [01 Ocak 2007…",
-     "bolum": "Lojistik alt branşında lisans, ön lisans ve meslek lisesinin ilgili bölümlerinden mezun olanlar için taban puan 50 olarak belirlendi.",
-     "cinsiyet": "Türk vatandaşı ve erkek olmak,"
-    }
-   },
-   "kaynak": "https://ilan.memurlar.net/ilan/87055/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3
+   "ver": 3,
+   "il": ""
   },
   {
    "id": "m87065",
@@ -572,7 +508,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 3,
+   "il": "Ankara"
   },
   {
    "id": "m87056",
@@ -618,7 +555,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 3,
+   "il": ""
   },
   {
    "id": "gib138",
@@ -664,7 +602,8 @@
    "pl": "kk",
    "sv": "Sözlü sınav",
    "mno": "87106",
-   "kosul": {}
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "m87101",
@@ -708,7 +647,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 3,
+   "il": "Konya"
   },
   {
    "id": "m87168",
@@ -755,7 +695,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 3
+   "ver": 3,
+   "il": "İzmir"
   },
   {
    "id": "icisleri1170",
@@ -801,7 +742,8 @@
    "pl": "edevlet",
    "sv": "Sözlü sınav",
    "mno": "87054",
-   "kosul": {}
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "dkmp406",
@@ -847,7 +789,8 @@
    "pl": "kk",
    "sv": "Sınavsız",
    "mno": "87158",
-   "kosul": {}
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "yokak5",
@@ -881,7 +824,8 @@
    "not": "Ayrıntıları yalnızca bir ilan derleme sitesinden alabildim.",
    "pl": "diger",
    "sv": "İlan metninde",
-   "kosul": {}
+   "kosul": {},
+   "il": "Ankara"
   },
   {
    "id": "ab5",
@@ -925,7 +869,8 @@
     "kanit": {
      "ehliyet": "Enaz B sınıfı sürücü belgesine son başvuru ği 4/(B SÖZLEŞMELİ KPSS PUAN ANKARA 5 ORTAÖĞRETİM P94 tarihi itibarıyla 3 yıldır sahip olmak."
     }
-   }
+   },
+   "il": "Ankara"
   },
   {
    "id": "m87111",
@@ -974,7 +919,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 4,
-   "ocr": true
+   "ocr": true,
+   "il": "İstanbul"
   },
   {
    "id": "bandirma7",
@@ -1006,12 +952,8 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
-   "kosul": {
-    "cinsiyet": "erkek",
-    "kanit": {
-     "cinsiyet": "2- Cinsiyeti erkek olmak."
-    }
-   }
+   "kosul": {},
+   "il": "Balıkesir"
   },
   {
    "id": "meb-ags",
@@ -1048,7 +990,8 @@
     "baslik": "MEB Akademi: 15.000 öğretmen adayı",
     "ek": "MEB-AGS 50+"
    },
-   "kosul": {}
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "kgm14",
@@ -1088,169 +1031,12 @@
    "pl": "kk",
    "sv": "Sınavsız",
    "kosul": {
-    "bolum": [
-     "Elektrik-Elektronik Mühendisliği",
-     "Elektronik ve Haberleşme Mühendisliği",
-     "İnşaat Mühendisliği",
-     "Harita Mühendisliği",
-     "Makine Mühendisliği",
-     "Metalurji ve Malzeme Mühendisliği",
-     "İnşaat Teknolojisi",
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Maliye",
-     "Çalışma Ekonomisi",
-     "Bankacılık ve Finans",
-     "Muhasebe ve Finans",
-     "İletişim",
-     "Matematik",
-     "İstatistik",
-     "Bilgisayar Teknolojisi",
-     "Muhasebe ve Vergi Uygulamaları",
-     "Pazarlama"
-    ],
-    "bolumKismi": true,
     "ehliyet": "B",
     "kanit": {
-     "bolum": "elektrik mühendisliği, elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, mikroelektronik mühendisliği, elektronik ve haberleşme mühendisliği, haberleşme mühendisliği, telekomünikasyon mühendisliği lisans programlarının herhangi",
      "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak"
     }
    },
-   "kadrolar": [
-    {
-     "ad": "Elektrik Elektronik Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "Elektrik-Elektronik Mühendisliği",
-       "Elektronik ve Haberleşme Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "elektrik mühendisliği, elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, mikroelektronik mühendisliği, elektronik ve haberleşme mühendisliği, haberleşme mühendisliği, telekomünikasyon mühendisliği lisans programlarının herhangi"
-      }
-     },
-     "kisi": 2,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "İnşaat Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "İnşaat Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "İnşaat Mühendisliği lisans programından mezun olmak."
-      }
-     },
-     "kisi": 4,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "Harita Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "Harita Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "Geomatik Mühendisliği lisans programlarının herhangi birinden mezun olmak."
-      }
-     },
-     "kisi": 2,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "Makine Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "Makine Mühendisliği",
-       "Metalurji ve Malzeme Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "makine mühendisliği, makine ve imalat mühendisliği, makine ve üretim mühendisliği, makine ve malzeme mühendisliği lisans programlarının birinden mezun olmak."
-      }
-     },
-     "kisi": 1,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "İnşaat Teknikeri",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "İnşaat Teknolojisi"
-      ],
-      "kanit": {
-       "ehliyet": "B Sınıfı sürücü belgesine sahip olmak.",
-       "bolum": "nitelik ve özel şartlar: inşaat, inşaat teknikerliği, inşaat teknolojisi, beton teknolojisi veya hazır beton teknolojisi ön lisans programlarının herhangi birinden mezun olmak."
-      }
-     },
-     "kisi": 1,
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "Büro Personeli (lisans Mezunu)",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "İktisat",
-       "İşletme",
-       "Kamu Yönetimi",
-       "Siyaset Bilimi",
-       "Uluslararası İlişkiler",
-       "Maliye",
-       "Çalışma Ekonomisi",
-       "Bankacılık ve Finans",
-       "Muhasebe ve Finans",
-       "İletişim",
-       "Matematik",
-       "İstatistik",
-       "Bilgisayar Teknolojisi",
-       "Muhasebe ve Vergi Uygulamaları",
-       "Pazarlama"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "nitelik ve özel şartlar: ekonomi, iktisat, iş idaresi ve iktisat ekonomi ve idari bilimler, ekonomi-yönetim bilimleri, ekonomi politik ve toplum felsefesi, uluslararası ekonomi, çalışma ekonomisi ve endüstri ilişkileri veya çalışma ekonomisi, işletme, işletmecilik, işletme-maliye, iş idaresi,…"
-      }
-     },
-     "kisi": 4,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    }
-   ]
+   "il": ""
   },
   {
    "id": "hsk8",
@@ -1314,7 +1100,8 @@
      "yas": "4-Son başvuru günü olan 18/12/2026 tarihi itibarı ile 657 sayılı Kanunun 40'ıncı maddesindeki yaş şartlarını taşımak ve merkezi sınavın (lisans, ön lisans ve ortaöğretim mezunları için KPSS-2026)…",
      "bolum": "Hakimler ve Savcılar Kurulu Genel Sekreterliği bünyesinde 657 sayılı Devlet Memurları Kanunu'nun 4'üncü maddesinin (A) fıkrası kapsamında istihdam edilmek üzere Hakimler ve Savcılar Kurulu Personeli Sınav, Atama ve Nakil Yönetmeliği hükümleri çerçevesinde 9'uncu dereceli 1 istatistikçi ve 9'uncu…"
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "sgk50",
@@ -1365,7 +1152,8 @@
      "yas": "- Sınavın yapıldığı 2027 yılının Ocak ayının birinci günü itibariyle 35 (otuzbeş) yaşını doldurmamış olmak,",
      "bolum": "- En az dört yıllık eğitim veren yüksek öğretim kurumlarının hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya sosyal hizmetler, sağlık idaresi veya sağlık yönetimi, aktüerya, bankacılık, sigortacılık bölümlerinden ya da bunlara denkliği Yükseköğretim…"
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "karatay9",
@@ -1400,11 +1188,9 @@
    "pl": "sahsen",
    "sv": "Sözlü + uygulamalı",
    "kosul": {
-    "yasMax": 30,
-    "kanit": {
-     "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak, d) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı…"
-    }
-   }
+    "yasMax": 30
+   },
+   "il": "Konya"
   },
   {
    "id": "tob128",
@@ -1452,7 +1238,8 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
-   "kosul": {}
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "m87027",
@@ -1505,15 +1292,16 @@
     ],
     "bolumKismi": true,
     "kanit": {
-     "yas": "1 Ocak 2027 tarihi itibariyle 35 yaşını doldurmamış olmak (1 Ocak 1992 ve daha sonraki tarihlerde doğanlar),",
+     "yas": "Sınavdan sonra ÖSYM tarafından cevabının değişmesi gerektiği tespit edilen sorular olması durumunda, bu doğrultuda güncellenen cevap anahtarı esas alınmak suretiyle puanlama yapılacaktır.",
      "bolum": "Kaymakam aday adaylarının yurt içindeki üniversitelerin veya diploma denkliği Yükseköğretim Kurulu tarafından onaylanmış olmak kaydıyla yabancı üniversitelerin en az dört yıllık lisans eğitimi veren fakültelerinin uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, iktisat, işletme, maliye,…"
     }
    },
+   "il": "Ankara",
    "kaynak": "https://ilan.memurlar.net/ilan/87027/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4
+   "ver": 5
   },
   {
    "id": "selcuk18",
@@ -1560,16 +1348,9 @@
    "pl": "kk",
    "sv": "Sınavsız",
    "kosul": {
-    "yasMin": 18,
-    "bolum": [
-     "Tıp",
-     "Beslenme ve Diyetetik"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "1 Tiamişire düzeyinde eğitim (P3) Hnaz a Üniversitemiz Tıp Fakültesi ş veren ilgifi 60 puan Hastanesinde görev yapacaktır."
-    }
-   }
+    "yasMin": 18
+   },
+   "il": "Konya"
   },
   {
    "id": "rekabet55",
@@ -1623,7 +1404,8 @@
      "yas": "Adayların, sınavın yapıldığı yılın 1 Ocak günü itibarıyla 35 yaşını doldurmamış olması gerekiyor.",
      "bolum": "Genel kadroya iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakülteleri ile işletme mühendisliği ve endüstri mühendisliği bölümlerinin mezunları başvurabilecek."
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "iuc59",
@@ -1671,17 +1453,13 @@
    "sv": "Sınavsız",
    "kosul": {
     "yasMax": 35,
-    "bolum": [
-     "Makine",
-     "Hemşirelik"
-    ],
     "bolumAcik": true,
-    "bolumKismi": true,
     "kanit": {
      "yas": "14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
      "bolum": "12- Destek Personeli kadrolarına başvuran adaylar için 2026 KPSS-P94 puanı esas alındığından başvuru tarihi itibariyle herhangi bir önlisans veya lisans programlarında kayıtlı öğrenci ve…"
     }
-   }
+   },
+   "il": "İstanbul"
   },
   {
    "id": "alku23",
@@ -1726,31 +1504,8 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
-   "kosul": {
-    "yasMax": 35,
-    "bolum": [
-     "Psikoloji",
-     "Makine Mühendisliği",
-     "Metalurji ve Malzeme Mühendisliği",
-     "Biyomedikal Mühendisliği",
-     "Tıbbi Laboratuvar Teknikleri",
-     "İlk ve Acil Yardım",
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Maliye",
-     "Çalışma Ekonomisi"
-    ],
-    "bolumKismi": true,
-    "cinsiyet": "kadin",
-    "cinsiyetKismi": true,
-    "kanit": {
-     "yas": "- son başvuru tarihi itibariyle 35 yaşını doldurmamış olmak,",
-     "bolum": "- yükseköğretim kurumlarının psikoloji lisans mezunu olmak."
-    }
-   }
+   "kosul": {},
+   "il": "Antalya"
   },
   {
    "id": "m87194",
@@ -1801,7 +1556,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 4,
-   "ocr": true
+   "ocr": true,
+   "il": "Sivas"
   },
   {
    "id": "ktb20",
@@ -1851,19 +1607,15 @@
      "Kamu Yönetimi",
      "Siyaset Bilimi",
      "Uluslararası İlişkiler",
-     "Sanat Tarihi",
-     "Hukuk",
-     "Sosyoloji",
-     "Maliye",
-     "Bankacılık ve Finans",
-     "Pazarlama"
+     "Sanat Tarihi"
     ],
     "bolumKismi": true,
     "kanit": {
      "yas": "b) Sınavın yapılacağı yılın Ocak ayının ilk günü itibariyle 35 (otuz beş) yaşını doldurmamış olmak, (01/01/1992 ve daha sonra doğanlar başvurabilecektir.)",
      "bolum": "Mimarlık bölümünden mezunu olmak."
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "munzur10",
@@ -1924,7 +1676,8 @@
     "kanit": {
      "bolum": "a-Yükseköğretim Kurumlanmn Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği lisans…"
     }
-   }
+   },
+   "il": "Tunceli"
   },
   {
    "id": "kpss20262",
@@ -1977,7 +1730,8 @@
     "ek": "kılavuz henüz yayımlanmadı"
    },
    "kisa": "KPSS-2026/2 tercih",
-   "kosul": {}
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "siber255",
@@ -2056,8 +1810,7 @@
     "kanit": {
      "yas": "13) Son başvuru tarihi itibanyla 35 (otuz beş) yaşını doldurmamış olmak.",
      "bolum": "a) Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
-     "cinsiyet": "c) Cinsiyeti kadın olmak.",
-     "ehliyet": "d) En az B sınıfı sürücü belgesine sahip olmak."
+     "cinsiyet": "c) Cinsiyeti kadın olmak."
     }
    },
    "kadrolar": [
@@ -2511,7 +2264,7 @@
      "min": 60
     },
     {
-     "ad": "Koruma ve Güvenlik Görevlisi (111. Grup)",
+     "ad": "Koruma ve Güvenlik Görevlisi (III. Grup)",
      "kosul": {
       "yasMin": 18,
       "yasMax": 35,
@@ -2551,8 +2304,7 @@
       "yasMax": 35,
       "ehliyet": "B",
       "kanit": {
-       "yas": "13) Son başvuru tarihi itibanyla 35 (otuz beş) yaşını doldurmamış olmak.",
-       "ehliyet": "d) En az B sınıfı sürücü belgesine sahip olmak."
+       "yas": "13) Son başvuru tarihi itibanyla 35 (otuz beş) yaşını doldurmamış olmak."
       }
      },
      "o": "Lise",
@@ -2596,7 +2348,8 @@
      ],
      "min": 60
     }
-   ]
+   ],
+   "il": "Çeşitli iller"
   },
   {
    "id": "comu2",
@@ -2631,11 +2384,11 @@
     "bolum": [
      "Psikoloji"
     ],
-    "bolumKismi": true,
     "kanit": {
-     "bolum": "ünvanı i puan açıklama aranan nitelikler adedi o türü epsikoloji lisans programından mezun olmak."
+     "bolum": "Psikoloji lisans mezunu olmak.."
     }
-   }
+   },
+   "il": "Çanakkale"
   },
   {
    "id": "m87022",
@@ -2669,16 +2422,14 @@
     "bolum": [
      "Harita Mühendisliği"
     ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "ği ” i kpss kpss sıra pozisyon | hizmet | pozisyon pozisyon niteliği cinsiyeti puan taban no unvanı sınıfı derecesi adedi gi m türü puanı lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi enaz ve fotogrametri n p ni 3.8 ;"
-    }
+    "bolumKismi": true
    },
+   "il": "Bolu",
    "kaynak": "https://ilan.memurlar.net/ilan/87022/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
+   "ver": 5,
    "ocr": true
   },
   {
@@ -2713,14 +2464,10 @@
    "sv": "Sözlü sınav",
    "kosul": {
     "yasMax": 35,
-    "bolumAcik": true,
-    "ehliyet": "E",
-    "kanit": {
-     "yas": "35 yaşını doldurmamış olmak.",
-     "bolum": "kurumlarında aktif veya pasif örgün (Lisans) eğitim öğrencisi kaydı bulunmamak ve herhangi bir lisans ve/veya önlisans mezuniyeti bulunmamak.",
-     "ehliyet": "2- b veya e sınıfı sürücü belgesine veya karayolları trafik yönetmeliğinde yapılan değişiklik ile 1 ocak 2016 tarihi itibariyle yeni tip d sınıfı sürücü belgesine sahip olmak."
-    }
-   }
+    "yasRef": "2026-12-25",
+    "yasRefNot": "25.12.2026 tarihine göre"
+   },
+   "il": "İstanbul"
   },
   {
    "id": "m87143",
@@ -2758,16 +2505,14 @@
    "pl": "kk",
    "sv": "Yazılı + sözlü",
    "kosul": {
-    "dogumSonra": "1991-01-01",
-    "kanit": {
-     "yas": "4- 01.01.1991 tarihinde ve bu tarihten sonra doğmuş olmak."
-    }
+    "dogumSonra": "1991-01-01"
    },
+   "il": "Ankara",
    "kaynak": "https://ilan.memurlar.net/ilan/87143/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
+   "ver": 5,
    "ocr": true
   },
   {
@@ -2810,11 +2555,12 @@
      "bolum": "1) Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak."
     }
    },
+   "il": "İstanbul",
    "kaynak": "https://ilan.memurlar.net/ilan/87086/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4
+   "ver": 5
   },
   {
    "id": "m87125",
@@ -2861,11 +2607,12 @@
      "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,"
     }
    },
+   "il": "İstanbul",
    "kaynak": "https://ilan.memurlar.net/ilan/87125/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4
+   "ver": 5
   },
   {
    "id": "m87236",
@@ -2917,7 +2664,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 4,
-   "ocr": true
+   "ocr": true,
+   "il": "Ankara"
   },
   {
    "id": "m87239",
@@ -2951,7 +2699,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 4,
-   "ocr": true
+   "ocr": true,
+   "il": "Mardin"
   },
   {
    "id": "m87227",
@@ -2989,11 +2738,12 @@
      "bolum": "Üniversitemiz birimlerinde ve Üniversitemiz Tıp Fakültesi Hastanesinde çalıştırılmak üzere 657 sayılı Devlet Memurları Kanunu 'nun 4."
     }
    },
+   "il": "Ankara",
    "kaynak": "https://ilan.memurlar.net/ilan/87227/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4
+   "ver": 5
   },
   {
    "id": "m87234",
@@ -3047,7 +2797,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4
+   "ver": 4,
+   "il": ""
   },
   {
    "id": "m87203",
@@ -3059,19 +2810,12 @@
     {
      "o": "Lisans",
      "pt": [
-      "P3"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
       "*"
      ],
      "min": null
     }
    ],
-   "puan": "Puan türü: P3; taban puan ilan metninde.",
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
    "bas": "2026-12-10",
    "bit": "2026-12-31",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
@@ -3085,23 +2829,13 @@
    ],
    "pl": "kk",
    "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "İktisat",
-     "İşletme",
-     "#iibf"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "çağırılacak adedi türü puan aday sayısı enaz dört yıllık eğitim veren iktisadi ve idari bilimler fakültesi, iktisadi, idari ve sosyal bilimler fakültesi, iktisat fakültesi, insan ve toplum bilimleri fakültesi, insani vet ve sosyal bilimler fakültesi, işletme o fakültesi;"
-    }
-   },
+   "kosul": {},
+   "il": "",
    "kaynak": "https://ilan.memurlar.net/ilan/87203/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
-   "ocr": true
+   "ver": 0
   },
   {
    "id": "tob24",
@@ -3156,7 +2890,8 @@
      "yas": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir).",
      "bolum": "alınacak kpss sıra sri si yarışma sınavı konuları eğitim niteliği personel puan p no on (mesleki alan) sayısı türü botanik, ekoloji, zooloji, toprak bilimi, bitki besleme, bahçe bitkileri (meyvecilik, sebzecilik, bağcılık), tarla n n bitkileri (baklagiller, tahıllar, endüstri bitkileri, çayır…"
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "saglik35",
@@ -3203,7 +2938,8 @@
      "yas": "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak),",
      "bolum": "İktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilmiş yurt içi ve yurt dışındaki en az lisans düzeyindeki öğretim kurumlarından mezun olmak,"
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "m87169",
@@ -3241,11 +2977,12 @@
      "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
     }
    },
+   "il": "Bolu",
    "kaynak": "https://ilan.memurlar.net/ilan/87169/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
+   "ver": 5,
    "ocr": true
   },
   {
@@ -3296,7 +3033,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 4,
-   "ocr": true
+   "ocr": true,
+   "il": ""
   },
   {
    "id": "hmb10",
@@ -3343,7 +3081,8 @@
      "yas": "d) Giriş Sınavının yazılı aşamasının yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir).",
      "bolum": "b) En az dört yıllık lisans eğitimi veren iktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden ya da bunlara denkliği yetkili makamlarca kabul edilen dört yıllık fakültelerden birini bitirmiş olmak."
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "m87174",
@@ -3388,7 +3127,8 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 4,
-   "ocr": true
+   "ocr": true,
+   "il": "İstanbul"
   },
   {
    "id": "m87159",
@@ -3442,16 +3182,14 @@
      "Su Ürünleri Mühendisliği",
      "Şehir ve Bölge Planlama"
     ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "ee | kpss | ys | istihdam | mülakata el e-yds edilecek çağrılacak bölüm kpss taban t aban uzman aday sayısı ün elan puanı sayısı (azami) türü işletme, iktisat, maliye, kamu yönetimi, uluslararası ticaret ve işletmecilik, uluslararası işletme pı2 yönetimi, uluslararası ticaret ve p14 finans,…"
-    }
+    "bolumKismi": true
    },
+   "il": "Çeşitli iller",
    "kaynak": "https://ilan.memurlar.net/ilan/87159/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
+   "ver": 5,
    "ocr": true
   },
   {
@@ -3505,7 +3243,8 @@
      "yas": "uyruklu olup (Bulgaristan'dan göç dahil) sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış (1 Ocak 1992 tarihinde veya bu tarihten sonra doğanlar) olanlar…",
      "bolum": "- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen dört yıllık fakültelerden birini bitirmiş olmak,"
     }
-   }
+   },
+   "il": ""
   },
   {
    "id": "m87196",
@@ -3557,12 +3296,12 @@
      "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
     }
    },
+   "il": "Niğde",
    "kaynak": "https://ilan.memurlar.net/ilan/87196/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
-   "ocr": true
+   "ver": 0
   },
   {
    "id": "m87173",
@@ -3615,11 +3354,12 @@
      "bolum": "-şehir ve bölge planlama lisans şehir programından oo mezunl"
     }
    },
+   "il": "Karabük",
    "kaynak": "https://ilan.memurlar.net/ilan/87173/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4,
+   "ver": 5,
    "ocr": true
   },
   {
@@ -3671,7 +3411,8 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 4
+   "ver": 4,
+   "il": "Mersin"
   }
  ]
 }
