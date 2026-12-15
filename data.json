@@ -1,26 +1,26 @@
 {
- "guncelleme": "2026-12-14 22:39",
+ "guncelleme": "2026-12-15 20:17",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-14 22:33",
+  "tarih": "2026-12-15 20:08",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 4,
   "kaynaklar": {
    "memurlar.net": true,
-   "Resmî Gazete": false
+   "Resmî Gazete": true
   },
-  "baglanti": 26,
+  "baglanti": 34,
   "sonErisim": {
-   "memurlar.net": "2026-12-14",
-   "Resmî Gazete": "2026-12-14"
+   "memurlar.net": "2026-12-15",
+   "Resmî Gazete": "2026-12-15"
   },
   "kontrol": 30,
   "degisen": 0,
-  "tamOkunan": 7,
-  "ocrSayfa": 7,
+  "tamOkunan": 0,
+  "ocrSayfa": 2,
   "duyuru": 0,
-  "sonYeni": "2026-12-14",
-  "hata": 3
+  "sonYeni": "2026-12-15",
+  "hata": 4
  },
  "bolumler": [
   {
@@ -405,39 +405,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "m87031",
-   "kurum": "Bartın Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 1,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü: P93; taban puan ilan metninde.",
-   "bas": "2026-11-20",
-   "bit": "2026-12-04",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sınavsız",
-   "sartlar": [
-    "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak."
-   ],
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {},
-   "kaynak": "https://ilan.memurlar.net/ilan/87031/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3
-  },
   {
    "id": "m87034",
    "kurum": "Adli Tıp Kurumu Başkanlığı",
@@ -2901,6 +2868,92 @@
    "ver": 4
   },
   {
+   "id": "m87236",
+   "kurum": "Hacettepe Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 3,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P3; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Yazılı sınava girmeye hak kazanan adayların listesi sınava girecekleri yer bilgisi ile birlikte https://bidb.hacettepe.edu.tr ve/veya https://hacettepe.edu.tr sitesinde en geç 06/01/2027 tarihinde ilan edilecektir.",
+   "sartlar": [
+    "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara…",
+    "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren…",
+    "a) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara…",
+    "o) Büyük sistemlerde (en az 50.000 kullanıcılı uygulamalar) Weblogic, Apache, IIS vb.",
+    "Yazılı ve sözlü sınavlarda başarılı olmak için 100 tam puan üzerinden en az 70 tam puan alınması zorunludur."
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "bolum": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Endüstri Mühendisliği",
+     "Matematik",
+     "İstatistik",
+     "Fizik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim…"
+    }
+   },
+   "kaynak": "https://ilan.memurlar.net/ilan/87236/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 4,
+   "ocr": true
+  },
+  {
+   "id": "m87239",
+   "kurum": "Mardin Artuklu Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 2,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P94; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-29",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "2.Sözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması/arşiv araştırması yapılacak olup güvenlik soruşturması/arşiv araştırması sonucuna istinaden işlem yürütülecektir."
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {},
+   "kaynak": "https://ilan.memurlar.net/ilan/87239/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 4,
+   "ocr": true
+  },
+  {
    "id": "m87227",
    "kurum": "Gazi Üniversitesi",
    "unvan": "Sözleşmeli personel",
@@ -2937,6 +2990,60 @@
     }
    },
    "kaynak": "https://ilan.memurlar.net/ilan/87227/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 4
+  },
+  {
+   "id": "m87234",
+   "kurum": "Adalet Bakanlığı",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 40,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P3; en az 70 puan.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-29 23:59",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sistemleri mühendisliği, elektrik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği,…",
+    "bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sistemleri mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği veya elektronik ve haberleşme…",
+    "elektrik mühendisliği veya elektrik-elektronik mühendisliği bölümlerinden mezun olmak,",
+    "bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sistemleri mühendisliği, endüstri mühendisliği, matematik mühendisliği, yazılım mühendisliği, elektrik…",
+    "Adayın sözlü sınavda başarılı sayılabilmesi için 100 tam puan üzerinden en az 70 puan alması gerekecektir."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Matematik",
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "Endüstri Mühendisliği",
+     "İşletme",
+     "İstatistik",
+     "Fizik",
+     "Makine Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "bilgisayar mühendisliği, bilgisayar ve yazılım mühendisliği, bilgisayar sistemleri mühendisliği, bilişim sistemleri mühendisliği, elektrik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, elektronik ve haberleşme mühendisliği, endüstri mühendisliği, matematik mühendisliği…"
+    }
+   },
+   "kaynak": "https://ilan.memurlar.net/ilan/87234/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -3514,6 +3621,57 @@
    "oto": true,
    "ver": 4,
    "ocr": true
+  },
+  {
+   "id": "m87243",
+   "kurum": "Mersin Büyükşehir Belediyesi",
+   "unvan": "İtfaiye eri",
+   "kisi": 40,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2026-12-15",
+   "bit": "2027-02-19",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Yazılı sınav",
+   "sartlar": [
+    "Adayların en az C sınıfı sürücü belgesine sahip olması gerekiyor.",
+    "Adaylar 2026 KPSS (B) grubundan P93 puan türünde en az 60 puan almış olmalı.",
+    "Yaş, boy ve kilo şartı",
+    "Adayların sınav tarihinde 30 yaşını doldurmamış olması gerekiyor.",
+    "Belediye İtfaiye Yönetmeliği'ne göre boy şartı erkeklerde en az 1,67 metre, kadınlarda en az 1,60 metre."
+   ],
+   "pl": "edevlet",
+   "sv": "Yazılı sınav",
+   "kosul": {
+    "yasMax": 30,
+    "ehliyet": "C",
+    "kanit": {
+     "yas": "Adayların sınav tarihinde 30 yaşını doldurmamış olması gerekiyor.",
+     "ehliyet": "Adayların en az C sınıfı sürücü belgesine sahip olması gerekiyor."
+    }
+   },
+   "kaynak": "https://ilan.memurlar.net/ilan/87243/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 4
   }
  ]
 }
