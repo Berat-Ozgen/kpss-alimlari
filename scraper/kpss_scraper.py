@@ -573,6 +573,7 @@ class OCR:
         import shutil
         import subprocess
         self.ag, self.bas, self.sp = ag, time.monotonic(), subprocess
+        self.harcanan = 0.0   # yalnızca tablo okumaya harcanan süre
         self.var = shutil.which("tesseract") is not None
         self.dil = "eng"
         if self.var:
@@ -590,12 +591,14 @@ class OCR:
             return ""
         parcalar = []
         for u in urls:
-            if time.monotonic() - self.bas > OCR_SURE:
+            if self.harcanan > OCR_SURE:
                 log("  Tablo okuma süresi doldu; kalan resimler sonraki çalışmada okunacak.")
                 self.eksik = True
                 break
+            t0 = time.monotonic()
             b = self.ag.al(u, ikili=True, deneme_sayisi=2, zaman=(10, 40))
             if not b:
+                self.harcanan += time.monotonic() - t0
                 self.eksik = True
                 continue
             try:
@@ -604,6 +607,7 @@ class OCR:
             except Exception as e:
                 log(f"  ! OCR hatası: {e}")
                 continue
+            self.harcanan += time.monotonic() - t0
             self.sayfa += 1
             parcalar.append(metin)
         return "\n".join(parcalar)
@@ -968,12 +972,20 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
                 k["id"] = x["id"]
                 if not tamam:
                     k["ver"] = 0
+                    if x.get("kadrolar") and not k.get("kadrolar"):   # yarım okumada önceki kadroları kaybetme
+                        for a in ("kadrolar", "req", "kosul", "kisi"):
+                            if x.get(a) is not None:
+                                k[a] = x[a]
                 oto[x["id"]] = k
         else:
             tum = ic + ("\n" + ek if ek else "")
             kd = kosullar.kadrolar(tum, str(x.get("bit", "")))
-            tam[x["id"]] = {"v": AYRISTIRICI if tamam else 0, "kosul": kosullar.cikar(baslik + ".\n" + tum, str(x.get("bit", ""))),
-                            **({"kadrolar": kd} if kd else {})}
+            onceki = tam.get(x["id"]) or {}
+            if not tamam and onceki.get("kadrolar") and not kd:   # yarım okumada önceki kadroları kaybetme
+                tam[x["id"]] = {**onceki, "v": 0}
+            else:
+                tam[x["id"]] = {"v": AYRISTIRICI if tamam else 0, "kosul": kosullar.cikar(baslik + ".\n" + tum, str(x.get("bit", ""))),
+                                **({"kadrolar": kd} if kd else {})}
         if yeniden:
             okunan += 1
             kd_say = len((k or {}).get("kadrolar", []) if x.get("oto") else tam[x["id"]].get("kadrolar", []))
