@@ -1,17 +1,22 @@
 {
- "guncelleme": "2026-12-16 12:07",
+ "guncelleme": "2026-12-16 17:55",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-16 11:57",
+  "tarih": "2026-12-16 17:52",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 6,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
-  "baglanti": 45,
+  "baglanti": 46,
   "yeniIdler": [
-   "m87268"
+   "rg-20261215-4-2",
+   "rg-20261215-4-11",
+   "rg-20261215-4-14",
+   "rg-20261214-4-4",
+   "rg-20261214-4-7",
+   "rg-20261214-4-8"
   ],
   "sonErisim": {
    "memurlar.net": "2026-12-16",
@@ -20,10 +25,10 @@
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
-  "ocrSayfa": 1,
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-16",
-  "hata": 5
+  "hata": 1
  },
  "bolumler": [
   {
@@ -2730,6 +2735,105 @@
    "ocr": true
   },
   {
+   "id": "rg-20261214-4-4",
+   "kurum": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğü",
+   "unvan": "Sözleşmeli personel",
+   "kisi": null,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P94; en az 70 puan.",
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "Ortaöğretim Kamu Personeli Seçme Sınavının KPSS (B) grubu KPSSP94 puan türünden en az 70",
+    "İlgili mevzuat uyarınca yapılacak güvenlik soruşturması ve arşiv araştırmasının olumlu",
+    "Ortaöğretim kurumlarının (lise ve dengi) herhangi bir alanından mezun olmak.",
+    "Sağlık kurulu raporunda adayın boy ve kilo bilgilerinin yer alması gerekmektedir.",
+    "hekiminden alınacak imzalı ve onaylı boy ve kilo bilgilerini gösterir belgenin ibraz edilmesi"
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "dogumSonra": "1991-12-29",
+    "cinsiyet": "kadin",
+    "cinsiyetKismi": true,
+    "kanit": {
+     "yas": "Yerleştirme işlemleri adayların beyanları esas alınarak gerçekleştirilecek olup beyan edilen bilgilerin ve sunulan belgelerin doğruluğu yerleştirme sonrasında ayrıca kontrol edilecektir.",
+     "cinsiyet": "2026 yılı KPSS (B) grubu puan sıralaması esas alınmak suretiyle, Ankara ilinde istihdam edilmek üzere 70 (yetmiş) erkek ve 6 (altı) kadın olmak üzere toplam 76 (yetmiş altı) sözleşmeli Koruma ve…"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
+  },
+  {
+   "id": "rg-20261214-4-7",
+   "kurum": "Atatürk Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 5,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P94; en az 60 puan.",
+   "bas": "2026-12-14",
+   "bit": "2026-12-28",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    " 2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 60",
+    "dallarından mezun olmak.",
+    " 2026 yılı KPSS sınavından (P94) en az 60 puan almış olmak.",
+    " Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+    "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak."
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "Psikoloji"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": " Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+     "bolum": " Fakültelerin Psikoloji Bölümü Lisans mezunu olmak."
+    }
+   },
+   "il": "Erzurum",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
+  },
+  {
    "id": "m87086",
    "kurum": "Türkiye Su Enstitüsü Başkanlığı",
    "unvan": "Sözleşmeli personel",
@@ -2879,7 +2983,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "m87239",
@@ -2957,7 +3063,9 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "m87234",
@@ -3012,7 +3120,9 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "m87203",
@@ -3172,6 +3282,40 @@
     }
    },
    "il": ""
+  },
+  {
+   "id": "rg-20261215-4-14",
+   "kurum": "Mardin Artuklu Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": null,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P94; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2027-01-05",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "Sözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması/arşiv",
+    "araştırması yapılacak olup güvenlik soruşturması/arşiv araştırması sonucuna istinaden işlem"
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {},
+   "il": "Mardin",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
   },
   {
    "id": "m87169",
