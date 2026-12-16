@@ -1,23 +1,15 @@
 {
- "guncelleme": "2026-12-16 17:55",
+ "guncelleme": "2026-12-16 22:28",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-16 17:52",
+  "tarih": "2026-12-16 22:27",
   "ulasildi": true,
-  "yeni": 6,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
   "baglanti": 46,
-  "yeniIdler": [
-   "rg-20261215-4-2",
-   "rg-20261215-4-11",
-   "rg-20261215-4-14",
-   "rg-20261214-4-4",
-   "rg-20261214-4-7",
-   "rg-20261214-4-8"
-  ],
   "sonErisim": {
    "memurlar.net": "2026-12-16",
    "Resmî Gazete": "2026-12-16"
@@ -26,9 +18,9 @@
   "degisen": 0,
   "tamOkunan": 0,
   "ocrSayfa": 0,
-  "duyuru": 0,
+  "duyuru": 2,
   "sonYeni": "2026-12-16",
-  "hata": 1
+  "hata": 0
  },
  "bolumler": [
   {
@@ -960,6 +952,15 @@
    "not": "",
    "pl": "kk",
    "sv": "Sınavsız",
+   "degisim": [
+    {
+     "t": "2026-12-16",
+     "tip": "iptal",
+     "ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
+     "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-11.pdf"
+    }
+   ],
+   "iptal": true,
    "kosul": {
     "cinsiyet": "erkek",
     "kanit": {
@@ -1800,6 +1801,14 @@
    "not": "",
    "pl": "kk",
    "sv": "Sözlü sınav",
+   "degisim": [
+    {
+     "t": "2026-12-16",
+     "tip": "duzeltme",
+     "ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+     "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-18.pdf"
+    }
+   ],
    "kosul": {
     "yasMax": 35,
     "yasRef": "1992-01-01",
