@@ -1,26 +1,29 @@
 {
- "guncelleme": "2026-12-15 22:16",
+ "guncelleme": "2026-12-16 12:07",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-15 22:16",
+  "tarih": "2026-12-16 11:57",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
-   "Resmî Gazete": false
+   "Resmî Gazete": true
   },
-  "baglanti": 29,
+  "baglanti": 45,
+  "yeniIdler": [
+   "m87268"
+  ],
   "sonErisim": {
-   "memurlar.net": "2026-12-15",
-   "Resmî Gazete": "2026-12-15"
+   "memurlar.net": "2026-12-16",
+   "Resmî Gazete": "2026-12-16"
   },
-  "kontrol": 8,
+  "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 1,
   "duyuru": 0,
-  "sonYeni": "2026-12-15",
-  "hata": 0
+  "sonYeni": "2026-12-16",
+  "hata": 5
  },
  "bolumler": [
   {
@@ -3525,6 +3528,43 @@
    },
    "il": "Niğde",
    "kaynak": "https://ilan.memurlar.net/ilan/87196/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
+   "id": "m87268",
+   "kurum": "Emirdağ Belediyesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 2,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2026-12-16",
+   "bit": "2027-01-22",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözleşmeli personel alımı için sözlü sınav 28/01/2027 tarihinde saat 10:00'da başlamak üzere Cumhuriyet Mahallesi 5006.",
+   "sartlar": [
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {},
+   "il": "Afyonkarahisar",
+   "kaynak": "https://ilan.memurlar.net/ilan/87268/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
