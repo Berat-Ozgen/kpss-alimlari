@@ -1,15 +1,18 @@
 {
- "guncelleme": "2026-12-17 10:26",
+ "guncelleme": "2026-12-17 17:04",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-17 10:25",
+  "tarih": "2026-12-17 17:02",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
-  "baglanti": 54,
+  "baglanti": 55,
+  "yeniIdler": [
+   "m87279"
+  ],
   "sonErisim": {
    "memurlar.net": "2026-12-17",
    "Resmî Gazete": "2026-12-17"
@@ -17,7 +20,7 @@
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 1,
   "duyuru": 0,
   "sonYeni": "2026-12-17",
   "hata": 1
@@ -4109,6 +4112,51 @@
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true
+  },
+  {
+   "id": "m87279",
+   "kurum": "İstanbul Kadıköy Belediyesi",
+   "unvan": "Zabıta memuru",
+   "kisi": 31,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2026-12-17",
+   "bit": "2027-03-19",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "(Boy ve kilo tespitleri Belediyemizce başvuru sırasında yapılacaktır),",
+    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+    "verilen ve tablonun nitelik kısmında ilgili unvan için belirtilen sürücü belgesi",
+    "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare",
+    "kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "bolumAcik": true,
+    "kanit": {
+     "yas": "1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan fazla fark olmamak (Boy ve kilo tespitleri Belediyemizce başvuru sırasında yapılacaktır), c) Sınavın yapıldığı tarihte 30 yaşını…"
+    }
+   },
+   "il": "İstanbul",
+   "kaynak": "https://ilan.memurlar.net/ilan/87279/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   }
  ]
 }
