@@ -1,26 +1,29 @@
 {
- "guncelleme": "2026-12-17 22:23",
+ "guncelleme": "2026-12-18 02:11",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-17 22:22",
+  "tarih": "2026-12-18 02:05",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
-   "Resmî Gazete": true
+   "Resmî Gazete": false
   },
-  "baglanti": 55,
+  "baglanti": 53,
+  "yeniIdler": [
+   "m87286"
+  ],
   "sonErisim": {
-   "memurlar.net": "2026-12-17",
+   "memurlar.net": "2026-12-18",
    "Resmî Gazete": "2026-12-17"
   },
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 1,
   "duyuru": 0,
-  "sonYeni": "2026-12-17",
-  "hata": 1
+  "sonYeni": "2026-12-18",
+  "hata": 4
  },
  "bolumler": [
   {
@@ -405,100 +408,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "m87065",
-   "kurum": "Ankara Yıldırım Beyazıt Üniversitesi",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 1,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü: P3; taban puan ilan metninde.",
-   "bas": "2026-11-23",
-   "bit": "2026-12-07",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözlü / uygulamalı",
-   "sartlar": [
-    "1- Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği…",
-    "Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca arşiv araştırması yapılacak olup Arşiv Araştırmasının olumlu sonuçlanması ve tam teşekküllü hastaneden alınmış sağlık kurulu raporu ibraz etmeleri kaydıyla…",
-    "kimlik kartı, sürücü belgesi veya geçerlilik süresi bitmemiş pasaport) herhangi birini yanlarında bulundurmaları gerekmektedir."
-   ],
-   "pl": "kk",
-   "sv": "Sözlü / uygulamalı",
-   "kosul": {
-    "bolum": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Elektrik-Elektronik Mühendisliği",
-     "Endüstri Mühendisliği"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "1- Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim kurumlarından…"
-    }
-   },
-   "kaynak": "https://ilan.memurlar.net/ilan/87065/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3,
-   "il": "Ankara"
-  },
-  {
-   "id": "m87056",
-   "kurum": "Türk Akreditasyon Kurumu sözleşmeli",
-   "unvan": "Personel",
-   "kisi": 3,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-11-23",
-   "bit": "2026-12-07 23:59",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "b) 18 yaşını tamamlamış olmak,",
-    "6- Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak,",
-    "8- 01.01.2026 tarihi itibariyle 35 (otuz beş) yaşını doldurmamış olmak.",
-    "1- Giriş Sınavı Bilgileri Tablosunda (Tablo-1) yer alan öğrenim programlarından veya bunlara denk olduğu Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlarından mezun olmak,",
-    "5- Belgelendirmek kaydıyla boy uzunluğu erkek adaylar için en az 170 cm, kadın adaylar için en az 160 cm olmak;"
-   ],
-   "pl": "kk",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "yasMin": 18,
-    "yasMax": 35,
-    "yasRef": "2026-01-01",
-    "yasRefNot": "1.01.2026 tarihine göre",
-    "dogumSonra": "1991-01-02",
-    "kanit": {
-     "yas": "8- 01.01.2026 tarihi itibariyle 35 (otuz beş) yaşını doldurmamış olmak."
-    }
-   },
-   "kaynak": "https://ilan.memurlar.net/ilan/87056/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3,
-   "il": ""
-  },
   {
    "id": "gib138",
    "kurum": "Gelir İdaresi Başkanlığı",
