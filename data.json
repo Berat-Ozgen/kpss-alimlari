@@ -1,24 +1,15 @@
 {
- "guncelleme": "2026-12-17 04:06",
+ "guncelleme": "2026-12-17 10:26",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-17 04:04",
+  "tarih": "2026-12-17 10:25",
   "ulasildi": true,
-  "yeni": 7,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
-  "baglanti": 55,
-  "yeniIdler": [
-   "m87278",
-   "m87277",
-   "m87273",
-   "m87272",
-   "m87271",
-   "m87270",
-   "rg-20261217-4-3"
-  ],
+  "baglanti": 54,
   "sonErisim": {
    "memurlar.net": "2026-12-17",
    "Resmî Gazete": "2026-12-17"
@@ -26,10 +17,10 @@
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
-  "ocrSayfa": 4,
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-17",
-  "hata": 0
+  "hata": 1
  },
  "bolumler": [
   {
