@@ -1,29 +1,31 @@
 {
- "guncelleme": "2026-12-18 02:11",
+ "guncelleme": "2026-12-18 05:32",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-18 02:05",
+  "tarih": "2026-12-18 05:30",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 3,
   "kaynaklar": {
    "memurlar.net": true,
-   "Resmî Gazete": false
+   "Resmî Gazete": true
   },
   "baglanti": 53,
   "yeniIdler": [
-   "m87286"
+   "rg-20261218-4-1",
+   "rg-20261218-4-4",
+   "rg-20261218-4-8"
   ],
   "sonErisim": {
    "memurlar.net": "2026-12-18",
-   "Resmî Gazete": "2026-12-17"
+   "Resmî Gazete": "2026-12-18"
   },
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
-  "ocrSayfa": 1,
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-18",
-  "hata": 4
+  "hata": 1
  },
  "bolumler": [
   {
@@ -3576,6 +3578,57 @@
    "ocr": true
   },
   {
+   "id": "rg-20261218-4-1",
+   "kurum": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P48"
+     ],
+     "min": 50
+    }
+   ],
+   "puan": "Puan türü: P48; en az 50 puan.",
+   "bas": "2027-01-01",
+   "bit": "2027-01-15",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Giriş sınavının yazılı aşaması 10 Nisan 2027 tarihinde sabah 1 (bir) ve öğleden sonra 2",
+   "sartlar": [
+    "internet sitesinde (www.hmb.gov.tr) sınav tarihinden en az 15 (on beş) gün önce ilan edilecektir.",
+    "2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olması (01/01/1992 tarihinde veya bu tarihten",
+    "Bakanlık resmi internet sitesinde (www.hmb.gov.tr) sınav tarihinden en az 15 (on beş) gün önce",
+    "belgesi ile birlikte kimlik tespitinde kullanılmak üzere nüfus cüzdanı veya sürücü belgesi gibi",
+    "tam puan üzerinden en az 50 (elli) puan alınması ve tüm sınav konu gruplarının ortalama notunun"
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ],
+    "kanit": {
+     "yas": "2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olması (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak), e) Daha önce giriş sınavına katılmamış veya en fazla iki kez katılmış olması, f)…",
+     "bolum": "a) 657 sayılı devlet memurları kanunu’nun 48’inci maddesinde yer alan genel şartları taşıması, b) en az dört yıllık lisans eğitimi veren iktisat, siyasal bilgiler, işletme, iktisadi ve idarî bilimler fakültelerinden ya da bunlara denkliği yükseköğretim kurulu tarafından kabul edilen yurt içi veya…"
+    }
+   },
+   "il": "",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
+  },
+  {
    "id": "gib40",
    "kurum": "Gelir İdaresi Başkanlığı",
    "unvan": "Devlet gelir uzman yardımcısı",
@@ -3826,6 +3879,50 @@
    "ocr": true
   },
   {
+   "id": "rg-20261218-4-4",
+   "kurum": "Adıyaman Belediye Başkanlığı",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 65
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 65 puan.",
+   "bas": "2027-01-25",
+   "bit": "2027-01-27",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Memur kadroları alımı için sözlü sınav 22/02/2027 tarihinde saat 10:00’da başlamak",
+   "sartlar": [
+    "tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici",
+    "sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "osym",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Mimarlık"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "1 mimar th 6 3 lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak."
+    }
+   },
+   "il": "Adıyaman",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
+  },
+  {
    "id": "m87243",
    "kurum": "Mersin Büyükşehir Belediyesi",
    "unvan": "İtfaiye eri",
@@ -3875,6 +3972,48 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5
+  },
+  {
+   "id": "rg-20261218-4-8",
+   "kurum": "Mersin Büyükşehir Belediye Başkanlığı",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2027-02-15",
+   "bit": "2027-02-19",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Yazılı sınav",
+   "sartlar": [
+    "birinden mezun olmak,",
+    "metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kilogramdan fazla fark olmaması, (Boy ve",
+    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+    "tablonun nitelik kısmında belirtilen en az (C) sınıfı sürücü belgesine sahip olmak.",
+    "ç) Sürücü belgesinin fotokopisi veya barkodlu/karekodlu geçici sürücü belgesi, (Aslı ibraz"
+   ],
+   "pl": "edevlet",
+   "sv": "Yazılı sınav",
+   "kosul": {
+    "yasMax": 30,
+    "kanit": {
+     "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
+    }
+   },
+   "il": "Mersin",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
   },
   {
    "id": "m87271",
