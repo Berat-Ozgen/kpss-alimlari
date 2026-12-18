@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-18 11:54",
+ "guncelleme": "2026-12-18 18:43",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-18 11:48",
+  "tarih": "2026-12-18 18:42",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
-   "Resmî Gazete": false
+   "Resmî Gazete": true
   },
   "baglanti": 52,
   "sonErisim": {
@@ -20,7 +20,7 @@
   "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-18",
-  "hata": 4
+  "hata": 2
  },
  "bolumler": [
   {
