@@ -1,25 +1,29 @@
 {
- "guncelleme": "2026-12-18 23:27",
+ "guncelleme": "2026-12-19 02:56",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-18 23:27",
+  "tarih": "2026-12-19 02:54",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 2,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
-  "baglanti": 52,
+  "baglanti": 25,
+  "yeniIdler": [
+   "rg-20261219-4-11",
+   "rg-20261219-4-12"
+  ],
   "sonErisim": {
-   "memurlar.net": "2026-12-18",
-   "Resmî Gazete": "2026-12-18"
+   "memurlar.net": "2026-12-19",
+   "Resmî Gazete": "2026-12-19"
   },
-  "kontrol": 17,
+  "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 0,
   "ocrSayfa": 0,
   "duyuru": 0,
-  "sonYeni": "2026-12-18",
+  "sonYeni": "2026-12-19",
   "hata": 2
  },
  "bolumler": [
@@ -3773,6 +3777,52 @@
    "ocr": true
   },
   {
+   "id": "rg-20261219-4-11",
+   "kurum": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı",
+   "unvan": "Sözleşmeli personel",
+   "kisi": null,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-01-20",
+   "bit": "2027-01-22",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "programından mezun olmak.",
+    "mezun olmak.",
+    "tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici",
+    "sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+   ],
+   "pl": "osym",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "İnşaat Mühendisliği",
+     "Harita Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+    }
+   },
+   "il": "Afyonkarahisar",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
+  },
+  {
    "id": "m87173",
    "kurum": "Safranbolu Belediyesi",
    "unvan": "Sözleşmeli",
@@ -3913,6 +3963,83 @@
    },
    "il": "Adıyaman",
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
+  },
+  {
+   "id": "rg-20261219-4-12",
+   "kurum": "Konya Büyükşehir Belediye Başkanlığı",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2027-01-25",
+   "bit": "2027-02-11",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "mezun olmak,",
+    "birinden mezun olmak,",
+    "tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici",
+    "sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+   ],
+   "pl": "osym",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "bolum": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "Kimya",
+     "Mimarlık",
+     "Peyzaj Mimarlığı",
+     "Mütercim-Tercümanlık",
+     "Bilgisayar Programcılığı",
+     "Bilgisayar Teknolojisi",
+     "Elektrik",
+     "İnşaat Teknolojisi",
+     "Makine",
+     "İktisat",
+     "İşletme",
+     "Siyaset Bilimi",
+     "Hukuk",
+     "Büro Yönetimi ve Yönetici Asistanlığı",
+     "Adalet",
+     "Yerel Yönetimler",
+     "Mekatronik Mühendisliği",
+     "Otomotiv",
+     "Mekatronik",
+     "Elektronik Teknolojisi"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…",
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programlarının birinden mezun olmak,"
+    }
+   },
+   "il": "Konya",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true
