@@ -1,26 +1,26 @@
 {
- "guncelleme": "2026-12-19 22:21",
+ "guncelleme": "2026-12-20 01:31",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-19 22:19",
+  "tarih": "2026-12-20 01:25",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
-   "memurlar.net": true,
+   "memurlar.net": false,
    "Resmî Gazete": true
   },
-  "baglanti": 36,
+  "baglanti": 0,
+  "yeniIdler": [
+   "rg-20261220-4-2"
+  ],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
-   "Resmî Gazete": "2026-12-19"
+   "Resmî Gazete": "2026-12-20"
   },
-  "kontrol": 30,
-  "degisen": 0,
-  "tamOkunan": 0,
   "ocrSayfa": 0,
   "duyuru": 0,
-  "sonYeni": "2026-12-19",
-  "hata": 2
+  "sonYeni": "2026-12-20",
+  "hata": 4
  },
  "bolumler": [
   {
@@ -405,53 +405,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "gib138",
-   "kurum": "Gelir İdaresi Başkanlığı",
-   "unvan": "Hizmetli, şoför, tekniker, avukat, koruma ve güvenlik görevlisi",
-   "kisi": 138,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 70
-    }
-   ],
-   "puan": "2026 KPSS, ilgili puan türünde en az 70.",
-   "bas": "2026-12-02",
-   "bit": "2026-12-09 17:00",
-   "yer": "Kariyer Kapısı (e-Devlet)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.milligazete.com.tr/2026-kamu-personel-alimi-basladi-kpss-50-60-ve-70-puanla-hangi-kurumlar-memur-alacak-kadrolar-neler-basvurular-nereden-yapilacak",
-   "kAd": "Milli Gazete",
-   "sinav": "Sözlü sınav Ankara'da, aralığın son haftası; KPSS sırasıyla çağrılır.",
-   "sartlar": [
-    "Dağılım: hizmetli 45, şoför 27, tekniker 23, avukat 22, koruma ve güvenlik 21."
-   ],
-   "not": "Başvurular kapandı; sözlü sınav listesini takip et.",
-   "pl": "kk",
-   "sv": "Sözlü sınav",
-   "mno": "87106",
-   "kosul": {},
-   "il": ""
-  },
   {
    "id": "m87101",
    "kurum": "Selçuk Üniversitesi",
@@ -4319,7 +4272,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
+   "k2Ad": "Resmî Gazete"
   }
  ]
 }

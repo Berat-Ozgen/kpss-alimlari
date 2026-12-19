@@ -19,7 +19,7 @@
 },
 "erisim": {
 "memurlar.net": "2026-12-19",
-"Resmî Gazete": "2026-12-19"
+"Resmî Gazete": "2026-12-20"
 },
 "h": {
 "tob24": {
@@ -2313,39 +2313,6 @@
 "oto": true,
 "ver": 3
 },
-"m87031": {
-"id": "m87031",
-"kurum": "Bartın Üniversitesi",
-"unvan": "Sözleşmeli Personel",
-"kisi": 1,
-"tur": "Sözleşmeli (4/B)",
-"req": [
-{
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": null
-}
-],
-"puan": "Puan türü: P93; taban puan ilan metninde.",
-"bas": "2026-11-20",
-"bit": "2026-12-04",
-"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-"basvuru": "https://kariyerkapisi.gov.tr/isealim",
-"sinav": "Sınavsız",
-"sartlar": [
-"7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak."
-],
-"pl": "kk",
-"sv": "Sınavsız",
-"kosul": {},
-"kaynak": "https://ilan.memurlar.net/ilan/87031/",
-"kAd": "memurlar.net",
-"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-"oto": true,
-"ver": 3
-},
 "m87027": {
 "id": "m87027",
 "kurum": "İçişleri Bakanlığı",
@@ -3724,9 +3691,71 @@
 "kAd": "Resmî Gazete",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true
+},
+"rg-20261220-4-2": {
+"id": "rg-20261220-4-2",
+"kurum": "İstanbul İli Kadıköy Belediye Başkanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+}
+],
+"puan": "Puan türü ilan metninde; en az 60 puan.",
+"bas": "2026-12-20",
+"bit": "2027-03-19",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Sözlü + uygulamalı",
+"sartlar": [
+"1 Zabıta Memuru GİH 10 9 -Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak.",
+"2 Zabıta Memuru GİH 10 2 -Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak.",
+"3 Zabıta Memuru GİH 9 8 -Herhangi bir önlisans programından mezun olmak. -En az (A2) sınıfı sürücü belgesine sahip olmak.",
+"4 Zabıta Memuru GİH 9 2 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak.",
+"siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak."
+],
+"pl": "osym",
+"sv": "Sözlü + uygulamalı",
+"kosul": {
+"yasMax": 30,
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Yerel Yönetimler"
+],
+"bolumAcik": true,
+"bolumKismi": true,
+"kanit": {
+"yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…",
+"bolum": "3 Zabıta Memuru GİH 9 8 -Herhangi bir önlisans programından mezun olmak."
 }
 },
-"sonYeni": "2026-12-19",
+"il": "İstanbul",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+}
+},
+"sonYeni": "2026-12-20",
 "geriDoldurma": "2026-12-14",
 "tam": {
 "tob24": {
@@ -4774,5 +4803,5 @@
 }
 }
 },
-"sonRG": "2026-12-19T22:20+03:00"
+"sonRG": "2026-12-20T01:31+03:00"
 }
