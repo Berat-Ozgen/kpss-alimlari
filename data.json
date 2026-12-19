@@ -1,19 +1,15 @@
 {
- "guncelleme": "2026-12-19 02:56",
+ "guncelleme": "2026-12-19 07:55",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-19 02:54",
+  "tarih": "2026-12-19 07:54",
   "ulasildi": true,
-  "yeni": 2,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true
   },
-  "baglanti": 25,
-  "yeniIdler": [
-   "rg-20261219-4-11",
-   "rg-20261219-4-12"
-  ],
+  "baglanti": 36,
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-19"
