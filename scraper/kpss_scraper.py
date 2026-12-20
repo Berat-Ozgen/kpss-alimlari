@@ -1276,9 +1276,11 @@ def _kaynak_sira(x: dict):
 
 
 def ayni_kaynak(x: dict, y: dict) -> bool:
-    """İkisi de Resmî Gazete ya da ikisi de ilan.gov.tr kaydı mı? (Aynı kaynaktaki iki kayıt ayrı ilandır.)"""
+    """İkisi de Resmî Gazete ya da ikisi de ilan.gov.tr kaydı mı? Aynı kaynaktaki iki kayıt ayrı ilandır
+    (TPAO'nun bölge bölge ilanları gibi); yalnızca unvan ve kişi sayısı da aynıysa tekrar yayımlanmış sayılır."""
     a, b = x.get("id", ""), y.get("id", "")
-    return (a.startswith("rg-") and b.startswith("rg-")) or (a.startswith("ilg-") and b.startswith("ilg-"))
+    ayni = (a.startswith("rg-") and b.startswith("rg-")) or (a.startswith("ilg-") and b.startswith("ilg-"))
+    return ayni and (x.get("unvan"), x.get("kisi")) != (y.get("unvan"), y.get("kisi"))
 
 
 def zenginlestir(es: dict, x: dict):

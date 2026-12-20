@@ -169,7 +169,10 @@ def birlestirme_testleri():
     x = v["ilanlar"][0]
     kontrol("Birleştirme: memurlar.net ana kayıt, ikinci bağlantı Resmî Gazete",
             len(v["ilanlar"]) == 1 and x["id"] == "m400100" and x.get("k2Ad") == "Resmî Gazete", (len(v["ilanlar"]), x["id"], x.get("k2Ad")))
-    ikinci = dict(ilg, id="ilg-2330447", kaynak=k.ILG + "/ilan/2330447/x")
+    tekrar = dict(ilg, id="ilg-2330450", kaynak=k.ILG + "/ilan/2330450/x")
+    v = k.birlestir([], [ilg, tekrar], {"yeni": 0})
+    kontrol("Birleştirme: aynı ilanın aynı kaynakta tekrar yayımı tek kayıt", len(v["ilanlar"]) == 1, [x["id"] for x in v["ilanlar"]])
+    ikinci = dict(ilg, id="ilg-2330447", kaynak=k.ILG + "/ilan/2330447/x", unvan="Mühendis", kisi=2)
     v = k.birlestir([], [ilg, ikinci], {"yeni": 0})
     kontrol("Birleştirme: aynı kaynaktaki iki ayrı ilan (aynı kurum, aynı tarihler) birleştirilmez", len(v["ilanlar"]) == 2,
             [x["id"] for x in v["ilanlar"]])
