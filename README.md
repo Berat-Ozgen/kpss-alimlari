@@ -2,7 +2,7 @@
 
 **Site:** https://berat-ozgen.github.io/kpss-alimlari/
 
-KPSS şartlı kamu personel ilanlarını tek sayfada toplar. Siteyi ücretsiz **GitHub Pages** barındırır. Her sabah ücretsiz **GitHub Actions** çalışır: ilan.memurlar.net'in günlük arşivinden (Resmî Gazete ve kurum ilanları) yeni ilanları bulur, KPSS şartı olanları ayıklar ve listeyi günceller. Claude'a ya da herhangi bir ücretli hizmete bağlı değildir.
+KPSS şartlı kamu personel ilanlarını tek sayfada toplar. Siteyi ücretsiz **GitHub Pages** barındırır. 20 dakikada bir ücretsiz **GitHub Actions** çalışır: üç kaynaktan yeni ilanları bulur: ilan.memurlar.net günlük arşivi, Resmî Gazete "Çeşitli İlânlar" bölümü ve ilan.gov.tr personel alımı ilanları (Basın İlan Kurumu portalı, Devlet Personel Başkanlığı kaynaklı resmî metinler); KPSS şartı olanları ayıklar ve listeyi günceller. Claude'a ya da herhangi bir ücretli hizmete bağlı değildir.
 
 ## Telefona uygulama gibi ekleme
 
@@ -56,6 +56,6 @@ python -m http.server 8000              # sonra tarayıcıda http://localhost:80
 
 ## Sınırlamalar
 
-- Yalnızca ilan.memurlar.net arşivine düşen ilanları bulur. ÖSYM'nin KPSS merkezi yerleştirme kılavuzları gibi duyuruları `manual.json`'a elle eklemek en sağlamıdır.
+- Yalnızca bu üç kaynağa düşen ilanları bulur. Kariyer Kapısı'nın ilan listesine otomatik erişilemediği için o site taranmıyor. ÖSYM'nin KPSS merkezi yerleştirme kılavuzları gibi duyuruları `manual.json`'a elle eklemek en sağlamıdır.
 - Metinden otomatik çıkarılan bilgiler (özellikle başlangıç tarihi ve taban puan) hatalı olabilir. Başvurmadan önce her zaman resmî ilan metnini oku.
 - Bu site resmî bir kaynak değildir. ilan.memurlar.net içeriği kendi sahiplerine aittir; site yalnızca kısa özet ve bağlantı gösterir. Kişisel kullanım içindir.
