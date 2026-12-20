@@ -1,24 +1,27 @@
 {
- "guncelleme": "2026-12-20 20:58",
+ "guncelleme": "2026-12-21 00:27",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-20 20:57",
+  "tarih": "2026-12-21 00:26",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
   "baglanti": 0,
+  "yeniIdler": [
+   "rg-20261221-4-10"
+  ],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
-   "Resmî Gazete": "2026-12-20",
-   "ilan.gov.tr": "2026-12-20"
+   "Resmî Gazete": "2026-12-21",
+   "ilan.gov.tr": "2026-12-21"
   },
   "ocrSayfa": 0,
   "duyuru": 0,
-  "sonYeni": "2026-12-20",
+  "sonYeni": "2026-12-21",
   "hata": 4
  },
  "bolumler": [
@@ -5782,6 +5785,63 @@
      "min": 60
     }
    ]
+  },
+  {
+   "id": "rg-20261221-4-10",
+   "kurum": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 3,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P93, P94; taban puan ilan metninde.",
+   "bas": "2026-12-21",
+   "bit": "2027-01-05",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "-Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak,",
+    "Sınavının KPSS (B) Grubu için KPSSP93 puan türünden en az 60 ve daha yukarı puan almak kaydıyla,",
+    "-Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak,",
+    "- Boy uzunluğu 160 cm’den kısa olmamak, boy uzunluğunun cm cinsinden son 2 rakamı ile kilosu arasındaki",
+    "uzunluğu 165 cm ise kilosu en fazla 65+15=80 kg ve en az 65-13= 52 kg olmalıdır.)"
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "yasMax": 35,
+    "yasMin": 18,
+    "bolum": [
+     "Özel Güvenlik ve Koruma"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "D",
+    "kanit": {
+     "yas": "-Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak,",
+     "bolum": "-Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak,",
+     "ehliyet": "-Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak,"
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
   },
   {
    "id": "m87169",
