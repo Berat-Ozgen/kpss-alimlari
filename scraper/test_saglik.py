@@ -61,6 +61,11 @@ def main():
     kontrol("memurlar.net'e ulaşılamaması yakalanıyor", any("memurlar.net'e ulaşılamadı" in s for s in S.sorunlari_bul(kotu, "success")))
     bos = {**IYI, "durum": {**IYI["durum"], "baglanti": 0}}
     kontrol("Site yapısı değişikliği yakalanıyor", any("yapısı" in s for s in S.sorunlari_bul(bos, "success")))
+    ilg = {**IYI, "durum": {**IYI["durum"], "kaynaklar": {"memurlar.net": True, "ilan.gov.tr": False},
+                            "sonErisim": {"memurlar.net": "2026-12-20", "ilan.gov.tr": "2026-12-17"}}}
+    kontrol("ilan.gov.tr'ye günlerce ulaşılamaması yakalanıyor", any("ilan.gov.tr" in s for s in S.sorunlari_bul(ilg, "success")))
+    ilg1 = {**ilg, "durum": {**ilg["durum"], "sonErisim": {"memurlar.net": "2026-12-20", "ilan.gov.tr": "2026-12-19"}}}
+    kontrol("ilan.gov.tr'deki kısa kesinti sorun sayılmaz", S.sorunlari_bul(ilg1, "success") == [])
     eski = {**IYI, "durum": {**IYI["durum"], "sonYeni": "2026-12-05"}}
     kontrol("Uzun süre yeni ilan gelmemesi yakalanıyor", any("yeni ilan eklenmedi" in s for s in S.sorunlari_bul(eski, "success")))
 

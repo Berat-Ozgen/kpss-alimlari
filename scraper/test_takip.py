@@ -110,6 +110,10 @@ class SahteAg:
             status_code, text = 200, "User-agent: *\nDisallow: /ilan/yonet/\n"
         return R()
 
+    def json_al(self, url, govde=None, basliklar=None, **_):   # ilan.gov.tr: bu testlerde ilan yok
+        self.istekler.append(url)
+        return {"result": {"ads": []}} if govde is not None else None
+
     def al(self, url, ikili=False, sessiz404=False, deneme_sayisi=3, zaman=40):
         self.istekler.append(url)
         for anahtar, v in self.sayfalar.items():
@@ -257,7 +261,7 @@ def main():
     }
     v, ag = calistir(kok, sayfalar)
     ids = [x["id"] for x in v["ilanlar"]]
-    kontrol("Kaynak durumu", v["durum"]["kaynaklar"] == {"memurlar.net": True, "Resmî Gazete": True}, v["durum"])
+    kontrol("Kaynak durumu", v["durum"]["kaynaklar"] == {"memurlar.net": True, "Resmî Gazete": True, "ilan.gov.tr": True}, v["durum"])
     kontrol("Gazi tek kayıt (memurlar + RG birleşti)", sum(1 for x in v["ilanlar"] if "Gazi" in x["kurum"]) == 1, ids)
     gz = next((x for x in v["ilanlar"] if "Gazi" in x["kurum"]), {})
     kontrol("Gazi'ye Resmî Gazete linki eklendi", gz.get("kaynak2", "").endswith("20261214-4-8.pdf"), gz)
@@ -300,7 +304,7 @@ def main():
     v, ag = calistir(kok, {"/arsiv/2026/12/13/": ARSIV_13, "/ilan/90001/": GAZI_M, "/ilan/90002/": IPTAL_M})
     rg_istek = [u for u in ag.istekler if "resmigazete" in u]
     kontrol("RG yanıt vermeyince 3 istekte bırakıldı", len(rg_istek) == 3, rg_istek)
-    kontrol("RG erişilemedi ama liste yazıldı", v["durum"]["kaynaklar"] == {"memurlar.net": True, "Resmî Gazete": False}
+    kontrol("RG erişilemedi ama liste yazıldı", v["durum"]["kaynaklar"] == {"memurlar.net": True, "Resmî Gazete": False, "ilan.gov.tr": True}
             and any("Gazi" in x["kurum"] for x in v["ilanlar"]) and v["durum"]["sonErisim"].get("memurlar.net"), v["durum"])
     shutil.rmtree(kok)
 

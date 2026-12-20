@@ -47,6 +47,12 @@ def sorunlari_bul(veri: dict, tarama_sonuc: str) -> list:
                        + (" Site, GitHub sunucularını engellemiş olabilir." if d.get("not", "").startswith("memurlar.net erişimi") else ""))
     if kay.get("memurlar.net") and d.get("baglanti", 1) == 0:
         out.append("memurlar.net arşiv sayfalarında hiç ilan bağlantısı bulunamadı; sitenin sayfa yapısı değişmiş olabilir.")
+    if kay.get("ilan.gov.tr") is False:
+        g = son.get("ilan.gov.tr")
+        gun = (bugun() - dt.date.fromisoformat(g)).days if g else None
+        if gun is not None and gun >= ERISIM_GUN:
+            out.append(f"ilan.gov.tr personel ilanlarına {gun} gündür ulaşılamıyor (son başarılı erişim: {g}). "
+                       "Portalın API'si değişmiş ya da GitHub sunucularını engellemiş olabilir.")
     sy = d.get("sonYeni")
     if sy and (bugun() - dt.date.fromisoformat(sy)).days >= YENI_ILAN_GUN:
         out.append(f"{YENI_ILAN_GUN} gündür otomatik olarak yeni ilan eklenmedi (son: {sy}). "

@@ -262,8 +262,8 @@ def cikar(metin: str, bit: str = "", tek_kadro: bool = False) -> dict:
 
     # Sürücü belgesi
     for c in cs:
-        m = re.search(r"\b([a-e])\s*(?:\d\s*)?(?:sınıfı?|tipi)?\s*(?:sürücü belgesi|ehliyet)", c) or \
-            re.search(r"(sürücü belgesi|ehliyet)(e|ine)? sahip", c)
+        m = re.search(r"\(?\b([a-e])\)?\s*(?:\d\s*)?(?:sınıfı?|tipi)?\s*(?:sürücü belgesi|ehliyet)", c) or \
+            re.search(r"(sürücü belgesi|ehliyet)(ne|e|ine)? sahip", c)
         if m:
             sinif = m.group(1).upper() if len(m.group(1)) == 1 else "var"
             if "ehliyet" not in k or k["ehliyet"] == "var":
