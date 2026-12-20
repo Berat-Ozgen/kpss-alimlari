@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-20 03:47",
+ "guncelleme": "2026-12-20 03:54",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-20 03:45",
+  "tarih": "2026-12-20 03:52",
   "ulasildi": true,
   "yeni": 41,
   "kaynaklar": {
@@ -11,21 +11,7 @@
    "ilan.gov.tr": true
   },
   "baglanti": 0,
-  "yeniIdler": [
-   "ilg-2327558",
-   "ilg-2329050",
-   "ilg-2316219",
-   "ilg-2304234",
-   "ilg-2307820",
-   "ilg-2316160",
-   "ilg-2316148",
-   "ilg-2319321",
-   "ilg-2312483",
-   "ilg-2320946",
-   "ilg-2324522",
-   "ilg-2320918",
-   "ilg-2308476"
-  ],
+  "yeniIdler": [],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-20",
@@ -1291,8 +1277,8 @@
   },
   {
    "id": "ilg-2327558",
-   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (Tpao)",
-   "unvan": "Ambarcı (Kod.202T) (İŞKUR Kod/00009933612), Bakım Onarımcı (Kod.205T) (İŞKUR Kod/00009933785) ve 7 kadro daha",
+   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (TPAO)",
+   "unvan": "Ambarcı, Bakım Onarımcı ve 7 kadro daha",
    "kisi": 9,
    "tur": "Kadrolu memur",
    "req": [
@@ -1347,7 +1333,7 @@
    "oto": true,
    "kadrolar": [
     {
-     "ad": "Ambarcı (Kod.202T) (İŞKUR Kod/00009933612)",
+     "ad": "Ambarcı",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1369,7 +1355,7 @@
      "kisi": 1
     },
     {
-     "ad": "Bakım Onarımcı (Kod.205T) (İŞKUR Kod/00009933785)",
+     "ad": "Bakım Onarımcı",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1389,7 +1375,7 @@
      "kisi": 1
     },
     {
-     "ad": "Servis Görevlisi-B (Kod.206T) (İŞKUR Kod/00009933204)",
+     "ad": "Servis Görevlisi-B",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1410,7 +1396,7 @@
      "kisi": 1
     },
     {
-     "ad": "İnşaat Teknisyeni-B (Kod.207T) (İŞKUR Kod/00009933965)",
+     "ad": "İnşaat Teknisyeni-B",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1430,7 +1416,7 @@
      "kisi": 1
     },
     {
-     "ad": "İş Güvenliği Teknisyeni-B (Kod.209T) (İŞKUR Kod/00009933705)",
+     "ad": "İş Güvenliği Teknisyeni-B",
      "kosul": {
       "yasMax": 35,
       "ehliyet": "B",
@@ -1446,7 +1432,7 @@
      "kisi": 1
     },
     {
-     "ad": "Denetim ve Kontrol Sorumlusu (Kod.211T) (İŞKUR Kod/00009933925)",
+     "ad": "Denetim ve Kontrol Sorumlusu",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1466,7 +1452,7 @@
      "kisi": 1
     },
     {
-     "ad": "Sistem Destekçisi (Bilgi/İletişim Sistemleri) (Kod.212T) (İŞKUR Kod/00009933694)",
+     "ad": "Sistem Destekçisi (Bilgi/İletişim Sistemleri)",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1488,7 +1474,7 @@
      "kisi": 1
     },
     {
-     "ad": "İK Servis Görevlisi-B (Kod.216T) (İŞKUR Kod/00009934101)",
+     "ad": "İK Servis Görevlisi-B",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1509,7 +1495,7 @@
      "kisi": 1
     },
     {
-     "ad": "Muhasebe Servis Görevlisi-B (Kod.217T) (İŞKUR Kod/00009933817)",
+     "ad": "Muhasebe Servis Görevlisi-B",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1529,6 +1515,1641 @@
      "o": "Önlisans",
      "pt": [
       "P93"
+     ],
+     "kisi": 1
+    }
+   ],
+   "ver": 5
+  },
+  {
+   "id": "ilg-2327666",
+   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (TPAO)",
+   "unvan": "Üretim Operatör Yardımcısı, Ambarcı ve 4 kadro daha",
+   "kisi": 14,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P93; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-21",
+   "yer": "İlan metninde",
+   "basvuru": null,
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+    "Elektrik Makine Tamir ve Bakım, Endüstriyel Elektrik, Elektrik-Elektronik, Elektrik Enerjisi Üretim-İletim-Dağıtım, Gaz ve Tesisatı Teknolojisi, Doğalgaz ve Tesisatı Teknolojisi, Yapı Tesisat Teknolojisi Ön Lisans…",
+    "- B sınıfı sürücü belgesine sahip olmak,",
+    "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO)…",
+    "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak."
+   ],
+   "pl": "diger",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "İşletme",
+     "Otomotiv",
+     "Harita ve Kadastro",
+     "Metalurji ve Malzeme Mühendisliği",
+     "İnşaat Teknolojisi",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "Bilgisayar Programcılığı",
+     "Bilgisayar Teknolojisi",
+     "Elektronik Teknolojisi"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+     "bolum": "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO) programından birinden mezun olmak",
+     "ehliyet": "- B sınıfı sürücü belgesine sahip olmak,"
+    }
+   },
+   "il": "Şırnak",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2327666/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-sirnak-bolge-mudurlugunden-14-personel-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Üretim Operatör Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Kimya",
+       "Mekatronik Mühendisliği",
+       "Elektrik",
+       "Mekatronik"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: üretim operatör yardımcılğı işçinin bu işteki pozisyonu: üretim…",
+       "bolum": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: üretim operatör yardımcılğı işçinin bu işteki pozisyonu: üretim operatör yardımcısı (kod.200ş) (işkur kod/00009934115) işçide aranan yaş haddi (asgari,azami,yaş…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: şırnak ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 8
+    },
+    {
+     "ad": "Ambarcı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İşletme",
+       "Otomotiv"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: ambar işleri işçinin bu işteki pozisyonu: ambarcı (kod.202ş)…",
+       "bolum": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: ambar işleri işçinin bu işteki pozisyonu: ambarcı (kod.202ş) (işkur kod/00009933603) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle…",
+       "ehliyet": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: ambar işleri işçinin bu işteki pozisyonu: ambarcı (kod.202ş)…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Harita Teknisyeni-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Harita ve Kadastro"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: harita teknisyenliği işleri işçinin bu işteki pozisyonu: harita…",
+       "bolum": "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak.",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: şırnak ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Metalurji ve Malzeme Mühendisliği",
+       "Elektrik",
+       "Elektronik Teknolojisi",
+       "Otomotiv"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: büro ve teknik işler işçinin bu işteki pozisyonu: servis…",
+       "bolum": "Makine, Motor, İş Makineleri, Makine Metep, Makine Teknisyenliği, Makine Yağları ve Yağlama Teknolojisi, Talaşlı Üretim, Talaşsız Şekillendirme, Termik Santral Makineleri, Tesviye, Motor Otomotiv, Oto Elektrik-Elektronik, Oto Elektrik ve Elektroniği, Oto Motor Teknolojileri, Otobüs Tamir ve Bakım,…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: şırnak ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "İnşaat Teknisyeni-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İnşaat Teknolojisi"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: inşaat teknisyenliği işleri işçinin bu işteki pozisyonu: inşaat…",
+       "bolum": "İnşaat Teknolojisi, Altyapı, İnşaat, İnşaat Teknikerliği, Yapı Tesisat Teknolojisi, Yapı Donatım Teknolojisi, Yapı Donatımı Teknolojisi, Yapı, Sıhhi Tesisat, Tesisat Teknolojisi, İnşaat Yapı, Yapı İnşaat Ön Lisans (MYO) programından birinden mezun olmak.",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: şırnak ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Sistem Destekçisi (Bilgi/İletişim Sistemleri)",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Elektronik ve Haberleşme Mühendisliği",
+       "Bilgisayar Programcılığı",
+       "Bilgisayar Teknolojisi",
+       "Elektronik Teknolojisi"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "şırnak bölge müdürlüğü/şırnak (sınav adresi adaylara ayrıca bildirilecektir.) kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: bilgisayar ve sistem işleri işçinin bu işteki pozisyonu: sistem…",
+       "bolum": "bilgisayar teknolojisi, bilişim sistemleri ve teknolojileri, bilgisayar donanımı, bilgisayar teknolojileri, bilgisayar teknolojileri ve bilişim sistemleri, bilgisayar teknolojileri ve yönetimi, bilgisayar ve enformasyon sistemleri, bilgisayar teknolojisi ve programlama, bilgisayar programcılığı,…",
+       "ehliyet": "bilgisayar teknolojisi, bilişim sistemleri ve teknolojileri, bilgisayar donanımı, bilgisayar teknolojileri, bilgisayar teknolojileri ve bilişim sistemleri, bilgisayar teknolojileri ve yönetimi,…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    }
+   ],
+   "ver": 5
+  },
+  {
+   "id": "ilg-2327674",
+   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (TPAO)",
+   "unvan": "Üretim Operatör Yardımcısı",
+   "kisi": 5,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P93; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-21",
+   "yer": "İlan metninde",
+   "basvuru": null,
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+    "Elektrik Makine Tamir ve Bakım, Endüstriyel Elektrik, Elektrik-Elektronik, Elektrik Enerjisi Üretim-İletim-Dağıtım, Gaz ve Tesisatı Teknolojisi, Doğalgaz ve Tesisatı Teknolojisi, Yapı Tesisat Teknolojisi Ön Lisans…",
+    "- B sınıfı sürücü belgesine sahip olmak,"
+   ],
+   "pl": "diger",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+     "ehliyet": "- B sınıfı sürücü belgesine sahip olmak,"
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2327674/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-5-personel-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
+   "id": "ilg-2327724",
+   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (TPAO)",
+   "unvan": "Harita Teknisyeni-B, İK Servis Görevlisi-B, Muhasebe Servis Görevlisi-B",
+   "kisi": 3,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P93; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-21",
+   "yer": "İlan metninde",
+   "basvuru": null,
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+    "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak.",
+    "- B sınıfı sürücü belgesine sahip olmak,",
+    "Kaynakları, Personel Yönetimi, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme, Endüstriyel Yönetim, Girişimcilik ve Proje Yönetim, Girişimcilik ve Proje Yönetim Asistanlığı, İş İdaresi, Sevk ve İdare, Ticaret…",
+    "Muhasebe ve Vergi Uygulamaları, Bilgisayar Destekli Muhasebe, Bilgisayarlı Muhasebe, Bilgisayarlı Muhasebe ve Vergi Uygulamaları, İşletme Muhasebe, Muhasebe, Muhasebe ve Finans, Muhasebe ve Finansman, Muhasebe ve…"
+   ],
+   "pl": "diger",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "Harita ve Kadastro",
+     "İşletme",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "Muhasebe ve Vergi Uygulamaları"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+     "bolum": "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak.",
+     "ehliyet": "- B sınıfı sürücü belgesine sahip olmak,"
+    }
+   },
+   "il": "Batman",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2327724/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-batman-bolge-mudurlugunden-3-personel-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Harita Teknisyeni-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Harita ve Kadastro"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "batman bölge müdürlüğü site mahallesi 72100/batman kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: harita teknisyenliği işleri işçinin bu işteki pozisyonu: harita teknisyeni-b (kod.204b)…",
+       "bolum": "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak.",
+       "ehliyet": "ilan yeri: batman ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, - microsoft office uygulamalarını iyi derecede kullanabilmek…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "İK Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İşletme",
+       "Büro Yönetimi ve Yönetici Asistanlığı"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "batman bölge müdürlüğü site mahallesi 72100/batman kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: büro işleri işçinin bu işteki pozisyonu: ik servis görevlisi-b (kod.216b) (işkur…",
+       "bolum": "Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı, Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Ofis Teknolojileri ve Yönetimi, Sekreterlik, Yönetici Asistanlığı ve Ofis Yönetimi, İnsan Kaynakları Yönetimi, İnsan Kaynakları, Personel…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: batman ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Muhasebe Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Muhasebe ve Vergi Uygulamaları",
+       "İşletme",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "batman bölge müdürlüğü site mahallesi 72100/batman kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: muhasebe işleri işçinin bu işteki pozisyonu: muhasebe servis görevlisi-b (kod.217b) (işkur…",
+       "bolum": "batman bölge müdürlüğü site mahallesi 72100/batman kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: muhasebe işleri işçinin bu işteki pozisyonu: muhasebe servis görevlisi-b (kod.217b) (işkur kod/00009933780) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35…",
+       "ehliyet": "muhasebe ve vergi uygulamaları, bilgisayar destekli muhasebe, bilgisayarlı muhasebe, bilgisayarlı muhasebe ve vergi uygulamaları, işletme muhasebe, muhasebe, muhasebe ve finans, muhasebe ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    }
+   ],
+   "ver": 5
+  },
+  {
+   "id": "ilg-2327733",
+   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (TPAO)",
+   "unvan": "Elektrikçi, Ambarcı ve 9 kadro daha",
+   "kisi": 23,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P93; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-21",
+   "yer": "İlan metninde",
+   "basvuru": null,
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+    "Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel Elektrik, Elektrik Enerjisi Üretim-İletim-Dağıtım, Ön Lisans (MYO) programından birinden mezun olmak.",
+    "- B sınıfı sürücü belgesine sahip olmak,",
+    "Teknolojileri, Otobüs Tamir ve Bakım, Otomotiv, Otomotiv Endüstrisi, Otomotiv Metep, Otomotiv Satış Sonrası Hizmet, Otomotiv Tasarım ve İmalat, İşletme, İşletmecilik, İşletme Yönetimi, Genel İşletme Ön Lisans (MYO)…",
+    "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak."
+   ],
+   "pl": "diger",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "Elektrik",
+     "İşletme",
+     "Otomotiv",
+     "Harita ve Kadastro",
+     "Bilgisayar Programcılığı",
+     "Bilgisayar Teknolojisi",
+     "Kimya",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "Muhasebe ve Vergi Uygulamaları"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+     "bolum": "Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel Elektrik, Elektrik Enerjisi Üretim-İletim-Dağıtım, Ön Lisans (MYO) programından birinden mezun olmak.",
+     "ehliyet": "- B sınıfı sürücü belgesine sahip olmak,"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2327733/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden23-personel-alimi-hakkinda-duyuru",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Elektrikçi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Elektrik"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: elektrik işleri işçinin bu işteki pozisyonu: elektrikçi (kod.201m) (işkur kod/00009933182) işçide aranan yaş haddi…",
+       "bolum": "Elektrik, Elektrik Teknolojisi, Elektrik Makineleri Bakım ve Onarımı, Elektrik Makine Tamir ve Bakım, Endüstriyel Elektrik, Elektrik Enerjisi Üretim-İletim-Dağıtım, Ön Lisans (MYO) programından birinden mezun olmak.",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Ambarcı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İşletme",
+       "Otomotiv"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: ambar işleri işçinin bu işteki pozisyonu: ambarcı (kod.202m) (işkur kod/00009933512) işçide aranan yaş haddi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: ambar işleri işçinin bu işteki pozisyonu: ambarcı (kod.202m) (işkur kod/00009933512) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim (asgari veya azami…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: ambar işleri işçinin bu işteki pozisyonu: ambarcı (kod.202m) (işkur kod/00009933512) işçide aranan yaş haddi…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Harita Teknisyeni-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Harita ve Kadastro"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: harita teknisyenliği işleri işçinin bu işteki pozisyonu: harita teknisyeni-b (kod.204m) (işkur kod/00009933819) işçide…",
+       "bolum": "Harita ve Kadastro, Harita Kadastro, Harita, Harita Teknikerliği, Harita ve Maden Ölçme Ön Lisans (MYO) programından birinden mezun olmak.",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "İK Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İşletme",
+       "Büro Yönetimi ve Yönetici Asistanlığı"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: büro işleri işçinin bu işteki pozisyonu: ik servis görevlisi-b (kod.216m) (işkur kod/00009933789) işçide aranan yaş…",
+       "bolum": "Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı, Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Ofis Teknolojileri ve Yönetimi, Sekreterlik, Yönetici Asistanlığı ve Ofis Yönetimi, İnsan Kaynakları Yönetimi, İnsan Kaynakları, Personel…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İşletme",
+       "Büro Yönetimi ve Yönetici Asistanlığı"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: büro işleri işçinin bu işteki pozisyonu: servis görevlisi-b (kod.206m) (işkur kod/00009933358) işçide aranan yaş haddi…",
+       "bolum": "Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı, Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Ofis Teknolojileri ve Yönetimi, Sekreterlik, Yönetici Asistanlığı ve Ofis Yönetimi, İnsan Kaynakları Yönetimi, İnsan Kaynakları, Personel…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 7
+    },
+    {
+     "ad": "Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: büro işleri işçinin bu işteki pozisyonu: servis görevlisi-b (kod.206.1m) (işkur kod/00009933369) işçide aranan yaş haddi…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Tesisatçı-B",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: tesisat işleri işçinin bu işteki pozisyonu: tesisatçı-b (kod.208m) (işkur kod/00009933670) işçide aranan yaş haddi…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "İş Güvenliği Teknisyeni-B",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: iş güvenliği tedbirlerinin alınmasına yönelik kontrol ve takibini yapmak işçinin bu işteki pozisyonu: iş güvenliği…",
+       "ehliyet": "işçide tecrübe aranıyorsa aranan tecrübe süresi: --- ilan yeri: ankara ili düzeyinde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Sistem Destekçisi (Bilgi/İletişim Sistemleri)",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Bilgisayar Programcılığı",
+       "Bilgisayar Teknolojisi"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: bilgisayar ve sistem işleri işçinin bu işteki pozisyonu: sistem destekçisi (bilgi/iletişim sistemleri) (kod.212m) (işkur…",
+       "bolum": "bilgisayar teknolojisi, bilişim sistemleri ve teknolojileri, bilgisayar donanımı, bilgisayar teknolojileri, bilgisayar teknolojileri ve bilişim sistemleri, bilgisayar teknolojileri ve yönetimi, bilgisayar ve enformasyon sistemleri, bilgisayar teknolojisi ve programlama, bilgisayar programcılığı ön…",
+       "ehliyet": "bilgisayar teknolojisi, bilişim sistemleri ve teknolojileri, bilgisayar donanımı, bilgisayar teknolojileri, bilgisayar teknolojileri ve bilişim sistemleri, bilgisayar teknolojileri ve yönetimi,…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Arşivci-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Kimya",
+       "Bilgisayar Teknolojisi"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: arşiv işleri işçinin bu işteki pozisyonu: arşivci-b (kod.213m) (işkur kod/00009933650) işçide aranan yaş haddi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: arşiv işleri işçinin bu işteki pozisyonu: arşivci-b (kod.213m) (işkur kod/00009933650) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim (asgari veya…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: arşiv işleri işçinin bu işteki pozisyonu: arşivci-b (kod.213m) (işkur kod/00009933650) işçide aranan yaş haddi…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Muhasebe Servis Görevlisi-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Muhasebe ve Vergi Uygulamaları",
+       "İşletme",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: muhasebe işleri işçinin bu işteki pozisyonu: muhasebe servis görevlisi-b (kod.217m) (işkur kod/00009933698) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: muhasebe işleri işçinin bu işteki pozisyonu: muhasebe servis görevlisi-b (kod.217m) (işkur kod/00009933698) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "muhasebe ve vergi uygulamaları, bilgisayar destekli muhasebe, bilgisayarlı muhasebe, bilgisayarlı muhasebe ve vergi uygulamaları, işletme muhasebe, muhasebe, muhasebe ve finans, muhasebe ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Laboratuvar Teknisyeni-B",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Kimya"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: laboratuvar işleri işçinin bu işteki pozisyonu: laboratuvar teknisyeni-b (kod.224m) (işkur kod/00009933928) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: laboratuvar işleri işçinin bu işteki pozisyonu: laboratuvar teknisyeni-b (kod.224m) (işkur kod/00009933928) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp93 istenilen elemanın işyerinde yapacağı iş: laboratuvar işleri işçinin bu işteki pozisyonu: laboratuvar teknisyeni-b (kod.224m) (işkur kod/00009933928) işçide…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "kisi": 4
+    }
+   ],
+   "ver": 5
+  },
+  {
+   "id": "ilg-2327734",
+   "kurum": "Türkiye Petrolleri Anonim Ortaklığı Genel Müdürlüğü (TPAO)",
+   "unvan": "Petrol ve Doğal Gaz Mühendisi, Jeoloji Mühendisi ve 14 kadro daha",
+   "kisi": 118,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P3; taban puan ilan metninde.",
+   "bas": "2026-12-15",
+   "bit": "2026-12-21",
+   "yer": "İlan metninde",
+   "basvuru": null,
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+    "Üniversitelerin Petrol veya Petrol ve Doğal Gaz Mühendisliği Lisans programından mezun olmak",
+    "- Eğitim öğretim dili %100 İngilizce olan üniversitelerin lisans programından mezun olmak ya da son başvuru tarihi itibarıyla geriye dönük son beş yıl içerisinde alınmış olmak kaydıyla, YDS/e-YDS İngilizce sınavından…",
+    "- B sınıfı sürücü belgesine sahip olmak,",
+    "Üniversitelerin Jeoloji Mühendisliği Lisans programından mezun olmak"
+   ],
+   "pl": "diger",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "Jeoloji Mühendisliği",
+     "Jeofizik Mühendisliği",
+     "Makine Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "İnşaat Mühendisliği",
+     "Harita Mühendisliği",
+     "Endüstri Mühendisliği",
+     "Çevre Mühendisliği",
+     "Bilgisayar Mühendisliği",
+     "Enerji Sistemleri Mühendisliği",
+     "Hukuk",
+     "Kimya Mühendisliği",
+     "Ziraat Mühendisliği",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Maliye",
+     "Bankacılık ve Finans",
+     "Ekonometri",
+     "Uluslararası Ticaret",
+     "Beslenme ve Diyetetik"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "Sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,",
+     "bolum": "Üniversitelerin Jeoloji Mühendisliği Lisans programından mezun olmak",
+     "ehliyet": "- B sınıfı sürücü belgesine sahip olmak,"
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2327734/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tpao-genel-mudurlugunden-118-personel-alimi-hakkinda-duyuru",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Petrol ve Doğal Gaz Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: petrol ve doğal gaz mühendisliği işçinin bu işteki pozisyonu: petrol ve doğal gaz mühendisi (kod.100m) (işkur…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 7
+    },
+    {
+     "ad": "Petrol ve Doğal Gaz Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: petrol ve doğal gaz mühendisliği işçinin bu işteki pozisyonu: petrol ve doğal gaz mühendisi (kod.100.1m) (işkur…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 4
+    },
+    {
+     "ad": "Petrol ve Doğal Gaz Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: petrol ve doğal gaz mühendisliği işçinin bu işteki pozisyonu: petrol ve doğal gaz mühendisi (kod.100.2m) (işkur…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Petrol ve Doğal Gaz Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: petrol ve doğal gaz mühendisliği işçinin bu işteki pozisyonu: petrol ve doğal gaz mühendisi (kod.100.3m) (işkur…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 26
+    },
+    {
+     "ad": "Petrol ve Doğal Gaz Mühendisi",
+     "kosul": {
+      "ehliyet": "B",
+      "kanit": {
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: petrol ve doğal gaz mühendisliği işçinin bu işteki pozisyonu: petrol ve doğal gaz mühendisi (kod.100.4m) (işkur…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Petrol ve Doğal Gaz Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: petrol ve doğal gaz mühendisliği işçinin bu işteki pozisyonu: petrol ve doğal gaz mühendisi (kod.100.5m) (işkur…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Jeoloji Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Jeoloji Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101m) (işkur kod/00009933624) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101m) (işkur kod/00009933624) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101m) (işkur kod/00009933624) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 10
+    },
+    {
+     "ad": "Jeoloji Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Jeoloji Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101.1m) (işkur kod/00009933711) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101.1m) (işkur kod/00009933711) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 3
+    },
+    {
+     "ad": "Jeoloji Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Jeoloji Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101.2m) (işkur kod/00009933606) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101.2m) (işkur kod/00009933606) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeoloji mühendisliği işçinin bu işteki pozisyonu: jeoloji mühendisi (kod.101.2m) (işkur kod/00009933606) işçide aranan…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Jeofizik Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Jeofizik Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeofizik mühendisliği işçinin bu işteki pozisyonu: jeofizik mühendisi (kod.102m) (işkur kod/00009933778) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeofizik mühendisliği işçinin bu işteki pozisyonu: jeofizik mühendisi (kod.102m) (işkur kod/00009933778) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeofizik mühendisliği işçinin bu işteki pozisyonu: jeofizik mühendisi (kod.102m) (işkur kod/00009933778) işçide aranan…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 6
+    },
+    {
+     "ad": "Jeofizik Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Jeofizik Mühendisliği"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeofizik mühendisliği işçinin bu işteki pozisyonu: jeofizik mühendisi (kod.102.1m) (işkur kod/00009933704) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: jeofizik mühendisliği işçinin bu işteki pozisyonu: jeofizik mühendisi (kod.102.1m) (işkur kod/00009933704) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "ilan yeri: ulusal düzeyde işçide aranan diğer nitelikler: asıl şartlar: - tercih sebebi: - sismik yöntemler, sismik veri toplama veya sismik veri işleme alanlarından en az birinde deneyim sahibi…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Makine Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Makine Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: makine mühendisliği işçinin bu işteki pozisyonu: makine mühendisi (kod.103m) (işkur kod/00009933816) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: makine mühendisliği işçinin bu işteki pozisyonu: makine mühendisi (kod.103m) (işkur kod/00009933816) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: makine mühendisliği işçinin bu işteki pozisyonu: makine mühendisi (kod.103m) (işkur kod/00009933816) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 3
+    },
+    {
+     "ad": "Makine Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Makine Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: makine mühendisliği işçinin bu işteki pozisyonu: makine mühendisi (kod.103.1m) (işkur kod/00009933106) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: makine mühendisliği işçinin bu işteki pozisyonu: makine mühendisi (kod.103.1m) (işkur kod/00009933106) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Elektrik/Elektrik-Elektronik Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi (kod.105m)…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi (kod.105m) (işkur kod/00009933252) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi (kod.105m)…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Elektrik/Elektrik-Elektronik Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi (kod.105.1m) (işkur kod/00009933279) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Elektrik/Elektrik-Elektronik Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: elektrik/elektrik- elektronik mühendisliği işçinin bu işteki pozisyonu: elektrik/elektrik-elektronik mühendisi (kod.105.2m) (işkur kod/00009933284) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "İnşaat Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108m) (işkur kod/00009933691) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108m) (işkur kod/00009933691) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108m) (işkur kod/00009933691) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "İnşaat Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108.1m) (işkur kod/00009933764) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108.1m) (işkur kod/00009933764) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108.1m) (işkur kod/00009933764) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "İnşaat Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108.2m) (işkur kod/00009933699) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108.2m) (işkur kod/00009933699) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: inşaat mühendisliği işçinin bu işteki pozisyonu: inşaat mühendisi (kod.108.2m) (işkur kod/00009933699) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Harita Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Harita Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: harita mühendisliği işçinin bu işteki pozisyonu: harita mühendisi (kod.109m) (işkur kod/00009933734) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: harita mühendisliği işçinin bu işteki pozisyonu: harita mühendisi (kod.109m) (işkur kod/00009933734) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: harita mühendisliği işçinin bu işteki pozisyonu: harita mühendisi (kod.109m) (işkur kod/00009933734) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Harita Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Harita Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: harita mühendisliği işçinin bu işteki pozisyonu: harita mühendisi (kod.109.1m) (işkur kod/00009933653) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: harita mühendisliği işçinin bu işteki pozisyonu: harita mühendisi (kod.109.1m) (işkur kod/00009933653) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: harita mühendisliği işçinin bu işteki pozisyonu: harita mühendisi (kod.109.1m) (işkur kod/00009933653) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Endüstri Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Endüstri Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: endüstri mühendisliği işçinin bu işteki pozisyonu: endüstri mühendisi (kod.110m) (işkur kod/00009933220) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: endüstri mühendisliği işçinin bu işteki pozisyonu: endüstri mühendisi (kod.110m) (işkur kod/00009933220) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 3
+    },
+    {
+     "ad": "Endüstri Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Endüstri Mühendisliği"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: endüstri mühendisliği işçinin bu işteki pozisyonu: endüstri mühendisi (kod.110.1m) (işkur kod/00009933224) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: endüstri mühendisliği işçinin bu işteki pozisyonu: endüstri mühendisi (kod.110.1m) (işkur kod/00009933224) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Endüstri Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Endüstri Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: endüstri mühendisliği işçinin bu işteki pozisyonu: endüstri mühendisi (kod.110.2m) (işkur kod/00009933239) işçide aranan…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: endüstri mühendisliği işçinin bu işteki pozisyonu: endüstri mühendisi (kod.110.2m) (işkur kod/00009933239) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "- C Sınıfı İş Sağlığı ve Güvenliği Sertifikasına sahip olmak Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel,…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Çevre Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Çevre Mühendisliği"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: çevre mühendisliği işçinin bu işteki pozisyonu: çevre mühendisi (kod.112m) (işkur kod/00009933352) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: çevre mühendisliği işçinin bu işteki pozisyonu: çevre mühendisi (kod.112m) (işkur kod/00009933352) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Çevre Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Çevre Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: çevre mühendisliği işçinin bu işteki pozisyonu: çevre mühendisi (kod.112.1m) (işkur kod/00009933359) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: çevre mühendisliği işçinin bu işteki pozisyonu: çevre mühendisi (kod.112.1m) (işkur kod/00009933359) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Bilgisayar Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Bilgisayar Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113m) (işkur kod/00009933340) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113m) (işkur kod/00009933340) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "Tercih Sebebi: - Windows Server İşletim sistemi, Aktif Dizin Hizmeti ve Kimlik Yönetimi Uygulamaları ve E-posta Sistemleri hakkında tecrübe sahibi olmak, - B sınıfı sürücü belgesine sahip olmak, -…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Bilgisayar Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Bilgisayar Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.1m) (işkur kod/00009933172) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.1m) (işkur kod/00009933172) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "- B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Bilgisayar Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Bilgisayar Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.2m) (işkur kod/00009933167) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.2m) (işkur kod/00009933167) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "- B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.) - Windows Server İşletim sistemi, Aktif Dizin Hizmeti ve Kimlik…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Bilgisayar Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Bilgisayar Mühendisliği"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.3m) (işkur kod/00009933335) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.3m) (işkur kod/00009933335) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "Tercih Sebebi: - Mühendislik problemlerine yönelik algoritmalar tasarlama, uygulama ve performans açısından iyileştirme becerisine sahip olmak, - ASP.NET Core, EF Core, React ve Git teknolojilerine…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Bilgisayar Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Bilgisayar Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.4m) (işkur kod/00009933164) işçide…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: bilgisayar mühendisliği işçinin bu işteki pozisyonu: bilgisayar mühendisi (kod.113.4m) (işkur kod/00009933164) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak,…",
+       "ehliyet": "- B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Enerji Sistemleri Mühendis",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Enerji Sistemleri Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: enerji sistemleri mühendisliği işçinin bu işteki pozisyonu: enerji sistemleri mühendis (kod.126m) (işkur kod/00009933727)…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: enerji sistemleri mühendisliği işçinin bu işteki pozisyonu: enerji sistemleri mühendis (kod.126m) (işkur kod/00009933727) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Avukat",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Hukuk"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: avukatlık işçinin bu işteki pozisyonu: avukat (kod.120m) (işkur kod/00009933293) işçide aranan yaş haddi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: avukatlık işçinin bu işteki pozisyonu: avukat (kod.120m) (işkur kod/00009933293) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim (asgari veya azami…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 3
+    },
+    {
+     "ad": "Avukat",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Hukuk"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: avukatlık işçinin bu işteki pozisyonu: avukat (kod.120.1m) (işkur kod/00009933154) işçide aranan yaş haddi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: avukatlık işçinin bu işteki pozisyonu: avukat (kod.120.1m) (işkur kod/00009933154) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim (asgari veya azami…",
+       "ehliyet": "ilan yeri: ulusal düzeyde işçide aranan diğer nitelikler: asıl şartlar: - avukatlık ruhsatına sahip olmak, tercih sebebi: - b sınıfı sürücü belgesine sahip olmak, - microsoft office uygulamalarını…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Avukat",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Hukuk"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: avukatlık işçinin bu işteki pozisyonu: avukat (kod.120.2m) (işkur kod/00009933159) işçide aranan yaş haddi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: avukatlık işçinin bu işteki pozisyonu: avukat (kod.120.2m) (işkur kod/00009933159) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim (asgari veya azami…",
+       "ehliyet": "- B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Kimya Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Kimya Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: kimya mühendisliği işçinin bu işteki pozisyonu: kimya mühendisi (kod.115m) (işkur kod/00009933706) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: kimya mühendisliği işçinin bu işteki pozisyonu: kimya mühendisi (kod.115m) (işkur kod/00009933706) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Ziraat Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Ziraat Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: ziraat mühendisliği işçinin bu işteki pozisyonu: ziraat mühendisi (kod.111m) (işkur kod/00009933811) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: ziraat mühendisliği işçinin bu işteki pozisyonu: ziraat mühendisi (kod.111m) (işkur kod/00009933811) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: ziraat mühendisliği işçinin bu işteki pozisyonu: ziraat mühendisi (kod.111m) (işkur kod/00009933811) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Ziraat Mühendisi",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Ziraat Mühendisliği"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: ziraat mühendisliği işçinin bu işteki pozisyonu: ziraat mühendisi (kod.111.1m) (işkur kod/00009933797) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: ziraat mühendisliği işçinin bu işteki pozisyonu: ziraat mühendisi (kod.111.1m) (işkur kod/00009933797) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: ziraat mühendisliği işçinin bu işteki pozisyonu: ziraat mühendisi (kod.111.1m) (işkur kod/00009933797) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Maliye"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121m) (işkur kod/00009933322) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121m) (işkur kod/00009933322) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 5
+    },
+    {
+     "ad": "Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Bankacılık ve Finans"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.1m) (işkur kod/00009933163) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.1m) (işkur kod/00009933163) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "Tercih Sebebi: - B sınıfı sürücü belgesine sahip olmak, - Microsoft Office uygulamalarını iyi derecede kullanabilmek (Word, Excel, Outlook, vb.)"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 4
+    },
+    {
+     "ad": "Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Maliye"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.2m) (işkur kod/00009933348) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.2m) (işkur kod/00009933348) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.2m) (işkur kod/00009933348) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 2
+    },
+    {
+     "ad": "Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Bankacılık ve Finans"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.3m) (işkur kod/00009933174) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.3m) (işkur kod/00009933174) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.3m) (işkur kod/00009933174) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 1
+    },
+    {
+     "ad": "Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Maliye",
+       "Ekonometri",
+       "Uluslararası Ticaret"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.4m) (işkur kod/00009933184) işçide aranan yaş…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.4m) (işkur kod/00009933184) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: uzman yardımcılığı işçinin bu işteki pozisyonu: uzman yardımcısı (kod.121.4m) (işkur kod/00009933184) işçide aranan yaş…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "kisi": 3
+    },
+    {
+     "ad": "Diyetisyen",
+     "kosul": {
+      "yasMax": 35,
+      "bolum": [
+       "Beslenme ve Diyetetik"
+      ],
+      "bolumKismi": true,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: diyetisyenlik işçinin bu işteki pozisyonu: diyetisyen (kod.127m) (işkur kod/00009933389) işçide aranan yaş haddi…",
+       "bolum": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: diyetisyenlik işçinin bu işteki pozisyonu: diyetisyen (kod.127m) (işkur kod/00009933389) işçide aranan yaş haddi (asgari,azami,yaş sınırı): sınav ilan tarihi itibariyle 35 yaşını doldurmamış olmak, öğrenim (asgari veya…",
+       "ehliyet": "no: 10 çankaya/ankara kpss: kpssp3 istenilen elemanın işyerinde yapacağı iş: diyetisyenlik işçinin bu işteki pozisyonu: diyetisyen (kod.127m) (işkur kod/00009933389) işçide aranan yaş haddi…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
      ],
      "kisi": 1
     }
@@ -1753,7 +3374,7 @@
    "k2Ad": "ilan.gov.tr",
    "kadrolar": [
     {
-     "ad": "Pso1",
+     "ad": "Psikolog",
      "kosul": {
       "bolum": [
        "Psikoloji"
@@ -1769,7 +3390,7 @@
      "kisi": 1
     },
     {
-     "ad": "Müh01",
+     "ad": "Mühendis",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1788,7 +3409,7 @@
      "kisi": 1
     },
     {
-     "ad": "Tk01",
+     "ad": "Tekniker",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1806,7 +3427,7 @@
      "kisi": 1
     },
     {
-     "ad": "St01",
+     "ad": "Sağlık Teknikeri",
      "kosul": {
       "yasMax": 35,
       "kanit": {
@@ -1820,7 +3441,7 @@
      "kisi": 6
     },
     {
-     "ad": "St02",
+     "ad": "Sağlık Teknikeri",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1838,7 +3459,7 @@
      "kisi": 2
     },
     {
-     "ad": "St03",
+     "ad": "Sağlık Teknikeri",
      "kosul": {
       "yasMax": 35,
       "bolum": [
@@ -1856,7 +3477,7 @@
      "kisi": 1
     },
     {
-     "ad": "Br01",
+     "ad": "Büro Personeli",
      "kosul": {
       "bolum": [
        "İktisat",
@@ -1878,7 +3499,7 @@
      "kisi": 5
     },
     {
-     "ad": "Br02",
+     "ad": "Büro Personeli",
      "kosul": {
       "bolum": [
        "İktisat",
@@ -1900,7 +3521,7 @@
      "kisi": 1
     },
     {
-     "ad": "Dp01",
+     "ad": "Destek Personeli (Temizlik) (Kadın)",
      "kosul": {
       "cinsiyet": "kadin"
      },
@@ -3013,7 +4634,7 @@
   },
   {
    "id": "ilg-2316219",
-   "kurum": "İstanbul Üniversitesi-cerrahpaşa",
+   "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
    "unvan": "Destek Personeli (Hasta Bakımı ve Temizliği), Teknisyen (Makine Bakım Onarım Teknisyeni) ve 1 kadro daha",
    "kisi": 59,
    "tur": "Sözleşmeli (4/B)",
@@ -4644,7 +6265,7 @@
   {
    "id": "rg-20261218-4-1",
    "kurum": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı",
-   "unvan": "Ayrıntılar ilan metninde",
+   "unvan": "Müfettiş yardımcısı",
    "kisi": null,
    "tur": "Uzman / müfettiş yardımcısı",
    "req": [
@@ -4850,6 +6471,55 @@
    },
    "il": "Kırşehir",
    "kaynak": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
+   "id": "ilg-2315317",
+   "kurum": "Mucur Belediye Başkanlığı",
+   "unvan": "Memur",
+   "kisi": 1,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 55
+    }
+   ],
+   "puan": "Puan türü: P3; en az 55 puan.",
+   "bas": "2027-01-18",
+   "bit": "2027-01-20",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Memur kadroları alımı için yazılı sınav 18/02/2027 tarihinde saat 09:00’da başlamak üzere Mucur Belediyesi Yenice Mah.",
+   "sartlar": [
+    "İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "osym",
+   "sv": "Yazılı sınav",
+   "kosul": {
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "İstatistik"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
+     "ehliyet": "İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak."
+    }
+   },
+   "il": "Kırşehir",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
    "kAd": "ilan.gov.tr",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
