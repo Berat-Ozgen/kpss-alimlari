@@ -1,17 +1,16 @@
 {
- "guncelleme": "2026-12-20 03:54",
+ "guncelleme": "2026-12-20 03:57",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-20 03:52",
+  "tarih": "2026-12-20 03:57",
   "ulasildi": true,
-  "yeni": 41,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
   "baglanti": 0,
-  "yeniIdler": [],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-20",
@@ -6471,55 +6470,6 @@
    },
    "il": "Kırşehir",
    "kaynak": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
-   "kAd": "ilan.gov.tr",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5
-  },
-  {
-   "id": "ilg-2315317",
-   "kurum": "Mucur Belediye Başkanlığı",
-   "unvan": "Memur",
-   "kisi": 1,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 55
-    }
-   ],
-   "puan": "Puan türü: P3; en az 55 puan.",
-   "bas": "2027-01-18",
-   "bit": "2027-01-20",
-   "yer": "ÖSYM Aday İşlemleri Sistemi",
-   "basvuru": "https://ais.osym.gov.tr",
-   "sinav": "Memur kadroları alımı için yazılı sınav 18/02/2027 tarihinde saat 09:00’da başlamak üzere Mucur Belediyesi Yenice Mah.",
-   "sartlar": [
-    "İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
-    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
-   ],
-   "pl": "osym",
-   "sv": "Yazılı sınav",
-   "kosul": {
-    "bolum": [
-     "İktisat",
-     "İşletme",
-     "İstatistik"
-    ],
-    "bolumKismi": true,
-    "ehliyet": "B",
-    "kanit": {
-     "bolum": "İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak.",
-     "ehliyet": "İşletme, İstatistik, İktisat programlarının birinden mezun olmak-En az (B) sınıfı sürücü belgesine sahip olmak."
-    }
-   },
-   "il": "Kırşehir",
-   "kaynak": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
    "kAd": "ilan.gov.tr",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
