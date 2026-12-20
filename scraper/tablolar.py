@@ -64,6 +64,8 @@ def sutunlari_bul(satir: list) -> dict:
         if not k or len(k) > 90:
             continue
         for alan, desen in SUTUNLAR:
+            if alan == "ad" and re.search(r"\bkod|\bno\b|numara", k):   # "Pozisyon Kodu" ad değil
+                continue
             if desen.search(k):
                 if alan not in out:
                     out[alan] = i
@@ -109,7 +111,9 @@ def tablo_kadrolar(soup, bit: str = "", genel_metin: str = "") -> list:
                 continue
             if sum(c.isupper() for c in ad if c.isalpha()) > 0.85 * max(1, sum(c.isalpha() for c in ad)):
                 ad = kosullar.tr_baslik(ad)
-            ad = kosullar.roma(ad)[:90]
+            ad = ad_temizle(ad)
+            if not ad:
+                continue
             govde = "\n".join(f"{basliklar[i] if i < len(basliklar) else ''}: {x}" for i, x in enumerate(s)
                               if x and i not in (sut.get("adet"),))
             d = kosullar.kadro_bilgisi(ad, govde, genel, bit)
@@ -134,6 +138,13 @@ def tablo_kadrolar(soup, bit: str = "", genel_metin: str = "") -> list:
                     d["min"] = min(v)
             out.append(d)
     return out
+
+
+def ad_temizle(ad: str) -> str:
+    """Kadro adından iç kodları atar: 'Ambarcı (Kod.202T) (İŞKUR Kod/00009933612)' -> 'Ambarcı'"""
+    ad = re.sub(r"\s*\((?:[^()]*\bkod\b[^()]*|[^()]*\d{6,}[^()]*)\)", "", ad, flags=re.I)
+    ad = " ".join(ad.split()).strip(" ,;-–")
+    return kosullar.roma(ad)[:90]
 
 
 def tablosuz_metin(soup) -> str:

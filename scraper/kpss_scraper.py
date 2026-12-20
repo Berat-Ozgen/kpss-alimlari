@@ -50,6 +50,7 @@ ILG_API = ILG + "/api/api/services/app"
 # Portalın kendi arayüzünün gönderdiği başlıklar (bunlar olmadan API 403 verir)
 ILG_BASLIK = {"Accept": "text/plain", "X-Requested-With": "XMLHttpRequest", "X-Request-Origin": "IGT-UI",
               "Referer": ILG + "/ilan/tum-ilanlar/personel-alimi?ats=5"}
+ILG_VER = 2                                   # ilan.gov.tr ayrıştırıcı sürümü: artınca okunan ilanlar yeniden okunur
 ILG_SURE = int(os.getenv("ILG_SURE", "240"))  # ilan.gov.tr'ye bir çalışmada ayrılan en fazla süre (sn)
 GUN = int(os.getenv("GUN", "3"))          # kaç günlük arşiv taransın
 EN_FAZLA = int(os.getenv("EN_FAZLA", "80"))  # bir çalışmada en fazla kaç ilan sayfası açılsın
@@ -960,11 +961,25 @@ def ilg_tarih(s: str) -> dt.date:
         return bugun()
 
 
+def buyuk_harfli(s: str) -> bool:
+    h = [c for c in s or "" if c.isalpha()]
+    return bool(h) and sum(c.isupper() for c in h) >= 0.8 * len(h)
+
+
+def okunur(s: str) -> str:
+    """BÜYÜK HARFLİ adı okunur yazar; parantez içi kısaltmalar (TPAO) ve tireden sonrası büyük kalır."""
+    if not buyuk_harfli(s):
+        return s
+    k = kosullar.tr_baslik(s)
+    k = re.sub(r"-([a-zçğıöşü])", lambda m: "-" + ("İ" if m.group(1) == "i" else m.group(1).upper()), k)
+    return re.sub(r"\(([A-Za-zÇĞİÖŞÜçğıöşü]{2,6})\)", lambda m: "(" + m.group(1).replace("i", "İ").upper() + ")", k)
+
+
 def _kurum_adi(ad: str) -> str:
     """'MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI' / 'T.C. ...' -> okunur kurum adı"""
     k = re.sub(r"^T\.?\s?C\.?\s+", "", " ".join((ad or "").split()))
     k = re.sub(r"\s+REKTÖRLÜĞÜ$", "", k)
-    return kosullar.tr_baslik(k) if k.isupper() else k
+    return okunur(k)
 
 
 def _unvan_kadrolardan(kd: list):
@@ -991,7 +1006,9 @@ def ilg_ayristir(ozet: dict, html: str):
         return None
     ilk = next((x.strip() for x in metin.split("\n") if x.strip()), "")
     kurum = rg_kurum(ilk) if re.search(r"(ndan|nden|dan|den):?$", ilk) and len(ilk) < 140 else ""
-    kurum = kurum or _kurum_adi(ozet.get("advertiserName", "")) or "ilan.gov.tr ilanı"
+    kurum = okunur(kurum) if kurum else (_kurum_adi(ozet.get("advertiserName", "")) or "ilan.gov.tr ilanı")
+    if re.search(r"-[a-zçğıöşü]", kurum):   # "İstanbul Üniversitesi-cerrahpaşa"
+        kurum = re.sub(r"-([a-zçğıöşü])", lambda m: "-" + ("İ" if m.group(1) == "i" else m.group(1).upper()), kurum)
     yayin = ilg_tarih(ozet.get("publishStartDate"))
     url = ILG + (ozet.get("urlStr") or f"/ilan/{ozet['id']}")
     k = resmi_ayristir(f"ilg-{ozet['id']}", kurum, metin, yayin, url, "ilan.gov.tr")
@@ -1015,9 +1032,16 @@ def ilg_ayristir(ozet: dict, html: str):
             k["kadrolar"] = kd
     if k["unvan"] == "Ayrıntılar ilan metninde":   # başlıktan: "... 40 Zabıta Memuru Alım İlanı"
         m = re.search(r"\s(\d{1,4})\s+(.+?)\s+(?:alım ilanı|alacak|alımı|istihdam)", baslik, re.I)
+        m2 = re.search(r"(?:(\S+)\s+)?((?:Müfettiş|Uzman|Denetçi|Kontrolör|Denetmen|Aktüer)\w*)\s+Yardımcılığı", baslik, re.I)
         if m:
             k["kisi"] = k["kisi"] or int(m.group(1))
             k["unvan"] = m.group(2).strip()
+        elif m2:   # "Vergi Müfettiş Yardımcılığı" -> "Vergi Müfettiş yardımcısı"; kurum adı ("Başkanlığı") alınmaz
+            on = m2.group(1) if m2.group(1) and not re.search(r"(ğı|ği|ğu|ğü|kurulu|kurumu)$", kucuk(m2.group(1))) else ""
+            k["unvan"] = (on + " " + m2.group(2)).strip() + " yardımcısı"
+    if buyuk_harfli(k["unvan"]) or re.search(r"[A-ZÇĞİÖŞÜ]{4,}", k["unvan"]):
+        k["unvan"] = okunur(re.sub(r"[A-ZÇĞİÖŞÜ]{3,}(?:\s+[A-ZÇĞİÖŞÜ]{3,})*",
+                                   lambda x: kosullar.tr_baslik(x.group()), k["unvan"]))
     k["ver"] = AYRISTIRICI
     return k
 
@@ -1251,6 +1275,12 @@ def _kaynak_sira(x: dict):
     return (0 if i.startswith("m") else 1 if i.startswith("rg-") else 2, i)
 
 
+def ayni_kaynak(x: dict, y: dict) -> bool:
+    """İkisi de Resmî Gazete ya da ikisi de ilan.gov.tr kaydı mı? (Aynı kaynaktaki iki kayıt ayrı ilandır.)"""
+    a, b = x.get("id", ""), y.get("id", "")
+    return (a.startswith("rg-") and b.startswith("rg-")) or (a.startswith("ilg-") and b.startswith("ilg-"))
+
+
 def zenginlestir(es: dict, x: dict):
     """Ana kayıtta eksik olan bilgileri aynı ilanın diğer kaynaktaki kaydından tamamlar."""
     if _resmi_mi(x.get("kaynak")) and not es.get("kaynak2") and x["kaynak"] != es.get("kaynak"):
@@ -1283,7 +1313,7 @@ def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None, tam: dict
     for x in sorted(oto, key=_kaynak_sira):
         if x["id"] in elle_id or ilan_no(x["kaynak"]) in elle_no:
             continue
-        es = next((y for y in kabul if ayni_ilan(x, y)), None)
+        es = next((y for y in kabul if ayni_ilan(x, y) and not ayni_kaynak(x, y)), None)
         if es:  # aynı ilan başka kaynaktan zaten var: resmî bağlantıyı ve eksik bilgileri ekle
             takma[x["id"]] = es["id"]
             zenginlestir(es, x)
@@ -1360,10 +1390,14 @@ def main():
             takip["sonRG"] = dt.datetime.now(TZ).isoformat(timespec="minutes")
         else:  # Resmî Gazete günde bir kez yayımlanır; birkaç saatte bir bakmak yeter
             durum["kaynaklar"]["Resmî Gazete"] = (onceki.get("durum", {}).get("kaynaklar") or {}).get("Resmî Gazete", False)
+        if takip.get("ilgVer") != ILG_VER:   # ayrıştırıcı değişti: okunmuş ilanları yeniden oku
+            for a_ in [a_ for a_ in gorulen if a_.startswith("ilg:")]:
+                del gorulen[a_]
+            takip.pop("ilgIlk", None)
         ilg_ilk = not takip.get("ilgIlk")
         durum["kaynaklar"]["ilan.gov.tr"] = ilg_tara(ag, oto, gorulen, duyurular, durum, GUN_ILK if ilg_ilk else GUN)
         if ilg_ilk and durum["kaynaklar"]["ilan.gov.tr"]:
-            takip["ilgIlk"] = bugun().isoformat()
+            takip["ilgIlk"], takip["ilgVer"] = bugun().isoformat(), ILG_VER
         durum["ulasildi"] = any(durum["kaynaklar"].values())
         son = takip.setdefault("erisim", {})
         for k_, v_ in durum["kaynaklar"].items():

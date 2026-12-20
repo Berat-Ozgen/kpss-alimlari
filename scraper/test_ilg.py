@@ -64,6 +64,22 @@ def tablo_testleri():
             [(x.get("kisi"), x.get("o"), x.get("pt")) for x in kd])
 
 
+def temizlik_testleri():
+    kontrol("Kadro adındaki iç kodlar atılır",
+            tablolar.ad_temizle("Petrol ve Doğal Gaz Mühendisi (Kod.100.1M) (İŞKUR Kod/00009933101)") == "Petrol ve Doğal Gaz Mühendisi"
+            and tablolar.ad_temizle("Destek Personeli (Tespihçi)") == "Destek Personeli (Tespihçi)")
+    s = BeautifulSoup("<table><tr><td>Pozisyon Kodu</td><td>Pozisyon Unvanı</td><td>Kişi Sayısı</td></tr>"
+                      "<tr><td>PSO1</td><td>Psikolog</td><td>1</td></tr><tr><td>MÜH01</td><td>Mühendis</td><td>2</td></tr></table>", "html.parser")
+    adlar = [x["ad"] for x in tablolar.tablo_kadrolar(s)]
+    kontrol("'Pozisyon Kodu' sütunu kadro adı sayılmaz", adlar == ["Psikolog", "Mühendis"], adlar)
+    kontrol("Kurum adı: kısaltma ve tire", k._kurum_adi("TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI GENEL MÜDÜRLÜĞÜ (TPAO)").endswith("(TPAO)")
+            and k._kurum_adi("İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ") == "İstanbul Üniversitesi-Cerrahpaşa")
+    h = k.ilg_ayristir(ozet("5", "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı Müfettiş Yardımcılığı Giriş Sınav İlanı", "T.C. HAZİNE"),
+                       "<div>Hazine ve Maliye Bakanlığı Teftiş Başkanlığından</div><div>Adayların KPSS P48 puan türünden en az 80 puan "
+                       "almış olmaları gerekir. Başvurular 05/01/2027 tarihinde sona erecektir.</div>")
+    kontrol("Başlıktan unvan: müfettiş yardımcısı", h and h["unvan"] == "Müfettiş yardımcısı", h and h["unvan"])
+
+
 def ozet(id_, baslik, kurum, gun="2026-12-17T21:00:01Z", kaynak="DPB"):
     return {"id": id_, "adNo": f"{kaynak}{id_}", "advertiserName": kurum, "title": baslik,
             "publishStartDate": gun, "urlStr": f"/ilan/{id_}/x", "adSourceCode": kaynak}
@@ -153,6 +169,10 @@ def birlestirme_testleri():
     x = v["ilanlar"][0]
     kontrol("Birleştirme: memurlar.net ana kayıt, ikinci bağlantı Resmî Gazete",
             len(v["ilanlar"]) == 1 and x["id"] == "m400100" and x.get("k2Ad") == "Resmî Gazete", (len(v["ilanlar"]), x["id"], x.get("k2Ad")))
+    ikinci = dict(ilg, id="ilg-2330447", kaynak=k.ILG + "/ilan/2330447/x")
+    v = k.birlestir([], [ilg, ikinci], {"yeni": 0})
+    kontrol("Birleştirme: aynı kaynaktaki iki ayrı ilan (aynı kurum, aynı tarihler) birleştirilmez", len(v["ilanlar"]) == 2,
+            [x["id"] for x in v["ilanlar"]])
     # Bildirim: önceki listede (RG kimliğiyle) olan ilan, ilan.gov.tr'den gelince "yeni" sayılmaz
     durum = {"yeni": 1, "yeniIdler": ["ilg-2330446"]}
     k.birlestir([], [ilg, rg], durum, onceki=[dict(rg)])
@@ -164,6 +184,7 @@ def birlestirme_testleri():
 
 if __name__ == "__main__":
     tablo_testleri()
+    temizlik_testleri()
     ayristirma_testleri()
     tarama_testleri()
     birlestirme_testleri()
