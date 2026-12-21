@@ -1,19 +1,16 @@
 {
- "guncelleme": "2026-12-21 00:27",
+ "guncelleme": "2026-12-21 03:45",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-21 00:26",
+  "tarih": "2026-12-21 03:44",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
   "baglanti": 0,
-  "yeniIdler": [
-   "rg-20261221-4-10"
-  ],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-21",
