@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-21 19:59",
+ "guncelleme": "2026-12-22 02:32",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-21 19:58",
+  "tarih": "2026-12-22 02:31",
   "ulasildi": true,
-  "yeni": 5,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
@@ -12,19 +12,16 @@
   },
   "not": "memurlar.net erişimi reddetti",
   "yeniIdler": [
-   "ilg-2332240",
-   "ilg-2332299",
-   "ilg-2332225",
-   "ilg-2332389"
+   "rg-20261222-4-5"
   ],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
-   "Resmî Gazete": "2026-12-21",
-   "ilan.gov.tr": "2026-12-21"
+   "Resmî Gazete": "2026-12-22",
+   "ilan.gov.tr": "2026-12-22"
   },
   "ocrSayfa": 0,
   "duyuru": 0,
-  "sonYeni": "2026-12-21",
+  "sonYeni": "2026-12-22",
   "hata": 0
  },
  "bolumler": [
@@ -410,146 +407,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "m87101",
-   "kurum": "Selçuk Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 2,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü: P3; taban puan ilan metninde.",
-   "bas": "2026-11-27",
-   "bit": "2026-12-11",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözlü/Uygulamalı Sınav Tarihi : 28/12/2026",
-   "sartlar": [
-    "aylık brüt sözleşme ücret tavanının 2 (iki) katı ödenecek pozisyonlara başvuru yapmak üzere aynı yönetmeliğin 6 ncı maddesinin (b) veya (c) bendinde belirtilen alanlardan birinden mezun olmak.",
-    "Sınavda başarılı olmak için sözlü/uygulamalı sınavdan 100 (yüz) tam puan üzerinden en az 70 (yetmiş) tam puan alınması zorunludur.",
-    "Listede adı bulunan asıl adaylara postalanmak suretiyle yapılacak bildirimde; (güvenlik soruşturması ve arşiv araştırması yapılmak şartı ile) tebligatın yapıldığı tarihten itibaren en geç 10 (on) iş günü içerisinde…",
-    "b) Güvenlik soruşturması ve arşiv araştırması yapıldıktan sonra kendilerine tebligat yapıldığı halde Üniversitemize tebligat tarihinden itibaren 10 (on) iş günü içerisinde müracaat etmeyen, sözleşme imzaladığı halde…"
-   ],
-   "pl": "kk",
-   "sv": "Sözlü / uygulamalı",
-   "kosul": {
-    "bolum": [
-     "Yazılım Mühendisliği"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "a) Belgelendirmek kaydıyla, lisans mezuniyetinden sonra bilişim alanında en az 5 (beş) yıl frontend, backend, mobil uygulama geliştirme veya Yazılım Mühendisliği alanlarında mesleki tecrübeye sahip olmak."
-    }
-   },
-   "kaynak": "https://ilan.memurlar.net/ilan/87101/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3,
-   "il": "Konya"
-  },
-  {
-   "id": "m87168",
-   "kurum": "Bergama Belediyesi",
-   "unvan": "Memur",
-   "kisi": 4,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-12-04",
-   "bit": "2026-12-11",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Memur alımı için, 21/12/2026 tarihinde saat: 10:00'da başlamak üzere İslamsaray Mahallesi Kınık Caddesi No:120 Bergama/İZMİR adresinde bulunan İnsan Kaynakları ve Eğitim Müdürlüğünde sözlü sınav yapılacaktır.",
-   "sartlar": [
-    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {},
-   "kaynak": "https://ilan.memurlar.net/ilan/87168/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 3,
-   "il": "İzmir"
-  },
-  {
-   "id": "icisleri1170",
-   "kurum": "İçişleri Bakanlığı",
-   "unvan": "Sözleşmeli personel – merkez ve taşra",
-   "kisi": 1170,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "İlgili puan türünde en az 60.",
-   "bas": "2026-12-07",
-   "bit": "2026-12-11 16:00",
-   "yer": "e-Devlet \"İçişleri Bakanlığı Personel Sınav Başvurusu\"",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "kaynak": "https://www.milligazete.com.tr/2026-kamu-personel-alimi-basladi-kpss-50-60-ve-70-puanla-hangi-kurumlar-memur-alacak-kadrolar-neler-basvurular-nereden-yapilacak",
-   "kAd": "Milli Gazete",
-   "sinav": "Sözlü sınav.",
-   "sartlar": [
-    "Lise, önlisans ve lisans mezunlarına farklı pozisyonlar."
-   ],
-   "not": "Başvurular kapandı; sözlü sınav duyurularını takip et.",
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "mno": "87054",
-   "kosul": {},
-   "il": ""
-  },
   {
    "id": "dkmp406",
    "kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
@@ -7452,6 +7309,56 @@
     }
    ],
    "ver": 5
+  },
+  {
+   "id": "rg-20261222-4-5",
+   "kurum": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü",
+   "unvan": "Müfettiş yardımcısı",
+   "kisi": 8,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P48"
+     ],
+     "min": 50
+    }
+   ],
+   "puan": "Puan türü: P48; en az 50 puan.",
+   "bas": "2026-12-28",
+   "bit": "2027-02-05",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Yazılı sınav, 20/03/2027 ve 21/03/2027 tarihlerinde iki gün süreyle hukuk, iktisat,",
+   "sartlar": [
+    "İngilizce dillerinin herhangi birinden en az 50 (elli) puan (E seviyesinde) almış olmak veya",
+    "başvuru bilgileri çıktısı ve geçerli bir kimlik belgesi (Nüfus cüzdanı, sürücü belgesi veya",
+    "başarılı sayılabilmek için her konu grubundan en az 60 (altmış) puan alınması ve puan",
+    "ortalamasının en az 70 (yetmiş) olması gerekir.",
+    "Yazılı sınavda her konu grubundan en az 60 puan ve ortalama en az 70 puan alan"
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "1- giriş sınavına başvuru şartları giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı devlet memurları kanununun 48 inci maddesinin birinci…",
+     "bolum": "1- giriş sınavına başvuru şartları giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı devlet memurları kanununun 48 inci maddesinin birinci fıkrasının (a) bendinde belirtilen genel şartları taşımak, b) üniversitelerin en az dört yıllık lisans…"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
   },
   {
    "id": "ilg-2308476",
