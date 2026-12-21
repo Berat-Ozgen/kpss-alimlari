@@ -8530,6 +8530,366 @@
 "kAd": "Resmî Gazete",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true
+},
+"ilg-2332197": {
+"id": "ilg-2332197",
+"kurum": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı",
+"unvan": "Mühendis",
+"kisi": 2,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 70 puan.",
+"bas": "2027-01-20",
+"bit": "2027-01-22",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"-Lisans düzeyinde eğitim veren fakültelerin jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühendisliği, geomatik mühendisliği programından mezun olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+],
+"pl": "osym",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İnşaat Mühendisliği",
+"Harita Mühendisliği"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+}
+},
+"il": "Afyonkarahisar",
+"kaynak": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Mühendis",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"İnşaat Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 1 pozisyon ünvanı: mühendis hizmet sınıfı: th pozisyon derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Mühendis",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"Harita Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 2 pozisyon ünvanı: mühendis hizmet sınıfı: th pozisyon derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühendisliği, geomatik mühendisliği programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+}
+],
+"ver": 5
+},
+"ilg-2332192": {
+"id": "ilg-2332192",
+"kurum": "Trabzon Üniversitesi",
+"unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
+"kisi": 4,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P93; en az 70 puan.",
+"bas": "2026-12-21",
+"bit": "2027-01-05",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "İlan metninde",
+"sartlar": [
+"-İlk başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak.",
+"-2026 yılı KPSS Sınavından (P93) en az 70 (yetmiş) puan almış olmak."
+],
+"pl": "kk",
+"sv": "İlan metninde",
+"kosul": {
+"yasMax": 30,
+"bolumAcik": true,
+"cinsiyet": "erkek",
+"cinsiyetKismi": true,
+"kanit": {
+"yas": "-İlk başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak.",
+"bolum": "-Yükseköğretim Kurumlarının herhangi bir ön lisans programından mezun olup ilk başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kartına sahip olmak (Asıl…"
+}
+},
+"il": "Trabzon",
+"kaynak": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2332189": {
+"id": "ilg-2332189",
+"kurum": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı",
+"unvan": "Arşiv Uzmanı, Büro Personeli ve 11 kadro daha",
+"kisi": 30,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P93, P94; taban puan ilan metninde.",
+"bas": "2026-12-21",
+"bit": "2026-12-31",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
+"a) Herhangi bir ön lisans programından mezun olmak,",
+"a) İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak.",
+"a) Ortaöğretim Kurumlarının Ahşap Teknolojisi Alanı ve Dalları veya Mobilya ve İç Mekân Tasarımı Alanı ve Dallarından mezun olmak.",
+"a) Ortaöğretim Kurumlarının Metal Teknolojisi Alanı ve Dallarından mezun olmak."
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İktisat",
+"İşletme",
+"#iibf",
+"İnşaat Teknolojisi",
+"Elektronik Teknolojisi",
+"İklimlendirme ve Soğutma",
+"Aşçılık"
+],
+"bolumAcik": true,
+"bolumKismi": true,
+"cinsiyet": "kadin",
+"kanit": {
+"bolum": "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"il": "Çeşitli iller",
+"kaynak": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Arşiv Uzmanı",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Büro Personeli",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Koruma ve Güvenlik Görevlisi (Erkek)",
+"kosul": {
+"cinsiyet": "erkek",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Önlisans",
+"min": 60,
+"kisi": 4
+},
+{
+"ad": "Koruma ve Güvenlik Görevlisi (Kadın)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Önlisans",
+"min": 60,
+"kisi": 1
+},
+{
+"ad": "Tekniker (İnşaat)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Önlisans",
+"min": 60,
+"kisi": 1
+},
+{
+"ad": "Teknisyen (Ahşap)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 1
+},
+{
+"ad": "Teknisyen (Metal)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Teknisyen (Elektrik)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Teknisyen (İnşaat)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 3
+},
+{
+"ad": "Teknisyen (Tesisat)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 4
+},
+{
+"ad": "Destek Personeli (Aşçı)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Önlisans",
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Destek Personeli (Aşçı)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Önlisans",
+"min": 60,
+"kisi": 1
+},
+{
+"ad": "Destek Personeli (Temizlik)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 4
+},
+{
+"ad": "Destek Personeli (Bahçıvan)",
+"kosul": {
+"cinsiyet": "kadin",
+"kanit": {
+"cinsiyet": "e) Cinsiyeti erkek olmak,"
+}
+},
+"o": "Lise",
+"min": 60,
+"kisi": 1
+}
+],
+"ver": 5
 }
 },
 "sonYeni": "2026-12-21",
@@ -9580,7 +9940,7 @@
 }
 }
 },
-"sonRG": "2026-12-21T03:45+03:00",
+"sonRG": "2026-12-21T10:05+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2
 }
