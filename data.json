@@ -1,19 +1,21 @@
 {
- "guncelleme": "2026-12-21 10:05",
+ "guncelleme": "2026-12-21 19:59",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-21 10:05",
+  "tarih": "2026-12-21 19:58",
   "ulasildi": true,
-  "yeni": 3,
+  "yeni": 5,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
-  "baglanti": 0,
+  "not": "memurlar.net erişimi reddetti",
   "yeniIdler": [
-   "ilg-2332189",
-   "ilg-2332192"
+   "ilg-2332240",
+   "ilg-2332299",
+   "ilg-2332225",
+   "ilg-2332389"
   ],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
@@ -23,7 +25,7 @@
   "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-21",
-  "hata": 4
+  "hata": 0
  },
  "bolumler": [
   {
@@ -6039,7 +6041,7 @@
      "min": 60
     }
    ],
-   "puan": "Puan türü: P93, P94; taban puan ilan metninde.",
+   "puan": "Puan türü: P93, P94; en az 60 puan.",
    "bas": "2026-12-21",
    "bit": "2027-01-05",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
@@ -6072,7 +6074,65 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi devlet tiyatrolari genel mudurlugunden-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Koruma ve Güvenlik Görevlisi",
+     "kosul": {
+      "yasMin": 18,
+      "yasMax": 35,
+      "bolum": [
+       "Özel Güvenlik ve Koruma"
+      ],
+      "kanit": {
+       "yas": "nitelik kodu: kg-1 pozisyon ünvanı: koruma ve güvenlik görevlisi cinsiyet: kadın öğrenim durumu: ön lisans kpss puan türü: kpssp93 adaylarda aranılan özel şartlar: -yükseköğretim kurumlarının özel…",
+       "bolum": "nitelik kodu: kg-1 pozisyon ünvanı: koruma ve güvenlik görevlisi cinsiyet: kadın öğrenim durumu: ön lisans kpss puan türü: kpssp93 adaylarda aranılan özel şartlar: -yükseköğretim kurumlarının özel güvenlik ve koruma ön lisans programından mezun olmak, -ölçme, seçme ve yerleştirme merkezi (ösym)…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60,
+     "kisi": 1
+    },
+    {
+     "ad": "Destek Personeli (Temizlik Görevlisi)",
+     "kosul": {
+      "yasMin": 18,
+      "yasMax": 35,
+      "kanit": {
+       "yas": "nitelik kodu: dpt-1 pozisyon ünvanı: destek personeli (temizlik görevlisi) cinsiyet: erkek öğrenim durumu: ortaöğretim (lise ve dengi) kpss puan türü: kpssp94 adaylarda aranılan özel şartlar: -lise…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 1
+    },
+    {
+     "ad": "Destek Personeli (Şoför)",
+     "kosul": {
+      "yasMin": 18,
+      "yasMax": 35,
+      "ehliyet": "D",
+      "kanit": {
+       "yas": "nitelik kodu: dpş-1 pozisyon ünvanı: destek personeli (şoför) cinsiyet: erkek öğrenim durumu: ortaöğretim (lise ve dengi) kpss puan türü: kpssp94 adaylarda aranılan özel şartlar: -lise ve dengi okul…",
+       "ehliyet": "nitelik kodu: dpş-1 pozisyon ünvanı: destek personeli (şoför) cinsiyet: erkek öğrenim durumu: ortaöğretim (lise ve dengi) kpss puan türü: kpssp94 adaylarda aranılan özel şartlar: -lise ve dengi okul…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "ilg-2332192",
@@ -6400,6 +6460,78 @@
    },
    "il": "Ankara",
    "kaynak": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
+   "id": "ilg-2332240",
+   "kurum": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+   "bas": "2026-12-28",
+   "bit": "2027-01-11",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "4- Tüm unvanlar için son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmaları gerekmektedir.",
+    "1-Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Mimarlık programından ya da buna denkliği Yükseköğretim Kurulunca kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak,",
+    "3-Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavının P3 puan türünden en az 70 puan almak kaydıyla, müracaat edenlerin en yüksek puandan başlanarak sıralanması…",
+    "1-Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Şehir ve Bölge Planlama programından ya da buna denkliği Yükseköğretim Kurulunca kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak,",
+    "1-Yükseköğretim kurumlarının lisans düzeyinde eğitim veren İnşaat Mühendisliği programından ya da buna denkliği Yükseköğretim Kurulunca kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak,"
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "bolum": [
+     "Mimarlık",
+     "Şehir ve Bölge Planlama",
+     "İnşaat Mühendisliği",
+     "Makine Mühendisliği",
+     "Hukuk",
+     "Büro Yönetimi ve Yönetici Asistanlığı",
+     "Özel Güvenlik ve Koruma"
+    ],
+    "bolumKismi": true,
+    "cinsiyet": "kadin",
+    "ehliyet": "D",
+    "kanit": {
+     "yas": "4- Tüm unvanlar için son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmaları gerekmektedir.",
+     "bolum": "1-Yükseköğretim kurumlarının lisans düzeyinde eğitim veren Mimarlık programından ya da buna denkliği Yükseköğretim Kurulunca kabul edilen yurt dışındaki öğretim kurumlarından mezun olmak,",
+     "cinsiyet": "1-Erkek olmak,",
+     "ehliyet": "4-Son başvuru tarihi itibarıyla en az üç yıllık D sınıfı sürücü belgesine sahip olmak, 5-Vardiyalı çalışma sisteminde görev yapmasına engel durumu bulunmamak."
+    }
+   },
+   "il": "Nevşehir",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2332240/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi kapadokya alan baskanligi-personel-alim-ilani",
    "kAd": "ilan.gov.tr",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -7210,6 +7342,118 @@
    "ver": 5
   },
   {
+   "id": "ilg-2332299",
+   "kurum": "Konya Büyükşehir Belediye Başkanlığı",
+   "unvan": "İtfaiye Eri",
+   "kisi": 100,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65
+    }
+   ],
+   "puan": "Puan türü: P93; en az 65 puan.",
+   "bas": "2027-01-25",
+   "bit": "2027-01-29",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "-İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarının birinden mezun olmak.",
+    "-En az (C) sınıfı sürücü belgesine sahip olmak.",
+    "-Mekatronik, Mekatronik Teknolojisi, Otomotiv Teknolojisi, Oto Elektrik-Elektronik, Motor, Makine Motor önlisans programlarının birinden mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "-Elektronik Haberleşme Teknolojisi, Elektronik Haberleşme, Haberleşme, Haberleşme Teknolojisi önlisans programlarının birinden mezun olmak."
+   ],
+   "pl": "osym",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "bolum": [
+     "Mekatronik Mühendisliği",
+     "Otomotiv",
+     "Mekatronik",
+     "Elektronik Teknolojisi"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "C",
+    "kanit": {
+     "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+     "bolum": "-Mekatronik, Mekatronik Teknolojisi, Otomotiv Teknolojisi, Oto Elektrik-Elektronik, Motor, Makine Motor önlisans programlarının birinden mezun olmak."
+    }
+   },
+   "il": "Konya",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2332299/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-itfaiye-eri-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "İtfaiye Eri",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "C",
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 91
+    },
+    {
+     "ad": "İtfaiye Eri",
+     "kosul": {
+      "yasMax": 30,
+      "bolum": [
+       "Mekatronik Mühendisliği",
+       "Otomotiv",
+       "Mekatronik"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "bolum": "sıra no: 2 kadro ünvanı: itfaiye eri hizmet sınıfı: gih kadro derecesi: 8 niteliği: -mekatronik, mekatronik teknolojisi, otomotiv teknolojisi, oto elektrik-elektronik, motor, makine motor önlisans programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 6
+    },
+    {
+     "ad": "İtfaiye Eri",
+     "kosul": {
+      "yasMax": 30,
+      "bolum": [
+       "Elektronik Teknolojisi"
+      ],
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "bolum": "sıra no: 3 kadro ünvanı: itfaiye eri hizmet sınıfı: gih kadro derecesi: 8 niteliği: -elektronik haberleşme teknolojisi, elektronik haberleşme, haberleşme, haberleşme teknolojisi önlisans programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 3
+    }
+   ],
+   "ver": 5
+  },
+  {
    "id": "ilg-2308476",
    "kurum": "Gelir İdaresi Başkanlığı",
    "unvan": "Devlet gelir uzman yardımcısı",
@@ -7341,6 +7585,532 @@
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true
+  },
+  {
+   "id": "ilg-2332225",
+   "kurum": "Konya Büyükşehir Belediye Başkanlığı",
+   "unvan": "Mühendis, Mimar ve 6 kadro daha",
+   "kisi": 146,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P93; en az 60 puan.",
+   "bas": "2027-02-09",
+   "bit": "2027-02-11",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "-Lisans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programlarının birinden mezun olmak,",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "-Lisans düzeyinde eğitim veren fakültelerin çevre mühendisliği lisans programından mezun olmak,",
+    "-Lisans düzeyinde eğitim veren fakültelerin elektrik-elektronik mühendisliği lisans programından mezun olmak,",
+    "-Lisans düzeyinde eğitim veren fakültelerin elektronik ve haberleşme mühendisliği lisans programından mezun olmak,"
+   ],
+   "pl": "osym",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Çevre Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "Endüstri Mühendisliği",
+     "Harita Mühendisliği",
+     "İnşaat Mühendisliği",
+     "Kimya Mühendisliği",
+     "Makine Mühendisliği",
+     "Mimarlık",
+     "İç Mimarlık",
+     "Peyzaj Mimarlığı",
+     "Şehir ve Bölge Planlama",
+     "Mütercim-Tercümanlık",
+     "Bilgisayar Programcılığı",
+     "Bilgisayar Teknolojisi",
+     "Elektrik",
+     "Harita ve Kadastro",
+     "İnşaat Teknolojisi",
+     "Makine",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Hukuk",
+     "Büro Yönetimi ve Yönetici Asistanlığı",
+     "Adalet",
+     "Yerel Yönetimler"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programlarının birinden mezun olmak,"
+    }
+   },
+   "il": "Konya",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 1 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programlarının birinden mezun olmak, -en az (b) sınıfı sürücü…",
+       "ehliyet": "sıra no: 1 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği,…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 10
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Çevre Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 2 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin çevre mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 2 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin çevre mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 3 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektrik-elektronik mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 3 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektrik-elektronik mühendisliği lisans programından mezun olmak, -en az…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Elektronik ve Haberleşme Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 4 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektronik ve haberleşme mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 4 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektronik ve haberleşme mühendisliği lisans programından mezun olmak, -en…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 5 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 5 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 4
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Endüstri Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 6 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin endüstri mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 6 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin endüstri mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Harita Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 7 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin harita mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 7 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin harita mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 8 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 8 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 15
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Kimya Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 9 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin kimya mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 9 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin kimya mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Makine Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 10 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin makine mühendisliği lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 10 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin makine mühendisliği lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 9
+    },
+    {
+     "ad": "Mimar",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Mimarlık"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 11 kadro ünvanı: mimar hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin mimarlık lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 11 kadro ünvanı: mimar hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin mimarlık lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 6
+    },
+    {
+     "ad": "İç Mimar",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Mimarlık",
+       "İç Mimarlık"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 12 kadro ünvanı: iç mimar hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin iç mimarlık lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 12 kadro ünvanı: iç mimar hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin iç mimarlık lisans programından mezun olmak, -en az (b) sınıfı sürücü…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Peyzaj Mimarı",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Peyzaj Mimarlığı"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 13 kadro ünvanı: peyzaj mimarı hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin peyzaj mimarlığı lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 13 kadro ünvanı: peyzaj mimarı hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin peyzaj mimarlığı lisans programından mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Şehir Plancısı",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Şehir ve Bölge Planlama"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 14 kadro ünvanı: şehir plancısı hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama lisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 14 kadro ünvanı: şehir plancısı hizmet sınıfı: th kadro derecesi: 5 niteliği: -lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama lisans programından mezun olmak, -en az (b)…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Tercüman",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Mütercim-Tercümanlık"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 15 kadro ünvanı: tercüman hizmet sınıfı: gih kadro derecesi: 6 niteliği: -lisans düzeyinde eğitim veren fakültelerin ingilizce mütercim ve tercümanlık lisans programından mezun olmak, -yds (ingilizce) en az (a) düzeyinde puan almış olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 15 kadro ünvanı: tercüman hizmet sınıfı: gih kadro derecesi: 6 niteliği: -lisans düzeyinde eğitim veren fakültelerin ingilizce mütercim ve tercümanlık lisans programından mezun olmak, -yds…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Bilgisayar Programcılığı",
+       "Bilgisayar Teknolojisi"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 16 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama önlisans programlarının birinden mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 16 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "ehliyet": "B",
+      "kanit": {
+       "ehliyet": "sıra no: 17 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -çevre, çevre sağlığı, çevre koruma, çevre koruma ve kontrol önlisans programlarının birinden mezun olmak, -en az (b)…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Elektrik"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 18 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -elektrik önlisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 18 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -elektrik önlisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Harita ve Kadastro"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 19 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -harita, harita ve kadastro, harita teknikerliği önlisans programlarının birinden mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 19 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -harita, harita ve kadastro, harita teknikerliği önlisans programlarının birinden mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 6
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İnşaat Teknolojisi"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 20 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -inşaat, inşaat teknikerliği, inşaat teknolojisi önlisans programlarının birinden mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 20 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -inşaat, inşaat teknikerliği, inşaat teknolojisi önlisans programlarının birinden mezun olmak, -en az (b) sınıfı…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 11
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Makine"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 21 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -makine önlisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 21 kadro ünvanı: tekniker hizmet sınıfı: th kadro derecesi: 7 niteliği: -makine önlisans programından mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 8
+    },
+    {
+     "ad": "Memur",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 22 kadro ünvanı: memur hizmet sınıfı: gih kadro derecesi: 10 niteliği: -fakültelerin kamu yönetimi, siyaset bilimi, siyaset bilimi ve kamu yönetimi, işletme, iktisat lisans programlarının birinden mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 22 kadro ünvanı: memur hizmet sınıfı: gih kadro derecesi: 10 niteliği: -fakültelerin kamu yönetimi, siyaset bilimi, siyaset bilimi ve kamu yönetimi, işletme, iktisat lisans programlarının…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60,
+     "kisi": 36
+    },
+    {
+     "ad": "Memur",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Hukuk",
+       "Büro Yönetimi ve Yönetici Asistanlığı",
+       "Adalet",
+       "Yerel Yönetimler"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 23 kadro ünvanı: memur hizmet sınıfı: gih kadro derecesi: 10 niteliği: -mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği önlisans programlarının birinden mezun olmak, -en az (b) sınıfı sürücü belgesine sahip olmak.",
+       "ehliyet": "sıra no: 23 kadro ünvanı: memur hizmet sınıfı: gih kadro derecesi: 10 niteliği: -mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği önlisans programlarının birinden mezun olmak, -en az…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60,
+     "kisi": 16
+    }
+   ],
+   "ver": 5
   },
   {
    "id": "m87243",
@@ -7628,6 +8398,207 @@
    "ocr": true,
    "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
    "k2Ad": "Resmî Gazete"
+  },
+  {
+   "id": "ilg-2332389",
+   "kurum": "İstanbul İli Kadıköy Belediye Başkanlığı",
+   "unvan": "Zabıta Memuru",
+   "kisi": 31,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 65
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 65
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 65 puan.",
+   "bas": "2027-03-15",
+   "bit": "2027-03-19",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "-Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "-Herhangi bir önlisans programından mezun olmak.",
+    "-En az (A2) sınıfı sürücü belgesine sahip olmak.",
+    "-İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans…"
+   ],
+   "pl": "osym",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Yerel Yönetimler"
+    ],
+    "bolumAcik": true,
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+     "bolum": "-Herhangi bir önlisans programından mezun olmak."
+    }
+   },
+   "il": "İstanbul",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2332389/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kadikoy-belediye-baskanligi-zabita-memur-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "ehliyet": "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 65,
+     "kisi": 9
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "ehliyet": "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 65,
+     "kisi": 2
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "var",
+      "bolumAcik": true,
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "ehliyet": "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+       "bolum": "sıra no: 3 kadro unvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 9 niteliği: -herhangi bir önlisans programından mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 8
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolumAcik": true,
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "ehliyet": "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+       "bolum": "sıra no: 4 kadro unvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 9 niteliği: -herhangi bir önlisans programından mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 65,
+     "kisi": 2
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Yerel Yönetimler"
+      ],
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "ehliyet": "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+       "bolum": "sıra no: 5 kadro unvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 8 niteliği: -iktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 65,
+     "kisi": 8
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Yerel Yönetimler"
+      ],
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "ehliyet": "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+       "bolum": "sıra no: 6 kadro unvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 8 niteliği: -iktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 65,
+     "kisi": 2
+    }
+   ],
+   "ver": 5
   }
  ]
 }
