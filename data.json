@@ -1,19 +1,16 @@
 {
- "guncelleme": "2026-12-22 02:32",
+ "guncelleme": "2026-12-22 07:14",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-22 02:31",
+  "tarih": "2026-12-22 07:14",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
   "not": "memurlar.net erişimi reddetti",
-  "yeniIdler": [
-   "rg-20261222-4-5"
-  ],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-22",
