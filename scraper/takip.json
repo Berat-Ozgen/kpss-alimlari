@@ -37,24 +37,63 @@
 "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
 "link": "https://www.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html"
 }
+],
+"tob24": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87176/"
+}
+],
+"saglik35": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87103/"
+}
+],
+"hmb10": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87208/"
+}
+],
+"gib40": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87127/"
+}
+],
+"m87277": [
+{
+"t": "2026-12-23",
+"tip": "iptal",
+"ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
+"link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-3.pdf"
+}
 ]
 },
 "erisim": {
-"memurlar.net": "2026-12-22",
-"Resmî Gazete": "2026-12-22",
-"ilan.gov.tr": "2026-12-22"
+"memurlar.net": "2026-12-23",
+"Resmî Gazete": "2026-12-23",
+"ilan.gov.tr": "2026-12-23"
 },
 "h": {
 "tob24": {
-"p": "bfd394d72d01",
+"p": "57a5f43e023c",
 "ds": [
 "1992-01-01",
-"2026-12-07",
 "2026-12-14",
 "2026-12-31",
 "2027-02-21"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T02:50+03:00"
 },
 "siber255": {
 "p": "14600fbc535f",
@@ -112,17 +151,15 @@
 "k": "2026-12-22T23:52+03:00"
 },
 "saglik35": {
-"p": "10a7d1cb27d1",
+"p": "995fccf5908c",
 "ds": [
 "1992-01-01",
 "2004-09-26",
-"2026-11-28",
-"2026-12-12",
 "2026-12-21",
 "2026-12-31",
 "2027-02-12"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T02:50+03:00"
 },
 "kgm14": {
 "p": "6f3847651ba5",
@@ -137,11 +174,10 @@
 "k": "2026-12-17T22:23+03:00"
 },
 "gib40": {
-"p": "2b7caeff70da",
+"p": "9f5798e9473c",
 "ds": [
 "1992-01-01",
 "2012-09-26",
-"2026-12-01",
 "2027-01-13",
 "2027-01-20",
 "2027-01-21",
@@ -150,7 +186,7 @@
 "2027-02-08",
 "2027-02-27"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T02:51+03:00"
 },
 "karatay9": {
 "p": "262d668781a9",
@@ -379,15 +415,14 @@
 "k": "2026-12-14"
 },
 "hmb10": {
-"p": "825e2064afd1",
+"p": "2b63d8cfa473",
 "ds": [
 "1992-01-01",
-"2026-12-11",
 "2026-12-28",
 "2027-01-08",
 "2027-04-11"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T02:50+03:00"
 },
 "munzur10": {
 "p": "21eb598bc372",
@@ -490,7 +525,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-22T23:51+03:00"
+"k": "2026-12-23T02:50+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -514,7 +549,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-22T23:51+03:00"
+"k": "2026-12-23T02:50+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -525,7 +560,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-22T23:51+03:00"
+"k": "2026-12-23T02:50+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -2074,98 +2109,6 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
-},
-"m87065": {
-"id": "m87065",
-"kurum": "Ankara Yıldırım Beyazıt Üniversitesi",
-"unvan": "Sözleşmeli personel",
-"kisi": 1,
-"tur": "Sözleşmeli (4/B)",
-"req": [
-{
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": null
-}
-],
-"puan": "Puan türü: P3; taban puan ilan metninde.",
-"bas": "2026-11-23",
-"bit": "2026-12-07",
-"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-"basvuru": "https://kariyerkapisi.gov.tr/isealim",
-"sinav": "Sözlü / uygulamalı",
-"sartlar": [
-"1- Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği…",
-"Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca arşiv araştırması yapılacak olup Arşiv Araştırmasının olumlu sonuçlanması ve tam teşekküllü hastaneden alınmış sağlık kurulu raporu ibraz etmeleri kaydıyla…",
-"kimlik kartı, sürücü belgesi veya geçerlilik süresi bitmemiş pasaport) herhangi birini yanlarında bulundurmaları gerekmektedir."
-],
-"pl": "kk",
-"sv": "Sözlü / uygulamalı",
-"kosul": {
-"bolum": [
-"Bilgisayar Mühendisliği",
-"Yazılım Mühendisliği",
-"Elektrik-Elektronik Mühendisliği",
-"Endüstri Mühendisliği"
-],
-"bolumKismi": true,
-"kanit": {
-"bolum": "1- Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik-elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim kurumlarından…"
-}
-},
-"kaynak": "https://ilan.memurlar.net/ilan/87065/",
-"kAd": "memurlar.net",
-"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-"oto": true,
-"ver": 3
-},
-"m87056": {
-"id": "m87056",
-"kurum": "Türk Akreditasyon Kurumu sözleşmeli",
-"unvan": "Personel",
-"kisi": 3,
-"tur": "Sözleşmeli (4/B)",
-"req": [
-{
-"o": "Önlisans",
-"pt": [
-"*"
-],
-"min": null
-}
-],
-"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-"bas": "2026-11-23",
-"bit": "2026-12-07 23:59",
-"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-"basvuru": "https://kariyerkapisi.gov.tr/isealim",
-"sinav": "Sözlü sınav",
-"sartlar": [
-"b) 18 yaşını tamamlamış olmak,",
-"6- Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak,",
-"8- 01.01.2026 tarihi itibariyle 35 (otuz beş) yaşını doldurmamış olmak.",
-"1- Giriş Sınavı Bilgileri Tablosunda (Tablo-1) yer alan öğrenim programlarından veya bunlara denk olduğu Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlarından mezun olmak,",
-"5- Belgelendirmek kaydıyla boy uzunluğu erkek adaylar için en az 170 cm, kadın adaylar için en az 160 cm olmak;"
-],
-"pl": "kk",
-"sv": "Sözlü sınav",
-"kosul": {
-"yasMin": 18,
-"yasMax": 35,
-"yasRef": "2026-01-01",
-"yasRefNot": "1.01.2026 tarihine göre",
-"dogumSonra": "1991-01-02",
-"kanit": {
-"yas": "8- 01.01.2026 tarihi itibariyle 35 (otuz beş) yaşını doldurmamış olmak."
-}
-},
-"kaynak": "https://ilan.memurlar.net/ilan/87056/",
-"kAd": "memurlar.net",
-"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-"oto": true,
-"ver": 3
 },
 "m87054": {
 "id": "m87054",
@@ -10319,9 +10262,111 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
+},
+"m87321": {
+"id": "m87321",
+"kurum": "Balıkesir Üniversitesi",
+"unvan": "Sözleşmeli Personel",
+"kisi": 2,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": 60
+}
+],
+"puan": "Puan türü ilan metninde; en az 60 puan.",
+"bas": "2026-12-23",
+"bit": "2027-01-06",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"2- 2026 KPSS (B) grubu sınavına girmiş olmak ve Ön Lisans mezunları için KPSS/P93 puan türlerinde en az 60 puana sahip olmak.",
+"* Güvenlik soruşturması olumlu olmak.",
+"*Sözleşme yapmaya hak kazanan adaylar hakkında 7315 Sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanununun 3.maddesi uyarınca arşiv araştırması yapılacaktır."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"yasMin": 18
+},
+"il": "Balıkesir",
+"kaynak": "https://www.memurlar.net/ilan/87321/balikesir-universitesi-2-sozlesmeli-personel-alacak.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5,
+"ocr": true
+},
+"rg-20261223-4-11": {
+"id": "rg-20261223-4-11",
+"kurum": "Balıkesir Üniversitesi",
+"unvan": "Sözleşmeli personel",
+"kisi": 2,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": 60
+}
+],
+"puan": "Puan türü ilan metninde; en az 60 puan.",
+"bas": "2026-12-23",
+"bit": "2027-01-06",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"* Herhangi bir önlisans programından mezun olmak.",
+"2- 2026 KPSS (B) grubu sınavına girmiş olmak ve Ön Lisans mezunları için KPSS/P93 puan türlerinde en az 60 puana sahip olmak.",
+"* Güvenlik soruşturması olumlu olmak.",
+"*Sözleşme yapmaya hak kazanan adaylar hakkında 7315 Sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanununun 3.maddesi uyarınca arşiv"
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"yasMin": 18,
+"bolumAcik": true,
+"kanit": {
+"bolum": "* Herhangi bir önlisans programından mezun olmak."
 }
 },
-"sonYeni": "2026-12-22",
+"il": "Balıkesir",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-11.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+}
+},
+"sonYeni": "2026-12-23",
 "geriDoldurma": "2026-12-14",
 "tam": {
 "tob24": {
@@ -10330,23 +10375,17 @@
 "dogumSonra": "1992-01-01",
 "bolum": [
 "Ziraat Mühendisliği",
-"Gıda Mühendisliği",
+"İktisat",
 "Kimya",
 "Biyoloji",
 "Veteriner",
-"İstatistik",
-"İktisat",
-"Kamu Yönetimi",
-"Siyaset Bilimi",
 "Muhasebe ve Vergi Uygulamaları",
-"Matematik",
-"Bilgisayar Mühendisliği",
-"Yazılım Mühendisliği"
+"Matematik"
 ],
 "bolumKismi": true,
 "kanit": {
 "yas": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir).",
-"bolum": "alınacak kpss sıra sri si yarışma sınavı konuları eğitim niteliği personel puan p no on (mesleki alan) sayısı türü botanik, ekoloji, zooloji, toprak bilimi, bitki besleme, bahçe bitkileri (meyvecilik, sebzecilik, bağcılık), tarla n n bitkileri (baklagiller, tahıllar, endüstri bitkileri, çayır…"
+"bolum": "bitkileri (baklagiller, tahullar, endiistri bitkileri, cayir ziraat mtihendisligi lisans a ."
 }
 }
 },
@@ -11369,15 +11408,15 @@
 }
 }
 },
-"sonRG": "2026-12-22T23:53+03:00",
+"sonRG": "2026-12-23T02:52+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1797994289,
+"memSonraki": 1798004973,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-22T23:51:29+03:00",
+"zaman": "2026-12-23T02:49:33+03:00",
 "baglanti": 50,
-"alinan": 0,
+"alinan": 1,
 "kontrolHata": 3
 },
 "memSonDogrudanHata": "robots.txt HTTP 403"
