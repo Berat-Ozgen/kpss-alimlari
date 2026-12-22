@@ -1,110 +1,11 @@
 {
  "surum": 1,
- "zaman": "2026-12-22T23:51:29+03:00",
+ "zaman": "2026-12-23T02:49:33+03:00",
  "baglanti": 50,
  "oto": {
-  "m87086": {
-   "id": "m87086",
-   "kurum": "Türkiye Su Enstitüsü Başkanlığı",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 1,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
-   "bas": "2026-11-26",
-   "bit": "2026-12-29",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Yazılı + sözlü",
-   "sartlar": [
-    "b) Başvuru tarihi itibarıyla 18 yaşını tamamlamış olmak,",
-    "3) Güvenlik soruşturması ve/veya arşiv araştırması sonucu olumlu olmak.",
-    "1) Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak.",
-    "2) KPSS (P3) puan türünden geçerli sonuç belgesi ile en az 70 puan almış olmak.",
-    "3) İngilizce dilinden YDS/e-YDS veya ÖSYM tarafından denk kabul edilen uluslararası geçerliliği bulunan yabancı dil sınavlarının geçerli sonuç belgesinden en az 60 puan almış olmak."
-   ],
-   "pl": "kk",
-   "sv": "Yazılı + sözlü",
-   "kosul": {
-    "yasMin": 18,
-    "bolum": [
-     "Bilgisayar Mühendisliği"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "1) Üniversitelerin Bilgisayar Mühendisliği lisans programından mezun olmak."
-    }
-   },
-   "il": "İstanbul",
-   "kaynak": "https://www.memurlar.net/ilan/87086/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5
-  },
-  "m87236": {
-   "id": "m87236",
-   "kurum": "Hacettepe Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 3,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü: P3; taban puan ilan metninde.",
-   "bas": "2026-12-15",
-   "bit": "2026-12-29",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Yazılı sınava girmeye hak kazanan adayların listesi sınava girecekleri yer bilgisi ile birlikte https://bidb.hacettepe.edu.tr ve/veya https://hacettepe.edu.tr sitesinde en geç 06/01/2027 tarihinde ilan edilecektir.",
-   "sartlar": [
-    "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara…",
-    "c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren…",
-    "a) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara…",
-    "o) Büyük sistemlerde (en az 50.000 kullanıcılı uygulamalar) Weblogic, Apache, IIS vb.",
-    "Yazılı ve sözlü sınavlarda başarılı olmak için 100 tam puan üzerinden en az 70 tam puan alınması zorunludur."
-   ],
-   "pl": "kk",
-   "sv": "Yazılı + sözlü",
-   "kosul": {
-    "bolum": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Elektrik-Elektronik Mühendisliği",
-     "Endüstri Mühendisliği",
-     "Matematik",
-     "İstatistik",
-     "Fizik"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim…"
-    }
-   },
-   "il": "Ankara",
-   "kaynak": "https://www.memurlar.net/ilan/87236/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 0
-  },
-  "m87268": {
-   "id": "m87268",
-   "kurum": "Emirdağ Belediyesi",
+  "m87321": {
+   "id": "m87321",
+   "kurum": "Balıkesir Üniversitesi",
    "unvan": "Sözleşmeli Personel",
    "kisi": 2,
    "tur": "Sözleşmeli (4/B)",
@@ -114,155 +15,152 @@
      "pt": [
       "*"
      ],
-     "min": null
+     "min": 60
     },
     {
      "o": "Önlisans",
      "pt": [
       "*"
      ],
-     "min": null
+     "min": 60
     },
     {
      "o": "Lise",
      "pt": [
       "*"
      ],
-     "min": null
+     "min": 60
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2027-01-20",
-   "bit": "2027-01-22",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözleşmeli personel alımı için sözlü sınav 28/01/2027 tarihinde saat 10:00'da başlamak üzere Cumhuriyet Mahallesi 5006.",
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2026-12-23",
+   "bit": "2027-01-06",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
    "sartlar": [
-    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+    "2- 2026 KPSS (B) grubu sınavına girmiş olmak ve Ön Lisans mezunları için KPSS/P93 puan türlerinde en az 60 puana sahip olmak.",
+    "* Güvenlik soruşturması olumlu olmak.",
+    "*Sözleşme yapmaya hak kazanan adaylar hakkında 7315 Sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanununun 3.maddesi uyarınca arşiv araştırması yapılacaktır."
    ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
+   "pl": "kk",
+   "sv": "Sınavsız",
    "kosul": {
-    "ehliyet": "B"
+    "yasMin": 18
    },
-   "il": "Afyonkarahisar",
-   "kaynak": "https://www.memurlar.net/ilan/87268/emirdag-belediyesi-2-sozlesmeli-personel-alacak.html",
+   "il": "Balıkesir",
+   "kaynak": "https://www.memurlar.net/ilan/87321/balikesir-universitesi-2-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 0
-  },
-  "m87278": {
-   "id": "m87278",
-   "kurum": "Adıyaman Belediyesi",
-   "unvan": "Mimar",
-   "kisi": 3,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2027-01-25",
-   "bit": "2027-01-27",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Memur kadroları alımı için sözlü sınav 22/02/2027 tarihinde saat 10:00'da başlamak üzere Alitaşı Mahallesi Atatürk Bulvarı No:144 Merkez/Adıyaman adresindeki Adıyaman Belediye Başkanlığı Hizmet Binası Meclis Toplantı…",
-   "sartlar": [
-    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "ehliyet": "B"
-   },
-   "il": "Adıyaman",
-   "kaynak": "https://www.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 0
+   "ver": 5,
+   "ocr": true
   }
  },
- "gorulen": {},
+ "gorulen": {
+  "87348": "2026-12-23",
+  "87347": "2026-12-23",
+  "87346": "2026-12-23",
+  "87345": "2026-12-23",
+  "87344": "2026-12-23",
+  "87342": "2026-12-23",
+  "87341": "2026-12-23",
+  "87339": "2026-12-23",
+  "87336": "2026-12-23",
+  "87334": "2026-12-23",
+  "87333": "2026-12-23",
+  "87332": "2026-12-23",
+  "87331": "2026-12-23",
+  "87329": "2026-12-23",
+  "87328": "2026-12-23",
+  "87327": "2026-12-23",
+  "87326": "2026-12-23",
+  "87325": "2026-12-23",
+  "87324": "2026-12-23",
+  "87321": "2026-12-23"
+ },
  "duyurular": [],
  "d": {
-  "ktb20": [
+  "tob24": [
    {
-    "t": "2026-12-22",
+    "t": "2026-12-23",
     "tip": "guncelleme",
     "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
-    "link": "https://www.memurlar.net/ilan/87080/"
+    "link": "https://www.memurlar.net/ilan/87176/"
    }
   ],
-  "m87268": [
+  "saglik35": [
    {
-    "t": "2026-12-22",
+    "t": "2026-12-23",
     "tip": "guncelleme",
     "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
-    "link": "https://www.memurlar.net/ilan/87268/emirdag-belediyesi-2-sozlesmeli-personel-alacak.html"
+    "link": "https://www.memurlar.net/ilan/87103/"
    }
   ],
-  "m87278": [
+  "hmb10": [
    {
-    "t": "2026-12-22",
+    "t": "2026-12-23",
     "tip": "guncelleme",
     "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
-    "link": "https://www.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html"
+    "link": "https://www.memurlar.net/ilan/87208/"
+   }
+  ],
+  "gib40": [
+   {
+    "t": "2026-12-23",
+    "tip": "guncelleme",
+    "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+    "link": "https://www.memurlar.net/ilan/87127/"
    }
   ]
  },
- "ocr": 2,
+ "ocr": 5,
  "h": {
-  "siber255": {
-   "p": "14600fbc535f",
-   "ds": [
-    "1978-06-06",
-    "2021-04-07",
-    "2021-06-26",
-    "2026-12-14",
-    "2026-12-25"
-   ],
-   "k": "2026-12-22T23:52+03:00"
-  },
-  "ktb20": {
-   "p": "448781d3e6d7",
+  "tob24": {
+   "p": "57a5f43e023c",
    "ds": [
     "1992-01-01",
-    "2026-12-09",
-    "2026-12-23"
+    "2026-12-14",
+    "2026-12-31",
+    "2027-02-21"
    ],
-   "k": "2026-12-22T23:52+03:00"
+   "k": "2026-12-23T02:50+03:00"
   },
-  "m87086": {
-   "p": "443de368a7a2",
+  "saglik35": {
+   "p": "995fccf5908c",
    "ds": [
-    "2018-07-15"
+    "1992-01-01",
+    "2004-09-26",
+    "2026-12-21",
+    "2026-12-31",
+    "2027-02-12"
    ],
-   "k": "2026-12-22T23:51+03:00"
+   "k": "2026-12-23T02:50+03:00"
+  },
+  "gib40": {
+   "p": "9f5798e9473c",
+   "ds": [
+    "1992-01-01",
+    "2012-09-26",
+    "2027-01-13",
+    "2027-01-20",
+    "2027-01-21",
+    "2027-02-03",
+    "2027-02-04",
+    "2027-02-08",
+    "2027-02-27"
+   ],
+   "k": "2026-12-23T02:51+03:00"
+  },
+  "hmb10": {
+   "p": "2b63d8cfa473",
+   "ds": [
+    "1992-01-01",
+    "2026-12-28",
+    "2027-01-08",
+    "2027-04-11"
+   ],
+   "k": "2026-12-23T02:50+03:00"
   },
   "m87236": {
    "p": "e17efba0d246",
@@ -274,20 +172,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-22T23:51+03:00"
-  },
-  "m87234": {
-   "p": "400490f971bd",
-   "ds": [
-    "1978-06-06",
-    "2008-12-31",
-    "2026-07-01",
-    "2026-07-03",
-    "2026-12-15",
-    "2026-12-29",
-    "2026-12-31"
-   ],
-   "k": "2026-12-22T23:51+03:00"
+   "k": "2026-12-23T02:50+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -298,7 +183,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-22T23:51+03:00"
+   "k": "2026-12-23T02:50+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -309,19 +194,30 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-22T23:51+03:00"
-  },
-  "m87273": {
-   "p": "79f90697b595",
-   "ds": [
-    "2008-12-31",
-    "2022-06-03",
-    "2026-12-17",
-    "2026-12-27"
-   ],
-   "k": "2026-12-22T23:52+03:00"
+   "k": "2026-12-23T02:50+03:00"
   }
  },
- "tam": {},
+ "tam": {
+  "tob24": {
+   "v": 5,
+   "kosul": {
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Ziraat Mühendisliği",
+     "İktisat",
+     "Kimya",
+     "Biyoloji",
+     "Veteriner",
+     "Muhasebe ve Vergi Uygulamaları",
+     "Matematik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "Yarışma sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir).",
+     "bolum": "bitkileri (baklagiller, tahullar, endiistri bitkileri, cayir ziraat mtihendisligi lisans a ."
+    }
+   }
+  }
+ },
  "kontrolHata": 3
 }
