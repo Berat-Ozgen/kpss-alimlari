@@ -1471,6 +1471,11 @@ def main():
                 log("Memurlar.net:", e)
             takip["memSonraki"] = max(int(time.time()) + 3 * 3600, int(getattr(ag, "mem_bekle", 0)))
             if ok:
+                takip["memSonBasari"] = {
+                    "zaman": dt.datetime.now(TZ).isoformat(timespec="minutes"),
+                    "ortam": "GitHub Actions" if os.getenv("GITHUB_ACTIONS") else "yerel",
+                    "baglanti": durum["baglanti"], "alinan": durum["yeni"],
+                }
                 takip["geriDoldurma"] = bugun().isoformat()
                 takip.pop("memHata", None)
             else:
@@ -1478,6 +1483,8 @@ def main():
                 log("::warning::Memurlar.net: " + takip["memHata"])
         else:
             log("Memurlar.net için bekleme süresi dolmadı, son sonuç korunuyor.")
+        if takip.get("memSonBasari"):
+            durum["memSonBasari"] = takip["memSonBasari"]
         durum["kaynaklar"]["memurlar.net"] = not takip.get("memHata")
         if takip.get("memHata"):
             durum["not"] = "memurlar.net " + takip["memHata"]

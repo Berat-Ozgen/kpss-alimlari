@@ -59,6 +59,10 @@ def main():
     kontrol("Tarama hatası yakalanıyor", len(S.sorunlari_bul(IYI, "failure")) == 1)
     kotu = {**IYI, "durum": {**IYI["durum"], "kaynaklar": {"memurlar.net": False}, "sonErisim": {"memurlar.net": "2026-12-18"}}}
     kontrol("memurlar.net'e ulaşılamaması yakalanıyor", any("memurlar.net'e ulaşılamadı" in s for s in S.sorunlari_bul(kotu, "success")))
+    yerel = {**IYI, "durum": {**IYI["durum"], "kaynaklar": {"memurlar.net": False},
+                             "not": "memurlar.net robots.txt HTTP 403"}}
+    kontrol("Yerel başarı GitHub erişim hatasını gizlemez",
+            any("403" in s for s in S.sorunlari_bul(yerel, "success")))
     bos = {**IYI, "durum": {**IYI["durum"], "baglanti": 0}}
     kontrol("Site yapısı değişikliği yakalanıyor", any("yapısı" in s for s in S.sorunlari_bul(bos, "success")))
     ilg = {**IYI, "durum": {**IYI["durum"], "kaynaklar": {"memurlar.net": True, "ilan.gov.tr": False},

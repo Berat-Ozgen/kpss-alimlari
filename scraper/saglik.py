@@ -41,7 +41,7 @@ def sorunlari_bul(veri: dict, tarama_sonuc: str) -> list:
     if kay.get("memurlar.net") is False:
         g = son.get("memurlar.net")
         gun = (bugun() - dt.date.fromisoformat(g)).days if g else None
-        if gun is None or gun >= ERISIM_GUN - 1:
+        if gun is None or gun >= ERISIM_GUN - 1 or d.get("not", "").startswith("memurlar.net "):
             out.append("Ana ilan kaynağı memurlar.net'e ulaşılamadı"
                        + (f" (son başarılı erişim: {g})." if g else ".")
                        + (" " + d["not"] if d.get("not", "").startswith("memurlar.net ") else ""))
