@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-22 19:29",
+ "guncelleme": "2026-12-22 19:33",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-22 19:29",
+  "tarih": "2026-12-22 19:33",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -10,16 +10,22 @@
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
+  "memSonBasari": {
+   "zaman": "2026-12-22T19:31+03:00",
+   "ortam": "yerel",
+   "baglanti": 50,
+   "alinan": 4
+  },
   "not": "memurlar.net robots.txt HTTP 403",
   "sonErisim": {
-   "memurlar.net": "2026-12-19",
+   "memurlar.net": "2026-12-22",
    "Resmî Gazete": "2026-12-22",
    "ilan.gov.tr": "2026-12-22"
   },
   "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-22",
-  "hata": 1
+  "hata": 0
  },
  "bolumler": [
   {
@@ -5433,9 +5439,9 @@
    "ocr": true
   },
   {
-   "id": "ilg-2332189",
-   "kurum": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı",
-   "unvan": "Arşiv Uzmanı, Büro Personeli ve 11 kadro daha",
+   "id": "m87301",
+   "kurum": "Devlet Arşivleri Başkanlığı",
+   "unvan": "Sözleşmeli personel",
    "kisi": 30,
    "tur": "Sözleşmeli (4/B)",
    "req": [
@@ -5454,18 +5460,18 @@
      "min": 60
     }
    ],
-   "puan": "Puan türü: P3, P93, P94; taban puan ilan metninde.",
+   "puan": "Puan türü: P3, P93, P94; en az 70 puan.",
    "bas": "2026-12-21",
    "bit": "2026-12-31",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
    "sinav": "Sözlü sınav",
    "sartlar": [
-    "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
-    "a) Herhangi bir ön lisans programından mezun olmak,",
-    "a) İnşaat, İnşaat Teknikerliği, İnşaat Teknolojisi ön lisans programlarının birinden mezun olmak.",
-    "a) Ortaöğretim Kurumlarının Ahşap Teknolojisi Alanı ve Dalları veya Mobilya ve İç Mekân Tasarımı Alanı ve Dallarından mezun olmak.",
-    "a) Ortaöğretim Kurumlarının Metal Teknolojisi Alanı ve Dallarından mezun olmak."
+    "Arşiv uzmanı ve büro personeli için en az 70 puan isteniyor.",
+    "Büro personeli için iktisat, siyasal bilgiler, işletme, işletme ve yönetim bilimleri ile iktisadi ve idari bilimler fakültelerinin 4 yıllık programlarından mezun olmak gerekiyor.",
+    "Temizlik personeli için ise herhangi bir ortaöğretim alanından mezun olmak yeterli.",
+    "Sözlü sınavda 100 puan üzerinden en az 70 puan alanlar başarılı sayılacak.",
+    "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak."
    ],
    "pl": "kk",
    "sv": "Sözlü sınav",
@@ -5482,16 +5488,20 @@
     "bolumAcik": true,
     "bolumKismi": true,
     "cinsiyet": "kadin",
+    "cinsiyetKismi": true,
     "kanit": {
-     "bolum": "İktisat, Siyasal Bilgiler, İşletme, İşletme ve Yönetim Bilimleri, İktisadi ve İdari Bilimler fakültelerinin lisans programlarından mezun olmak.",
-     "cinsiyet": "e) Cinsiyeti erkek olmak,"
+     "bolum": "Büro personeli için iktisat, siyasal bilgiler, işletme, işletme ve yönetim bilimleri ile iktisadi ve idari bilimler fakültelerinin 4 yıllık programlarından mezun olmak gerekiyor.",
+     "cinsiyet": "3-KORUMA VE GÜVENLİK GÖREVLİSİ (ERKEK): a) Herhangi bir ön lisans programından mezun olmak, b) Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış özel güvenlik görevlisi kimlik kartına…"
     }
    },
    "il": "Çeşitli iller",
-   "kaynak": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
-   "kAd": "ilan.gov.tr",
+   "kaynak": "https://www.memurlar.net/ilan/87301/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
+   "ver": 5,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
+   "k2Ad": "ilan.gov.tr",
    "kadrolar": [
     {
      "ad": "Arşiv Uzmanı",
@@ -5659,8 +5669,7 @@
      "min": 60,
      "kisi": 1
     }
-   ],
-   "ver": 5
+   ]
   },
   {
    "id": "tob24",
@@ -5821,61 +5830,8 @@
    "ver": 5
   },
   {
-   "id": "rg-20261215-4-14",
-   "kurum": "Mardin Artuklu Üniversitesi",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 2,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü: P94; en az 60 puan.",
-   "bas": "2026-12-15",
-   "bit": "2027-01-05",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sınavsız",
-   "sartlar": [
-    "Sözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması/arşiv",
-    "araştırması yapılacak olup güvenlik soruşturması/arşiv araştırması sonucuna istinaden işlem"
-   ],
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {},
-   "il": "Mardin",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf",
-   "kAd": "Resmî Gazete",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "k2Ad": "ilan.gov.tr",
-   "kadrolar": [
-    {
-     "ad": "Telkari Ustası",
-     "kosul": {},
-     "kisi": 1
-    },
-    {
-     "ad": "Destek Personeli (Tespihçi)",
-     "kosul": {},
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "kisi": 1,
-     "min": 60
-    }
-   ]
-  },
-  {
-   "id": "rg-20261221-4-10",
-   "kurum": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü",
+   "id": "m87303",
+   "kurum": "Devlet Tiyatroları",
    "unvan": "Sözleşmeli personel",
    "kisi": 3,
    "tur": "Sözleşmeli (4/B)",
@@ -5902,11 +5858,11 @@
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
    "sinav": "Sınavsız",
    "sartlar": [
-    "-Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak,",
-    "Sınavının KPSS (B) Grubu için KPSSP93 puan türünden en az 60 ve daha yukarı puan almak kaydıyla,",
-    "-Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak,",
-    "- Boy uzunluğu 160 cm’den kısa olmamak, boy uzunluğunun cm cinsinden son 2 rakamı ile kilosu arasındaki",
-    "uzunluğu 165 cm ise kilosu en fazla 65+15=80 kg ve en az 65-13= 52 kg olmalıdır.)"
+    "Üç pozisyonda da son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak gerekiyor.",
+    "Boy en az 160 santimetre olmalı ve kilo, boy ile uyumlu bir aralıkta olmalı.",
+    "Şoför adaylarının geçerli D sınıfı sürücü belgesine, SRC 2 ve SRC 4 belgelerine ve 5 yılı dolmamış psikoteknik belgesine sahip olması gerekiyor.",
+    "Güvenlik görevlisi adayları ayrıca özel güvenlik kimlik kartlarının iki yüzünü ve boy-kilo belgesini yükleyecek.",
+    "Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak,"
    ],
    "pl": "kk",
    "sv": "Sınavsız",
@@ -5918,19 +5874,21 @@
     ],
     "bolumKismi": true,
     "ehliyet": "D",
+    "ehliyetKismi": true,
     "kanit": {
-     "yas": "-Son başvuru tarihi itibarıyla 35 (otuz beş) yaşını doldurmamış olmak,",
-     "bolum": "-Yükseköğretim kurumlarının Özel Güvenlik ve Koruma ön lisans programından mezun olmak,",
-     "ehliyet": "-Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak,"
+     "yas": "yaş sınırı ve iş deneyimi şartı üç pozisyonda da son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak gerekiyor.",
+     "bolum": "pozisyonlara göre özel şartlar kadın güvenlik görevlisi adaylarının özel güvenlik ve koruma önlisans programından mezun olması ve geçerli bir özel güvenlik kimlik kartına sahip olması gerekiyor.",
+     "ehliyet": "Şoför adaylarının geçerli D sınıfı sürücü belgesine, SRC 2 ve SRC 4 belgelerine ve 5 yılı dolmamış psikoteknik belgesine sahip olması gerekiyor."
     }
    },
    "il": "Çeşitli iller",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
-   "kAd": "Resmî Gazete",
+   "kaynak": "https://www.memurlar.net/ilan/87303/devlet-tiyatrolari-sinavsiz-3-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi devlet tiyatrolari genel mudurlugunden-sozlesmeli-personel-alim-ilani",
-   "k2Ad": "ilan.gov.tr",
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
+   "k2Ad": "Resmî Gazete",
    "kadrolar": [
     {
      "ad": "Koruma ve Güvenlik Görevlisi",
@@ -5989,9 +5947,9 @@
    ]
   },
   {
-   "id": "ilg-2332192",
+   "id": "m87312",
    "kurum": "Trabzon Üniversitesi",
-   "unvan": "Koruma ve Güvenlik Görevlisi (Erkek)",
+   "unvan": "Sözleşmeli Personel",
    "kisi": 4,
    "tur": "Sözleşmeli (4/B)",
    "req": [
@@ -6004,14 +5962,13 @@
     }
    ],
    "puan": "Puan türü: P93; en az 70 puan.",
-   "bas": "2026-12-21",
+   "bas": "2026-12-22",
    "bit": "2027-01-05",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
    "sinav": "İlan metninde",
    "sartlar": [
-    "-İlk başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak.",
-    "-2026 yılı KPSS Sınavından (P93) en az 70 (yetmiş) puan almış olmak."
+    "Şartlar için ilan metnini oku."
    ],
    "pl": "kk",
    "sv": "İlan metninde",
@@ -6022,15 +5979,71 @@
     "cinsiyetKismi": true,
     "kanit": {
      "yas": "-İlk başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak.",
-     "bolum": "-Yükseköğretim Kurumlarının herhangi bir ön lisans programından mezun olup ilk başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kartına sahip olmak (Asıl…"
+     "bolum": "- Yükseköğretim Kurumlarının herhangi bir ön lisans programından mezun olup ilk başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kartına sahip olmak…"
     }
    },
    "il": "Trabzon",
-   "kaynak": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "kAd": "ilan.gov.tr",
+   "kaynak": "https://www.memurlar.net/ilan/87312/trabzon-universitesi-4-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
+  },
+  {
+   "id": "rg-20261215-4-14",
+   "kurum": "Mardin Artuklu Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 2,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P94; en az 60 puan.",
+   "bas": "2026-12-15",
+   "bit": "2027-01-05",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "Sözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması/arşiv",
+    "araştırması yapılacak olup güvenlik soruşturması/arşiv araştırması sonucuna istinaden işlem"
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {},
+   "il": "Mardin",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Telkari Ustası",
+     "kosul": {},
+     "kisi": 1
+    },
+    {
+     "ad": "Destek Personeli (Tespihçi)",
+     "kosul": {},
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "kisi": 1,
+     "min": 60
+    }
+   ]
   },
   {
    "id": "m87169",
@@ -6634,6 +6647,62 @@
    "oto": true,
    "kaynak2": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
    "k2Ad": "ilan.gov.tr"
+  },
+  {
+   "id": "m87307",
+   "kurum": "Vakıflar Genel Müdürlüğü",
+   "unvan": "Müfettiş yardımcısı",
+   "kisi": 8,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P48"
+     ],
+     "min": 80
+    }
+   ],
+   "puan": "Puan türü: P48; en az 50 puan.",
+   "bas": "2026-12-28",
+   "bit": "2027-01-15 23:59",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Yazılı sınav, 20/03/2027 ve 21/03/2027 tarihlerinde iki gün süreyle hukuk, iktisat, maliye, muhasebe ve kompozisyon olmak üzere beş oturum halinde gerçekleştirilecektir.",
+   "sartlar": [
+    "b) Üniversitelerin en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakültelerinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilmiş yurt…",
+    "c) Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2025 ve 2026 yıllarında yapılan Kamu Personeli Seçme Sınavlarının (KPSS A Grubu) birinden KPSSP48 puan türünde en az 80 (seksen) puan almış olmak,",
+    "d) Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğanlar başvurabilecektir),",
+    "Adaylar, Kariyer Kapısı üzerinden başvuru bilgileri çıktısını alarak ıslak imzalı başvuru bilgileri çıktısı ve geçerli bir kimlik belgesi (Nüfus cüzdanı, sürücü belgesi veya pasaport) göstermek suretiyle yazılı sınava…",
+    "Yazılı sınavda başarılı sayılabilmek için her konu grubundan en az 60 (altmış) puan alınması ve puan ortalamasının en az 70 (yetmiş) olması gerekir."
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "1- giriş sınavına başvuru şartları giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı devlet memurları kanununun 48 inci maddesinin birinci…",
+     "bolum": "1- giriş sınavına başvuru şartları giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı devlet memurları kanununun 48 inci maddesinin birinci fıkrasının (a) bendinde belirtilen genel şartları taşımak, b) üniversitelerin en az dört yıllık lisans…"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87307/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "gib40",
@@ -7306,58 +7375,6 @@
     }
    ],
    "ver": 5
-  },
-  {
-   "id": "rg-20261222-4-5",
-   "kurum": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü",
-   "unvan": "Müfettiş yardımcısı",
-   "kisi": 8,
-   "tur": "Uzman / müfettiş yardımcısı",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P48"
-     ],
-     "min": 50
-    }
-   ],
-   "puan": "Puan türü: P48; en az 50 puan.",
-   "bas": "2026-12-28",
-   "bit": "2027-02-05",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Yazılı sınav, 20/03/2027 ve 21/03/2027 tarihlerinde iki gün süreyle hukuk, iktisat,",
-   "sartlar": [
-    "İngilizce dillerinin herhangi birinden en az 50 (elli) puan (E seviyesinde) almış olmak veya",
-    "başvuru bilgileri çıktısı ve geçerli bir kimlik belgesi (Nüfus cüzdanı, sürücü belgesi veya",
-    "başarılı sayılabilmek için her konu grubundan en az 60 (altmış) puan alınması ve puan",
-    "ortalamasının en az 70 (yetmiş) olması gerekir.",
-    "Yazılı sınavda her konu grubundan en az 60 puan ve ortalama en az 70 puan alan"
-   ],
-   "pl": "kk",
-   "sv": "Yazılı + sözlü",
-   "kosul": {
-    "dogumSonra": "1992-01-01",
-    "bolum": [
-     "Hukuk",
-     "İktisat",
-     "İşletme",
-     "#iibf"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "yas": "1- giriş sınavına başvuru şartları giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı devlet memurları kanununun 48 inci maddesinin birinci…",
-     "bolum": "1- giriş sınavına başvuru şartları giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı devlet memurları kanununun 48 inci maddesinin birinci fıkrasının (a) bendinde belirtilen genel şartları taşımak, b) üniversitelerin en az dört yıllık lisans…"
-    }
-   },
-   "il": "Ankara",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
-   "kAd": "Resmî Gazete",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi vakiflar genel mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
-   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "ilg-2308476",
