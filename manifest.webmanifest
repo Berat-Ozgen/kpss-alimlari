@@ -1,13 +1,13 @@
 {
- "name": "KPSS alımları",
- "short_name": "KPSS alımları",
+ "name": "KPSS Alımları",
+ "short_name": "KPSS Alımları",
  "description": "KPSS ile yapılan kamu personel alımları, şartları ve başvuru linkleri.",
  "lang": "tr",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#ffe3dc",
- "theme_color": "#0d7680",
+ "background_color": "#f6f7fb",
+ "theme_color": "#6246e8",
  "icons": [
   {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
   {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},

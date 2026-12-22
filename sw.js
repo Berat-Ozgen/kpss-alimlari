@@ -1,15 +1,70 @@
-// Çevrimdışı açılış için basit önbellek: sayfa önbellekten, ilan verisi önce ağdan.
-const C = 'kpss-v1';
-const DOSYALAR = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(DOSYALAR)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
-self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-  const ag = () => fetch(e.request).then(r => { const k = r.clone(); caches.open(C).then(c => c.put(e.request, k)); return r; });
-  if (u.pathname.endsWith('data.json') || e.request.mode === 'navigate') {
-    e.respondWith(ag().catch(() => caches.match(e.request).then(r => r || caches.match('index.html'))));
-  } else {
-    e.respondWith(caches.match(e.request).then(r => r || ag()));
+// Uygulama dosyaları değiştiğinde sürümü yükselt.
+const VERSION = 'kpss-alimlari-v2';
+const FILES = [
+  'index.html',
+  'style.css',
+  'app.js',
+  'kampus.svg',
+  'manrope.woff2',
+  'manifest.webmanifest',
+  'icon.svg',
+  'icon-192.png',
+  'icon-512.png',
+];
+const dataURL = new URL('data.json', self.registration.scope).href;
+
+async function latest(request, cache) {
+  try {
+    const res = await fetch(request, { cache: 'no-store' });
+    if (!res.ok) throw Error('HTTP ' + res.status);
+    const data = await res.clone().json();
+    if (
+      !Array.isArray(data.ilanlar) ||
+      !data.ilanlar.some((x) => x?.id && x.kurum && x.unvan && x.bas && x.bit && Array.isArray(x.req))
+    )
+      throw Error('Liste boş');
+    await cache.put(dataURL, res.clone()).catch(() => {});
+    return res;
+  } catch (error) {
+    const old = await cache.match(dataURL);
+    if (!old) throw error;
+    return new Response(old.body, { headers: { 'Content-Type': 'application/json', 'X-Offline': '1' } });
+  }
+}
+
+self.addEventListener('install', (event) =>
+  event.waitUntil(
+    (async () => {
+      const cache = await caches.open(VERSION);
+      await cache.addAll(
+        FILES.map((f) => new Request(new URL(f, self.registration.scope), { cache: 'reload' })),
+      );
+      const previous = await caches.match(dataURL);
+      if (previous?.ok) await cache.put(dataURL, previous);
+      await latest(dataURL, cache).catch(() => {});
+      await self.skipWaiting();
+    })(),
+  ),
+);
+
+self.addEventListener('activate', (event) =>
+  event.waitUntil(
+    (async () => {
+      for (const k of await caches.keys()) {
+        if ((k === 'kpss-v1' || k.startsWith('kpss-alimlari-')) && k !== VERSION) await caches.delete(k);
+      }
+      await self.clients.claim();
+    })(),
+  ),
+);
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
+  const file = req.url.slice(self.registration.scope.length).split(/[?#]/)[0] || 'index.html';
+  if (file === 'data.json') {
+    event.respondWith(caches.open(VERSION).then((cache) => latest(req, cache)));
+  } else if (FILES.includes(file)) {
+    event.respondWith(caches.open(VERSION).then(async (cache) => (await cache.match(file)) || fetch(req)));
   }
 });
