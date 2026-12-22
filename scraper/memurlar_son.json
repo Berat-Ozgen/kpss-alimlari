@@ -1,0 +1,159 @@
+{
+ "surum": 1,
+ "zaman": "2026-12-22T20:41:22+03:00",
+ "baglanti": 50,
+ "oto": {
+  "m87125": {
+   "id": "m87125",
+   "kurum": "İstanbul Su ve Kanalizasyon İdaresi",
+   "unvan": "Müfettiş Yardımcısı",
+   "kisi": 5,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P48"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P48; en az 70 puan.",
+   "bas": "2026-12-21",
+   "bit": "2026-12-29",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Yazılı sınava girmeye hak kazanan adayların listesi 04/01/2027 tarihinde İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü genel ağ sayfasında (https://www.iski.gov.tr/) ilan edilecektir.",
+   "sartlar": [
+    "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak.),",
+    "Yazılı sınavda başarılı sayılabilmek için sınav grubu derslerin her birinden 100 tam puan üzerinden en az 70 puan almak gerekir.",
+    "Sözlü sınavda başarılı sayılabilmek için alınacak notun 100 tam puan üzerinden en az 70 puan olması gerekmektedir."
+   ],
+   "pl": "edevlet",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibariyle 35 yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak.),",
+     "bolum": "Hukuk, Siyasal Bilgiler, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile bu alanlarda en az dört yıl lisans eğitim veren ve bu okullarla denkliği YÖK tarafından kabul edilen yerli ve yabancı fakültelerden birini bitirmiş olmak,"
+    }
+   },
+   "il": "İstanbul",
+   "kaynak": "https://www.memurlar.net/ilan/87125/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  }
+ },
+ "gorulen": {},
+ "duyurular": [],
+ "d": {},
+ "ocr": 0,
+ "h": {
+  "m87143": {
+   "p": "cb270b955413",
+   "ds": [
+    "1978-06-06",
+    "1991-01-01",
+    "2026-12-02",
+    "2026-12-25",
+    "2027-01-23"
+   ],
+   "k": "2026-12-22T20:41+03:00"
+  },
+  "m87125": {
+   "p": "2864be6ac564",
+   "ds": [
+    "1992-01-01",
+    "2026-12-21",
+    "2026-12-28",
+    "2027-01-04",
+    "2027-01-11",
+    "2027-01-18"
+   ],
+   "k": "2026-12-22T20:41+03:00"
+  },
+  "m87312": {
+   "p": "d26aee79dbd3",
+   "ds": [
+    "1978-06-06"
+   ],
+   "k": "2026-12-22T20:41+03:00"
+  },
+  "m87307": {
+   "p": "0879dd53fa81",
+   "ds": [
+    "1992-01-01",
+    "2026-12-28",
+    "2027-01-15",
+    "2027-02-01",
+    "2027-02-05",
+    "2027-02-12",
+    "2027-03-20",
+    "2027-03-21"
+   ],
+   "k": "2026-12-22T20:41+03:00"
+  },
+  "m87303": {
+   "p": "8e738e568d07",
+   "ds": [
+    "1978-06-06"
+   ],
+   "k": "2026-12-22T20:41+03:00"
+  },
+  "m87301": {
+   "p": "e5f30b5bcd7d",
+   "ds": [
+    "1978-06-06",
+    "2004-06-10",
+    "2026-12-21",
+    "2026-12-31"
+   ],
+   "k": "2026-12-22T20:41+03:00"
+  },
+  "m87277": {
+   "p": "578927ea82d6",
+   "ds": [
+    "1983-10-13",
+    "2026-12-17",
+    "2027-02-15",
+    "2027-02-19",
+    "2027-03-03",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-23"
+   ],
+   "k": "2026-12-17T04:05+03:00",
+   "tekrar": 1798047682
+  },
+  "m87286": {
+   "p": "e5646077cdeb",
+   "ds": [
+    "1983-10-13",
+    "2026-12-18",
+    "2027-03-15",
+    "2027-03-19",
+    "2027-03-26",
+    "2027-04-05",
+    "2027-04-06",
+    "2027-04-07",
+    "2027-04-08"
+   ],
+   "k": "2026-12-18T05:32+03:00",
+   "tekrar": 1798047682
+  }
+ },
+ "tam": {},
+ "kontrolHata": 2
+}

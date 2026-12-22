@@ -15,8 +15,18 @@ Simgeye dokununca tam ekran açılır. İnternet yokken son indirilen liste gör
 
 - İş akışı 20 dakikada bir çalışacak şekilde zamanlanmıştır. GitHub çalışmaları geciktirebilir. **Actions → İlanları güncelle → Run workflow** ile elle başlatılabilir.
 - `scraper/kpss_scraper.py` Memurlar.net [son ilan listesini](https://www.memurlar.net/son-dakika-ilanlar) okur, daha önce görmediği ilanları açar, metninde KPSS (ya da MEB-AGS) geçenleri ayıklar; kurum, kişi sayısı, son başvuru tarihi, puan türleri, asgari puan, öğrenim düzeyi, başvuru yeri ve sınav şeklini metinden çıkarır. Akademik kadrolar ve KPSS'siz işçi ilanları atlanır.
-- Memurlar.net için iki tarama arasında en az üç saat bekler. Bekleme süresinde son erişim tarihi değişmez. Tarama öncesinde robots.txt kontrol edilir. Erişim reddedilirse diğer kaynaklar çalışmaya devam eder. Kesintiden sonra listede kalan görülmemiş ilanlar yeniden taranır. Listeden düşmüş ilanlar için geçmişe dönük tam kapsama garanti edilemez.
+- Memurlar.net’in son ilan listesi üç saatte bir ayrı bir ortamda kontrol edilir. Her taramada robots.txt okunur. Erişim reddedilirse yeni sonuç üretilmez. Listeden düşmüş ilanlar için tam kapsama garanti edilemez.
 - Sonuç `data.json`'a yazılır ve site yeniden yayımlanır. Son başvuru tarihinin üzerinden 10 gün geçen ilanlar listeden düşer.
+
+## Memurlar.net aktarımı
+
+GitHub sunucusunda doğrudan erişim reddedildiği için zamanlanmış görev, erişim izni bulunan ortamda `python scraper/memurlar_aktar.py` çalıştırır. Python bağımlılıkları `scraper/requirements.txt` dosyasındadır. Türkçe tablo okuma için Tesseract ve Türkçe dil verisi kullanılabilir.
+
+Görev yalnızca `scraper/memurlar_son.json` dosyasını günceller. Dosyada tarama zamanı, bağlantı sayısı, yeni veya değişen kayıtlar ve takip bilgileri bulunur. Ham sayfa veya oturum bilgisi kaydedilmez. GitHub Actions yeni veriyi bir kez işler ve resmî kaynaklarla birleştirir. Aynı veri yeniden işlenirse son erişim zamanı ilerlemez.
+
+- `data.json` içindeki `durum.memSonBasari` son başarılı taramayı, `memSonDogrudanHata` önceki doğrudan erişim sorununu, `kontrolHata` ise tekrar okunamayan sayfaların sayısını gösterir.
+- Altı saat boyunca yeni sonuç gelmezse bir sonraki iş akışı doğrudan erişimi dener. Bu da başarısız olursa kaynak uyarısı yeniden görünür. Diğer iki kaynak çalışmayı sürdürür.
+- Yayım öncesi denetim için `python scraper/test_aktar.py` çalıştırılabilir.
 
 ## Elle ilan ekleme ya da düzeltme
 

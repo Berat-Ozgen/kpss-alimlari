@@ -29,6 +29,7 @@ from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import memurlar_aktar  # noqa: E402
 import kosullar  # noqa: E402  (yaş, bölüm, cinsiyet, ehliyet şartları)
 import iller  # noqa: E402  (ilanın ili)
 import tablolar  # noqa: E402  (HTML kadro tabloları)
@@ -108,6 +109,7 @@ class Ag:
         self.s.headers.update({"User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"})
         self.sayac = 0
         self.hata = 0
+        self.mem_yok = set()
         self.mem_hata = ""
         self.mem_bekle = 0
         self.mem_robots = None
@@ -145,6 +147,8 @@ class Ag:
                         return r.content.decode(enc, errors="replace")
                     except LookupError:
                         return r.content.decode("utf-8", errors="replace")
+                if mem and r.status_code in (404, 410):
+                    self.mem_yok.add(url)
                 if r.status_code == 404 and sessiz404:
                     return None
                 log(f"  ! {url} -> HTTP {r.status_code}")
@@ -1206,6 +1210,9 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
             acik = False
         if not (n and acik):
             continue
+        # Kaldırılmış sayfalar her turda kontrol sırasının başına dönmesin.
+        if time.time() < izler.get(x["id"], {}).get("tekrar", 0):
+            continue
         yeniden = (x.get("oto") and x.get("ver") != AYRISTIRICI) or \
                   (not x.get("oto") and tam.get(x["id"], {}).get("v") != AYRISTIRICI)
         if not yeniden and not sure_doldu(izler.get(x["id"], {}).get("k", "")):
@@ -1226,6 +1233,9 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
         html = ag.al(url, deneme_sayisi=2, zaman=(10, 30))
         if ag.mem_hata:
             break
+        if url in getattr(ag, "mem_yok", ()):
+            izler.setdefault(x["id"], {})["tekrar"] = int(time.time()) + 86400
+            continue
         ardisik = 0 if html is not None else ardisik + 1
         if not html or "ilan giriş" not in kucuk(html):
             continue
@@ -1237,7 +1247,7 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
             continue
         eski = izler.get(x["id"])
         izler[x["id"]] = {"p": iz, "ds": ds, "k": dt.datetime.now(TZ).isoformat(timespec="minutes")}
-        degisti = bool(eski) and eski.get("p") != iz
+        degisti = bool(eski and eski.get("p")) and eski["p"] != iz
         if not (degisti or yeniden):
             continue
         # Tam okuma: metin + tablo resimleri
@@ -1276,6 +1286,10 @@ def kontrol_et(ag, manuel: list, oto: dict, takip: dict, durum: dict, ocr: "OCR"
             kd_say = len((k or {}).get("kadrolar", []) if x.get("oto") else tam[x["id"]].get("kadrolar", []))
             log(f"  ~ tam okundu: {x['kurum'][:50]} ({kd_say} kadro{', tablo resmi okundu' if ek.strip() else ''})")
         if not degisti:
+            continue
+        # Sayfa düzeni değişince eski, ilgisiz tarihler metinden çıkabilir.
+        if (k and x.get("oto") and set(ds) < set(eski.get("ds", []))
+                and all(k.get(a) == x.get(a) for a in ("bit", "puan", "req", "kisi"))):
             continue
         # Değişiklik var
         yeni_t = sorted(set(ds) - set(eski.get("ds", [])))
@@ -1456,6 +1470,18 @@ def main():
         ilk = not takip.get("geriDoldurma")
         if ilk:
             log(f"İlk geniş tarama: son {GUN_ILK} günün arşivi (hâlâ açık ilanlar için)")
+        paket = TAKIP.with_name(memurlar_aktar.DOSYA)
+        if paket.exists():
+            try:
+                aktarildi = memurlar_aktar.aktar(
+                    json.loads(paket.read_text(encoding="utf-8")), dt.datetime.now(TZ),
+                    takip, oto, gorulen, manuel, duyurular, durum)
+                if aktarildi:
+                    log("Memurlar.net harici tarama işlendi:", takip["memSonBasari"])
+                    if durum.get("kontrolHata"):
+                        log("Memurlar.net yeniden kontrol edilemeyen sayfa sayısı:", durum["kontrolHata"])
+            except (OSError, ValueError, KeyError, TypeError, AttributeError, OverflowError) as e:
+                log("::warning::Memurlar.net paketi okunamadı:", type(e).__name__)
         mem_tara = time.time() >= takip.get("memSonraki", 0)
         if mem_tara:
             try:
@@ -1478,6 +1504,7 @@ def main():
                 }
                 takip["geriDoldurma"] = bugun().isoformat()
                 takip.pop("memHata", None)
+                takip.pop("memSonDogrudanHata", None)
             else:
                 takip["memHata"] = getattr(ag, "mem_hata", "") or "Tarama tamamlanamadı"
                 log("::warning::Memurlar.net: " + takip["memHata"])
@@ -1485,6 +1512,8 @@ def main():
             log("Memurlar.net için bekleme süresi dolmadı, son sonuç korunuyor.")
         if takip.get("memSonBasari"):
             durum["memSonBasari"] = takip["memSonBasari"]
+        if takip.get("memSonDogrudanHata"):
+            durum["memSonDogrudanHata"] = takip["memSonDogrudanHata"]
         durum["kaynaklar"]["memurlar.net"] = not takip.get("memHata")
         if takip.get("memHata"):
             durum["not"] = "memurlar.net " + takip["memHata"]
@@ -1510,7 +1539,7 @@ def main():
             if v_ and (k_ != "memurlar.net" or mem_tara):
                 son[k_] = bugun().isoformat()
         durum["sonErisim"] = dict(son)
-        durum["ocrSayfa"] = ocr.sayfa
+        durum["ocrSayfa"] = durum.get("ocrSayfa", 0) + ocr.sayfa
         hepsi = list(manuel) + list(oto.values())
         bagli = 0
         for dz in duyurular:
@@ -1527,7 +1556,7 @@ def main():
         if durum["yeni"] or "sonYeni" not in takip:
             takip["sonYeni"] = bugun().isoformat()
         durum["sonYeni"] = takip["sonYeni"]
-        durum["hata"] = ag.hata
+        durum["hata"] = ag.hata + durum.get("kontrolHata", 0)
 
     veri = birlestir(manuel, list(oto.values()), durum, dlar, takip.get("tam", {}),
                      None if cevrimdisi else onceki.get("ilanlar", []))
