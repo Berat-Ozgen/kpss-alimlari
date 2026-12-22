@@ -2,6 +2,8 @@
 Ağa çıkmaz; sahte bir 'Ag' ile gerçek akışı (main) baştan sona çalıştırır."""
 import datetime as dt
 import io
+import time
+from unittest.mock import patch
 import json
 import shutil
 import sys
@@ -179,7 +181,7 @@ def ocr_testi():
     sayfa = memurlar_sayfa("Karayolları Genel Müdürlüğü 5 sözleşmeli personel alacak", "17 Aralık 2026", "03 Aralık 2026 00:15",
                            "<p>2026 KPSS (B) grubu puan sıralaması esas alınarak sözleşmeli personel alınacaktır.</p>"
                            '<p><img src="/common/job/advert/documents/90003/1_000001.png"></p>')
-    sf = {"/arsiv/2026/12/14/": "<html></html>", "/ilan/90003/": sayfa, "/advert/documents/90003/1_000001.png": tablo_resmi()}
+    sf = {k.MEM_LISTE: '<a href="/ilan/90003/">Karayolları</a>', "/ilan/90003/": sayfa, "/advert/documents/90003/1_000001.png": tablo_resmi()}
     v, ag = calistir(kok, sf)
     x = next(i for i in v["ilanlar"] if i["id"] == "kgm14")
     kd = {z["ad"]: z for z in x.get("kadrolar", [])}
@@ -201,7 +203,8 @@ def ocr_testi():
     v3, ag3 = calistir(kok, sf)
     x3 = next(i for i in v3["ilanlar"] if i["id"] == "kgm14")
     k.OCR_SURE = eski_sure
-    v4, ag4 = calistir(kok, sf)
+    with patch("time.time", return_value=time.time() + 4 * 3600):
+        v4, ag4 = calistir(kok, sf)
     x4 = next(i for i in v4["ilanlar"] if i["id"] == "kgm14")
     kontrol("Süre dolunca kadro yok, ertesi çalışmada resim okunup kadrolar geldi",
             not x3.get("kadrolar") and any("documents" in u for u in ag4.istekler) and len(x4.get("kadrolar", [])) == 2,
@@ -252,8 +255,8 @@ def main():
                "sartlar": [], "not": "", "pl": "sahsen", "sv": "Sözlü / uygulamalı"}]
     (kok / "manual.json").write_text(json.dumps({"ilanlar": manuel}, ensure_ascii=False), encoding="utf-8")
     sayfalar = {
-        "/arsiv/2026/12/13/": ARSIV_13,
-        "/ilan/90001/": GAZI_M, "/ilan/90002/": IPTAL_M,
+        k.MEM_LISTE: ARSIV_13,
+        "/ilan/90001/gazi.html": GAZI_M, "/ilan/90002/iptal.html": IPTAL_M,
         "/ilan/86000/": SGK_M1, "/ilan/87233/": memurlar_sayfa("Siber", "25 Aralık 2026", "13 Aralık 2026 01:00", "<p>x</p>"),
         "/eskiler/2026/12/20261214.htm": GUN_SAYFASI.format(g="20261214"),
         "/ilanlar/eskiilanlar/2026/12/20261214-4.htm": CESITLI_14,
@@ -281,7 +284,8 @@ def main():
         "/ilanlar/eskiilanlar/2026/12/20261216-4.htm": CESITLI_16,
         "20261216-4-3.pdf": pdf_yap(UZATMA_RG),
     })
-    v, ag = calistir(kok, sayfalar)
+    with patch("time.time", return_value=time.time() + 2 * 86400):
+        v, ag = calistir(kok, sayfalar)
     sgk = next(x for x in v["ilanlar"] if x["id"] == "sgk50")
     kontrol("SGK değişikliği yakalandı, yeni son gün işlendi",
             sgk["bit"][:10] == "2026-12-28" and sgk.get("bitEski") == "2026-12-18" and sgk["degisim"][0]["tip"] == "sure", sgk)
@@ -294,6 +298,7 @@ def main():
     v, ag = calistir(kok, sayfalar)
     gz = next((x for x in v["ilanlar"] if "Gazi" in x["kurum"]), {})
     sgk = next(x for x in v["ilanlar"] if x["id"] == "sgk50")
+    kontrol("Bekleme süresinde Memurlar.net yeniden taranmadı", k.MEM_LISTE not in ag.istekler)
     kontrol("Tekrar çalışınca değişiklikler korunuyor", gz.get("bit", "")[:10] == "2027-01-05" and len(gz.get("degisim", [])) == 1
             and len(sgk["degisim"]) == 1 and gz.get("kaynak2"), (gz.get("degisim"), sgk.get("degisim")))
     shutil.rmtree(kok)
@@ -301,7 +306,7 @@ def main():
     # --- Resmî Gazete hiç yanıt vermezse: 3 denemeden sonra vazgeçer, memurlar.net sonucu yine yazılır
     kok = Path(tempfile.mkdtemp())
     (kok / "manual.json").write_text(json.dumps({"ilanlar": manuel}, ensure_ascii=False), encoding="utf-8")
-    v, ag = calistir(kok, {"/arsiv/2026/12/13/": ARSIV_13, "/ilan/90001/": GAZI_M, "/ilan/90002/": IPTAL_M})
+    v, ag = calistir(kok, {k.MEM_LISTE: ARSIV_13, "/ilan/90001/gazi.html": GAZI_M, "/ilan/90002/iptal.html": IPTAL_M})
     rg_istek = [u for u in ag.istekler if "resmigazete" in u]
     kontrol("RG yanıt vermeyince 3 istekte bırakıldı", len(rg_istek) == 3, rg_istek)
     kontrol("RG erişilemedi ama liste yazıldı", v["durum"]["kaynaklar"] == {"memurlar.net": True, "Resmî Gazete": False, "ilan.gov.tr": True}

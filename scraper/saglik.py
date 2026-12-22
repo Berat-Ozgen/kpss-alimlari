@@ -44,9 +44,9 @@ def sorunlari_bul(veri: dict, tarama_sonuc: str) -> list:
         if gun is None or gun >= ERISIM_GUN - 1:
             out.append("Ana ilan kaynağı memurlar.net'e ulaşılamadı"
                        + (f" (son başarılı erişim: {g})." if g else ".")
-                       + (" Site, GitHub sunucularını engellemiş olabilir." if d.get("not", "").startswith("memurlar.net erişimi") else ""))
+                       + (" " + d["not"] if d.get("not", "").startswith("memurlar.net ") else ""))
     if kay.get("memurlar.net") and d.get("baglanti", 1) == 0:
-        out.append("memurlar.net arşiv sayfalarında hiç ilan bağlantısı bulunamadı; sitenin sayfa yapısı değişmiş olabilir.")
+        out.append("memurlar.net ilan listesinde hiç ilan bağlantısı bulunamadı; sitenin sayfa yapısı değişmiş olabilir.")
     if kay.get("ilan.gov.tr") is False:
         g = son.get("ilan.gov.tr")
         gun = (bugun() - dt.date.fromisoformat(g)).days if g else None
@@ -151,7 +151,7 @@ def govde(sorunlar, sahip, url, imz, ilk=True):
                 "**Sorunlar değişti:**", ""]
     satirlar += [f"- {s}" for s in sorunlar]
     satirlar += ["", f"Çalışma kaydı: {url}" if url else "",
-                 "Site bu sırada bir önceki başarılı taramadaki ilanları göstermeye devam ediyor. "
+                 "Site kayıtlı ilanları koruyor. Erişilebilen kaynaklar güncellenmeye devam ediyor. "
                  "Sorun kendiliğinden düzelirse bu kayıt otomatik kapanır." if ilk else "",
                  f"<!-- imza:{imz} -->"]
     return "\n".join(s for s in satirlar if s is not None)
