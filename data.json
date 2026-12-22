@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-22 20:44",
+ "guncelleme": "2026-12-22 23:53",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-22 20:44",
+  "tarih": "2026-12-22 23:52",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -12,15 +12,15 @@
   },
   "baglanti": 50,
   "kontrol": 8,
-  "kontrolHata": 2,
-  "degisen": 0,
-  "ocrSayfa": 0,
+  "kontrolHata": 3,
+  "degisen": 3,
+  "ocrSayfa": 2,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-22T20:41:22+03:00",
+   "zaman": "2026-12-22T23:51:29+03:00",
    "baglanti": 50,
    "alinan": 0,
-   "kontrolHata": 2
+   "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "sonErisim": {
@@ -30,7 +30,7 @@
   },
   "duyuru": 0,
   "sonYeni": "2026-12-22",
-  "hata": 2
+  "hata": 3
  },
  "bolumler": [
   {
@@ -3554,6 +3554,12 @@
    "il": "Ankara",
    "degisim": [
     {
+     "t": "2026-12-22",
+     "tip": "guncelleme",
+     "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+     "link": "https://www.memurlar.net/ilan/87080/"
+    },
+    {
      "t": "2026-12-16",
      "tip": "duzeltme",
      "ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
@@ -5092,8 +5098,7 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5,
-   "ocr": true,
+   "ver": 0,
    "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf",
    "k2Ad": "Resmî Gazete",
    "kadrolar": [
@@ -6962,13 +6967,13 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-12-16",
+   "puan": "Puan türü: P3; en az 70 puan.",
+   "bas": "2027-01-20",
    "bit": "2027-01-22",
    "yer": "e-Devlet üzerinden",
    "basvuru": "https://www.turkiye.gov.tr",
@@ -6980,62 +6985,17 @@
    ],
    "pl": "edevlet",
    "sv": "Sözlü sınav",
-   "kosul": {},
+   "kosul": {
+    "ehliyet": "B"
+   },
    "il": "Afyonkarahisar",
-   "kaynak": "https://www.memurlar.net/ilan/87268/",
+   "kaynak": "https://www.memurlar.net/ilan/87268/emirdag-belediyesi-2-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  {
-   "id": "rg-20261219-4-11",
-   "kurum": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 2,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    }
-   ],
-   "puan": "Puan türü: P3; en az 70 puan.",
-   "bas": "2027-01-20",
-   "bit": "2027-01-22",
-   "yer": "ÖSYM Aday İşlemleri Sistemi",
-   "basvuru": "https://ais.osym.gov.tr",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "programından mezun olmak.",
-    "mezun olmak.",
-    "tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici",
-    "sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
-   ],
-   "pl": "osym",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "İnşaat Mühendisliği",
-     "Harita Mühendisliği"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
-    }
-   },
-   "il": "Afyonkarahisar",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
-   "kAd": "Resmî Gazete",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
-   "k2Ad": "ilan.gov.tr",
+   "ver": 0,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
+   "k2Ad": "Resmî Gazete",
    "kadrolar": [
     {
      "ad": "Mühendis",
@@ -7072,6 +7032,14 @@
      ],
      "min": 70,
      "kisi": 1
+    }
+   ],
+   "degisim": [
+    {
+     "t": "2026-12-22",
+     "tip": "guncelleme",
+     "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+     "link": "https://www.memurlar.net/ilan/87268/emirdag-belediyesi-2-sozlesmeli-personel-alacak.html"
     }
    ]
   },
@@ -7144,13 +7112,13 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 65
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-12-17",
+   "puan": "Puan türü: P3; en az 65 puan.",
+   "bas": "2027-01-25",
    "bit": "2027-01-27",
    "yer": "e-Devlet üzerinden",
    "basvuru": "https://www.turkiye.gov.tr",
@@ -7163,64 +7131,24 @@
    "pl": "edevlet",
    "sv": "Sözlü sınav",
    "kosul": {
-    "bolum": [
-     "Mimarlık"
-    ],
-    "bolumKismi": true
+    "ehliyet": "B"
    },
    "il": "Adıyaman",
-   "kaynak": "https://www.memurlar.net/ilan/87278/",
+   "kaynak": "https://www.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  {
-   "id": "rg-20261218-4-4",
-   "kurum": "Adıyaman Belediye Başkanlığı",
-   "unvan": "Mimar",
-   "kisi": 3,
-   "tur": "Kadrolu memur",
-   "req": [
+   "ver": 0,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
+   "k2Ad": "Resmî Gazete",
+   "degisim": [
     {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 65
+     "t": "2026-12-22",
+     "tip": "guncelleme",
+     "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+     "link": "https://www.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html"
     }
-   ],
-   "puan": "Puan türü: P3; en az 65 puan.",
-   "bas": "2027-01-25",
-   "bit": "2027-01-27",
-   "yer": "ÖSYM Aday İşlemleri Sistemi",
-   "basvuru": "https://ais.osym.gov.tr",
-   "sinav": "Memur kadroları alımı için sözlü sınav 22/02/2027 tarihinde saat 10:00’da başlamak",
-   "sartlar": [
-    "tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici",
-    "sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "aritmetik ortalamasının en az 60 olması şarttır."
-   ],
-   "pl": "osym",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "Mimarlık"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "1 mimar th 6 3 lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak."
-    }
-   },
-   "il": "Adıyaman",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
-   "kAd": "Resmî Gazete",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2330446/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adiyaman-belediye-baskanligi-memur-alim-ilani",
-   "k2Ad": "ilan.gov.tr"
+   ]
   },
   {
    "id": "ilg-2320918",
