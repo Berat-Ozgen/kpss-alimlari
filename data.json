@@ -1,16 +1,17 @@
 {
- "guncelleme": "2026-12-22 07:14",
+ "guncelleme": "2026-12-22 14:50",
  "plan": "Her sabah",
  "durum": {
-  "tarih": "2026-12-22 07:14",
+  "tarih": "2026-12-22 14:49",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 2,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
   "not": "memurlar.net erişimi reddetti",
+  "yeniIdler": [],
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-22",
@@ -7355,7 +7356,9 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2333779/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi vakiflar genel mudurlugunden-mufettis-yardimciligi-giris-sinavi-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "ilg-2308476",
