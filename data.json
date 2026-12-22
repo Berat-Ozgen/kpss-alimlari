@@ -1,17 +1,16 @@
 {
- "guncelleme": "2026-12-22 14:50",
- "plan": "Her sabah",
+ "guncelleme": "2026-12-22 19:29",
+ "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-22 14:49",
+  "tarih": "2026-12-22 19:29",
   "ulasildi": true,
-  "yeni": 2,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": false,
    "Resmî Gazete": true,
    "ilan.gov.tr": true
   },
-  "not": "memurlar.net erişimi reddetti",
-  "yeniIdler": [],
+  "not": "memurlar.net robots.txt HTTP 403",
   "sonErisim": {
    "memurlar.net": "2026-12-19",
    "Resmî Gazete": "2026-12-22",
@@ -20,7 +19,7 @@
   "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-22",
-  "hata": 0
+  "hata": 1
  },
  "bolumler": [
   {
@@ -574,7 +573,7 @@
      "bolum": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim…"
     }
    },
-   "kaynak": "https://ilan.memurlar.net/ilan/87111/",
+   "kaynak": "https://www.memurlar.net/ilan/87111/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -602,7 +601,7 @@
    "bit": "2026-12-15 13:00",
    "yer": "Kariyer Kapısı (e-Devlet)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87112/",
+   "kaynak": "https://www.memurlar.net/ilan/87112/",
    "kAd": "memurlar.net",
    "sinav": "Sınav yok; KPSS sıralaması.",
    "sartlar": [
@@ -694,7 +693,7 @@
    "bit": "2026-12-17",
    "yer": "Yalnızca Kariyer Kapısı; şahsen ve posta kabul edilmez",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87150/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87150/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Yazılı ya da sözlü sınav yok; KPSS sıralaması. Sonuçlar Kariyer Kapısı ve kgm.gov.tr'de.",
    "sartlar": [
@@ -904,7 +903,7 @@
    "bit": "2026-12-18",
    "yer": "Yalnızca Kariyer Kapısı (e-Devlet şifresiyle)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87120/hakimler-ve-savcilar-kurulu-8-memur-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87120/hakimler-ve-savcilar-kurulu-8-memur-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "VHKİ: klavye sınavı 9 Ocak 2027 (3 dakikada hatasız en az 90 kelime), sözlü 28 Ocak 2027. İstatistikçi: sözlü 28 Ocak 2027. Kadronun 5 katı aday çağrılır.",
    "sartlar": [
@@ -956,7 +955,7 @@
    "bit": "2026-12-18",
    "yer": "Kariyer Kapısı",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87026/sgk-50-mufettis-yardimcisi-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87026/sgk-50-mufettis-yardimcisi-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "KPSS'si en yüksek 250 aday yazılı sınava çağrılır; yazılı sınav 16–17 Ocak 2027.",
    "sartlar": [
@@ -1007,7 +1006,7 @@
    "bit": "2026-12-18 17:00",
    "yer": "Şahsen: İnsan Kaynakları ve Eğitim Müdürlüğü, Aziziye Mah. Garaj Cad. No:5 Karatay/Konya (08.00–17.00; posta kabul edilmez)",
    "basvuru": null,
-   "kaynak": "https://ilan.memurlar.net/ilan/86821/karatay-belediyesi-9-memur-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/86821/karatay-belediyesi-9-memur-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Sözlü ve uygulamalı sınav 7 Ocak 2027, 09.00; kontenjanın 5 katı aday çağrılır.",
    "sartlar": [
@@ -1129,7 +1128,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87027/",
+   "kaynak": "https://www.memurlar.net/ilan/87027/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -3050,7 +3049,7 @@
    "bit": "2026-12-21 13:00",
    "yer": "Kariyer Kapısı",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87162/selcuk-universitesi-18-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87162/selcuk-universitesi-18-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Sınav ve mülakat yok; KPSS sıralaması.",
    "sartlar": [
@@ -3093,7 +3092,7 @@
    "bit": "2026-12-21 23:59",
    "yer": "Kariyer Kapısı ya da e-Devlet \"Rekabet Kurumu – Kariyer Kapısı Kamu İşe Alım\"",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Yazılı sınav 23 Ocak 2027, Ankara; ardından sözlü. Yazılıda İngilizce bölümünden de baraj var.",
    "sartlar": [
@@ -3162,7 +3161,7 @@
    "bit": "2026-12-22 13:00",
    "yer": "Kariyer Kapısı; ardından başvuru belgesi şahsen teslim",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Sınav yok; KPSS sıralaması.",
    "sartlar": [
@@ -3221,7 +3220,7 @@
    "bit": "2026-12-22 13:00",
    "yer": "Kariyer Kapısı (e-Devlet)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Yazılı ve sözlü sınav yok; KPSS sıralaması.",
    "sartlar": [
@@ -3457,7 +3456,7 @@
     }
    },
    "il": "Sivas",
-   "kaynak": "https://ilan.memurlar.net/ilan/87194/",
+   "kaynak": "https://www.memurlar.net/ilan/87194/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -3529,7 +3528,7 @@
    "bit": "2026-12-23",
    "yer": "Kariyer Kapısı (e-Devlet)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87080/kultur-ve-turizm-bakanligi-20-uzman-yardimcisi-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87080/kultur-ve-turizm-bakanligi-20-uzman-yardimcisi-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Sözlü yarışma sınavı.",
    "sartlar": [
@@ -3768,7 +3767,7 @@
    "bit": "2026-12-25",
    "yer": "Kariyer Kapısı ya da e-Devlet \"Kariyer Kapısı Kamu İşe Alım\"",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87233/",
+   "kaynak": "https://www.memurlar.net/ilan/87233/",
    "kAd": "memurlar.net",
    "sinav": "Sözlü sınav; güvenlik, şoför ve aşçıda sözlü + uygulamalı. Kontenjanın 3 katı aday Ankara'da sınava çağrılır; başarı için en az 70.",
    "sartlar": [
@@ -4384,7 +4383,7 @@
    "bit": "2026-12-25",
    "yer": "Kariyer Kapısı (e-Devlet)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87207/canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87207/canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "KPSS sıralaması.",
    "sartlar": [
@@ -4441,7 +4440,7 @@
     "bolumKismi": true
    },
    "il": "Bolu",
-   "kaynak": "https://ilan.memurlar.net/ilan/87022/",
+   "kaynak": "https://www.memurlar.net/ilan/87022/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -4468,7 +4467,7 @@
    "bit": "2026-12-25 13:00",
    "yer": "Kariyer Kapısı",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87209/marmara-universitesi-3-sozlesmeli-personel-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87209/marmara-universitesi-3-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Sözlü sınav 30 Aralık 2026, Göztepe yerleşkesi; kontenjanın 3 katı aday çağrılır.",
    "sartlar": [
@@ -4641,7 +4640,7 @@
     "dogumSonra": "1991-01-01"
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87143/",
+   "kaynak": "https://www.memurlar.net/ilan/87143/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -4740,7 +4739,7 @@
     }
    },
    "il": "",
-   "kaynak": "https://ilan.memurlar.net/ilan/87273/",
+   "kaynak": "https://www.memurlar.net/ilan/87273/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -4924,7 +4923,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87270/",
+   "kaynak": "https://www.memurlar.net/ilan/87270/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -4974,7 +4973,7 @@
     }
    },
    "il": "İstanbul",
-   "kaynak": "https://ilan.memurlar.net/ilan/87086/",
+   "kaynak": "https://www.memurlar.net/ilan/87086/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5026,7 +5025,7 @@
     }
    },
    "il": "İstanbul",
-   "kaynak": "https://ilan.memurlar.net/ilan/87125/",
+   "kaynak": "https://www.memurlar.net/ilan/87125/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5078,7 +5077,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87236/",
+   "kaynak": "https://www.memurlar.net/ilan/87236/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5135,7 +5134,7 @@
    "sv": "Sınavsız",
    "kosul": {},
    "il": "Mardin",
-   "kaynak": "https://ilan.memurlar.net/ilan/87239/",
+   "kaynak": "https://www.memurlar.net/ilan/87239/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5193,7 +5192,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87227/",
+   "kaynak": "https://www.memurlar.net/ilan/87227/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5370,7 +5369,7 @@
     }
    },
    "il": "",
-   "kaynak": "https://ilan.memurlar.net/ilan/87234/",
+   "kaynak": "https://www.memurlar.net/ilan/87234/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5426,7 +5425,7 @@
     }
    },
    "il": "",
-   "kaynak": "https://ilan.memurlar.net/ilan/87203/",
+   "kaynak": "https://www.memurlar.net/ilan/87203/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -5683,7 +5682,7 @@
    "bit": "2026-12-31 17:00",
    "yer": "Kariyer Kapısı",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87176/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87176/tarim-ve-orman-bakanligi-24-uzman-yardimcisi-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Yazılı sınav 21 Şubat 2027, Ankara; ardından sözlü sınav.",
    "sartlar": [
@@ -5740,7 +5739,7 @@
    "bit": "2026-12-31 23:59",
    "yer": "Kariyer Kapısı ya da e-Devlet \"Sağlık Bakanlığı Kariyer Kapısı Kamu İşe Alım\"",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://ilan.memurlar.net/ilan/87103/saglik-bakanligi-35-mufettis-yardimcisi-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87103/saglik-bakanligi-35-mufettis-yardimcisi-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Yazılı sınav yok; KPSS sırasıyla 140 aday sözlü sınava çağrılır (18 Ocak – 12 Şubat 2027, Ankara).",
    "sartlar": [
@@ -5815,7 +5814,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87272/",
+   "kaynak": "https://www.memurlar.net/ilan/87272/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -6070,7 +6069,7 @@
     }
    },
    "il": "Bolu",
-   "kaynak": "https://ilan.memurlar.net/ilan/87169/",
+   "kaynak": "https://www.memurlar.net/ilan/87169/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -6120,7 +6119,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87193/",
+   "kaynak": "https://www.memurlar.net/ilan/87193/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -6430,7 +6429,7 @@
     }
    },
    "il": "İstanbul",
-   "kaynak": "https://ilan.memurlar.net/ilan/87174/",
+   "kaynak": "https://www.memurlar.net/ilan/87174/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -6576,7 +6575,7 @@
     "bolumKismi": true
    },
    "il": "Çeşitli iller",
-   "kaynak": "https://ilan.memurlar.net/ilan/87159/",
+   "kaynak": "https://www.memurlar.net/ilan/87159/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -6661,7 +6660,7 @@
    "bit": "2027-01-20",
    "yer": "ÖSYM üzerinden ön başvuru, ardından nihai başvuru",
    "basvuru": "https://ais.osym.gov.tr",
-   "kaynak": "https://ilan.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-uzman-yardimcisi-alacak.html",
+   "kaynak": "https://www.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-uzman-yardimcisi-alacak.html",
    "kAd": "memurlar.net",
    "sinav": "Ön başvuru ücreti 13–21 Ocak; nihai başvuru 29 Ocak – 3 Şubat 2027 (geç başvuru 8 Şubat); yazılı sınav 27 Şubat 2027, sonra sözlü.",
    "sartlar": [
@@ -6741,7 +6740,7 @@
     }
    },
    "il": "Niğde",
-   "kaynak": "https://ilan.memurlar.net/ilan/87196/",
+   "kaynak": "https://www.memurlar.net/ilan/87196/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -6909,7 +6908,7 @@
    "sv": "Sözlü sınav",
    "kosul": {},
    "il": "Afyonkarahisar",
-   "kaynak": "https://ilan.memurlar.net/ilan/87268/",
+   "kaynak": "https://www.memurlar.net/ilan/87268/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -7054,7 +7053,7 @@
     }
    },
    "il": "Karabük",
-   "kaynak": "https://ilan.memurlar.net/ilan/87173/",
+   "kaynak": "https://www.memurlar.net/ilan/87173/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -7096,7 +7095,7 @@
     "bolumKismi": true
    },
    "il": "Adıyaman",
-   "kaynak": "https://ilan.memurlar.net/ilan/87278/",
+   "kaynak": "https://www.memurlar.net/ilan/87278/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -8064,7 +8063,7 @@
     }
    },
    "il": "Mersin",
-   "kaynak": "https://ilan.memurlar.net/ilan/87243/",
+   "kaynak": "https://www.memurlar.net/ilan/87243/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -8179,7 +8178,7 @@
     }
    },
    "il": "Ankara",
-   "kaynak": "https://ilan.memurlar.net/ilan/87271/",
+   "kaynak": "https://www.memurlar.net/ilan/87271/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -8297,7 +8296,7 @@
     }
    },
    "il": "İstanbul",
-   "kaynak": "https://ilan.memurlar.net/ilan/87279/",
+   "kaynak": "https://www.memurlar.net/ilan/87279/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
