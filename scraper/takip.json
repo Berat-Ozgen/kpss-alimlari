@@ -101,6 +101,22 @@
 "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
 "link": "https://www.memurlar.net/ilan/87279/"
 }
+],
+"m87174": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87174/"
+}
+],
+"m87169": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87169/"
+}
 ]
 },
 "erisim": {
@@ -361,40 +377,37 @@
 "k": "2026-12-18T23:27+03:00"
 },
 "m87174": {
-"p": "ae2cf23e6849",
+"p": "c025959be2f0",
 "ds": [
 "1983-10-13",
-"2026-12-05",
 "2027-01-11",
 "2027-01-13",
 "2027-01-20",
 "2027-02-01"
 ],
-"k": "2026-12-19T22:21+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87173": {
-"p": "601b9ab0e47b",
+"p": "bfad164af2f2",
 "ds": [
 "1983-10-13",
-"2026-12-05",
 "2027-01-25",
 "2027-01-27",
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-19T22:21+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87169": {
-"p": "edf8272c0f2e",
+"p": "447f6d22d47b",
 "ds": [
 "1983-10-13",
-"2026-12-04",
 "2027-01-06",
 "2027-01-08",
 "2027-01-11",
 "2027-01-15"
 ],
-"k": "2026-12-19T22:21+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87159": {
 "p": "9664a7e894b0",
@@ -546,7 +559,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-23T20:50+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -570,7 +583,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-23T20:50+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -581,7 +594,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-23T20:50+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -642,7 +655,7 @@
 "2027-03-20",
 "2027-04-03"
 ],
-"k": "2026-12-23T20:50+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87279": {
 "p": "195862b50719",
@@ -656,7 +669,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-23T20:50+03:00"
+"k": "2026-12-23T23:55+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -1159,7 +1172,21 @@
 "tur": "Kadrolu memur",
 "req": [
 {
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
 "o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Lise",
 "pt": [
 "*"
 ],
@@ -1167,7 +1194,7 @@
 }
 ],
 "puan": "Puan türü ilan metninde; en az 60 puan.",
-"bas": "2026-12-05",
+"bas": "2027-01-11",
 "bit": "2027-01-13",
 "yer": "e-Devlet üzerinden",
 "basvuru": "https://www.turkiye.gov.tr",
@@ -1183,13 +1210,13 @@
 "sv": "Sözlü + uygulamalı",
 "kosul": {
 "yasMax": 30,
-"bolumAcik": true,
+"ehliyet": "B",
 "kanit": {
 "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
 }
 },
 "il": "İstanbul",
-"kaynak": "https://ilan.memurlar.net/ilan/87174/",
+"kaynak": "https://www.memurlar.net/ilan/87174/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -1226,7 +1253,7 @@
 }
 ],
 "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-"bas": "2026-12-05",
+"bas": "2027-01-25",
 "bit": "2027-01-27",
 "yer": "e-Devlet üzerinden",
 "basvuru": "https://www.turkiye.gov.tr",
@@ -1239,16 +1266,10 @@
 "pl": "edevlet",
 "sv": "Sözlü sınav",
 "kosul": {
-"bolum": [
-"Şehir ve Bölge Planlama"
-],
-"bolumKismi": true,
-"kanit": {
-"bolum": "-şehir ve bölge planlama lisans şehir programından oo mezunl"
-}
+"ehliyet": "B"
 },
 "il": "Karabük",
-"kaynak": "https://ilan.memurlar.net/ilan/87173/",
+"kaynak": "https://www.memurlar.net/ilan/87173/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -1263,6 +1284,20 @@
 "tur": "Kadrolu memur",
 "req": [
 {
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
 "o": "Lise",
 "pt": [
 "*"
@@ -1271,7 +1306,7 @@
 }
 ],
 "puan": "Puan türü ilan metninde; en az 60 puan.",
-"bas": "2026-12-04",
+"bas": "2027-01-06",
 "bit": "2027-01-08",
 "yer": "e-Devlet üzerinden",
 "basvuru": "https://www.turkiye.gov.tr",
@@ -1287,12 +1322,13 @@
 "sv": "Sözlü + uygulamalı",
 "kosul": {
 "yasMax": 30,
+"ehliyet": "B",
 "kanit": {
-"yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
 }
 },
 "il": "Bolu",
-"kaynak": "https://ilan.memurlar.net/ilan/87169/",
+"kaynak": "https://www.memurlar.net/ilan/87169/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -11841,23 +11877,23 @@
 }
 }
 },
-"sonRG": "2026-12-23T20:51+03:00",
+"sonRG": "2026-12-23T23:57+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798069819,
+"memSonraki": 1798080916,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-23T20:50:19+03:00",
+"zaman": "2026-12-23T23:55:16+03:00",
 "baglanti": 50,
 "alinan": 0,
-"kontrolHata": 8
+"kontrolHata": 6
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",
 "portallar": {
 "ÖSYM": {
 "adet": 1,
-"deneme": "2026-12-23T20:51+03:00",
-"basari": "2026-12-23T20:51+03:00",
+"deneme": "2026-12-23T23:57+03:00",
+"basari": "2026-12-23T23:57+03:00",
 "ok": true
 },
 "İŞKUR": {
@@ -11868,7 +11904,7 @@
 },
 "Ankara": {
 "kod": "ankara",
-"adet": 20
+"adet": 18
 },
 "Antalya": {
 "kod": "antalya",
@@ -11915,12 +11951,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-23T20:51+03:00",
-"basari": "2026-12-23T20:51+03:00",
+"deneme": "2026-12-23T23:57+03:00",
+"basari": "2026-12-23T23:57+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-23T20:51+03:00",
+"deneme": "2026-12-23T23:57+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 }
