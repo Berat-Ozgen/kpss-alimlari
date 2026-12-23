@@ -1948,3 +1948,587 @@ html {
     grid-column: 2;
   }
 }
+/* Merkezi yerleştirme puanları */
+@media (min-width: 841px) and (max-width: 1180px) {
+  nav {
+    gap: 14px;
+  }
+  nav a {
+    font-size: 13px;
+    gap: 5px;
+  }
+}
+@media (max-width: 990px) {
+  nav .longLabel {
+    display: none;
+  }
+}
+@media (max-width: 400px) {
+  nav a {
+    font-size: 10px;
+  }
+}
+#archive {
+  font-variant-numeric: tabular-nums;
+}
+.histHead,
+.histListHead,
+#histFeedback,
+#histSources div,
+.histLinks,
+#histLegend,
+#histSummary div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.histHead {
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.histHead h1 {
+  margin-bottom: 4px;
+}
+.histHead p,
+.histNote,
+#histFeedback,
+.histEntry p,
+.histEntry small,
+#histLegend,
+.histInfo p,
+.histExtra span {
+  color: var(--mut);
+}
+#histLevels {
+  display: flex;
+  background: var(--tint);
+  padding: 5px;
+  border-radius: 14px;
+  gap: 3px;
+}
+#histLevels button {
+  padding: 11px 16px;
+  line-height: 1.25;
+  border-radius: 10px;
+}
+#histLevels small {
+  font-size: 11px;
+}
+#histLevels [aria-pressed='true'] {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 2px 5px #4029ac22;
+}
+.histTools {
+  display: grid;
+  grid-template-columns: 0.65fr 1.15fr 1fr 1.6fr auto;
+  gap: 12px 16px;
+  align-items: end;
+  padding: 18px 22px;
+}
+.histTools .fld {
+  font-size: 13px;
+  gap: 5px;
+}
+.histTools .fld input,
+.histTools .fld select {
+  font-size: 14px;
+}
+#histReset {
+  height: 44px;
+}
+#histFeedback {
+  grid-column: 1/-1;
+  font-size: 13px;
+  gap: 6px 14px;
+}
+#histFeedback label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  cursor: pointer;
+}
+#histBelow {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+}
+#histScore[aria-invalid='true'] {
+  border-color: var(--clar);
+}
+.histTools:has([aria-invalid='true']) #histHint {
+  color: var(--clar);
+}
+#histOverview {
+  display: grid;
+  grid-template-columns: minmax(300px, 30%) minmax(0, 1fr);
+  margin: 18px 0 24px;
+  overflow: hidden;
+}
+#histSummary {
+  padding: 22px 26px;
+  background: linear-gradient(140deg, var(--tint), var(--ice));
+  color: var(--mut);
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#histSummary > span:first-child {
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 800;
+}
+#histSummary strong {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+  margin-top: 8px;
+  letter-spacing: -1.2px;
+}
+#histSummary div {
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  font-size: 13px;
+  margin-top: 8px;
+  gap: 8px;
+}
+#histSummary div:first-of-type {
+  border-top: 1px solid color-mix(in srgb, var(--teal) 16%, transparent);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+#histSummary b {
+  color: var(--ink);
+  white-space: nowrap;
+}
+.plot {
+  padding: 18px 22px 15px;
+  display: flex;
+  flex-direction: column;
+}
+#histMetric,
+.histListHead select {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 0 10px;
+  height: 40px;
+}
+#histMetric {
+  color: var(--teal);
+  background: var(--tint);
+  border: none;
+}
+#histChart {
+  display: flex;
+  position: relative;
+  min-height: 135px;
+  flex: 1;
+  margin: 12px 0 26px;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 calc(25% - 1px),
+    var(--line) calc(25% - 1px) 25%
+  );
+}
+#histChart svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  pointer-events: none;
+}
+#histChart line {
+  stroke: var(--teal);
+  stroke-width: 2.5;
+  vector-effect: non-scaling-stroke;
+}
+#histChart i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 2px dashed var(--green);
+  pointer-events: none;
+}
+#histChart button {
+  flex: 1;
+  position: relative;
+  font-size: 12px;
+  color: var(--ink);
+  border-radius: 8px;
+}
+#histChart button:is(:hover, [aria-pressed='true']) {
+  background: color-mix(in srgb, var(--teal) 8%, transparent);
+}
+#histChart button span {
+  position: absolute;
+  top: 100%;
+  color: var(--mut);
+  padding-top: 5px;
+  white-space: nowrap;
+}
+#histChart [aria-pressed='true'] span {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#histChart b {
+  position: absolute;
+  transform: translateY(calc(-100% - 7px));
+  background: var(--card);
+  border-radius: 5px;
+  line-height: 1.2;
+  padding: 1px 2px;
+}
+#histChart b::after {
+  content: '';
+  position: absolute;
+  top: calc(100% + 2px);
+  left: calc(50% - 5px);
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--card);
+  background: var(--teal);
+}
+#histChart button[data-missing] b::after {
+  display: none;
+}
+#histChart p {
+  margin: auto;
+  padding: 16px;
+  background: var(--card);
+  color: var(--mut);
+}
+#histLegend {
+  font-size: 12px;
+  margin-top: 10px;
+  gap: 3px 12px;
+}
+#histLegend strong {
+  color: var(--green);
+}
+#histLegend strong:before {
+  content: '';
+  display: inline-block;
+  width: 20px;
+  vertical-align: middle;
+  margin-right: 5px;
+  border-top: 2px dashed;
+}
+.histListHead h2 {
+  margin-right: auto;
+  font-size: 20px;
+}
+.histNote {
+  font-size: 13px;
+  margin: 10px 0 14px;
+}
+#histCsv {
+  min-height: 40px;
+}
+.histEntry + .histEntry {
+  border-top: 1px solid var(--line);
+}
+.histEntry summary {
+  list-style: none;
+  cursor: pointer;
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr auto auto;
+  gap: 20px;
+  padding: 16px 22px;
+  overflow-wrap: anywhere;
+}
+.histEntry summary::-webkit-details-marker {
+  display: none;
+}
+.histEntry summary b {
+  font-size: 16px;
+  font-weight: 800;
+}
+.histEntry p {
+  margin: 3px 0;
+}
+.histEntry small {
+  font-size: 12px;
+}
+.histChip {
+  color: var(--teal);
+  background: var(--tint);
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 6px;
+  padding: 3px 6px;
+  margin-left: 4px;
+  white-space: nowrap;
+}
+.histValue {
+  display: grid;
+  justify-items: end;
+  gap: 2px;
+}
+.histValue b {
+  font-size: 18px !important;
+}
+.histGap {
+  font-weight: 800;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 12px;
+}
+.histGap.above {
+  background: var(--mint);
+  color: var(--green);
+}
+.histGap.under {
+  background: var(--warn);
+  color: var(--clar);
+}
+.histEntry[open] summary svg {
+  transform: rotate(180deg);
+}
+.histExtra {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  background: var(--bg);
+  margin: 0 20px 14px;
+  padding: 16px;
+  border-radius: 12px;
+}
+.histExtra b {
+  display: block;
+}
+.histExtra span,
+.histExtra p {
+  font-size: 13px;
+  color: var(--mut);
+}
+.histExtra p,
+.histLinks {
+  grid-column: 1/-1;
+}
+.histLinks {
+  justify-content: space-between;
+}
+#histMore {
+  display: flex;
+  margin: 16px auto;
+}
+.histInfo {
+  padding: 18px 22px;
+  margin: 16px 0;
+}
+.histInfo summary {
+  font-weight: 800;
+  cursor: pointer;
+}
+.histInfo p,
+#histSources {
+  margin-top: 10px;
+  font-size: 13px;
+}
+#histSources div {
+  padding: 8px 0;
+  gap: 15px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 980px) {
+  .histTools {
+    grid-template-columns: 0.8fr 1.15fr 1fr;
+  }
+  .histSearch {
+    grid-column: 1/3;
+  }
+  .histListHead {
+    gap: 8px;
+  }
+  #histSummary {
+    padding: 16px;
+  }
+  .plot {
+    padding: 14px;
+  }
+}
+@media (max-width: 740px) {
+  .histHead {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .histHead h1 {
+    font-size: 23px;
+    letter-spacing: -0.7px;
+  }
+  .histHead p {
+    font-size: 13px;
+  }
+  #histLevels {
+    width: 100%;
+    padding: 4px;
+  }
+  #histLevels button {
+    flex: 1;
+    padding: 7px 0;
+    gap: 2px;
+    flex-direction: column;
+    font-size: 13px;
+  }
+  .histTools {
+    padding: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .histTools .fld input,
+  .histTools .fld select,
+  .histListHead select,
+  #histMetric {
+    height: 40px;
+    font-size: 16px;
+    padding: 0 6px;
+  }
+  .histSearch {
+    grid-column: 1/-1;
+    grid-row: 3;
+  }
+  .histTools .fld:first-child {
+    grid-row: 2;
+    grid-column: 1;
+  }
+  #histReset {
+    grid-row: 2;
+    grid-column: 2;
+    height: 40px;
+  }
+  #histFeedback {
+    font-size: 12px;
+  }
+  #histOverview {
+    grid-template-columns: 100%;
+    margin: 12px 0 18px;
+  }
+  #histSummary {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    padding: 13px 14px;
+  }
+  #histSummary > span:first-child {
+    font-size: 11px;
+  }
+  #histSummary > span:last-of-type {
+    grid-column: 1;
+    grid-row: 3;
+    font-size: 11px;
+  }
+  #histSummary strong {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 28px;
+    margin: 0;
+  }
+  #histSummary div,
+  #histSummary div:first-of-type {
+    grid-column: 2;
+    border: 0;
+    padding: 0;
+    font-size: 11px;
+    margin: 0;
+    gap: 4px;
+  }
+  #histSummary div:first-of-type {
+    grid-row: 1;
+  }
+  #histSummary div:nth-of-type(2) {
+    grid-row: 2;
+  }
+  .plot {
+    padding: 12px 10px;
+  }
+  .plot h2 {
+    font-size: 14px;
+  }
+  #histChart {
+    min-height: 108px;
+  }
+  #histChart button {
+    font-size: clamp(9px, 2.6vw, 12px);
+  }
+  #histChart b {
+    padding: 0;
+  }
+  #histLegend {
+    font-size: 11px;
+  }
+  .histListHead {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .histListHead h2 {
+    font-size: 18px;
+  }
+  #histCsv {
+    grid-area: 1/2;
+    justify-self: end;
+  }
+  .histNote {
+    font-size: 12px;
+  }
+  .histEntry summary {
+    gap: 8px;
+    padding: 14px 12px;
+  }
+  .histEntry summary b {
+    font-size: 14px;
+  }
+  .histEntry summary svg {
+    width: 14px;
+  }
+  .histEntry p {
+    font-size: 13px;
+  }
+  .histValue b {
+    font-size: 15px !important;
+  }
+  .histExtra {
+    margin: 0 9px 10px;
+    font-size: 12px;
+    padding: 12px;
+  }
+  .histExtra span {
+    font-size: 11px;
+    display: block;
+    min-height: 32px;
+  }
+  .histInfo {
+    font-size: 13px;
+    padding: 13px;
+  }
+  #histSources div {
+    gap: 8px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 390px) {
+  #histMetric,
+  .histListHead select {
+    font-size: 13px;
+  }
+  .plot h2 {
+    font-size: 12px;
+  }
+  #histSummary div {
+    font-size: 10px;
+  }
+}
+
+@media (min-width: 841px) and (max-width: 970px) {
+  nav a .ico {
+    display: none;
+  }
+}

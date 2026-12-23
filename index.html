@@ -23,6 +23,7 @@
       } catch {}
     </script>
     <script defer src="match.js"></script>
+    <script defer src="taban.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -33,6 +34,7 @@
         >
         <nav aria-label="Ana menü">
           <a href="#ilanlar"><i data-icon="grid"></i>İlanlar</a>
+          <a href="#puanlar" aria-label="Geçmiş taban puanlar"><i data-icon="trend"></i><span><span class="longLabel">Taban </span>Puanlar</span></a>
           <a href="#takvim"><i data-icon="calendar"></i>Takvim</a>
           <a href="#kayitli"><i data-icon="bookmark"></i>Kaydedilenler<small id="badge" hidden></small></a>
           <a href="#rehber"><i data-icon="book"></i>Rehber</a>
@@ -169,6 +171,69 @@
           <button id="more" class="btn" hidden></button>
         </div>
       </div>
+      <section id="archive" hidden aria-labelledby="histHeading">
+        <div class="histHead">
+          <div>
+            <h1 id="histHeading">Geçmiş taban puanlar</h1>
+            <p>ÖSYM merkezi yerleştirmeleri · 2023/1 – 2026/1</p>
+          </div>
+          <div id="histLevels" role="group" aria-label="Öğrenim düzeyi">
+            <button data-pt="P3">Lisans <small>P3</small></button>
+            <button data-pt="P93">Ön lisans <small>P93</small></button>
+            <button data-pt="P94">Ortaöğretim <small>P94</small></button>
+          </div>
+        </div>
+        <p id="histStatus" role="status"></p>
+        <div id="histContent" hidden>
+          <div class="histTools panel">
+            <label class="fld">Puanım <input id="histScore" autocomplete="off" inputmode="decimal" placeholder="0 – 100" maxlength="9" aria-describedby="histHint"></label>
+            <label class="fld">Kadro unvanı<select id="histTitle"></select></label>
+            <label class="fld">Şehir<select id="histCity"></select></label>
+            <label class="fld histSearch">Kurum, unvan veya program kodu<input type="search" id="histQ" placeholder="Örn. Ankara Üniversitesi"></label>
+            <button id="histReset"><i data-icon="refresh"></i>Temizle</button>
+            <div id="histFeedback">
+              <span id="histHint" aria-live="polite"></span>
+              <button id="histProfile">Profil puanımı kullan</button>
+              <label><input id="histBelow" type="checkbox"> Puanımın altındaki ve eşit tabanlar</label>
+            </div>
+          </div>
+          <div id="histOverview" class="panel">
+            <div id="histSummary"></div>
+            <div class="plot">
+              <div class="row"><h2>Dönemlere göre</h2>
+                <select id="histMetric" aria-label="Grafik değeri">
+                  <option value="median">Medyan taban</option>
+                  <option value="min">En düşük taban</option>
+                </select>
+              </div>
+              <div id="histChart"></div>
+              <div id="histLegend"></div>
+            </div>
+          </div>
+          <div class="histListHead">
+            <h2 id="histFound" role="status"></h2>
+            <select id="histTerm" aria-label="Yerleştirme dönemi"></select>
+            <select id="histSort" aria-label="Sonuçları sırala">
+              <option value="latest">Yeni dönemler</option>
+              <option value="near">Puanıma en yakın</option>
+              <option value="low">En düşük taban</option>
+              <option value="high">En yüksek taban</option>
+              <option value="seats">En çok kontenjan</option>
+            </select>
+            <button id="histCsv" title="Filtrelenen sonuçları CSV olarak indir"><i data-icon="download"></i>CSV</button>
+          </div>
+          <p class="histNote">Taban, o programa yerleşen en düşük puanlı adayın puanıdır. Başvuru şartları ve sınav yılları değişebilir. Puan farkı yerleşme garantisi vermez.</p>
+          <div id="histRows" class="panel"></div>
+          <button id="histMore" class="btn"></button>
+          <details class="histInfo panel">
+            <summary>ÖSYM kaynakları ve hesaplama yöntemi</summary>
+            <p>Her satır bir dönem ve program koduna aittir. Aynı unvan ve şehirde farklı nitelik kodları bulunabilir. Tercih öncesinde ilgili dönemin niteliklerini kılavuzdan doğrula.</p>
+            <p>Grafik seçili öğrenim, arama, şehir ve unvan için tüm dönemleri gösterir. Medyan, sıralı taban puanlarının ortasındaki değerdir. İki orta değer varsa ortalaması alınır. Her program bir kez sayılır. Yerleşeni olmayan programlar puan hesabına girmez.</p>
+            <p>Özet ve listeye ayrıca dönem ve puan filtresi uygulanır. Karşılaştırmalar beş ondalık basamakla yapılır. Bu sayfada yazdığın puan profiline kaydedilmez.</p>
+            <div id="histSources"></div>
+          </details>
+        </div>
+      </section>
       <section id="calendar" hidden>
         <h1>Başvuru takvimi</h1>
         <div class="calendarLayout">
@@ -324,7 +389,7 @@
       </div>
       <div>
         KPSS Alımları ·
-        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.1.0</a>
+        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.2.0</a>
         · Sürüm geçmişi
       </div>
     </footer>

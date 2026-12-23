@@ -1,5 +1,9 @@
 # Sürüm geçmişi
 
+## v1.2.0 — 23 Aralık 2026
+
+- Geçmiş taban puanlar ekranına yedi dönemlik ÖSYM arşivi, puan karşılaştırması, dönem grafiği ve CSV indirme eklendi.
+
 ## v1.1.0 — 23 Aralık 2026
 
 - Akıllı profil eşleştirmesi, birden çok KPSS puanı, kadro bazında gerekçeler ve tercih sıralaması eklendi.

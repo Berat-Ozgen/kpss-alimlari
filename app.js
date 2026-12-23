@@ -358,7 +358,7 @@ function detailBody(x) {
   return `<div class="body">${uyKutu(x)}${kadroTablo(x)}${flow(x)}<dl>
   <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}${x.bitEski ? ` <small>(ilk ilanda son gün ${fy(x.bitEski)})</small>` : ''}</dd>
   <dt>Nereden</dt><dd>${esc(x.yer)}</dd>${x.il ? `<dt>İl</dt><dd>${esc(x.il)}</dd>` : ''}
-  <dt>Puan şartı</dt><dd>${esc(x.puan)}</dd>
+  <dt>Puan şartı</dt><dd>${esc(x.puan)}${x.tur === 'Merkezi yerleştirme' ? ' <a href="#puanlar">Geçmiş taban puanları incele →</a>' : ''}</dd>
   <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd>${kosulTxt(x) ? `<dt>Kişisel şartlar</dt><dd>${esc(kosulTxt(x))}</dd>` : ''}</dl>
 
   <div class="two"><div><h4>Aranan şartlar</h4><ul>${x.sartlar.map((t) => `<li>${esc(t)}</li>`).join('')}<li>657 sayılı Kanun'un 48. maddesindeki genel şartlar (Rehber bölümünde).</li></ul></div>
@@ -444,6 +444,8 @@ function ingest(j) {
 }
 
 const icons = {
+  trend: 'M3 3v18h18M6 15l5-6 4 3 6-8m-6 0h6v6',
+  download: 'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
   grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
   calendar: 'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M7 3v4m10-4v4M3 10h18m-13 5h1m3 0h1',
   bookmark: 'M5 21V5q0-2 2-2h10q2 0 2 2v16l-7-4z',
@@ -922,6 +924,7 @@ function render() {
   $('badge').hidden = !FAV.length;
   $('badge').textContent = FAV.length;
   if (view === 'ilanlar') renderList();
+  if (view === 'puanlar') Taban.show(PR);
   if (view === 'takvim') calendar();
   if (view === 'kayitli') {
     const jobs = D.filter((x) => FAV.includes(x.id)).sort(byDeadline);
@@ -938,15 +941,17 @@ function render() {
   }
 }
 function route() {
-  if (!D.length) return;
   let hash = location.hash.slice(1);
+  if (!D.length && hash !== 'puanlar' && !view) return;
   const id = hash.startsWith('ilan-') ? hash.slice(5) : '';
-  const target = id && view ? view : ['takvim', 'kayitli', 'rehber'].includes(hash) ? hash : 'ilanlar';
+  const target =
+    id && view ? view : ['takvim', 'kayitli', 'rehber', 'puanlar'].includes(hash) ? hash : 'ilanlar';
   if (target !== view) {
     view = target;
     for (const [k, v] of Object.entries({
       layout: 'ilanlar',
       hero: 'ilanlar',
+      archive: 'puanlar',
       calendar: 'takvim',
       saved: 'kayitli',
       guide: 'rehber',
@@ -1135,5 +1140,6 @@ function resume() {
 document.addEventListener('visibilitychange', resume);
 window.addEventListener('online', () => load());
 setInterval(resume, 60000);
+if (location.hash === '#puanlar') route();
 load();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(console.warn);

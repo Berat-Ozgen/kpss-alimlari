@@ -60,7 +60,7 @@ jobs:
               sudo apt-get install -y -qq fonts-dejavu-core
             fi
             node --check app.js
-            node --test tests/match.test.js
+            node --test tests/*.test.js
             node --check sw.js
             for test in scraper/test_*.py; do python "$test"; done
             echo "tag=$tag" >> "$GITHUB_OUTPUT"

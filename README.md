@@ -12,6 +12,16 @@ Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyu
 
 Eşleştirme testlerini çalıştırmak için `node --test tests/match.test.js` kullan.
 
+## Geçmiş taban puanlar
+
+[Puanlar](https://berat-ozgen.github.io/kpss-alimlari/#puanlar) ekranı 2023/1–2026/1 arasındaki yedi ÖSYM merkezi yerleştirmesini kapsar. Kurumların kendi ilanlarındaki başvuru sınırları ve özel yerleştirmeler arşive dahil değildir. Her satırdaki bağlantı resmî puan tablosunun ilgili sayfasını açar.
+
+- Lisans P3, ön lisans P93, ortaöğretim P94 dosyaları ayrı yüklenir. Profil puanı ve elle girilen puan cihazda işlenir. CSV yalnızca filtrelenmiş kamu verisini içerir.
+- Karşılaştırma için puanlar 100.000 ile çarpılmış tam sayılar olarak tutulur. Tabanı olmayan programlarda puan alanları `null` değerindedir. Grafikte her programın tabanı bir kez sayılır. Dönem ve puan eşiği liste ile özeti süzer, grafik tüm dönemleri korur.
+- Arşiv sürümle güncellenir. Yeni dönem için ÖSYM sonuçlarındaki üç min–maks tablosu ile sayısal özetin bağlantılarını ve doğrulanmış verilerini `taban/P3.json`, `taban/P93.json` ve `taban/P94.json` dosyalarına ekle. İlan taraması bu dosyalara yazmaz.
+- Her dönem için satırlar sırasıyla program kodu, kurum dizini, yer dizini, unvan dizini, kontenjan, yerleşen, taban, tavan ve PDF sayfasını taşır. Dizinler sıfırdan başlar. Dönem ve program kodu birlikte benzersizdir.
+- Yeni veriyi resmî toplamlarla karşılaştırıp `tests/taban.test.js` içindeki beklenen değerleri ve sayfadaki tarih aralığını güncelle. `node --test tests/*.test.js` tüm profil ve arşiv testlerini çalıştırır.
+
 ## Sürümler
 
 [Değişiklik geçmişi](CHANGELOG.md) · [Git etiketleri](https://github.com/Berat-Ozgen/kpss-alimlari/tags)

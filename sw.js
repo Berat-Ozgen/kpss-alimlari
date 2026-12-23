@@ -1,9 +1,10 @@
 // Sürümü scripts/surum.py ile güncelle.
-const VERSION = 'kpss-alimlari-v1.1.0';
+const VERSION = 'kpss-alimlari-v1.2.0';
 const FILES = [
   'index.html',
   'style.css',
   'match.js',
+  'taban.js',
   'app.js',
   'kampus.svg',
   'manrope.woff2',
@@ -63,7 +64,20 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const file = req.url.slice(self.registration.scope.length).split(/[?#]/)[0] || 'index.html';
-  if (file === 'data.json') {
+  if (['taban/P3.json', 'taban/P93.json', 'taban/P94.json'].includes(file)) {
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(VERSION);
+        const saved = await cache.match(file);
+        if (saved) return saved;
+        const response = await fetch(req, { cache: 'no-cache' });
+        if (response.ok && response.headers.get('Content-Type')?.includes('json')) {
+          await cache.put(file, response.clone()).catch(() => {});
+        }
+        return response;
+      })(),
+    );
+  } else if (file === 'data.json') {
     event.respondWith(caches.open(VERSION).then((cache) => latest(req, cache)));
   } else if (FILES.includes(file)) {
     event.respondWith(caches.open(VERSION).then(async (cache) => (await cache.match(file)) || fetch(req)));
