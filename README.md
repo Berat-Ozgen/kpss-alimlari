@@ -2,7 +2,7 @@
 
 **Site:** https://berat-ozgen.github.io/kpss-alimlari/
 
-Site KPSS şartı aranan kamu ilanlarını üç kaynaktan toplar. Memurlar.net son ilan listesini, Resmî Gazete’nin çeşitli ilanlar bölümünü ve ilan.gov.tr personel ilanlarını kullanır. GitHub Actions taramayı çalıştırır ve GitHub Pages sonuçları yayımlar.
+Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki resmî portallar bölümünde görünür. GitHub Actions taramayı çalıştırır ve GitHub Pages sonuçları yayımlar.
 
 ## Telefona uygulama gibi ekleme
 
@@ -66,6 +66,7 @@ python -m http.server 8000              # sonra tarayıcıda http://localhost:80
 
 ## Sınırlamalar
 
-- Yalnızca bu üç kaynağa düşen ilanları bulur. Kariyer Kapısı'nın ilan listesine otomatik erişilemediği için o site taranmıyor. ÖSYM'nin KPSS merkezi yerleştirme kılavuzları gibi duyuruları `manual.json`'a elle eklemek en sağlamıdır.
+- Ek portallar için üç saatte bir kontrol yapılır. ÖSYM ana sayfasındaki tarihleri doğrulanabilen KPSS tercihleri dönem koduyla eşleşir. İŞKUR haritası il bazında kamu memuru ilan sayılarını sağlar. Sorgulu il sayfaları taranmaz, kullanıcı bağlantıyla açabilir. Bu sayılar KPSS toplamlarına eklenmez.
+- Kariyer Kapısı herkese açık liste servisine erişim izni varsa başlığında KPSS geçen, başlangıç ve bitiş tarihleri belli başvuru ilanlarını ekler. Erişim engellendiğinde son kayıtlar korunur. Kaynakların son denemesi ve başarı zamanı durum.portallar içinde izlenir.
 - Metinden otomatik çıkarılan bilgiler (özellikle başlangıç tarihi ve taban puan) hatalı olabilir. Başvurmadan önce her zaman resmî ilan metnini oku.
 - Bu site resmî bir kaynak değildir. www.memurlar.net içeriği kendi sahiplerine aittir; site yalnızca kısa özet ve bağlantı gösterir. Kişisel kullanım içindir.

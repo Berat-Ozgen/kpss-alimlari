@@ -541,7 +541,7 @@ const meta = () => {
     const kk = (META.durum && META.durum.kaynaklar) || {};
     const se = (META.durum && META.durum.sonErisim) || {};
     const yok = Object.keys(kk).filter(
-      (k) => kk[k] === false && (!se[k] || (day(now) - P(se[k])) / 864e5 >= 3),
+      (k) => !META.durum?.portallar?.[k] && kk[k] === false && (!se[k] || (day(now) - P(se[k])) / 864e5 >= 3),
     );
     if (yok.length) {
       s.hidden = false;
@@ -568,8 +568,28 @@ function detailBody(x) {
   <div class="acts">${x.basvuru && s.k !== 'off' ? `<a class="btn pri" href="${esc(x.basvuru)}" target="_blank" rel="noopener">Başvuru sayfası ↗</a>` : ''}<a class="btn" href="${esc(x.kaynak)}" target="_blank" rel="noopener">İlan metni – ${esc(x.kAd)} ↗</a>${x.kaynak2 ? `<a class="btn" href="${esc(x.kaynak2)}" target="_blank" rel="noopener">${esc(x.k2Ad || 'Resmî metin')} ↗</a>` : ''}<button class="btn" type="button" data-fav="${esc(x.id)}" aria-pressed="${fv}">${fv ? 'Kaydı kaldır' : 'Kaydet'}</button></div>
 </div>`;
 }
+function renderPortals() {
+  const info = META.durum?.portallar || {};
+  const iskur = info['İŞKUR'];
+  const cities = Object.entries(iskur?.iller || {}).sort(([a], [b]) => a.localeCompare(b, 'tr'));
+  for (const [name, id] of [['ÖSYM', 'osymInfo'], ['Kariyer Kapısı', 'kkInfo'], ['İŞKUR', 'iskurInfo']]) {
+    const item = info[name];
+    const date = item?.basari?.slice(0, 16).replace('T', ' ');
+    const label = name === 'İŞKUR' ? cities.length + ' ilde ilan' :
+      name === 'ÖSYM' ? item?.adet + ' tercih duyurusu' : item?.adet + ' KPSS ilanı';
+    $(id).textContent = item?.ok ? label + ' · ' + date :
+      (date ? 'Son kayıt gösteriliyor · ' + date : 'Otomatik veri alınamadı. Resmî sayfayı açabilirsin.');
+  }
+  const base = 'https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/';
+  $('cities').innerHTML = cities.map(([city, row]) => {
+    const params = new URLSearchParams({idId: row.kod, il: city});
+    return `<a href="${base}?${esc(params)}" target="_blank" rel="noopener">${esc(city)} <b>${esc(row.adet)}</b></a>`;
+  }).join('');
+}
+
 function ingest(j) {
   META = j || {};
+  renderPortals();
   D = (Array.isArray(j.ilanlar) ? j.ilanlar : [])
     .filter(okI)
     .map((x) => ({

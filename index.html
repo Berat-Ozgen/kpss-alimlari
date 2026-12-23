@@ -124,6 +124,19 @@
             <button data-chip="yakin">Yakında</button>
             <button data-chip="sinavsiz">Sınavsız</button>
           </div>
+          <details id="portals" class="panel">
+            <summary><i data-icon="government"></i> Resmî portallar <span>ÖSYM · İŞKUR · Kariyer Kapısı</span></summary>
+            <div id="portalBody">
+              <div><a href="https://www.osym.gov.tr/" target="_blank" rel="noopener">ÖSYM ↗</a>
+                <small id="osymInfo"></small></div>
+              <div><a href="https://kariyerkapisi.gov.tr/isealim" target="_blank" rel="noopener">Kariyer Kapısı ↗</a>
+                <small id="kkInfo"></small></div>
+              <div><a href="https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/" target="_blank" rel="noopener">İŞKUR ↗</a>
+                <small id="iskurInfo"></small></div>
+              <p>İŞKUR’daki kamu memuru ilanlarını şehir seçerek açabilirsin. KPSS şartı ayrıca kontrol edilmelidir. Bu sayılar ilan toplamına dahil değildir.</p>
+              <div id="cities"></div>
+            </div>
+          </details>
           <div id="criteria"></div>
           <div id="results" role="status" class="sr"></div>
           <div id="list"><p class="empty">İlanlar yükleniyor…</p></div>
@@ -279,7 +292,7 @@
       Resmî bir kaynak değildir. Başvurmadan önce şartları ve süreleri ilanın resmî metninden doğrula.
       Saatler Türkiye saatidir.
       <div>
-        Kaynaklar · Resmî Gazete, ilan.gov.tr ve Memurlar.net &nbsp; <a href="feed.xml">RSS</a> ·
+        Kaynaklar · Resmî Gazete, ilan.gov.tr, Memurlar.net ve ÖSYM · Diğer portallar · İŞKUR ve Kariyer Kapısı &nbsp; <a href="feed.xml">RSS</a> ·
         <a href="https://github.com/Berat-Ozgen/kpss-alimlari/issues?q=label%3Ayeni-ilan">Bildirimler</a>
       </div>
     </footer>

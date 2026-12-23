@@ -72,7 +72,7 @@ class Aktar(unittest.TestCase):
             alanlar = {a: kok / getattr(k, a).name for a in ("DATA", "MANUAL", "TAKIP", "SEEN", "OCR_DIR", "FEED")}
             (kok / m.DOSYA).write_text(json.dumps({**self.p, "oto": {}, "gorulen": {}}))
             alanlar["TAKIP"].write_text(json.dumps({"memHata": "HTTP 403"}))
-            with patch.multiple(k, **alanlar), patch.object(k, "rg_tara", return_value=True), \
+            with patch.object(k.portallar, "tara"), patch.multiple(k, **alanlar), patch.object(k, "rg_tara", return_value=True), \
                  patch.object(k, "ilg_tara", return_value=True), \
                  patch.object(k, "memurlar_tara", return_value=False) as tara:
                 k.main()

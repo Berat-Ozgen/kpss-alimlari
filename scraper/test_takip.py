@@ -132,7 +132,8 @@ def calistir(kok: Path, sayfalar):
     eski_argv = sys.argv
     sys.argv = ["x"]
     try:
-        k.main()
+        with patch.object(k.portallar, "tara"):
+            k.main()
     finally:
         sys.argv = eski_argv
     return json.loads(k.DATA.read_text(encoding="utf-8")), ag

@@ -1,5 +1,5 @@
 // Uygulama dosyaları değiştiğinde sürümü yükselt.
-const VERSION = 'kpss-alimlari-v2';
+const VERSION = 'kpss-alimlari-v3';
 const FILES = [
   'index.html',
   'style.css',

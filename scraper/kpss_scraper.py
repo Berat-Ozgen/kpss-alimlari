@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """KPSS alımları – otomatik ilan toplayıcı.
 
-Üç kaynaktan KPSS şartı geçen kamu personel ilanlarını toplar:
+Farklı kaynaklardan KPSS şartı geçen kamu personel ilanlarını toplar:
   1. www.memurlar.net son ilanlar listesi (kurum ilanlarının kopyaları)
   2. Resmî Gazete "Çeşitli İlânlar" bölümü (resmî PDF metinleri)
   3. ilan.gov.tr personel alımı ilanları (Basın İlan Kurumu portalı; Devlet Personel Başkanlığı
      kaynaklı resmî metinler, kadro tabloları gerçek HTML tablosu olarak)
+  4. ÖSYM tercihleri, İŞKUR il sayıları ve izin verildiğinde Kariyer Kapısı (portallar.py)
 Ayrıca açık ilanların sayfalarını yeniden kontrol eder; süre uzatma, iptal ve düzeltme
 duyurularını ilgili ilana bağlar. Sonucu manual.json'daki elle girilmiş ilanlarla
 birleştirip data.json'ı üretir. Takip bilgileri scraper/takip.json'da tutulur.
@@ -29,6 +30,7 @@ from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import portallar  # noqa: E402
 import memurlar_aktar  # noqa: E402
 import kosullar  # noqa: E402  (yaş, bölüm, cinsiyet, ehliyet şartları)
 import iller  # noqa: E402  (ilanın ili)
@@ -1356,6 +1358,8 @@ def _kaynak_sira(x: dict):
     """Aynı ilan birden çok kaynakta varsa hangisi ana kayıt olsun: memurlar.net, Resmî Gazete, ilan.gov.tr.
     (Var olan kayıtların kimliği değişmesin diye yeni kaynak en sonda; eksik bilgileri ona tamamlatırız.)"""
     i = x["id"]
+    if i.startswith(("osym-", "kk-")):
+        return (3, i)
     return (0 if i.startswith("m") else 1 if i.startswith("rg-") else 2, i)
 
 
@@ -1403,7 +1407,25 @@ def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None, tam: dict
     for x in sorted(oto, key=_kaynak_sira):
         if x["id"] in elle_id or ilan_no(x["kaynak"]) in elle_no:
             continue
-        es = next((y for y in kabul if ayni_ilan(x, y) and not ayni_kaynak(x, y)), None)
+        if x["id"].startswith("osym-"):
+            # Dönemi birebir eşleştir. Elle eklenmiş kaydın kimliği ve nitelikleri korunsun.
+            kod = tuple(x["id"].split("-")[1:])
+            es = next((y for y in kabul if y.get("tur") == "Merkezi yerleştirme"
+                       and (m := portallar.DONEM.search(y.get("unvan", ""))) and m.groups() == kod), None)
+            if es:
+                es.update({a: x[a] for a in ("kaynak", "kAd", "bas", "bit", "basvuru")})
+                es["sartlar"] = [t for t in es.get("sartlar", []) if "henüz yayımlanmadı" not in t]
+                if "Kılavuz yayımlanınca" in es.get("not", ""):
+                    es["not"] = "Tercih kılavuzu ve tablolar ÖSYM duyurusunda yer alıyor."
+                es.pop("vurgu", None)
+        elif x["id"].startswith("kk-"):
+            adaylar = [y for y in kabul if not y["id"].startswith("kk-")
+                       and bitis(y) == bitis(x) and cok_benzer(y["kurum"], x["kurum"])]
+            es = adaylar[0] if len(adaylar) == 1 else None
+            if es and es.get("basvuru") in (None, "", KK):
+                es.update(basvuru=x["basvuru"], pl="kk", yer="Kariyer Kapısı")
+        else:
+            es = next((y for y in kabul if ayni_ilan(x, y) and not ayni_kaynak(x, y)), None)
         if es:  # aynı ilan başka kaynaktan zaten var: resmî bağlantıyı ve eksik bilgileri ekle
             takma[x["id"]] = es["id"]
             zenginlestir(es, x)
@@ -1461,6 +1483,7 @@ def main():
         durum["not"] = "Çevrimdışı birleştirme"
         durum["ulasildi"] = onceki.get("durum", {}).get("ulasildi", True)
         durum["kaynaklar"] = onceki.get("durum", {}).get("kaynaklar", {})
+        durum["portallar"] = takip.get("portallar", {})
         durum["sonErisim"] = onceki.get("durum", {}).get("sonErisim", {})
     else:
         ag = Ag()
@@ -1533,10 +1556,11 @@ def main():
         durum["kaynaklar"]["ilan.gov.tr"] = ilg_tara(ag, oto, gorulen, duyurular, durum, GUN_ILK if ilg_ilk else GUN)
         if ilg_ilk and durum["kaynaklar"]["ilan.gov.tr"]:
             takip["ilgIlk"], takip["ilgVer"] = bugun().isoformat(), ILG_VER
-        durum["ulasildi"] = any(durum["kaynaklar"].values())
+        portallar.tara(ag, takip, durum, oto)
+        durum["ulasildi"] = any(v for k, v in durum["kaynaklar"].items() if k != "İŞKUR")
         son = takip.setdefault("erisim", {})
         for k_, v_ in durum["kaynaklar"].items():
-            if v_ and (k_ != "memurlar.net" or mem_tara):
+            if v_ and k_ not in portallar.KAYNAKLAR and (k_ != "memurlar.net" or mem_tara):
                 son[k_] = bugun().isoformat()
         durum["sonErisim"] = dict(son)
         durum["ocrSayfa"] = durum.get("ocrSayfa", 0) + ocr.sayfa
