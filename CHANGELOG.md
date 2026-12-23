@@ -1,0 +1,15 @@
+# Sürüm geçmişi
+
+## v1.0.0 — 23 Aralık 2026
+
+İlk numaralı sürüm, mevcut uygulamanın aşağıdaki özelliklerini içerir.
+
+- İlanları şehir, öğrenim düzeyi, alım türü ve son başvuru tarihine göre filtreleme
+- Profil bilgileriyle uygunluk kontrolü, kaydedilen ilanlar ve başvuru takvimi
+- Mobil görünüm, koyu tema ve çevrimdışı son liste
+- Memurlar.net, Resmî Gazete, ilan.gov.tr ve ÖSYM verileri
+- İŞKUR’un il bazındaki ilan sayıları ve Kariyer Kapısı bağlantısı
+
+Kariyer Kapısı’nın otomatik listesine erişim henüz doğrulanamadı. İŞKUR sayıları, KPSS ilan toplamına dahil edilmiyor.
+
+[Önceki çalışan kod](https://github.com/Berat-Ozgen/kpss-alimlari/tree/4dc9c6300497ee48bcf6dce425e47df0835c788f)

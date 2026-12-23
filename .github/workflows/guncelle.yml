@@ -22,6 +22,9 @@ jobs:
   guncelle:
     runs-on: ubuntu-latest
     timeout-minutes: 38
+    outputs:
+      tag: ${{ steps.surum.outputs.tag }}
+      commit: ${{ steps.surum.outputs.commit }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,6 +36,29 @@ jobs:
 
       - name: Bağımlılıkları kur
         run: pip install -r scraper/requirements.txt
+
+      - name: Uygulama sürümünü kontrol et
+        id: surum
+        run: |
+          tag=$(python scripts/surum.py)
+          git fetch --quiet --depth=1 --no-tags origin 'refs/tags/v*:refs/tags/v*'
+          latest=$(git tag --sort=-version:refname | grep -Ex 'v[0-9]+\.[0-9]+\.[0-9]+' | head -1 || true)
+          if [ -n "$latest" ] && [ "$(printf '%s\n' "$latest" "$tag" | sort -V | tail -1)" != "$tag" ]; then
+            echo "::error::Sürüm numarası geriye gidemez."
+            exit 1
+          fi
+          if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+            git diff --exit-code "refs/tags/$tag" HEAD -- '*.html' '*.css' '*.js' '*.svg' '*.png' '*.woff2' '*.webmanifest' 'scraper/*.py' 'scraper/requirements.txt' || {
+              echo "::error::Uygulama değişti. scripts/surum.py ile yeni sürüm hazırla."
+              exit 1
+            }
+          else
+            node --check app.js
+            node --check sw.js
+            for test in scraper/test_*.py; do python "$test"; done
+            echo "tag=$tag" >> "$GITHUB_OUTPUT"
+            echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Tablo okuyucuyu kur (resim olarak yayımlanan kadro tabloları için)
         continue-on-error: true   # kurulamazsa tarama resimsiz devam eder
@@ -86,3 +112,11 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Başarılı yayının sürümünü etiketle
+        if: steps.deployment.outcome == 'success' && needs.guncelle.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.guncelle.outputs.tag }}
+          COMMIT: ${{ needs.guncelle.outputs.commit }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/$TAG" -f sha="$COMMIT"

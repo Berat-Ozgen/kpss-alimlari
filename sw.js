@@ -1,5 +1,5 @@
-// Uygulama dosyaları değiştiğinde sürümü yükselt.
-const VERSION = 'kpss-alimlari-v3';
+// Sürümü scripts/surum.py ile güncelle.
+const VERSION = 'kpss-alimlari-v1.0.0';
 const FILES = [
   'index.html',
   'style.css',

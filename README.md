@@ -4,6 +4,18 @@
 
 Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki resmî portallar bölümünde görünür. GitHub Actions taramayı çalıştırır ve GitHub Pages sonuçları yayımlar.
 
+## Sürümler
+
+[Değişiklik geçmişi](CHANGELOG.md) · [Git etiketleri](https://github.com/Berat-Ozgen/kpss-alimlari/tags)
+
+Her sürümde bir ana hedef belirle. İlan ve takip verilerinin otomatik güncellenmesi uygulama sürümünü değiştirmez.
+
+- `python scripts/surum.py` sürüm numarasını, alt bilgiyi, çevrimdışı önbelleği ve sürüm geçmişini kontrol eder.
+- Hata düzeltmesi için `python scripts/surum.py patch "Düzeltme özeti"` kullan. Yeni özellik için `minor`, uyumsuz değişiklik için `major` seç.
+- Kodla birlikte `VERSION`, `index.html`, `sw.js` ve `CHANGELOG.md` değişikliklerini kaydet. Önce mobil ve masaüstü görünümünü doğrula.
+- GitHub Actions yeni sürümde testleri çalıştırır ve başarılı Pages yayınının ardından kodu etiketler. Mevcut etiketler taşınmaz.
+- Geri dönüş için son çalışan etiketten yalnız etkilenen kod dosyalarını geri al, düzeltme sürümü hazırla ve tekrar test et. Güncel ilan ve takip verilerini koru.
+
 ## Telefona uygulama gibi ekleme
 
 - **Android (Chrome):** Site adresini aç → sağ üst **⋮** → **Ana ekrana ekle** / **Uygulamayı yükle**.
