@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-23 23:57",
+ "guncelleme": "2026-12-24 02:51",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-23 23:57",
+  "tarih": "2026-12-24 02:50",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 5,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true,
@@ -13,16 +13,21 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "yeniIdler": [
+   "m87355",
+   "m87357",
+   "m87359"
+  ],
   "baglanti": 50,
-  "kontrol": 8,
+  "kontrol": 5,
   "kontrolHata": 6,
-  "degisen": 2,
-  "ocrSayfa": 3,
+  "degisen": 0,
+  "ocrSayfa": 4,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-23T23:55:16+03:00",
+   "zaman": "2026-12-24T02:47:43+03:00",
    "baglanti": 50,
-   "alinan": 0,
+   "alinan": 3,
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
@@ -99,14 +104,14 @@
    }
   },
   "sonErisim": {
-   "memurlar.net": "2026-12-23",
-   "Resmî Gazete": "2026-12-23",
-   "ilan.gov.tr": "2026-12-23",
+   "memurlar.net": "2026-12-24",
+   "Resmî Gazete": "2026-12-24",
+   "ilan.gov.tr": "2026-12-24",
    "ÖSYM": "2026-12-23",
    "İŞKUR": "2026-12-23"
   },
   "duyuru": 0,
-  "sonYeni": "2026-12-23",
+  "sonYeni": "2026-12-24",
   "hata": 6
  },
  "bolumler": [
@@ -492,53 +497,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "dkmp406",
-   "kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
-   "unvan": "Destek, koruma-güvenlik, orman muhafaza memuru, mühendis, veteriner, avukat…",
-   "kisi": 406,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 50
-    }
-   ],
-   "puan": "Ortaöğretim P94 en az 50; önlisans ve lisans pozisyonlarının çoğunda en az 70.",
-   "bas": "2026-12-04 10:00",
-   "bit": "2026-12-13 23:59",
-   "yer": "Kariyer Kapısı",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.milligazete.com.tr/2026-kamu-personel-alimi-basladi-kpss-50-60-ve-70-puanla-hangi-kurumlar-memur-alacak-kadrolar-neler-basvurular-nereden-yapilacak",
-   "kAd": "Milli Gazete",
-   "sinav": "KPSS sıralaması.",
-   "sartlar": [
-    "Dağılım: destek 166, orman muhafaza memuru 86, mühendis 63, koruma-güvenlik 36, veteriner hekim 25, biyolog 12, avukat 10, tekniker 6, teknisyen 2."
-   ],
-   "not": "Başvurular kapandı.",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "mno": "87158",
-   "kosul": {},
-   "il": ""
-  },
   {
    "id": "yokak5",
    "kurum": "Yükseköğretim Kalite Kurulu",
@@ -5766,6 +5724,80 @@
    ]
   },
   {
+   "id": "m87355",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 30,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3",
+      "P14",
+      "P19",
+      "P24",
+      "P29",
+      "P34",
+      "P39"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P3, P14, P19, P24, P29, P34, P39; en az 70 puan.",
+   "bas": "2026-12-24",
+   "bit": "2026-12-31",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "• Yazılı sınava katılmaya hak kazanan adaylar, 03-18 Mart 2027 tarihleri arasında e-Devlet şifreleri ile",
+   "sartlar": [
+    "Üniversitelerin en az dört yıllık lisans eğitimi veren aşağıdaki bölümlerinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarının birinden…",
+    "puan türlerinden, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından 2025 veya 2026 yılında A Grubu kadrolar için yapılan ve son başvuru tarihi itibarıyla geçerlilik süresi dolmamış olan Kamu Personeli Seçme…",
+    "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğmuş olanlar başvurabilecektir).",
+    "Sürücü belgesi kimlik belgesi olarak kabul edilmeyecektir.",
+    "Başarılı sayılabilmek için en az 70 (yetmiş) puan alınması gerekmektedir."
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Çevre Mühendisliği",
+     "İnşaat Mühendisliği",
+     "Mimarlık",
+     "Şehir ve Bölge Planlama",
+     "Harita Mühendisliği",
+     "Orman Mühendisliği",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Hukuk",
+     "Sosyoloji",
+     "Coğrafya",
+     "Muhasebe ve Vergi Uygulamaları"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "yaş sınırı yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğmuş olanlar başvurabilecektir).",
+     "bolum": "• Çevre Mühendisliği mezunu 7 (yedi) adet,"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87355/cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-1.pdf",
+   "k2Ad": "Resmî Gazete"
+  },
+  {
    "id": "tob24",
    "kurum": "Tarım ve Orman Bakanlığı",
    "unvan": "Tarım ve orman uzman yardımcısı",
@@ -6205,6 +6237,53 @@
    "k2Ad": "Resmî Gazete"
   },
   {
+   "id": "m87357",
+   "kurum": "Samsun Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 1,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2026-12-24",
+   "bit": "2027-01-07",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "İlan metninde",
+   "sartlar": [
+    "1.İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir).",
+    "2.Belgelerin teslimini müteakip 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu hükümleri gereğince arşiv araştırması yapılacak ve sonucuna göre yerleştirme işlemi yapılacaktır.",
+    "3.İlanda belirtilen KPSS puan türünde en az 60 puan almış olmak."
+   ],
+   "pl": "kk",
+   "sv": "İlan metninde",
+   "kosul": {
+    "yasMax": 30,
+    "yasRef": "1997-01-08",
+    "yasRefNot": "8.01.1997 tarihine göre",
+    "dogumSonra": "1997-01-08",
+    "kanit": {
+     "yas": "1.İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir)."
+    }
+   },
+   "il": "Samsun",
+   "kaynak": "https://www.memurlar.net/ilan/87357/samsun-universitesi-1-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-13.pdf",
+   "k2Ad": "Resmî Gazete"
+  },
+  {
    "id": "m87169",
    "kurum": "Gerede Belediyesi",
    "unvan": "Zabıta Memuru",
@@ -6303,6 +6382,55 @@
    },
    "il": "Ankara",
    "kaynak": "https://www.memurlar.net/ilan/87193/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
+   "id": "m87359",
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 13,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+   "bas": "2026-12-24",
+   "bit": "2027-01-08",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "İlan metninde",
+   "sartlar": [
+    "6) Başvurularda tüm pozisyon unvanları için ilgili puan türünden en az 60 puan almış olmak gerekmektedir."
+   ],
+   "pl": "kk",
+   "sv": "İlan metninde",
+   "kosul": {},
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87359/ankara-haci-bayram-veli-universitesi-13-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
