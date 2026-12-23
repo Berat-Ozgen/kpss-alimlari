@@ -538,7 +538,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-23T14:51+03:00"
+"k": "2026-12-23T17:52+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -562,7 +562,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-23T14:51+03:00"
+"k": "2026-12-23T17:52+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -573,7 +573,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-23T14:51+03:00"
+"k": "2026-12-23T17:52+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -612,19 +612,18 @@
 "2027-01-20",
 "2027-01-29"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T17:52+03:00"
 },
 "m87271": {
-"p": "44f27fd879c1",
+"p": "03fb9e0c64e9",
 "ds": [
 "1992-01-01",
-"2026-12-17",
 "2027-03-01",
 "2027-03-12",
 "2027-04-03",
 "2027-04-04"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T17:52+03:00"
 },
 "m87270": {
 "p": "013994ca40dd",
@@ -749,6 +748,28 @@
 "2027-02-25"
 ],
 "k": "2026-12-23T14:51+03:00"
+},
+"m87353": {
+"p": "827a238b3a13",
+"ds": [
+"1983-10-13",
+"2027-02-01",
+"2027-02-03",
+"2027-02-10",
+"2027-02-16"
+],
+"k": "2026-12-23T17:52+03:00"
+},
+"m87352": {
+"p": "5283c19b31d1",
+"ds": [
+"1983-10-13",
+"2027-02-01",
+"2027-02-05",
+"2027-03-01",
+"2027-03-03"
+],
+"k": "2026-12-23T17:52+03:00"
 }
 },
 "oto": {
@@ -3160,10 +3181,10 @@
 },
 "m87271": {
 "id": "m87271",
-"kurum": "Hazine ve Maliye Bakanlığı",
-"unvan": "Personel",
+"kurum": "VDK",
+"unvan": "Vergi müfettiş yardımcısı",
 "kisi": 100,
-"tur": "Kadrolu memur",
+"tur": "Uzman / müfettiş yardımcısı",
 "req": [
 {
 "o": "Lisans",
@@ -3184,7 +3205,7 @@
 }
 ],
 "puan": "Puan türü: P1, P2, P3, P17, P18, P22, P23, P27, P28, P47, P48; en az 65 puan.",
-"bas": "2026-12-17",
+"bas": "2027-03-01",
 "bit": "2027-03-12",
 "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
 "basvuru": "https://kariyerkapisi.gov.tr/isealim",
@@ -3223,7 +3244,7 @@
 }
 },
 "il": "Ankara",
-"kaynak": "https://ilan.memurlar.net/ilan/87271/",
+"kaynak": "https://www.memurlar.net/ilan/87271/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -10699,6 +10720,53 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
+},
+"m87354": {
+"id": "m87354",
+"kurum": "Erzurum Pazaryolu Belediyesi",
+"unvan": "Şehir plancısı",
+"kisi": 1,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2027-02-01",
+"bit": "2027-02-03",
+"yer": "e-Devlet üzerinden",
+"basvuru": "https://www.turkiye.gov.tr",
+"sinav": "Memur kadroları alımı için sözlü sınav 23/02/2027 tarihinde saat 10:00’da başlamak üzere Pazaryolu Belediyesi 21 Haziran Mahallesi Değirmendere Sk.",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+"Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+],
+"pl": "edevlet",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"Şehir ve Bölge Planlama"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak."
+}
+},
+"il": "Erzurum",
+"kaynak": "https://www.memurlar.net/ilan/87354/erzurum-pazaryolu-belediyesi-1-sehir-plancisi-alacak.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-23",
@@ -11746,12 +11814,12 @@
 "sonRG": "2026-12-23T16:33+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798048273,
+"memSonraki": 1798059130,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-23T14:51:13+03:00",
+"zaman": "2026-12-23T17:52:10+03:00",
 "baglanti": 50,
-"alinan": 2,
+"alinan": 1,
 "kontrolHata": 3
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",

@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-23 16:33",
+ "guncelleme": "2026-12-23 17:53",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-23 16:33",
+  "tarih": "2026-12-23 17:53",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true,
@@ -13,11 +13,19 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "yeniIdler": [
+   "m87354"
+  ],
+  "baglanti": 50,
+  "kontrol": 7,
+  "kontrolHata": 3,
+  "degisen": 0,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-23T14:51:13+03:00",
+   "zaman": "2026-12-23T17:52:10+03:00",
    "baglanti": 50,
-   "alinan": 2,
+   "alinan": 1,
    "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
@@ -104,10 +112,9 @@
    "ÖSYM": "2026-12-23",
    "İŞKUR": "2026-12-23"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-23",
-  "hata": 0
+  "hata": 3
  },
  "bolumler": [
   {
@@ -7536,6 +7543,53 @@
    "ver": 5
   },
   {
+   "id": "m87354",
+   "kurum": "Erzurum Pazaryolu Belediyesi",
+   "unvan": "Şehir plancısı",
+   "kisi": 1,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-02-01",
+   "bit": "2027-02-03",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Memur kadroları alımı için sözlü sınav 23/02/2027 tarihinde saat 10:00’da başlamak üzere Pazaryolu Belediyesi 21 Haziran Mahallesi Değirmendere Sk.",
+   "sartlar": [
+    "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Şehir ve Bölge Planlama"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak."
+    }
+   },
+   "il": "Erzurum",
+   "kaynak": "https://www.memurlar.net/ilan/87354/erzurum-pazaryolu-belediyesi-1-sehir-plancisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
    "id": "m87352",
    "kurum": "Tekirdağ Büyükşehir Belediyesi",
    "unvan": "Mühendis",
@@ -8435,10 +8489,10 @@
   },
   {
    "id": "m87271",
-   "kurum": "Hazine ve Maliye Bakanlığı",
-   "unvan": "Personel",
+   "kurum": "VDK",
+   "unvan": "Vergi müfettiş yardımcısı",
    "kisi": 100,
-   "tur": "Kadrolu memur",
+   "tur": "Uzman / müfettiş yardımcısı",
    "req": [
     {
      "o": "Lisans",
@@ -8459,7 +8513,7 @@
     }
    ],
    "puan": "Puan türü: P1, P2, P3, P17, P18, P22, P23, P27, P28, P47, P48; en az 65 puan.",
-   "bas": "2026-12-17",
+   "bas": "2027-03-01",
    "bit": "2027-03-12",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
