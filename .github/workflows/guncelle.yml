@@ -41,13 +41,14 @@ jobs:
         id: surum
         run: |
           tag=$(python scripts/surum.py)
-          git fetch --quiet --depth=1 --no-tags origin 'refs/tags/v*:refs/tags/v*'
-          latest=$(git tag --sort=-version:refname | grep -Ex 'v[0-9]+\.[0-9]+\.[0-9]+' | head -1 || true)
+          tags=$(git ls-remote --tags --refs origin 'refs/tags/v*')
+          latest=$(printf '%s\n' "$tags" | cut -f2 | sed -nE 's@^refs/tags/(v[0-9]+\.[0-9]+\.[0-9]+)$@\1@p' | sort -V | tail -1)
           if [ -n "$latest" ] && [ "$(printf '%s\n' "$latest" "$tag" | sort -V | tail -1)" != "$tag" ]; then
             echo "::error::Sürüm numarası geriye gidemez."
             exit 1
           fi
-          if git rev-parse -q --verify "refs/tags/$tag" >/dev/null; then
+          if [ "$latest" = "$tag" ]; then
+            git fetch --quiet --depth=1 --no-tags origin "refs/tags/$tag:refs/tags/$tag"
             git diff --exit-code "refs/tags/$tag" HEAD -- '*.html' '*.css' '*.js' '*.svg' '*.png' '*.woff2' '*.webmanifest' 'scraper/*.py' 'scraper/requirements.txt' || {
               echo "::error::Uygulama değişti. scripts/surum.py ile yeni sürüm hazırla."
               exit 1
