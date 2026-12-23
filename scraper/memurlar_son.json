@@ -1,73 +1,84 @@
 {
  "surum": 1,
- "zaman": "2026-12-23T14:51:13+03:00",
+ "zaman": "2026-12-23T17:52:10+03:00",
  "baglanti": 50,
  "oto": {
-  "m87353": {
-   "id": "m87353",
-   "kurum": "Yozgat Saraykent Belediyesi",
-   "unvan": "İtfaiye eri",
-   "kisi": 5,
-   "tur": "Kadrolu memur",
+  "m87271": {
+   "id": "m87271",
+   "kurum": "VDK",
+   "unvan": "Vergi müfettiş yardımcısı",
+   "kisi": 100,
+   "tur": "Uzman / müfettiş yardımcısı",
    "req": [
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P1",
+      "P2",
+      "P3",
+      "P17",
+      "P18",
+      "P22",
+      "P23",
+      "P27",
+      "P28",
+      "P47",
+      "P48"
      ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
+     "min": 65
     }
    ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
-   "bas": "2027-02-01",
-   "bit": "2027-02-03",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü + uygulamalı",
+   "puan": "Puan türü: P1, P2, P3, P17, P18, P22, P23, P27, P28, P47, P48; en az 65 puan.",
+   "bas": "2027-03-01",
+   "bit": "2027-03-12",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Yazılı + sözlü",
    "sartlar": [
-    "-Lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak.",
-    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
-    "- Ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak.",
-    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan…",
-    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+    "yazılı sınav tarihinden en az 10 (on) gün önce Hazine ve Maliye Bakanlığı resmi internet sitesi (https://www.hmb.gov.tr) üzerinden duyurulacak ve Kariyer Kapısı Platformundan (https://kariyerkapisi.gov.tr/isealim)…",
+    "- Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.)",
+    "- En az dört yıllık yükseköğretim veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri ile endüstri mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, inşaat…",
+    "Yazılı sınavdan en az 65 puan almış olmak, sözlü sınava çağrılmayan diğer adaylar için müktesep hak teşkil etmez.",
+    "Türkiye Cumhuriyeti Nüfus Cüzdanı, Türkiye Cumhuriyeti Kimlik Kartı, Sürücü Belgesi veya kullanım süresi dolmamış Pasaport Belgesi'nden en az birini yanlarında bulundurmaları gerekmektedir."
    ],
-   "pl": "edevlet",
-   "sv": "Sözlü + uygulamalı",
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
    "kosul": {
-    "yasMax": 30,
+    "yasMax": 35,
+    "dogumSonra": "1992-01-01",
     "bolum": [
+     "Hukuk",
      "İktisat",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Çalışma Ekonomisi",
-     "Harita ve Kadastro"
+     "İşletme",
+     "#iibf",
+     "#muh",
+     "Matematik",
+     "Fizik",
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Makine Mühendisliği",
+     "İnşaat Mühendisliği",
+     "Endüstri Mühendisliği",
+     "Kimya Mühendisliği"
     ],
-    "bolumKismi": true,
-    "ehliyet": "B",
     "kanit": {
-     "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…",
-     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak."
+     "yas": "- Yazılı sınavın yapıldığı yılın Ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak.",
+     "bolum": "(Alımı yapılacak 100 (yüz) Vergi Müfettiş Yardımcısının 80 (seksen)'i hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları arasından;"
     }
    },
-   "il": "Yozgat",
-   "kaynak": "https://www.memurlar.net/ilan/87353/yozgat-saraykent-belediyesi-5-itfaiye-eri-alacak.html",
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87271/",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5
   },
-  "m87352": {
-   "id": "m87352",
-   "kurum": "Tekirdağ Büyükşehir Belediyesi",
-   "unvan": "Mühendis",
-   "kisi": 12,
+  "m87354": {
+   "id": "m87354",
+   "kurum": "Erzurum Pazaryolu Belediyesi",
+   "unvan": "Şehir plancısı",
+   "kisi": 1,
    "tur": "Kadrolu memur",
    "req": [
     {
@@ -80,33 +91,31 @@
    ],
    "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
    "bas": "2027-02-01",
-   "bit": "2027-02-05",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözlü sınav",
+   "bit": "2027-02-03",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Memur kadroları alımı için sözlü sınav 23/02/2027 tarihinde saat 10:00’da başlamak üzere Pazaryolu Belediyesi 21 Haziran Mahallesi Değirmendere Sk.",
    "sartlar": [
-    "-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak.",
+    "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak.",
     "-En az (B) sınıfı sürücü belgesine sahip olmak.",
-    "-Lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak.",
-    "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
-    "13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tabloların nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak."
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
    ],
-   "pl": "kk",
+   "pl": "edevlet",
    "sv": "Sözlü sınav",
    "kosul": {
     "bolum": [
-     "Elektrik-Elektronik Mühendisliği",
-     "Makine Mühendisliği",
-     "İnşaat Mühendisliği"
+     "Şehir ve Bölge Planlama"
     ],
     "bolumKismi": true,
     "ehliyet": "B",
     "kanit": {
-     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak."
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak."
     }
    },
-   "il": "Tekirdağ",
-   "kaynak": "https://www.memurlar.net/ilan/87352/tekirdag-buyuksehir-belediyesi-12-muhendis-alacak.html",
+   "il": "Erzurum",
+   "kaynak": "https://www.memurlar.net/ilan/87354/erzurum-pazaryolu-belediyesi-1-sehir-plancisi-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -114,8 +123,7 @@
   }
  },
  "gorulen": {
-  "87353": "2026-12-23",
-  "87352": "2026-12-23"
+  "87354": "2026-12-23"
  },
  "duyurular": [],
  "d": {},
@@ -131,7 +139,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-23T14:51+03:00"
+   "k": "2026-12-23T17:52+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -142,7 +150,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-23T14:51+03:00"
+   "k": "2026-12-23T17:52+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -153,40 +161,54 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-23T14:51+03:00"
+   "k": "2026-12-23T17:52+03:00"
   },
-  "m87351": {
-   "p": "a06bcb0fc56b",
+  "m87272": {
+   "p": "9483243641cd",
    "ds": [
-    "1983-10-13",
-    "2027-02-15",
-    "2027-02-17",
-    "2027-02-22",
-    "2027-02-26"
+    "2008-12-31",
+    "2021-12-17",
+    "2026-12-17",
+    "2027-01-04",
+    "2027-01-06",
+    "2027-01-12",
+    "2027-01-20",
+    "2027-01-29"
    ],
-   "k": "2026-12-23T14:51+03:00"
+   "k": "2026-12-23T17:52+03:00"
   },
-  "m87350": {
-   "p": "b2db698a14a6",
+  "m87271": {
+   "p": "03fb9e0c64e9",
    "ds": [
-    "1983-10-13",
-    "2027-01-27",
-    "2027-01-29",
-    "2027-02-04",
-    "2027-02-09"
+    "1992-01-01",
+    "2027-03-01",
+    "2027-03-12",
+    "2027-04-03",
+    "2027-04-04"
    ],
-   "k": "2026-12-23T14:51+03:00"
+   "k": "2026-12-23T17:52+03:00"
   },
-  "m87349": {
-   "p": "8a79f3fbb152",
+  "m87353": {
+   "p": "827a238b3a13",
    "ds": [
     "1983-10-13",
-    "2027-02-08",
+    "2027-02-01",
+    "2027-02-03",
     "2027-02-10",
-    "2027-02-15",
-    "2027-02-25"
+    "2027-02-16"
    ],
-   "k": "2026-12-23T14:51+03:00"
+   "k": "2026-12-23T17:52+03:00"
+  },
+  "m87352": {
+   "p": "5283c19b31d1",
+   "ds": [
+    "1983-10-13",
+    "2027-02-01",
+    "2027-02-05",
+    "2027-03-01",
+    "2027-03-03"
+   ],
+   "k": "2026-12-23T17:52+03:00"
   }
  },
  "tam": {},
