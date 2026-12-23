@@ -54,6 +54,11 @@ jobs:
               exit 1
             }
           else
+            python -m pip install reportlab==4.4.10
+            if [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf ]; then
+              sudo apt-get update -qq
+              sudo apt-get install -y -qq fonts-dejavu-core
+            fi
             node --check app.js
             node --check sw.js
             for test in scraper/test_*.py; do python "$test"; done
