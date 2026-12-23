@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-23 11:55",
+ "guncelleme": "2026-12-23 14:52",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-23 11:55",
+  "tarih": "2026-12-23 14:52",
   "ulasildi": true,
-  "yeni": 3,
+  "yeni": 2,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true,
@@ -14,20 +14,19 @@
    "Kariyer Kapısı": false
   },
   "yeniIdler": [
-   "m87350",
-   "m87349",
-   "m87351"
+   "m87353",
+   "m87352"
   ],
   "baglanti": 50,
-  "kontrol": 5,
+  "kontrol": 6,
   "kontrolHata": 3,
   "degisen": 0,
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-23T11:53:53+03:00",
+   "zaman": "2026-12-23T14:51:13+03:00",
    "baglanti": 50,
-   "alinan": 3,
+   "alinan": 2,
    "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
@@ -7482,6 +7481,115 @@
      "kisi": 3
     }
    ],
+   "ver": 5
+  },
+  {
+   "id": "m87353",
+   "kurum": "Yozgat Saraykent Belediyesi",
+   "unvan": "İtfaiye eri",
+   "kisi": 5,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2027-02-01",
+   "bit": "2027-02-03",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "-Lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "- Ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak.",
+    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan…",
+    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "bolum": [
+     "İktisat",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Çalışma Ekonomisi",
+     "Harita ve Kadastro"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…",
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak."
+    }
+   },
+   "il": "Yozgat",
+   "kaynak": "https://www.memurlar.net/ilan/87353/yozgat-saraykent-belediyesi-5-itfaiye-eri-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
+   "id": "m87352",
+   "kurum": "Tekirdağ Büyükşehir Belediyesi",
+   "unvan": "Mühendis",
+   "kisi": 12,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-02-01",
+   "bit": "2027-02-05",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "-Lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak.",
+    "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+    "13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tabloların nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Elektrik-Elektronik Mühendisliği",
+     "Makine Mühendisliği",
+     "İnşaat Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak."
+    }
+   },
+   "il": "Tekirdağ",
+   "kaynak": "https://www.memurlar.net/ilan/87352/tekirdag-buyuksehir-belediyesi-12-muhendis-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
    "ver": 5
   },
   {
