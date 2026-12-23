@@ -1,44 +1,250 @@
 {
  "surum": 1,
- "zaman": "2026-12-23T05:52:57+03:00",
+ "zaman": "2026-12-23T08:46:06+03:00",
  "baglanti": 50,
- "oto": {},
- "gorulen": {},
+ "oto": {
+  "m87203": {
+   "id": "m87203",
+   "kurum": "Nükleer Düzenleme Kurumu",
+   "unvan": "VKHİ",
+   "kisi": 7,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P3; taban puan ilan metninde.",
+   "bas": "2026-12-21",
+   "bit": "2026-12-31",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Kurumumuz Merkez teşkilatı kadrolarında görev yapmak üzere, 01.07.2022 tarihli ve 31883 sayılı Resmi Gazete'de yayımlanan Nükleer Düzenleme Kurumu İnsan Kaynakları Yönetmeliği hükümleri çerçevesinde giriş sınavı ile 7…",
+   "sartlar": [
+    "c) Üniversitelerin yukarıdaki tabloda belirtilen en az dört yıllık lisans eğitimi veren fakültelerden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim…",
+    "süresi geçerli nüfus cüzdanı/Türkiye Cumhuriyeti kimlik kartı, sürücü belgesi ve pasaport ile kabul edilecektir.",
+    "Nüfus cüzdanı/Türkiye Cumhuriyeti kimlik kartı, sürücü belgesi veya pasaport dışında, zorunlu askerlik görevini ifa eden er/erbaşlar ile askeri öğrenciler için askeri kimlik belgesi kabul edilecektir.",
+    "Giriş sınavında başarılı sayılmak için adayların KPSS puanı ile giriş sınavı puanının aritmetik ortalamasının en az 70 (yetmiş) olması şarttır."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {},
+   "il": "",
+   "kaynak": "https://www.memurlar.net/ilan/87203/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  "m87196": {
+   "id": "m87196",
+   "kurum": "Bozköy Belediyesi",
+   "unvan": "Zabıta Memuru",
+   "kisi": 1,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2027-01-18",
+   "bit": "2027-01-20",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan…",
+    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+    "ç) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "a) 18/01/2027 - 20/01/2027 tarihleri arasında, mesai günlerinde saat 08:30/12:30 - 13:30/17:30 arasında, yukarıda sayılan belgeler ile birlikte, boy ve kilo ölçümünü yapmak üzere Yenice Mah."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "ehliyet": "B",
+    "kanit": {
+     "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+    }
+   },
+   "il": "Niğde",
+   "kaynak": "https://www.memurlar.net/ilan/87196/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  "m87193": {
+   "id": "m87193",
+   "kurum": "TCDD İşletmesi Genel Müdürlüğü",
+   "unvan": "Müfettiş Yardımcısı",
+   "kisi": 3,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P48"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P48; taban puan ilan metninde.",
+   "bas": "2027-01-01",
+   "bit": "2027-01-08",
+   "yer": "Şahsen – adres ilan metninde",
+   "basvuru": null,
+   "sinav": "A) Sınav Tarihi ve Saati: Yazılı sınav 24 Ocak 2027 (Pazar) tarihinde 10.00-12.15 saatleri arasında yapılacaktır.",
+   "sartlar": [
+    "2) 01.01.2027 tarihi itibarıyla otuz beş (35) yaşını doldurmamış olmak (01.01.1992 ve daha sonraki tarihlerde doğanlar),",
+    "Sınavda öncelikle bu belge ibraz edilecek, giriş belgesi ile birlikte kimlik tespitinde kullanılmak üzere T.C Kimlik No.sunu içeren Kimlik Kartı, Sürücü Belgesi veya Pasaport gibi fotoğraflı ve onaylı geçerli bir…"
+   ],
+   "pl": "sahsen",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "2027-01-01",
+    "yasRefNot": "1.01.2027 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "#iibf"
+    ],
+    "kanit": {
+     "bolum": "3) Hukuk, Siyasal, İktisat, İşletme, İktisadi ve İdari Bilimler Fakülteleri ile en az 4 yıl eğitim veren ve bunlara denkliği yetkili makamlarca kabul edilen yurt içi ya da yurt dışındaki öğrenim kurumlarından birini bitirmiş olmak,"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87193/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  "m87022": {
+   "id": "m87022",
+   "kurum": "Bolu Mudurnu Belediyesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 1,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2026-12-14",
+   "bit": "2026-12-25",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Yazılı sınav",
+   "sartlar": [
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "c) Sürücü belgesinin fotokopisi veya noter onaylı örneği (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "edevlet",
+   "sv": "Yazılı sınav",
+   "kosul": {
+    "bolum": [
+     "Harita Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B"
+   },
+   "il": "Bolu",
+   "kaynak": "https://www.memurlar.net/ilan/87022/",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  }
+ },
+ "gorulen": {
+  "87343": "2026-12-23"
+ },
  "duyurular": [],
- "d": {},
- "ocr": 0,
+ "d": {
+  "m87203": [
+   {
+    "t": "2026-12-23",
+    "tip": "guncelleme",
+    "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+    "link": "https://www.memurlar.net/ilan/87203/"
+   }
+  ],
+  "m87022": [
+   {
+    "t": "2026-12-23",
+    "tip": "guncelleme",
+    "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+    "link": "https://www.memurlar.net/ilan/87022/"
+   }
+  ]
+ },
+ "ocr": 6,
  "h": {
-  "marmara3": {
-   "p": "f4e0cee62975",
+  "m87203": {
+   "p": "75cea655da2f",
    "ds": [
-    "1978-06-06",
-    "2026-12-11",
-    "2026-12-25",
-    "2026-12-30"
+    "1965-07-14",
+    "2022-07-01",
+    "2026-12-21",
+    "2026-12-31",
+    "2027-01-25",
+    "2027-01-29"
    ],
-   "k": "2026-12-23T05:53+03:00"
+   "k": "2026-12-23T08:46+03:00"
   },
-  "comu2": {
-   "p": "437615b6d626",
-   "ds": [
-    "1978-06-06",
-    "2007-06-28",
-    "2026-12-11",
-    "2026-12-25"
-   ],
-   "k": "2026-12-23T05:53+03:00"
-  },
-  "m87227": {
-   "p": "c8f86cf4d75b",
-   "ds": [
-    "1978-06-06",
-    "2007-06-28",
-    "2026-12-14",
-    "2026-12-29"
-   ],
-   "k": "2026-12-23T05:53+03:00"
-  },
-  "munzur10": {
+  "m87200": {
    "p": "21eb598bc372",
    "ds": [
     "1978-06-06",
@@ -47,7 +253,41 @@
     "2026-12-25",
     "2027-01-14"
    ],
-   "k": "2026-12-23T05:53+03:00"
+   "k": "2026-12-23T08:46+03:00"
+  },
+  "m87196": {
+   "p": "292ff78d9681",
+   "ds": [
+    "1983-10-13",
+    "2027-01-18",
+    "2027-01-20",
+    "2027-01-26",
+    "2027-02-04"
+   ],
+   "k": "2026-12-23T08:46+03:00"
+  },
+  "m87193": {
+   "p": "184d30f1b46a",
+   "ds": [
+    "1992-01-01",
+    "2027-01-01",
+    "2027-01-08",
+    "2027-01-12",
+    "2027-01-18",
+    "2027-01-24"
+   ],
+   "k": "2026-12-23T08:46+03:00"
+  },
+  "m87022": {
+   "p": "86387137a68a",
+   "ds": [
+    "1983-10-13",
+    "2026-12-14",
+    "2026-12-25",
+    "2027-01-08",
+    "2027-01-15"
+   ],
+   "k": "2026-12-23T08:46+03:00"
   },
   "m87236": {
    "p": "e17efba0d246",
@@ -59,7 +299,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-23T05:53+03:00"
+   "k": "2026-12-23T08:46+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -70,7 +310,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-23T05:53+03:00"
+   "k": "2026-12-23T08:46+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -81,17 +321,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-23T05:53+03:00"
-  },
-  "m87321": {
-   "p": "25ee5e72e6a5",
-   "ds": [
-    "1978-06-06",
-    "2004-09-26",
-    "2026-12-23",
-    "2027-01-06"
-   ],
-   "k": "2026-12-23T05:53+03:00"
+   "k": "2026-12-23T08:46+03:00"
   }
  },
  "tam": {},
