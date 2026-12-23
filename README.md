@@ -4,6 +4,14 @@
 
 Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki resmî portallar bölümünde görünür. GitHub Actions taramayı çalıştırır ve GitHub Pages sonuçları yayımlar.
 
+## Profil eşleştirmesi
+
+**Profilim** ekranında mezuniyetini, bölümünü ve aynı öğrenim düzeyindeki puanlarını gir. Şehir ve virgülle ayırdığın unvan tercihleri sıralamayı etkiler. İstersen yaş, ehliyet ve cinsiyet şartlarını da karşılaştırabilirsin. Profil bu tarayıcıda saklanır. **Bilgilerimi sil** profilini kaldırır ve kaydettiğin ilanları korur.
+
+**Bana göre sırala** her ilanın en yakın kadrosunu gösterir. Bilinen şartlar sağlanıyorsa **Eşleşen**, bilgi eksikse **Kontrol et**, belirgin bir şart karşılanmıyorsa **Uyumsuz** grubuna girer. Ayrıntılarda her kadronun gerekçelerini görebilirsin. Otomatik okuma hataları, sınav yılı ve ek şartlar için resmî ilanı doğrula. **Deneme puanı** profilindeki puanları geçici olarak değiştirir. **Denemeyi bitir** ile kayıtlı puanlarına dönersin.
+
+Eşleştirme testlerini çalıştırmak için `node --test tests/match.test.js` kullan.
+
 ## Sürümler
 
 [Değişiklik geçmişi](CHANGELOG.md) · [Git etiketleri](https://github.com/Berat-Ozgen/kpss-alimlari/tags)

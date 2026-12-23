@@ -22,6 +22,7 @@
           (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       } catch {}
     </script>
+    <script defer src="match.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
@@ -80,13 +81,18 @@
               <div class="pair">
                 <label>Puan türü<select id="pt"></select></label
                 ><label
-                  >Puanım<input type="text" id="puan" inputmode="decimal" maxlength="9" placeholder="0–100"
+                  >Deneme puanı<input
+                    type="text"
+                    id="puan"
+                    inputmode="decimal"
+                    maxlength="9"
+                    placeholder="0–100"
                 /></label>
               </div>
               <div id="scoreNote" hidden></div>
             </div>
             <div class="boxes">
-              <label><input type="checkbox" id="uygun" />Profilime uygun</label>
+              <label><input type="checkbox" id="uygun" />Uyumsuzları gizle</label>
               <label><input type="checkbox" id="degisen" />Duyurusu güncellenen</label>
               <label><input type="checkbox" id="closed" />Kapananları göster</label>
             </div>
@@ -110,6 +116,7 @@
             <label class="sort"
               ><i data-icon="sort"></i
               ><select id="sort" aria-label="Sıralama">
+                <option value="smart">Bana göre</option>
                 <option value="bit">Son başvuru tarihi</option>
                 <option value="bas">Başlangıç tarihi</option>
                 <option value="kisi">En çok kontenjan</option>
@@ -124,16 +131,35 @@
             <button data-chip="yakin">Yakında</button>
             <button data-chip="sinavsiz">Sınavsız</button>
           </div>
+          <section class="panel" id="recommend" aria-label="Profil eşleşmeleri" hidden></section>
           <details id="portals" class="panel">
-            <summary><i data-icon="government"></i> Resmî portallar <span>ÖSYM · İŞKUR · Kariyer Kapısı</span></summary>
+            <summary>
+              <i data-icon="government"></i> Resmî portallar <span>ÖSYM · İŞKUR · Kariyer Kapısı</span>
+            </summary>
             <div id="portalBody">
-              <div><a href="https://www.osym.gov.tr/" target="_blank" rel="noopener">ÖSYM ↗</a>
-                <small id="osymInfo"></small></div>
-              <div><a href="https://kariyerkapisi.gov.tr/isealim" target="_blank" rel="noopener">Kariyer Kapısı ↗</a>
-                <small id="kkInfo"></small></div>
-              <div><a href="https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/" target="_blank" rel="noopener">İŞKUR ↗</a>
-                <small id="iskurInfo"></small></div>
-              <p>İŞKUR’daki kamu memuru ilanlarını şehir seçerek açabilirsin. KPSS şartı ayrıca kontrol edilmelidir. Bu sayılar ilan toplamına dahil değildir.</p>
+              <div>
+                <a href="https://www.osym.gov.tr/" target="_blank" rel="noopener">ÖSYM ↗</a>
+                <small id="osymInfo"></small>
+              </div>
+              <div>
+                <a href="https://kariyerkapisi.gov.tr/isealim" target="_blank" rel="noopener"
+                  >Kariyer Kapısı ↗</a
+                >
+                <small id="kkInfo"></small>
+              </div>
+              <div>
+                <a
+                  href="https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/"
+                  target="_blank"
+                  rel="noopener"
+                  >İŞKUR ↗</a
+                >
+                <small id="iskurInfo"></small>
+              </div>
+              <p>
+                İŞKUR’daki kamu memuru ilanlarını şehir seçerek açabilirsin. KPSS şartı ayrıca kontrol
+                edilmelidir. Bu sayılar ilan toplamına dahil değildir.
+              </p>
               <div id="cities"></div>
             </div>
           </details>
@@ -292,10 +318,15 @@
       Resmî bir kaynak değildir. Başvurmadan önce şartları ve süreleri ilanın resmî metninden doğrula.
       Saatler Türkiye saatidir.
       <div>
-        Kaynaklar · Resmî Gazete, ilan.gov.tr, Memurlar.net ve ÖSYM · Diğer portallar · İŞKUR ve Kariyer Kapısı &nbsp; <a href="feed.xml">RSS</a> ·
+        Kaynaklar · Resmî Gazete, ilan.gov.tr, Memurlar.net ve ÖSYM · Diğer portallar · İŞKUR ve Kariyer
+        Kapısı &nbsp; <a href="feed.xml">RSS</a> ·
         <a href="https://github.com/Berat-Ozgen/kpss-alimlari/issues?q=label%3Ayeni-ilan">Bildirimler</a>
       </div>
-      <div>KPSS Alımları · <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.0.0</a> · Sürüm geçmişi</div>
+      <div>
+        KPSS Alımları ·
+        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.1.0</a>
+        · Sürüm geçmişi
+      </div>
     </footer>
     <dialog id="drawer" aria-label="Filtreler"></dialog>
     <dialog id="detail" aria-labelledby="jobTitle">
@@ -312,12 +343,13 @@
       </div>
       <form id="profileForm">
         <p>
-          Bilgilerin yalnızca bu tarayıcıda saklanır. Alanlar isteğe bağlıdır. Uygunluk kontrolü eldeki ilan
-          bilgileriyle sınırlıdır.
+          Alanlar isteğe bağlı. Bilgilerin yalnızca bu tarayıcıda saklanır ve ilanlarla cihazında
+          karşılaştırılır.
         </p>
+        <h3>Öğrenim ve puanlar</h3>
         <div class="pair">
           <label class="fld"
-            >Mezuniyetim<select id="pOgr">
+            >Mezuniyet<select id="pOgr">
               <option value="">Belirtme</option>
               <option>Lise</option>
               <option>Önlisans</option>
@@ -325,32 +357,138 @@
             </select></label
           >
           <label class="fld"
-            >Doğum tarihi<input type="date" id="pDog" min="1950-01-01" max="2012-12-31"
-          /></label>
-          <label class="fld"
-            >Cinsiyet<select id="pCin">
-              <option value="">Belirtme</option>
-              <option value="kadin">Kadın</option>
-              <option value="erkek">Erkek</option>
-            </select></label
-          >
-          <label class="fld grow"
-            >Mezun olduğun bölüm<input
+            >Bölüm<input
               id="pBol"
               list="bolList"
               autocomplete="off"
-              placeholder="Yazmaya başla, listeden seç (ör. İşletme)" /><datalist id="bolList"></datalist
+              placeholder="Örn. İşletme"
+              maxlength="100" /><datalist id="bolList"></datalist
           ></label>
+        </div>
+        <div id="scores"></div>
+        <button type="button" id="addScore">+ Puan türü ekle</button>
+        <h3>Tercihlerim</h3>
+        <p>Bu tercihler sıralamayı değiştirir. Diğer ilanları da görebilirsin.</p>
+        <div class="pair">
           <label class="fld"
-            >Sürücü belgesi<select id="pEhl">
-              <option value="">Belirtme</option>
-              <option value="var">Var</option>
-              <option value="yok">Yok</option>
+            >Şehir ekle<select id="pCity">
+              <option value="">Tüm şehirler</option>
+              <option>Adana</option>
+              <option>Adıyaman</option>
+              <option>Afyonkarahisar</option>
+              <option>Aksaray</option>
+              <option>Amasya</option>
+              <option>Ankara</option>
+              <option>Antalya</option>
+              <option>Ardahan</option>
+              <option>Artvin</option>
+              <option>Aydın</option>
+              <option>Ağrı</option>
+              <option>Balıkesir</option>
+              <option>Bartın</option>
+              <option>Batman</option>
+              <option>Bayburt</option>
+              <option>Bilecik</option>
+              <option>Bingöl</option>
+              <option>Bitlis</option>
+              <option>Bolu</option>
+              <option>Burdur</option>
+              <option>Bursa</option>
+              <option>Denizli</option>
+              <option>Diyarbakır</option>
+              <option>Düzce</option>
+              <option>Edirne</option>
+              <option>Elazığ</option>
+              <option>Erzincan</option>
+              <option>Erzurum</option>
+              <option>Eskişehir</option>
+              <option>Gaziantep</option>
+              <option>Giresun</option>
+              <option>Gümüşhane</option>
+              <option>Hakkari</option>
+              <option>Hatay</option>
+              <option>Isparta</option>
+              <option>Iğdır</option>
+              <option>Kahramanmaraş</option>
+              <option>Karabük</option>
+              <option>Karaman</option>
+              <option>Kars</option>
+              <option>Kastamonu</option>
+              <option>Kayseri</option>
+              <option>Kilis</option>
+              <option>Kocaeli</option>
+              <option>Konya</option>
+              <option>Kütahya</option>
+              <option>Kırklareli</option>
+              <option>Kırıkkale</option>
+              <option>Kırşehir</option>
+              <option>Malatya</option>
+              <option>Manisa</option>
+              <option>Mardin</option>
+              <option>Mersin</option>
+              <option>Muğla</option>
+              <option>Muş</option>
+              <option>Nevşehir</option>
+              <option>Niğde</option>
+              <option>Ordu</option>
+              <option>Osmaniye</option>
+              <option>Rize</option>
+              <option>Sakarya</option>
+              <option>Samsun</option>
+              <option>Siirt</option>
+              <option>Sinop</option>
+              <option>Sivas</option>
+              <option>Tekirdağ</option>
+              <option>Tokat</option>
+              <option>Trabzon</option>
+              <option>Tunceli</option>
+              <option>Uşak</option>
+              <option>Van</option>
+              <option>Yalova</option>
+              <option>Yozgat</option>
+              <option>Zonguldak</option>
+              <option>Çanakkale</option>
+              <option>Çankırı</option>
+              <option>Çorum</option>
+              <option>İstanbul</option>
+              <option>İzmir</option>
+              <option>Şanlıurfa</option>
+              <option>Şırnak</option>
             </select></label
           >
+          <label class="fld"
+            >Aradığım unvanlar<input id="pWords" placeholder="Avukat, mühendis" maxlength="180"
+          /></label>
         </div>
+        <div id="chosenCities"></div>
+        <details id="extras">
+          <summary>Yaş, ehliyet ve cinsiyet</summary>
+          <p>Yalnızca ilanda ilgili şart varsa karşılaştırılır.</p>
+          <div class="pair">
+            <label class="fld">Doğum tarihi<input type="date" id="pDog" min="1900-01-01" /></label>
+            <label class="fld"
+              >Sürücü belgesi<select id="pEhl">
+                <option value="">Belirtme</option>
+                <option value="yok">Yok</option>
+                <option value="var">Var</option>
+                <option>B</option>
+                <option>C</option>
+                <option>D</option>
+                <option>E</option>
+              </select></label
+            >
+            <label class="fld"
+              >Cinsiyet<select id="pCin">
+                <option value="">Belirtme</option>
+                <option value="kadin">Kadın</option>
+                <option value="erkek">Erkek</option>
+              </select></label
+            >
+          </div>
+        </details>
         <div class="row">
-          <button type="button" id="erase">Bilgilerimi sil</button><button class="btn pri">Kaydet</button>
+          <button type="button" id="erase">Bilgilerimi sil</button>
+          <button class="btn pri">Kaydet ve eşleştir</button>
         </div>
       </form>
     </dialog>

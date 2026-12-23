@@ -112,6 +112,7 @@ const DEF = {
   pt: '',
   puan: '',
   uygun: false,
+  group: '',
   hiz: [],
 };
 let F = { ...DEF },
@@ -133,21 +134,7 @@ const save = () => {
   } catch (e) {}
 };
 
-const lvl = () => (F.pt === 'P94' ? 'Lise' : F.pt === 'P93' ? 'Önlisans' : F.pt ? 'Lisans' : '');
-
-const fitReq = (req) => {
-  if (!F.pt) return null;
-  const o = F.ogr !== 'Tümü' ? F.ogr : lvl();
-  const v = parseFloat(String(F.puan).replace(',', '.'));
-  const rs = (req || []).filter(
-    (r) => (!o || r.o === o) && (r.pt.includes(F.pt) || (r.pt.includes('*') && F.pt !== 'AGS')),
-  );
-  if (!rs.length) return { k: 'no', t: 'Puan türün uymuyor' };
-  if (isNaN(v)) return { k: '', t: F.pt + ' ile başvurulabilir' };
-  if (rs.some((r) => r.min == null)) return { k: 'ok', t: 'Taban puan yok, sıralamaya girersin' };
-  const m = Math.min(...rs.map((r) => r.min));
-  return v >= m ? { k: 'ok', t: 'Puanın yetiyor (' + m + '+)' } : { k: 'no', t: m + ' gerekli' };
-};
+const lvl = () => ProfileMatch.level(F.pt);
 
 const hz = (x, h) => {
   const s = x.status;
@@ -168,7 +155,7 @@ const hz = (x, h) => {
 const minTxt = (x) => {
   if (!x.req.length) return '';
   const ms = x.req.map((r) => r.min).filter((m) => m != null);
-  if (!ms.length) return x.tur.startsWith('Öğretmen') ? '' : 'KPSS sıralaması';
+  if (!ms.length) return x.tur.startsWith('Öğretmen') ? '' : 'Puanı kontrol et';
   const lo = Math.min(...ms),
     hi = Math.max(...ms);
   return (x.req[0].pt[0] === 'AGS' ? 'AGS ' : 'KPSS ') + (lo === hi ? lo : lo + '–' + hi) + '+';
@@ -190,52 +177,60 @@ let PR = { dogum: '', cins: '', bolum: '', ehl: '', ogr: '' },
 try {
   PR = { ...PR, ...JSON.parse(localStorage.getItem('kpss-profil') || '{}') };
 } catch (e) {}
-const prSave = () => {
-  try {
-    localStorage.setItem('kpss-profil', JSON.stringify(PR));
-  } catch (e) {}
-};
-const prOn = () => !!(PR.dogum || PR.cins || PR.bolum || PR.ehl || PR.ogr);
-const OGS = ['Lise', 'Önlisans', 'Lisans'];
-const sira = (o) => OGS.indexOf(o);
-const olAl = () => (F.ogr !== 'Tümü' ? F.ogr : lvl() || PR.ogr || '');
-// Öğrenim karşılaştırması: düzey yetmiyorsa 'no'; yalnızca üst düzey mezunuysan 'bak' (ilan üst öğrenimi kabul ediyor mu?)
-const ogrKontrol = (gerek, kim) => {
-  const ol = olAl();
-  if (!ol || !gerek.length || gerek.includes(ol)) return null;
-  if (F.pt) return { k: 'no', a: 'Öğrenim', t: gerek.join(' / ') + ' mezunlarına açık.' };
-  const alt = gerek.filter((o) => sira(o) >= 0 && sira(o) < sira(ol));
-  if (alt.length === gerek.length)
-    return {
-      k: 'bak',
-      a: 'Öğrenim',
-      t:
-        gerek.join(' / ') +
-        ' mezunlarına yönelik; ' +
-        ol.toLocaleLowerCase('tr') +
-        ' mezunlarının başvurup başvuramayacağını ilandan kontrol et.',
-    };
-  return { k: 'no', a: 'Öğrenim', t: (kim || 'Bu ilan') + ' ' + gerek.join(' / ') + ' mezunlarına açık.' };
-};
 const norm = (v) =>
   String(v || '')
     .trim()
     .toLocaleLowerCase('tr');
-const bolBul = (v) => {
-  const n = norm(v);
-  if (!n) return '';
-  const b =
-    BOL.find((b) => norm(b.ad) === n) || (n.length >= 4 && BOL.find((b) => norm(b.ad).startsWith(n)));
-  return b ? b.ad : v.trim();
-};
-const grupOf = (ad) => (BOL.find((b) => b.ad === ad) || {}).grup || '';
-const yasAt = (dogum, ref) => {
-  const [y, m, d] = dogum.split('-').map(Number);
-  const r = P(ref);
-  let a = r.getFullYear() - y;
-  if (r.getMonth() + 1 < m || (r.getMonth() + 1 === m && r.getDate() < d)) a--;
-  return a;
-};
+const bolBul = (v) =>
+  BOL.find((b) => ProfileMatch.normalize(b.ad) === ProfileMatch.normalize(v))?.ad || v.trim();
+if (!Array.isArray(PR.scores)) PR.scores = [];
+if (!Array.isArray(PR.cities)) PR.cities = [];
+const prOn = () =>
+  !!(
+    PR.ogr ||
+    PR.dogum ||
+    PR.cins ||
+    PR.bolum ||
+    PR.ehl ||
+    PR.words ||
+    PR.cities?.length ||
+    PR.scores?.length
+  );
+let match, matchInputs;
+function refreshMatches() {
+  const inputs = [PR, BOL, F.pt, F.puan];
+  if (!matchInputs || inputs.some((v, i) => v !== matchInputs[i])) {
+    matchInputs = inputs;
+    const active = F.pt ? { ...PR, ogr: lvl(), scores: [{ pt: F.pt, value: F.puan }] } : PR;
+    match = prOn() || F.pt ? ProfileMatch.create(active, BOL) : null;
+  }
+  if (!match) {
+    F.group = '';
+    F.uygun = false;
+    if (F.sort === 'smart') F.sort = 'bit';
+  }
+  $('sort').querySelector('[value="smart"]').disabled = !match;
+}
+const GRADES = { ok: 'Eşleşen', bak: 'Kontrol et', no: 'Uyumsuz' };
+const reason = (m) => m.it.find((i) => i.k === m.k && (m.k !== 'ok' || i.a === 'Puan')) || m.it[0];
+function ozet(x) {
+  const m = match(x);
+  const n = m.count;
+  return {
+    k: m.k,
+    t:
+      m.k === 'ok'
+        ? m.role
+          ? n + ' kadro eşleşti'
+          : 'Bilinen şartlar eşleşti'
+        : m.k === 'no'
+          ? 'Uyumsuz · ' + reason(m).a
+          : 'Kontrol et · ' + reason(m).a,
+    note: [m.role?.ad, ...m.prefs, m.it.find((i) => i.a === 'Puan' && i.k !== 'bak')?.t]
+      .filter(Boolean)
+      .join(' · '),
+  };
+}
 const GRUPAD = {
   iibf: 'iktisadi ve idari bilimler / siyasal bilgiler fakülteleri',
   muh: 'mühendislik fakülteleri',
@@ -247,7 +242,7 @@ const kosulTxt = (x) => {
     t.push(`${c.yasMax} yaşını doldurmamış olmak${c.yasRefNot ? ' (' + c.yasRefNot + ')' : ''}`);
   if (c.yasMin && c.yasMin !== 18) t.push(`${c.yasMin} yaşını tamamlamış olmak`);
   if (c.dogumSonra) t.push(`${fy(c.dogumSonra)} ve sonrasında doğmuş olmak`);
-  if (c.bolumAcik) t.push('Bölüm şartı yok');
+  if (c.bolumAcik) t.push(c.bolumKismi ? 'Bölüm şartı kadroya göre değişebilir' : 'Bölüm şartı yok');
   else if (c.bolum && c.bolum.length)
     t.push(
       'Bölümler: ' +
@@ -267,241 +262,44 @@ const kosulTxt = (x) => {
     );
   return t.join(' · ');
 };
-const kadroReq = (x, k) =>
-  k.o ? [{ o: k.o, pt: k.pt && k.pt.length ? k.pt : ['*'], min: k.min == null ? null : k.min }] : x.req;
-const kontrol = (x) => {
-  const kd = Array.isArray(x.kadrolar) ? x.kadrolar : [];
-  if (kd.length < 2 || !(prOn() || F.pt)) return kontrolTek(x, x.req, x.kosul || {}, false);
-  const sn = kd.map((k) => {
-    const og = k.o ? ogrKontrol([k.o], 'Bu kadro') : null;
-    return {
-      k,
-      it:
-        og && og.k === 'no'
-          ? [og]
-          : (og ? [og] : []).concat(kontrolTek(x, kadroReq(x, k), k.kosul || {}, true)),
-    };
-  });
-  x._kd = sn;
-  const uyan = sn.filter((z) => !z.it.some((i) => i.k === 'no')),
-    temiz = uyan.filter((z) => !z.it.some((i) => i.k === 'bak'));
-  const bakS = uyan.length - temiz.length;
-  if (temiz.length)
-    return [
-      {
-        k: 'ok',
-        a: 'Kadrolar',
-        t: `${kd.length} kadronun ${temiz.length} tanesine uyuyorsun: ${temiz
-          .slice(0, 4)
-          .map((z) => z.k.ad)
-          .join(
-            ', ',
-          )}${temiz.length > 4 ? '…' : ''}.${bakS ? ` ${bakS} kadroda da kontrol etmen gereken bir şart var.` : ''}`,
-      },
-    ];
-  if (uyan.length)
-    return [
-      {
-        k: 'bak',
-        a: 'Kadrolar',
-        t: `${kd.length} kadrodan ${uyan.length} tanesinde şartları kontrol etmen gerekiyor: ${uyan
-          .slice(0, 4)
-          .map((z) => z.k.ad)
-          .join(', ')}${uyan.length > 4 ? '…' : ''}.`,
-      },
-    ];
-  const say = {};
-  sn.forEach((z) => {
-    const n = z.it.find((i) => i.k === 'no');
-    if (n) say[n.a] = (say[n.a] || 0) + 1;
-  });
-  const en = Object.keys(say).sort((a, b) => say[b] - say[a])[0];
-  return [
-    {
-      k: 'no',
-      a: 'Kadrolar',
-      t: `${kd.length} kadronun hiçbirine uymuyorsun${en ? ' (en sık neden: ' + en.toLocaleLowerCase('tr') + ')' : ''}.`,
-    },
-  ];
-};
-const kontrolTek = (x, req, c, tek) => {
-  const out = [];
-  const f = fitReq(req);
-  const kn = c.kanit || {};
-  if (f) out.push({ k: f.k === 'no' ? 'no' : f.k === 'ok' ? 'ok' : '', a: 'Puan', t: f.t });
-  if (!tek && PR.ogr && !F.pt && !x.tur.startsWith('Öğretmen')) {
-    const og = ogrKontrol([...new Set((req || []).map((r) => r.o).filter((o) => OGS.includes(o)))]);
-    if (og) out.push(og);
-  }
-  if (PR.dogum && /^\d{4}-\d{2}-\d{2}$/.test(PR.dogum)) {
-    const yas = yasAt(PR.dogum, c.yasRef || x.bit);
-    const rn = c.yasRefNot || 'son başvuru günü itibarıyla';
-    if (c.dogumSonra && PR.dogum < c.dogumSonra)
-      out.push({
-        k: 'no',
-        a: 'Yaş',
-        t: fy(c.dogumSonra) + ' ve sonrasında doğmuş olmak gerekiyor.',
-        kn: kn.yas,
-      });
-    else if (c.yasMax && yas >= c.yasMax)
-      out.push({
-        k: 'no',
-        a: 'Yaş',
-        t: `${c.yasMax} yaşını doldurmamış olmak gerekiyor; ${rn} ${yas} yaşında oluyorsun.`,
-        kn: kn.yas,
-      });
-    else if (c.yasMin && yas < c.yasMin)
-      out.push({
-        k: 'no',
-        a: 'Yaş',
-        t: `${c.yasMin} yaşını tamamlamış olmak gerekiyor; ${rn} ${yas} yaşında oluyorsun.`,
-        kn: kn.yas,
-      });
-    else if (yas < 18) out.push({ k: 'no', a: 'Yaş', t: 'Genel şart: 18 yaşını tamamlamış olmak.' });
-    else if (c.yasMax || c.yasMin || c.dogumSonra)
-      out.push({
-        k: 'ok',
-        a: 'Yaş',
-        t: 'Yaş şartına uyuyorsun' + (c.yasRefNot ? ' (' + c.yasRefNot + ' hesaplandı)' : '') + '.',
-      });
-    else out.push({ k: '', a: 'Yaş', t: 'İlan özetinde özel yaş sınırı bulunamadı.' });
-  }
-  const ol = olAl();
-  const liseKd = tek && req[0] && req[0].o === 'Lise';
-  if (PR.bolum && liseKd && (c.bolum || []).length && !c.bolumAcik)
-    out.push({
-      k: 'bak',
-      a: 'Bölüm',
-      t: 'Bu kadro belirli lise alanlarından mezun istiyor; diplomanın alanını kontrol et.',
-      kn: kn.bolum,
-    });
-  if (
-    PR.bolum &&
-    ol !== 'Lise' &&
-    !liseKd &&
-    !x.tur.startsWith('Öğretmen') &&
-    x.tur !== 'Merkezi yerleştirme'
-  ) {
-    const b = c.bolum || [];
-    const tan = BOL.some((z) => z.ad === PR.bolum);
-    if (c.bolumAcik) out.push({ k: 'ok', a: 'Bölüm', t: 'Bölüm şartı yok.' });
-    else if (!b.length) out.push({ k: '', a: 'Bölüm', t: 'Bölüm şartları ilan metninde.' });
-    else if (!tan)
-      out.push({ k: 'bak', a: 'Bölüm', t: 'Yazdığın bölümü tanıyamadım; ilan metninden kontrol et.' });
-    else {
-      const g = grupOf(PR.bolum);
-      const var_ = b.includes(PR.bolum) || (g && b.includes('#' + g));
-      if (var_)
-        out.push({
-          k: c.bolumKismi ? 'bak' : 'ok',
-          a: 'Bölüm',
-          t: c.bolumKismi
-            ? 'Bölümün ilanda geçiyor; hangi kadro için istendiğine bak.'
-            : 'Bölümün kabul edilenler arasında.',
-          kn: c.bolumKismi ? kn.bolum : '',
-        });
-      else {
-        const kesin = (tek || x.tur.startsWith('Uzman')) && !c.bolumKismi;
-        out.push({
-          k: kesin ? 'no' : 'bak',
-          a: 'Bölüm',
-          t: kesin
-            ? 'Bölümün kabul edilen bölümler arasında görünmüyor.'
-            : 'Bölümün ilan özetinde geçmiyor; kadro tablosundan kontrol et.',
-          kn: kn.bolum,
-        });
-      }
-    }
-  }
-  if (PR.cins && c.cinsiyet && c.cinsiyet !== PR.cins)
-    out.push({
-      k: c.cinsiyetKismi ? 'bak' : 'no',
-      a: 'Cinsiyet',
-      kn: kn.cinsiyet,
-      t: c.cinsiyetKismi
-        ? 'Bazı kadrolar yalnızca ' + (c.cinsiyet === 'erkek' ? 'erkek' : 'kadın') + ' adaylara açık.'
-        : (tek ? 'Bu kadro' : 'Bu ilan') +
-          ' yalnızca ' +
-          (c.cinsiyet === 'erkek' ? 'erkek' : 'kadın') +
-          ' adaylara açık.',
-    });
-  if (PR.ehl && c.ehliyet) {
-    const s = c.ehliyet === 'var' ? 'Sürücü belgesi' : c.ehliyet + ' sınıfı sürücü belgesi';
-    out.push(
-      PR.ehl === 'yok'
-        ? {
-            k: c.ehliyetKismi ? 'bak' : 'no',
-            a: 'Ehliyet',
-            kn: kn.ehliyet,
-            t: s + (c.ehliyetKismi ? ' bazı kadrolar için isteniyor.' : ' isteniyor.'),
-          }
-        : {
-            k: 'ok',
-            a: 'Ehliyet',
-            t: s + ' isteniyor' + (c.ehliyet !== 'var' ? '; sınıfının uyduğunu kontrol et.' : '.'),
-          },
-    );
-  }
-  return out;
-};
-const ADI = {
-  Puan: '',
-  Yaş: 'Yaş sınırına takılıyorsun',
-  Bölüm: 'Bölümün uymuyor',
-  Cinsiyet: 'Cinsiyet şartı uymuyor',
-  Ehliyet: 'Sürücü belgesi gerekli',
-  Kadrolar: 'Hiçbir kadroya uymuyorsun',
-  Öğrenim: 'Öğrenim düzeyin uymuyor',
-};
-const ozet = (x) => {
-  const it = kontrol(x);
-  if (!it.length) return null;
-  const no = it.find((i) => i.k === 'no');
-  if (no) return { k: 'no', t: no.a === 'Puan' ? no.t : ADI[no.a] };
-  const kd = it.find((i) => i.a === 'Kadrolar');
-  if (kd) {
-    const z = (x._kd || []).filter((z) => !z.it.some((i) => i.k === 'no'));
-    const n = z.filter((z) => !z.it.some((i) => i.k === 'bak')).length;
-    return n ? { k: 'ok', t: n + ' kadroya uyuyorsun' } : { k: 'bak', t: z.length + ' kadroda kontrol et' };
-  }
-  const bak = it.filter((i) => i.k === 'bak');
-  if (bak.length)
-    return { k: 'bak', t: 'Kontrol et: ' + bak.map((i) => i.a.toLocaleLowerCase('tr')).join(', ') };
-  const ok = it.filter((i) => i.k === 'ok');
-  if (ok.length && prOn()) return { k: 'ok', t: 'Bilinen şartlara uyuyorsun' };
-  const f = it.find((i) => i.a === 'Puan');
-  return f && f.t ? { k: f.k, t: f.t } : null;
-};
 const okunur = (t) => {
   if (!t || /[|]/.test(t)) return false;
   const w = t.split(/\s+/);
   return w.length >= 4 && w.filter((x) => x.replace(/[^\p{L}]/gu, '').length <= 2).length / w.length < 0.3;
 };
 const knt = (i) => ((i.k === 'no' || i.k === 'bak') && okunur(i.kn) ? `<q>İlanda: ${esc(i.kn)}</q>` : '');
+const explain = (row) =>
+  `<ul>${row.it.map((i) => `<li class="${i.k}"><b>${i.a}</b><span>${esc(i.t)}${knt(i)}</span></li>`).join('')}</ul>`;
 const uyKutu = (x) => {
-  const it = kontrol(x);
-  if (!it.length || (!prOn() && !F.pt)) return '';
-  return `<div class="uy"><h4>Senin durumun</h4><ul>${it.map((i) => `<li class="${i.k}"><b>${i.a}</b><span>${esc(i.t)}${knt(i)}</span></li>`).join('')}</ul><p class="small">Bu kontrol ilan metninden otomatik yapılır; başvurmadan önce şartları ilan metninden mutlaka oku.</p></div>`;
+  if (!match) return '';
+  const m = match(x);
+  const title = m.role ? 'En yakın kadro · ' + esc(m.role.ad) : 'Profil eşleşmesi';
+  return `<section class="uy"><h4>${title}</h4>
+ ${F.pt ? '<p class="small">Filtredeki puan türü ve puan kullanıldı.</p>' : ''}
+ ${explain(m)}
+ ${m.prefs.length ? `<p>Tercihlerinle örtüşüyor · ${esc(m.prefs.join(' · '))}</p>` : ''}
+ <p class="small">Otomatik ön değerlendirme yalnızca okunabilen şartları kapsar. Başvurmadan önce resmî metni kontrol et.</p>
+ <button type="button" data-edit>Profilimi düzenle</button></section>`;
 };
 const kadroTablo = (x) => {
-  const kd = Array.isArray(x.kadrolar) ? x.kadrolar : [];
-  if (kd.length < 2) return '';
-  const sn = x._kd && x._kd.length === kd.length && (prOn() || F.pt) ? x._kd : null;
-  const sira = kd
-    .map((k, i) => ({ k, i, z: sn ? sn[i].it : null }))
-    .sort((a, b) =>
-      sn ? (a.z.some((i) => i.k === 'no') ? 1 : 0) - (b.z.some((i) => i.k === 'no') ? 1 : 0) : 0,
-    );
-  const pt = (k) => [k.o, (k.pt || []).join('/'), k.min ? k.min + '+' : ''].filter(Boolean).join(' · ');
-  const ks = kd.some((k) => k.kisi);
-  const durum = (z) => {
-    if (!z) return '';
-    const no = z.find((i) => i.k === 'no');
-    if (no) return `<td class="no">✗ ${esc(no.a === 'Puan' ? no.t : no.t.split(';')[0])}</td>`;
-    const bk = z.find((i) => i.k === 'bak');
-    return bk ? `<td class="bak">? ${esc(bk.a)} kontrol et</td>` : `<td class="ok">✓ Uyuyorsun</td>`;
-  };
-  return `<details class="kd"><summary>${kd.length} kadro${sn ? ' – sana uyanlar üstte' : ''}</summary><table><thead><tr><th>Kadro</th>${ks ? '<th>Kişi</th>' : ''}<th>Öğrenim · puan</th>${sn ? '<th>Durumun</th>' : ''}</tr></thead><tbody>${sira.map(({ k, z }) => `<tr><td>${esc(k.ad)}</td>${ks ? `<td>${k.kisi ? k.kisi + ' kişi' : ''}</td>` : ''}<td>${esc(pt(k))}</td>${sn ? durum(z) : ''}</tr>`).join('')}</tbody></table><p class="small">${sn && !(F.ogr !== 'Tümü' || F.pt || PR.ogr) ? 'Profilinde mezuniyetini seçersen düzeyine uymayan kadrolar elenir. ' : ''}Kadro bilgileri ilan metninden ve tablo resimlerinden otomatik okunur; hata olabilir.</p></details>`;
+  if (!x.kadrolar?.length) return '';
+  const rows = match ? match(x).rows : x.kadrolar.map((role) => ({ role }));
+  const pt = (k) =>
+    [k.o, (k.pt || []).filter((t) => t !== '*').join('/'), k.min != null ? k.min + '+' : '']
+      .filter(Boolean)
+      .join(' · ');
+  return `<details class="kd"><summary>${rows.length} kadro${match ? ' · Eşleşme ayrıntıları' : ''}</summary>
+ ${rows
+   .map(
+     (
+       row,
+     ) => `<details class="position"><summary><strong>${esc(row.role.ad)}${row.role.kisi ? ' · ' + esc(row.role.kisi) + ' kişi' : ''}</strong>
+ <span>${esc(pt(row.role))}</span>${match ? `<b class="${row.k}">${GRADES[row.k]} · ${reason(row).a}</b>` : ''}</summary>
+ ${match ? `<div class="uy">${explain(row)}</div>` : ''}
+ <p>${esc(kosulTxt(row.role) || 'Ayrıntılar için resmî metne bak.')}</p></details>`,
+   )
+   .join('')}
+ <p class="small">Kadro tablosu otomatik okundu. Eksik veya hatalı bilgi olabilir.</p></details>`;
 };
 const yeniDeg = (x) =>
   Array.isArray(x.degisim) && x.degisim.some((e) => e.t && (day(now) - P(e.t)) / 864e5 <= 14);
@@ -541,7 +339,8 @@ const meta = () => {
     const kk = (META.durum && META.durum.kaynaklar) || {};
     const se = (META.durum && META.durum.sonErisim) || {};
     const yok = Object.keys(kk).filter(
-      (k) => !META.durum?.portallar?.[k] && kk[k] === false && (!se[k] || (day(now) - P(se[k])) / 864e5 >= 3),
+      (k) =>
+        !META.durum?.portallar?.[k] && kk[k] === false && (!se[k] || (day(now) - P(se[k])) / 864e5 >= 3),
     );
     if (yok.length) {
       s.hidden = false;
@@ -556,12 +355,12 @@ const meta = () => {
 function detailBody(x) {
   const s = st(x),
     fv = FAV.includes(x.id);
-  return `<div class="body">${flow(x)}<dl>
+  return `<div class="body">${uyKutu(x)}${kadroTablo(x)}${flow(x)}<dl>
   <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}${x.bitEski ? ` <small>(ilk ilanda son gün ${fy(x.bitEski)})</small>` : ''}</dd>
   <dt>Nereden</dt><dd>${esc(x.yer)}</dd>${x.il ? `<dt>İl</dt><dd>${esc(x.il)}</dd>` : ''}
   <dt>Puan şartı</dt><dd>${esc(x.puan)}</dd>
   <dt>Seçim / sınav</dt><dd>${esc(x.sinav)}</dd>${kosulTxt(x) ? `<dt>Kişisel şartlar</dt><dd>${esc(kosulTxt(x))}</dd>` : ''}</dl>
-  ${uyKutu(x)}${kadroTablo(x)}
+
   <div class="two"><div><h4>Aranan şartlar</h4><ul>${x.sartlar.map((t) => `<li>${esc(t)}</li>`).join('')}<li>657 sayılı Kanun'un 48. maddesindeki genel şartlar (Rehber bölümünde).</li></ul></div>
   <div><h4>Nasıl başvurulur?</h4><ol class="steps">${(STEPS[x.pl] || STEPS.diger).map((t) => `<li><span>${esc(t)}</span></li>`).join('')}</ol></div></div>
   ${chg(x)}${x.not ? `<p class="not">${esc(x.not)}</p>` : ''}
@@ -572,39 +371,50 @@ function renderPortals() {
   const info = META.durum?.portallar || {};
   const iskur = info['İŞKUR'];
   const cities = Object.entries(iskur?.iller || {}).sort(([a], [b]) => a.localeCompare(b, 'tr'));
-  for (const [name, id] of [['ÖSYM', 'osymInfo'], ['Kariyer Kapısı', 'kkInfo'], ['İŞKUR', 'iskurInfo']]) {
+  for (const [name, id] of [
+    ['ÖSYM', 'osymInfo'],
+    ['Kariyer Kapısı', 'kkInfo'],
+    ['İŞKUR', 'iskurInfo'],
+  ]) {
     const item = info[name];
     const date = item?.basari?.slice(0, 16).replace('T', ' ');
-    const label = name === 'İŞKUR' ? cities.length + ' ilde ilan' :
-      name === 'ÖSYM' ? item?.adet + ' tercih duyurusu' : item?.adet + ' KPSS ilanı';
-    $(id).textContent = item?.ok ? label + ' · ' + date :
-      (date ? 'Son kayıt gösteriliyor · ' + date : 'Otomatik veri alınamadı. Resmî sayfayı açabilirsin.');
+    const label =
+      name === 'İŞKUR'
+        ? cities.length + ' ilde ilan'
+        : name === 'ÖSYM'
+          ? item?.adet + ' tercih duyurusu'
+          : item?.adet + ' KPSS ilanı';
+    $(id).textContent = item?.ok
+      ? label + ' · ' + date
+      : date
+        ? 'Son kayıt gösteriliyor · ' + date
+        : 'Otomatik veri alınamadı. Resmî sayfayı açabilirsin.';
   }
   const base = 'https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/';
-  $('cities').innerHTML = cities.map(([city, row]) => {
-    const params = new URLSearchParams({idId: row.kod, il: city});
-    return `<a href="${base}?${esc(params)}" target="_blank" rel="noopener">${esc(city)} <b>${esc(row.adet)}</b></a>`;
-  }).join('');
+  $('cities').innerHTML = cities
+    .map(([city, row]) => {
+      const params = new URLSearchParams({ idId: row.kod, il: city });
+      return `<a href="${base}?${esc(params)}" target="_blank" rel="noopener">${esc(city)} <b>${esc(row.adet)}</b></a>`;
+    })
+    .join('');
 }
 
 function ingest(j) {
   META = j || {};
   renderPortals();
-  D = (Array.isArray(j.ilanlar) ? j.ilanlar : [])
-    .filter(okI)
-    .map((x) => ({
-      sartlar: [],
-      not: '',
-      sv: 'İlan metninde',
-      pl: 'diger',
-      tur: 'Diğer',
-      puan: '',
-      yer: '',
-      sinav: '',
-      kAd: 'kaynak',
-      ...x,
-      sartlar: Array.isArray(x.sartlar) ? x.sartlar : [],
-    }));
+  D = (Array.isArray(j.ilanlar) ? j.ilanlar : []).filter(okI).map((x) => ({
+    sartlar: [],
+    not: '',
+    sv: 'İlan metninde',
+    pl: 'diger',
+    tur: 'Diğer',
+    puan: '',
+    yer: '',
+    sinav: '',
+    kAd: 'kaynak',
+    ...x,
+    sartlar: Array.isArray(x.sartlar) ? x.sartlar : [],
+  }));
   PTS = [
     'P94',
     'P93',
@@ -731,14 +541,14 @@ function facts(x) {
 function card(x) {
   const s = x.status,
     saved = FAV.includes(x.id),
-    f = prOn() || F.pt ? ozet(x) : null;
+    f = match ? ozet(x) : null;
   return `<article class="job panel">
  <div class="jobhead">${heading(x)}
  <button data-fav="${esc(x.id)}" aria-label="${saved ? 'Kaydı kaldır' : 'Kaydet'} · ${esc(x.kurum)}" aria-pressed="${saved}">${icon('bookmark')}</button></div>
  <a href="#ilan-${encodeURIComponent(x.id)}" class="hit" aria-label="${esc(x.kurum + ' · ' + x.unvan)}"></a>
  ${facts(x)}
  <div class="deadline"><span>${icon('calendar')}Son başvuru <strong>${fy(x.bit)}</strong></span><b class="${s.k} ${s.c}">${icon('clock')}${esc(s.t)}</b></div>
- ${x.iptal || yeniDeg(x) || f?.t ? `<div class="notes">${x.iptal ? '<b class="no">İptal duyurusu var</b>' : yeniDeg(x) ? '<b>İlan güncellendi</b>' : ''}${f?.t ? `<b class="${f.k}">${esc(f.t)}</b>` : ''}</div>` : ''}
+ ${x.iptal || yeniDeg(x) || f?.t ? `<div class="notes">${x.iptal ? '<b class="no">İptal duyurusu var</b>' : yeniDeg(x) ? '<b>İlan güncellendi</b>' : ''}${f?.t ? `<b class="${f.k}">${esc(f.t)}</b>${f.note ? `<span class="matchNote">${esc(f.note)}</span>` : ''}` : ''}</div>` : ''}
  </article>`;
 }
 const batch = 10;
@@ -749,6 +559,11 @@ let limit = batch,
   busy = false;
 const byDeadline = (a, b) => (a.status.k === 'off') - (b.status.k === 'off') || a.end - b.end;
 const sorters = {
+  smart: (a, b) =>
+    (a.status.k === 'off') - (b.status.k === 'off') ||
+    Number(!!a.iptal) - Number(!!b.iptal) ||
+    ProfileMatch.compare(match(a), match(b)) ||
+    byDeadline(a, b),
   bit: byDeadline,
   bas: (a, b) => a.start - b.start,
   kisi: (a, b) => (b.kisi || 0) - (a.kisi || 0),
@@ -769,18 +584,21 @@ function renderList() {
       (F.tur === 'Tümü' || F.tur === x.tur) &&
       (F.il === 'Tümü' || F.il === x.il || x.il === 'Çeşitli iller') &&
       terms.every((t) => x.search.includes(t)) &&
-      (!F.hiz.includes('degisen') || hz(x, 'degisen')) &&
-      (!F.uygun || compatible(x)),
+      (!F.hiz.includes('degisen') || hz(x, 'degisen')),
   );
   const active = F.hiz.filter((h) => h !== 'degisen');
   const filtered = base.filter((x) => active.every((h) => hz(x, h)));
   const forLevel = (arr, o) => (o === 'Tümü' ? arr : arr.filter((x) => x.edu.includes(o)));
-  matches = forLevel(filtered, F.ogr).sort(sorters[F.sort] || byDeadline);
-  $('total').textContent = forLevel(base, F.ogr).length;
+  const current = forLevel(filtered, F.ogr);
+  renderSummary(current);
+  const visible = (x) =>
+    !match || ((!F.uygun || match(x).k !== 'no') && (!F.group || match(x).k === F.group));
+  matches = current.filter(visible).sort(sorters[F.sort] || byDeadline);
+  $('total').textContent = forLevel(base, F.ogr).filter(visible).length;
   $('levels').innerHTML = ['Tümü', ...OG]
     .map(
       (o) =>
-        `<label><input type="radio" name="ogr" value="${o}" ${o === F.ogr ? 'checked' : ''}>${o}<span>${forLevel(filtered, o).length}</span></label>`,
+        `<label><input type="radio" name="ogr" value="${o}" ${o === F.ogr ? 'checked' : ''}>${o}<span>${forLevel(filtered, o).filter(visible).length}</span></label>`,
     )
     .join('');
   for (const el of all('[data-chip]'))
@@ -790,7 +608,8 @@ function renderList() {
     F.il,
     F.tur,
     F.pt && [F.pt, F.puan].join(' '),
-    F.uygun && 'Profilime uygun',
+    F.uygun && 'Uyumsuzlar gizli',
+    F.group && GRADES[F.group],
     F.hiz.includes('degisen') && 'Güncellenen',
     F.dur === 'hepsi' && 'Kapananlar dahil',
   ].filter((v) => v && v !== 'Tümü');
@@ -800,8 +619,10 @@ function renderList() {
     filters.length || F.q || active.length
       ? `<b>${matches.length} ilan</b> ${esc(filters.join(' · '))} <button data-reset>Tümünü temizle</button>`
       : '';
-  $('scoreNote').hidden = !(F.puan && !F.pt);
-  $('scoreNote').textContent = 'Puan karşılaştırması için puan türünü seç.';
+  $('scoreNote').hidden = !(F.puan || F.pt);
+  $('scoreNote').textContent = F.pt
+    ? 'Deneme puanı, profil puanlarının yerine kullanılır.'
+    : 'Puan karşılaştırması için puan türünü seç.';
   $('results').textContent = matches.length + ' ilan bulundu';
   $('apply').textContent = matches.length + ' ilanı göster';
   $('list').innerHTML =
@@ -814,12 +635,26 @@ function updateMore() {
   $('more').textContent =
     'Daha fazla göster (' + Math.min(limit, matches.length) + ' / ' + matches.length + ')';
 }
-function compatible(x) {
-  const it = kontrol(x);
-  return (it.length || (!F.pt && PR.ogr && x.edu.includes(PR.ogr))) && !it.some((i) => i.k === 'no');
+function renderSummary(list) {
+  const box = $('recommend');
+  box.hidden = false;
+  if (!match) {
+    box.innerHTML = `<button data-edit>${icon('user')} Profilini oluştur <span>Kadroları eşleştir</span> ${icon('right')}</button>`;
+    return;
+  }
+  const counts = { ok: 0, bak: 0, no: 0 };
+  for (const x of list) counts[match(x).k]++;
+  box.innerHTML = `<div class="row"><button data-smart aria-pressed="${F.sort === 'smart'}">${icon('sort')} Bana göre sırala</button><button data-edit>${icon('user')} Profilim</button></div>
+ ${F.pt ? `<small>Deneme · ${esc(F.pt)} ${esc(F.puan)} <button data-end-trial>Denemeyi bitir</button></small>` : ''}
+ <div class="buckets">${Object.keys(counts)
+   .map(
+     (key) =>
+       `<button class="${key}" data-group="${key}" aria-pressed="${F.group === key}">${GRADES[key]} <b>${counts[key]}</b></button>`,
+   )
+   .join('')}</div>`;
 }
 function update(reset = true) {
-  if (!prOn() && !F.pt) F.uygun = false;
+  refreshMatches();
   if (reset) limit = batch;
   sync();
   save();
@@ -859,7 +694,7 @@ for (const k of ['il', 'tur', 'sort', 'pt', 'puan'])
       return;
     }
     F[k] = e.target.value;
-    if (k === 'pt' && F.pt) F.ogr = lvl();
+    if (k === 'pt') F.ogr = lvl() || 'Tümü';
     update();
   };
 $('puan').oninput = (e) => e.target.setCustomValidity('');
@@ -878,6 +713,7 @@ $('uygun').onchange = (e) => {
     openProfile(true);
     return;
   }
+  F.group = '';
   F.uygun = e.target.checked;
   update();
 };
@@ -891,37 +727,157 @@ $('apply').onclick = () => $('drawer').close();
 phone.onchange = () => {
   if (!phone.matches) $('drawer').close();
 };
-let matchOnSave = false;
-function openProfile(match = false) {
-  matchOnSave = match;
-  for (const k of ['Ogr', 'Dog', 'Cin', 'Bol', 'Ehl'])
-    $('p' + k).value = PR[{ Dog: 'dogum', Cin: 'cins', Bol: 'bolum' }[k] || k.toLowerCase()] || '';
+let matchOnSave = false,
+  draftCities = [];
+function drawCities() {
+  $('chosenCities').innerHTML = draftCities
+    .map(
+      (city, i) =>
+        `<button type="button" data-city="${i}" aria-label="${esc(city)} kaldır">${esc(city)} ×</button>`,
+    )
+    .join('');
+  $('pCity').options[0].textContent = draftCities.length ? 'Şehir ekle' : 'Tüm şehirler';
+  $('pCity').value = '';
+}
+$('pCity').onchange = (e) => {
+  if (e.target.value && !draftCities.includes(e.target.value)) draftCities.push(e.target.value);
+  drawCities();
+};
+$('chosenCities').onclick = (e) => {
+  const b = e.target.closest('[data-city]');
+  if (b) {
+    draftCities.splice(+b.dataset.city, 1);
+    drawCities();
+  }
+};
+function scoreRow(s = {}) {
+  const container = $('scores');
+  const types = ['P94', 'P93', 'P3', 'AGS', ...Array.from({ length: 48 }, (_, i) => 'P' + (i + 1)), ...PTS];
+  const row = document.createElement('div');
+  row.className = 'scoreRow';
+  row.innerHTML = `<label class="fld">Puan türü<select><option value="">Seç</option>${[...new Set(types)].map((t) => `<option>${esc(t)}</option>`).join('')}</select></label>
+ <label class="fld">Puan<input inputmode="decimal" placeholder="0–100" maxlength="10"></label>
+ <button type="button" aria-label="Puanı kaldır">${icon('x')}</button>`;
+  const type = row.querySelector('select'),
+    input = row.querySelector('input');
+  type.value = s.pt || '';
+  input.value = s.value ?? '';
+  type.onchange = () => {
+    if (!$('pOgr').value && type.value) $('pOgr').value = ProfileMatch.level(type.value);
+  };
+  row.querySelector('button').onclick = () => {
+    row.remove();
+    if (!container.children.length) scoreRow();
+    clearErrors();
+  };
+  container.append(row);
+  return type;
+}
+$('addScore').onclick = () => scoreRow().focus();
+function clearErrors() {
+  for (const field of $('profileForm').querySelectorAll('select,input')) field.setCustomValidity('');
+}
+$('profileForm').oninput = clearErrors;
+$('profileForm').onchange = clearErrors;
+function openProfile(requestMatch = false) {
+  matchOnSave = requestMatch;
+  clearErrors();
+  for (const [id, key] of Object.entries({
+    pOgr: 'ogr',
+    pDog: 'dogum',
+    pCin: 'cins',
+    pBol: 'bolum',
+    pEhl: 'ehl',
+    pWords: 'words',
+  }))
+    $(id).value = PR[key] || '';
+  $('pDog').max = [
+    now.getFullYear(),
+    String(now.getMonth() + 1).padStart(2, '0'),
+    String(now.getDate()).padStart(2, '0'),
+  ].join('-');
+  $('extras').open = !!(PR.ehl || PR.cins || PR.dogum);
   $('bolList').innerHTML = BOL.map((b) => `<option value="${esc(b.ad)}"></option>`).join('');
+  draftCities = [...(PR.cities || [])];
+  drawCities();
+  $('scores').replaceChildren();
+  if (PR.scores?.length) PR.scores.forEach(scoreRow);
+  else scoreRow({ pt: F.pt, value: F.puan });
   $('settings').showModal();
+  $('settings').scrollTop = 0;
 }
 $('profile').onclick = () => openProfile();
+function invalid(field, text) {
+  field.setCustomValidity(text);
+  field.reportValidity();
+}
+function applyProfile(message) {
+  F.uygun = matchOnSave && prOn();
+  F.sort = prOn() ? 'smart' : 'bit';
+  F.group = '';
+  if (F.pt || (PR.ogr && F.ogr !== PR.ogr)) F.ogr = 'Tümü';
+  F.pt = F.puan = '';
+  $('settings').close();
+  update();
+  if ($('detail').open) route();
+  notify(message);
+}
 $('profileForm').onsubmit = (e) => {
   e.preventDefault();
-  PR = {
+  const scores = [];
+  let ogr = $('pOgr').value;
+  for (const row of all('.scoreRow')) {
+    const type = row.querySelector('select'),
+      input = row.querySelector('input');
+    const pt = type.value,
+      value = input.value.trim();
+    if (!pt && !value) continue;
+    if (!pt) return invalid(type, 'Puan türünü seç.');
+    if (scores.some((s) => s.pt === pt)) return invalid(type, 'Bu puan türü zaten eklendi.');
+    if (value && ProfileMatch.score(value) === null)
+      return invalid(input, '0 ile 100 arasında bir puan gir.');
+    ogr = ogr || ProfileMatch.level(pt);
+    if (ogr !== ProfileMatch.level(pt))
+      return invalid(
+        type,
+        pt + ' için mezuniyeti ' + ProfileMatch.level(pt) + ' olarak seç veya puan türünü değiştir.',
+      );
+    scores.push({ pt, value });
+  }
+  const next = {
+    ogr,
+    scores,
+    cities: draftCities,
+    words: $('pWords').value.trim(),
     dogum: $('pDog').value,
     cins: $('pCin').value,
     bolum: bolBul($('pBol').value),
     ehl: $('pEhl').value,
-    ogr: $('pOgr').value,
   };
-  prSave();
-  if (matchOnSave) F.uygun = true;
-  $('settings').close();
-  update();
-  notify('Profil kaydedildi');
+  if (!scores.length && !draftCities.length && !Object.values(next).some((v) => typeof v === 'string' && v))
+    return invalid($('pOgr'), 'Eşleştirme için en az bir bilgi ekle.');
+  PR = next;
+  let saved = true;
+  try {
+    localStorage.setItem('kpss-profil', JSON.stringify(PR));
+  } catch {
+    saved = false;
+  }
+  applyProfile(saved ? 'Profil kaydedildi' : 'Profil yalnızca bu oturum için geçerli');
 };
 $('erase').onclick = () => {
+  try {
+    localStorage.removeItem('kpss-profil');
+  } catch {
+    alert('Tarayıcı kayıtlarına erişilemedi.');
+    return;
+  }
   PR = {};
-  prSave();
-  F.uygun = false;
-  $('settings').close();
-  update();
-  notify('Profil bilgileri silindi');
+  draftCities = [];
+  $('profileForm').reset();
+  $('scores').replaceChildren();
+  drawCities();
+  applyProfile('Profil bilgileri silindi');
 };
 
 let selected = day(now);
@@ -1018,8 +974,11 @@ function route() {
   $('detail').showModal();
   $('detail').scrollTop = 0;
 }
-$('detail').onclose = () => {
+function clearDetailLink() {
   if (location.hash.startsWith('#ilan-')) history.replaceState(null, '', '#' + view);
+}
+$('detail').onclose = () => {
+  if (!$('detail').open) clearDetailLink();
 };
 $('copy').onclick = async () => {
   try {
@@ -1050,13 +1009,33 @@ document.addEventListener('click', (e) => {
   }
   if (!b) return;
   const d = b.dataset;
-  if ('close' in d) b.closest('dialog').close();
+  if ('close' in d) {
+    const dialog = b.closest('dialog');
+    if (dialog === $('detail')) clearDetailLink();
+    dialog.close();
+  }
+  if ('edit' in d) openProfile();
+  if ('smart' in d) {
+    F.sort = F.sort === 'smart' ? 'bit' : 'smart';
+    update();
+  }
+  if ('group' in d) {
+    F.uygun = false;
+    F.group = F.group === d.group ? '' : d.group;
+    update();
+  }
+  if ('endTrial' in d) {
+    F.pt = F.puan = '';
+    F.ogr = 'Tümü';
+    F.group = '';
+    update();
+  }
   if ('reset' in d) {
-    F = { ...DEF, hiz: [] };
+    F = { ...DEF, sort: prOn() ? 'smart' : 'bit', hiz: [] };
     update();
   }
   if ('stat' in d) {
-    F = { ...DEF, hiz: d.stat ? [d.stat] : [] };
+    F = { ...DEF, sort: prOn() ? 'smart' : 'bit', hiz: d.stat ? [d.stat] : [] };
     update();
     $('layout').scrollIntoView({ block: 'start' });
   }
@@ -1116,7 +1095,7 @@ async function load(manual = false) {
     $('error').hidden = true;
     ingest(j);
     indexJobs();
-    if (!F.pt && !prOn()) F.uygun = false;
+    refreshMatches();
     if (F.hiz.includes('fav')) {
       F.hiz = F.hiz.filter((h) => h !== 'fav');
       save();
@@ -1124,7 +1103,7 @@ async function load(manual = false) {
     }
     sync();
     tick();
-    if (!view) route();
+    if (!view || $('detail').open) route();
     if (!navigator.onLine || r.headers.get('X-Offline')) {
       $('error').textContent = 'Çevrimdışı kayıt gösteriliyor. Son güncelleme ' + fy(j.guncelleme);
       $('error').hidden = false;

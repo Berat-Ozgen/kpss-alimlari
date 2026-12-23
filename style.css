@@ -1674,9 +1674,15 @@ html {
   font-weight: 800;
   cursor: pointer;
 }
-#portals summary::-webkit-details-marker { display: none; }
-#portals summary .ico { color: var(--teal); }
-#portals summary span, #portalBody small, #portalBody p {
+#portals summary::-webkit-details-marker {
+  display: none;
+}
+#portals summary .ico {
+  color: var(--teal);
+}
+#portals summary span,
+#portalBody small,
+#portalBody p {
   font-size: 12px;
   font-weight: 500;
   color: var(--mut);
@@ -1688,8 +1694,12 @@ html {
   line-height: 1;
   color: var(--teal);
 }
-#portals[open] summary::after { content: '−'; }
-#portalBody { padding: 0 15px 14px; }
+#portals[open] summary::after {
+  content: '−';
+}
+#portalBody {
+  padding: 0 15px 14px;
+}
 #portalBody > div {
   display: flex;
   flex-wrap: wrap;
@@ -1698,10 +1708,243 @@ html {
   padding: 9px 0;
   border-top: 1px solid var(--line);
 }
-#portalBody #cities { border: 0; gap: 8px; padding-bottom: 0; }
-#cities a { padding: 7px 10px; background: var(--tint); border-radius: 9px; }
-#cities b { margin-left: 4px; }
-@media(max-width:540px) {
-  #portals summary { font-size: 0; gap: 4px; }
-  #portals summary span { font-weight: 700; font-size: 12px; color: var(--ink); }
+#portalBody #cities {
+  border: 0;
+  gap: 8px;
+  padding-bottom: 0;
+}
+#cities a {
+  padding: 7px 10px;
+  background: var(--tint);
+  border-radius: 9px;
+}
+#cities b {
+  margin-left: 4px;
+}
+@media (max-width: 540px) {
+  #portals summary {
+    font-size: 0;
+    gap: 4px;
+  }
+  #portals summary span {
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--ink);
+  }
+}
+
+/* Profil ve eşleşme özeti */
+#settings {
+  width: min(555px, 96%);
+}
+#settings h3 {
+  font-size: 16px;
+  margin: 19px 0 7px;
+  letter-spacing: -0.35px;
+}
+#settings .pair {
+  margin: 11px 0;
+}
+#settings .row {
+  position: sticky;
+  bottom: 0;
+  padding: 13px 0;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+}
+#settings form {
+  padding-bottom: 0;
+}
+#settings .fld {
+  font-size: 13px;
+  gap: 4px;
+}
+#settings .fld input,
+#settings .fld select {
+  height: 42px;
+}
+.scoreRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 35px;
+  gap: 10px;
+  align-items: end;
+  margin: 7px 0;
+}
+.scoreRow button {
+  height: 42px;
+  color: var(--mut);
+}
+#addScore {
+  font-size: 13px;
+  padding: 6px 0;
+}
+#chosenCities {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+#chosenCities button {
+  background: var(--tint);
+  padding: 6px 9px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+#extras {
+  margin: 12px 0;
+}
+#extras summary,
+.position summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 11px 0;
+}
+#recommend {
+  margin: 0 0 12px;
+  padding: 12px 16px;
+  background: var(--tint);
+  border-radius: 14px;
+  border-color: transparent;
+}
+#recommend > button {
+  width: 100%;
+  justify-content: start;
+  font-size: 13px;
+}
+#recommend > button span {
+  margin-left: auto;
+  color: var(--mut);
+  font-weight: 600;
+  font-size: 12px;
+}
+#recommend button[aria-pressed='false'][data-smart] {
+  color: var(--mut);
+}
+#recommend small {
+  display: block;
+  padding: 8px 0 0;
+}
+#recommend small button {
+  margin-left: 8px;
+  text-decoration: underline;
+}
+.buckets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.buckets button {
+  background: var(--card);
+  border-radius: 10px;
+  flex: 1;
+  font-size: 13px;
+  padding: 8px 4px;
+  line-height: 1.35;
+  border: 1px solid transparent;
+}
+.buckets button[aria-pressed='true'] {
+  border-color: currentColor;
+  box-shadow: 0 0 0 1px currentColor;
+}
+.buckets b {
+  font-weight: 800;
+}
+.buckets .ok,
+.position .ok {
+  color: var(--green);
+}
+.buckets .no,
+.position .no {
+  color: var(--clar);
+}
+.buckets .bak,
+.position .bak {
+  color: var(--mut);
+}
+.notes {
+  align-items: center;
+}
+.matchNote {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mut);
+  overflow-wrap: anywhere;
+}
+.position {
+  border-top: 1px solid var(--line);
+}
+.position summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 13px;
+  align-items: baseline;
+}
+.position summary::before {
+  content: '+';
+  color: var(--teal);
+}
+.position[open] summary::before {
+  content: '−';
+}
+.position summary span {
+  font-weight: 500;
+  color: var(--mut);
+}
+.position summary b {
+  margin-left: auto;
+}
+.position p {
+  font-size: 13px;
+  margin: 4px 0 12px;
+}
+.uy h4 {
+  margin-top: 0;
+}
+.uy button {
+  margin-top: 12px;
+  font-size: 13px;
+}
+@media (max-width: 640px) {
+  #recommend {
+    padding: 12px 10px;
+  }
+  #recommend .row button {
+    font-size: 12px;
+  }
+  .buckets {
+    gap: 6px;
+  }
+  .buckets button {
+    font-size: 11px;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  #recommend > button {
+    font-size: 12px;
+  }
+  #recommend > button span {
+    font-size: 11px;
+  }
+  #settings .fld input,
+  #settings .fld select {
+    font-size: 16px;
+  }
+  #settings .fld input::placeholder {
+    font-size: 12px;
+  }
+  #settings .row {
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+  #settings #extras .pair {
+    grid-template-columns: 1fr;
+  }
+  .uy li {
+    grid-template-columns: 18px minmax(0, 1fr);
+    margin-bottom: 10px;
+    gap: 3px;
+  }
+  .uy li span {
+    grid-column: 2;
+  }
 }
