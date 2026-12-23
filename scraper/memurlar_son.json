@@ -1,71 +1,61 @@
 {
  "surum": 1,
- "zaman": "2026-12-23T23:55:16+03:00",
+ "zaman": "2026-12-24T02:47:43+03:00",
  "baglanti": 50,
  "oto": {
-  "m87174": {
-   "id": "m87174",
-   "kurum": "İstanbul Zeytinburnu Belediyesi",
-   "unvan": "Zabıta Memuru",
-   "kisi": 30,
-   "tur": "Kadrolu memur",
+  "m87359": {
+   "id": "m87359",
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 13,
+   "tur": "Sözleşmeli (4/B)",
    "req": [
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
      "min": 60
     },
     {
      "o": "Önlisans",
      "pt": [
-      "*"
+      "P93"
      ],
      "min": 60
     },
     {
      "o": "Lise",
      "pt": [
-      "*"
+      "P94"
      ],
      "min": 60
     }
    ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
-   "bas": "2027-01-11",
-   "bit": "2027-01-13",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü + uygulamalı",
+   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+   "bas": "2026-12-24",
+   "bit": "2027-01-08",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "İlan metninde",
    "sartlar": [
-    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan…",
-    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
-    "d) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "a) 11/01/2027 - 13/01/2027 tarihleri arasında, mesai saatleri içerisinde yukarıda sayılan belgeler ile birlikte, boy ve kilo ölçümünü yapmak üzere (mesai günlerinde saat 09.30-12.00 / 13.00-16.30 arasında) Beştelsiz…"
+    "6) Başvurularda tüm pozisyon unvanları için ilgili puan türünden en az 60 puan almış olmak gerekmektedir."
    ],
-   "pl": "edevlet",
-   "sv": "Sözlü + uygulamalı",
-   "kosul": {
-    "yasMax": 30,
-    "ehliyet": "B",
-    "kanit": {
-     "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
-    }
-   },
-   "il": "İstanbul",
-   "kaynak": "https://www.memurlar.net/ilan/87174/",
+   "pl": "kk",
+   "sv": "İlan metninde",
+   "kosul": {},
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87359/ankara-haci-bayram-veli-universitesi-13-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
    "ocr": true
   },
-  "m87173": {
-   "id": "m87173",
-   "kurum": "Safranbolu Belediyesi",
-   "unvan": "Sözleşmeli",
+  "m87357": {
+   "id": "m87357",
+   "kurum": "Samsun Üniversitesi",
+   "unvan": "Sözleşmeli personel",
    "kisi": 1,
    "tur": "Sözleşmeli (4/B)",
    "req": [
@@ -74,162 +64,121 @@
      "pt": [
       "*"
      ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2027-01-25",
-   "bit": "2027-01-27",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "sözlü sınav 22/02/2027 tarihinde saat 09:30'da başlamak üzere Yeni Mahalle Sadri Artunç Caddesi Belediye İş Merkezi Kat:1 Safranbolu/Karabük adresinde bulunan Safranbolu Belediye Başkanlığı Hizmet Binası 1.",
-   "sartlar": [
-    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "ehliyet": "B"
-   },
-   "il": "Karabük",
-   "kaynak": "https://www.memurlar.net/ilan/87173/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87169": {
-   "id": "m87169",
-   "kurum": "Gerede Belediyesi",
-   "unvan": "Zabıta Memuru",
-   "kisi": 1,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
      "min": 60
     }
    ],
    "puan": "Puan türü ilan metninde; en az 60 puan.",
-   "bas": "2027-01-06",
-   "bit": "2027-01-08",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü + uygulamalı",
+   "bas": "2026-12-24",
+   "bit": "2027-01-07",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "İlan metninde",
    "sartlar": [
-    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg'dan…",
-    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
-    "ç) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "a) 06/01/2027 - 08/01/2027 tarihleri arasında, mesai günlerinde saat 08:30/17:30 arasında, yukarıda sayılan belgeler ile birlikte, boy ve kilo ölçümünü yapmak üzere (mesai günlerinde saat 08:30/12.30-13.30/17:30…"
+    "1.İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir).",
+    "2.Belgelerin teslimini müteakip 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu hükümleri gereğince arşiv araştırması yapılacak ve sonucuna göre yerleştirme işlemi yapılacaktır.",
+    "3.İlanda belirtilen KPSS puan türünde en az 60 puan almış olmak."
    ],
-   "pl": "edevlet",
-   "sv": "Sözlü + uygulamalı",
+   "pl": "kk",
+   "sv": "İlan metninde",
    "kosul": {
     "yasMax": 30,
-    "ehliyet": "B",
+    "yasRef": "1997-01-08",
+    "yasRefNot": "8.01.1997 tarihine göre",
+    "dogumSonra": "1997-01-08",
     "kanit": {
-     "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+     "yas": "1.İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir)."
     }
    },
-   "il": "Bolu",
-   "kaynak": "https://www.memurlar.net/ilan/87169/",
+   "il": "Samsun",
+   "kaynak": "https://www.memurlar.net/ilan/87357/samsun-universitesi-1-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
    "ocr": true
+  },
+  "m87355": {
+   "id": "m87355",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 30,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3",
+      "P14",
+      "P19",
+      "P24",
+      "P29",
+      "P34",
+      "P39"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P3, P14, P19, P24, P29, P34, P39; en az 70 puan.",
+   "bas": "2026-12-24",
+   "bit": "2026-12-31",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "• Yazılı sınava katılmaya hak kazanan adaylar, 03-18 Mart 2027 tarihleri arasında e-Devlet şifreleri ile",
+   "sartlar": [
+    "Üniversitelerin en az dört yıllık lisans eğitimi veren aşağıdaki bölümlerinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarının birinden…",
+    "puan türlerinden, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından 2025 veya 2026 yılında A Grubu kadrolar için yapılan ve son başvuru tarihi itibarıyla geçerlilik süresi dolmamış olan Kamu Personeli Seçme…",
+    "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğmuş olanlar başvurabilecektir).",
+    "Sürücü belgesi kimlik belgesi olarak kabul edilmeyecektir.",
+    "Başarılı sayılabilmek için en az 70 (yetmiş) puan alınması gerekmektedir."
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Çevre Mühendisliği",
+     "İnşaat Mühendisliği",
+     "Mimarlık",
+     "Şehir ve Bölge Planlama",
+     "Harita Mühendisliği",
+     "Orman Mühendisliği",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Hukuk",
+     "Sosyoloji",
+     "Coğrafya",
+     "Muhasebe ve Vergi Uygulamaları"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "yaş sınırı yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğmuş olanlar başvurabilecektir).",
+     "bolum": "• Çevre Mühendisliği mezunu 7 (yedi) adet,"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87355/cevre-sehircilik-ve-i-klim-degisikligi-bakanligi-30-uzman-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
   }
  },
- "gorulen": {},
- "duyurular": [],
- "d": {
-  "m87174": [
-   {
-    "t": "2026-12-23",
-    "tip": "guncelleme",
-    "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
-    "link": "https://www.memurlar.net/ilan/87174/"
-   }
-  ],
-  "m87169": [
-   {
-    "t": "2026-12-23",
-    "tip": "guncelleme",
-    "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
-    "link": "https://www.memurlar.net/ilan/87169/"
-   }
-  ]
+ "gorulen": {
+  "87359": "2026-12-24",
+  "87357": "2026-12-24",
+  "87355": "2026-12-24"
  },
- "ocr": 3,
+ "duyurular": [],
+ "d": {},
+ "ocr": 4,
  "h": {
-  "m87174": {
-   "p": "c025959be2f0",
-   "ds": [
-    "1983-10-13",
-    "2027-01-11",
-    "2027-01-13",
-    "2027-01-20",
-    "2027-02-01"
-   ],
-   "k": "2026-12-23T23:55+03:00"
-  },
-  "m87173": {
-   "p": "bfad164af2f2",
-   "ds": [
-    "1983-10-13",
-    "2027-01-25",
-    "2027-01-27",
-    "2027-02-08",
-    "2027-02-22"
-   ],
-   "k": "2026-12-23T23:55+03:00"
-  },
-  "m87169": {
-   "p": "447f6d22d47b",
-   "ds": [
-    "1983-10-13",
-    "2027-01-06",
-    "2027-01-08",
-    "2027-01-11",
-    "2027-01-15"
-   ],
-   "k": "2026-12-23T23:55+03:00"
-  },
   "m87236": {
    "p": "e17efba0d246",
    "ds": [
@@ -240,7 +189,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-23T23:55+03:00"
+   "k": "2026-12-24T02:48+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -251,7 +200,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-23T23:55+03:00"
+   "k": "2026-12-24T02:49+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -262,7 +211,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-23T23:55+03:00"
+   "k": "2026-12-24T02:49+03:00"
   },
   "m87270": {
    "p": "002396617437",
@@ -273,7 +222,7 @@
     "2027-03-20",
     "2027-04-03"
    ],
-   "k": "2026-12-23T23:55+03:00"
+   "k": "2026-12-24T02:49+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -287,7 +236,7 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-23T23:55+03:00"
+   "k": "2026-12-24T02:49+03:00"
   }
  },
  "tam": {},
