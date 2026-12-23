@@ -82,7 +82,9 @@
 "erisim": {
 "memurlar.net": "2026-12-23",
 "Resmî Gazete": "2026-12-23",
-"ilan.gov.tr": "2026-12-23"
+"ilan.gov.tr": "2026-12-23",
+"ÖSYM": "2026-12-23",
+"İŞKUR": "2026-12-23"
 },
 "h": {
 "tob24": {
@@ -10364,6 +10366,28 @@
 "kAd": "Resmî Gazete",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true
+},
+"osym-2026-2": {
+"id": "osym-2026-2",
+"kurum": "ÖSYM – çeşitli kamu kurumları",
+"unvan": "KPSS-2026/2: Bazı Kamu Kurum ve Kuruluşlarının Kadro ve Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+"tur": "Merkezi yerleştirme",
+"kisi": null,
+"bas": "2026-12-17 14:45",
+"bit": "2026-12-24 23:59",
+"kaynak": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+"kAd": "ÖSYM",
+"basvuru": "https://ais.osym.gov.tr/",
+"yer": "ÖSYM AİS",
+"pl": "osym",
+"sv": "Puan sırası (tercih)",
+"puan": "Kadroya göre tercih kılavuzunda",
+"req": [],
+"sinav": "Merkezi yerleştirme",
+"sartlar": [
+"Öğrenim ve nitelik kodlarını tercih kılavuzundan kontrol et."
+],
+"oto": true
 }
 },
 "sonYeni": "2026-12-23",
@@ -11419,5 +11443,81 @@
 "alinan": 1,
 "kontrolHata": 3
 },
-"memSonDogrudanHata": "robots.txt HTTP 403"
+"memSonDogrudanHata": "robots.txt HTTP 403",
+"portallar": {
+"ÖSYM": {
+"adet": 1,
+"deneme": "2026-12-23T04:59+03:00",
+"basari": "2026-12-23T04:59+03:00",
+"ok": true
+},
+"İŞKUR": {
+"iller": {
+"Adıyaman": {
+"kod": "adiyaman",
+"adet": 1
+},
+"Ankara": {
+"kod": "ankara",
+"adet": 20
+},
+"Antalya": {
+"kod": "antalya",
+"adet": 2
+},
+"Bolu": {
+"kod": "bolu",
+"adet": 2
+},
+"Bursa": {
+"kod": "bursa",
+"adet": 1
+},
+"Gaziantep": {
+"kod": "gaziantep",
+"adet": 1
+},
+"Mersin": {
+"kod": "mersin",
+"adet": 1
+},
+"İstanbul": {
+"kod": "istanbul",
+"adet": 2
+},
+"Kastamonu": {
+"kod": "kastamonu",
+"adet": 1
+},
+"Kırşehir": {
+"kod": "kirsehir",
+"adet": 1
+},
+"Muğla": {
+"kod": "mugla",
+"adet": 1
+},
+"Niğde": {
+"kod": "nigde",
+"adet": 1
+},
+"Karaman": {
+"kod": "karaman",
+"adet": 1
+},
+"Karabük": {
+"kod": "karabuk",
+"adet": 1
+}
+},
+"deneme": "2026-12-23T04:59+03:00",
+"basari": "2026-12-23T04:59+03:00",
+"ok": true
+},
+"Kariyer Kapısı": {
+"deneme": "2026-12-23T04:59+03:00",
+"ok": false,
+"hata": "ConnectTimeout"
+}
+}
 }

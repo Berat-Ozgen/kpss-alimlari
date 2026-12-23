@@ -1,23 +1,18 @@
 {
- "guncelleme": "2026-12-23 02:52",
+ "guncelleme": "2026-12-23 05:00",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-23 02:51",
+  "tarih": "2026-12-23 04:59",
   "ulasildi": true,
-  "yeni": 2,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true,
-   "ilan.gov.tr": true
+   "ilan.gov.tr": true,
+   "ÖSYM": true,
+   "İŞKUR": true,
+   "Kariyer Kapısı": false
   },
-  "yeniIdler": [
-   "m87321"
-  ],
-  "baglanti": 50,
-  "kontrol": 7,
-  "kontrolHata": 3,
-  "degisen": 4,
-  "ocrSayfa": 5,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-23T02:49:33+03:00",
@@ -26,14 +21,94 @@
    "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [],
+  "portallar": {
+   "ÖSYM": {
+    "adet": 1,
+    "deneme": "2026-12-23T04:59+03:00",
+    "basari": "2026-12-23T04:59+03:00",
+    "ok": true
+   },
+   "İŞKUR": {
+    "iller": {
+     "Adıyaman": {
+      "kod": "adiyaman",
+      "adet": 1
+     },
+     "Ankara": {
+      "kod": "ankara",
+      "adet": 20
+     },
+     "Antalya": {
+      "kod": "antalya",
+      "adet": 2
+     },
+     "Bolu": {
+      "kod": "bolu",
+      "adet": 2
+     },
+     "Bursa": {
+      "kod": "bursa",
+      "adet": 1
+     },
+     "Gaziantep": {
+      "kod": "gaziantep",
+      "adet": 1
+     },
+     "Mersin": {
+      "kod": "mersin",
+      "adet": 1
+     },
+     "İstanbul": {
+      "kod": "istanbul",
+      "adet": 2
+     },
+     "Kastamonu": {
+      "kod": "kastamonu",
+      "adet": 1
+     },
+     "Kırşehir": {
+      "kod": "kirsehir",
+      "adet": 1
+     },
+     "Muğla": {
+      "kod": "mugla",
+      "adet": 1
+     },
+     "Niğde": {
+      "kod": "nigde",
+      "adet": 1
+     },
+     "Karaman": {
+      "kod": "karaman",
+      "adet": 1
+     },
+     "Karabük": {
+      "kod": "karabuk",
+      "adet": 1
+     }
+    },
+    "deneme": "2026-12-23T04:59+03:00",
+    "basari": "2026-12-23T04:59+03:00",
+    "ok": true
+   },
+   "Kariyer Kapısı": {
+    "deneme": "2026-12-23T04:59+03:00",
+    "ok": false,
+    "hata": "ConnectTimeout"
+   }
+  },
   "sonErisim": {
    "memurlar.net": "2026-12-23",
    "Resmî Gazete": "2026-12-23",
-   "ilan.gov.tr": "2026-12-23"
+   "ilan.gov.tr": "2026-12-23",
+   "ÖSYM": "2026-12-23",
+   "İŞKUR": "2026-12-23"
   },
-  "duyuru": 1,
+  "ocrSayfa": 0,
+  "duyuru": 0,
   "sonYeni": "2026-12-23",
-  "hata": 3
+  "hata": 0
  },
  "bolumler": [
   {
@@ -3663,60 +3738,6 @@
    }
   },
   {
-   "id": "kpss20262",
-   "kurum": "ÖSYM – çeşitli kamu kurumları",
-   "unvan": "KPSS-2026/2 merkezi yerleştirme (tercih dönemi)",
-   "kisi": null,
-   "tur": "Merkezi yerleştirme",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "2026 KPSS: lisans P3, önlisans P93, ortaöğretim P94. Kadro bazında taban puan yok; yerleştirme puan sırasına ve nitelik kodlarına göre.",
-   "bas": "2026-12-17",
-   "bit": "2026-12-24",
-   "yer": "ÖSYM AİS – T.C. kimlik no ve aday şifresiyle",
-   "basvuru": "https://ais.osym.gov.tr",
-   "kaynak": "https://www.osym.gov.tr",
-   "kAd": "ÖSYM",
-   "sinav": "Sınav yok; ÖSYM puan üstünlüğü ve tercih sırasına göre yerleştirir.",
-   "sartlar": [
-    "Tercih kılavuzu 14 Aralık itibarıyla henüz yayımlanmadı; kurumlar, kontenjanlar ve nitelik kodları kılavuzla açıklanacak.",
-    "Tercih ettiğin her kadronun öğrenim ve nitelik kodu şartlarını kılavuz tablolarından kontrol et.",
-    "Tercihler bireysel yapılır; süre bitince değişiklik yapılamaz."
-   ],
-   "not": "Tarihler ÖSYM takviminden. Kılavuz yayımlanınca kontenjan bilgisi bu sayfaya eklenmeli.",
-   "pl": "osym",
-   "sv": "Puan sırası (tercih)",
-   "vurgu": {
-    "etiket": "Sıradaki merkezi atama",
-    "baslik": "KPSS-2026/2 tercihleri 17 Ara – 24 Ara",
-    "ek": "kılavuz henüz yayımlanmadı"
-   },
-   "kisa": "KPSS-2026/2 tercih",
-   "kosul": {},
-   "il": ""
-  },
-  {
    "id": "ilg-2329050",
    "kurum": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı",
    "unvan": "Muhasebeci",
@@ -3752,6 +3773,54 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5
+  },
+  {
+   "id": "kpss20262",
+   "kurum": "ÖSYM – çeşitli kamu kurumları",
+   "unvan": "KPSS-2026/2 merkezi yerleştirme (tercih dönemi)",
+   "kisi": null,
+   "tur": "Merkezi yerleştirme",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": null
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": null
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "2026 KPSS: lisans P3, önlisans P93, ortaöğretim P94. Kadro bazında taban puan yok; yerleştirme puan sırasına ve nitelik kodlarına göre.",
+   "bas": "2026-12-17 14:45",
+   "bit": "2026-12-24 23:59",
+   "yer": "ÖSYM AİS – T.C. kimlik no ve aday şifresiyle",
+   "basvuru": "https://ais.osym.gov.tr/",
+   "kaynak": "https://www.osym.gov.tr/kpss-20262-bazi-kamu-kurum-ve-kuruluslarinin-kadro-ve-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi",
+   "kAd": "ÖSYM",
+   "sinav": "Sınav yok; ÖSYM puan üstünlüğü ve tercih sırasına göre yerleştirir.",
+   "sartlar": [
+    "Tercih ettiğin her kadronun öğrenim ve nitelik kodu şartlarını kılavuz tablolarından kontrol et.",
+    "Tercihler bireysel yapılır; süre bitince değişiklik yapılamaz."
+   ],
+   "not": "Tercih kılavuzu ve tablolar ÖSYM duyurusunda yer alıyor.",
+   "pl": "osym",
+   "sv": "Puan sırası (tercih)",
+   "kisa": "KPSS-2026/2 tercih",
+   "kosul": {},
+   "il": ""
   },
   {
    "id": "siber255",
