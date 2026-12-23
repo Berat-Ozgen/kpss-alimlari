@@ -77,6 +77,22 @@
 "ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
 "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-3.pdf"
 }
+],
+"m87203": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87203/"
+}
+],
+"m87022": [
+{
+"t": "2026-12-23",
+"tip": "guncelleme",
+"ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
+"link": "https://www.memurlar.net/ilan/87022/"
+}
 ]
 },
 "erisim": {
@@ -272,17 +288,16 @@
 "k": "2026-12-23T05:53+03:00"
 },
 "m87203": {
-"p": "ea458a514818",
+"p": "75cea655da2f",
 "ds": [
 "1965-07-14",
 "2022-07-01",
-"2026-12-10",
 "2026-12-21",
 "2026-12-31",
 "2027-01-25",
 "2027-01-29"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87200": {
 "p": "21eb598bc372",
@@ -293,19 +308,18 @@
 "2026-12-25",
 "2027-01-14"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87196": {
-"p": "31a9ca637779",
+"p": "292ff78d9681",
 "ds": [
 "1983-10-13",
-"2026-12-08",
 "2027-01-18",
 "2027-01-20",
 "2027-01-26",
 "2027-02-04"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87194": {
 "p": "89b5673c220f",
@@ -318,17 +332,16 @@
 "k": "2026-12-19T22:20+03:00"
 },
 "m87193": {
-"p": "bd9c5f88e08e",
+"p": "184d30f1b46a",
 "ds": [
 "1992-01-01",
-"2026-12-08",
 "2027-01-01",
 "2027-01-08",
 "2027-01-12",
 "2027-01-18",
 "2027-01-24"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87175": {
 "p": "a2bcf1eafcba",
@@ -472,16 +485,15 @@
 "k": "2026-12-19T22:20+03:00"
 },
 "m87022": {
-"p": "32d7f2ea0beb",
+"p": "86387137a68a",
 "ds": [
 "1983-10-13",
-"2026-11-18",
 "2026-12-14",
 "2026-12-25",
 "2027-01-08",
 "2027-01-15"
 ],
-"k": "2026-12-19T22:20+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "ab5": {
 "p": "d518c6d18405",
@@ -527,7 +539,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-23T05:53+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -551,7 +563,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-23T05:53+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -562,7 +574,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-23T05:53+03:00"
+"k": "2026-12-23T08:46+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -756,7 +768,7 @@
 "kurum": "Nükleer Düzenleme Kurumu",
 "unvan": "VKHİ",
 "kisi": 7,
-"tur": "Sözleşmeli (4/B)",
+"tur": "Kadrolu memur",
 "req": [
 {
 "o": "Lisans",
@@ -764,17 +776,10 @@
 "P3"
 ],
 "min": null
-},
-{
-"o": "Lise",
-"pt": [
-"*"
-],
-"min": null
 }
 ],
 "puan": "Puan türü: P3; taban puan ilan metninde.",
-"bas": "2026-12-10",
+"bas": "2026-12-21",
 "bit": "2026-12-31",
 "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
 "basvuru": "https://kariyerkapisi.gov.tr/isealim",
@@ -787,19 +792,9 @@
 ],
 "pl": "kk",
 "sv": "Sözlü sınav",
-"kosul": {
-"bolum": [
-"İktisat",
-"İşletme",
-"#iibf"
-],
-"bolumKismi": true,
-"kanit": {
-"bolum": "çağırılacak adedi türü puan aday sayısı enaz dört yıllık eğitim veren iktisadi ve idari bilimler fakültesi, iktisadi, idari ve sosyal bilimler fakültesi, iktisat fakültesi, insan ve toplum bilimleri fakültesi, insani vet ve sosyal bilimler fakültesi, işletme o fakültesi;"
-}
-},
+"kosul": {},
 "il": "",
-"kaynak": "https://ilan.memurlar.net/ilan/87203/",
+"kaynak": "https://www.memurlar.net/ilan/87203/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -903,7 +898,7 @@
 }
 ],
 "puan": "Puan türü ilan metninde; en az 60 puan.",
-"bas": "2026-12-08",
+"bas": "2027-01-18",
 "bit": "2027-01-20",
 "yer": "e-Devlet üzerinden",
 "basvuru": "https://www.turkiye.gov.tr",
@@ -919,12 +914,13 @@
 "sv": "Sözlü + uygulamalı",
 "kosul": {
 "yasMax": 30,
+"ehliyet": "B",
 "kanit": {
-"yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
 }
 },
 "il": "Niğde",
-"kaynak": "https://ilan.memurlar.net/ilan/87196/",
+"kaynak": "https://www.memurlar.net/ilan/87196/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -999,7 +995,7 @@
 }
 ],
 "puan": "Puan türü: P48; taban puan ilan metninde.",
-"bas": "2026-12-08",
+"bas": "2027-01-01",
 "bit": "2027-01-08",
 "yer": "Şahsen – adres ilan metninde",
 "basvuru": null,
@@ -1026,7 +1022,7 @@
 }
 },
 "il": "Ankara",
-"kaynak": "https://ilan.memurlar.net/ilan/87193/",
+"kaynak": "https://www.memurlar.net/ilan/87193/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -2339,10 +2335,24 @@
 "*"
 ],
 "min": null
+},
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": null
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": null
 }
 ],
 "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-"bas": "2026-11-18",
+"bas": "2026-12-14",
 "bit": "2026-12-25",
 "yer": "e-Devlet üzerinden",
 "basvuru": "https://www.turkiye.gov.tr",
@@ -2358,10 +2368,11 @@
 "bolum": [
 "Harita Mühendisliği"
 ],
-"bolumKismi": true
+"bolumKismi": true,
+"ehliyet": "B"
 },
 "il": "Bolu",
-"kaynak": "https://ilan.memurlar.net/ilan/87022/",
+"kaynak": "https://www.memurlar.net/ilan/87022/",
 "kAd": "memurlar.net",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
@@ -11445,10 +11456,10 @@
 "sonRG": "2026-12-23T05:54+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798015977,
+"memSonraki": 1798026366,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-23T05:52:57+03:00",
+"zaman": "2026-12-23T08:46:06+03:00",
 "baglanti": 50,
 "alinan": 0,
 "kontrolHata": 3
