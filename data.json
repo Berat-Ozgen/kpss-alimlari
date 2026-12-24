@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24 20:56",
+ "guncelleme": "2026-12-24 23:47",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 20:56",
+  "tarih": "2026-12-24 23:47",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -15,15 +15,15 @@
   },
   "baglanti": 50,
   "kontrol": 8,
-  "kontrolHata": 8,
+  "kontrolHata": 6,
   "degisen": 0,
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-24T20:54:58+03:00",
+   "zaman": "2026-12-24T23:46:24+03:00",
    "baglanti": 50,
    "alinan": 0,
-   "kontrolHata": 8
+   "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
@@ -108,7 +108,7 @@
   },
   "duyuru": 0,
   "sonYeni": "2026-12-24",
-  "hata": 8
+  "hata": 6
  },
  "bolumler": [
   {
