@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24 14:57",
+ "guncelleme": "2026-12-24 17:51",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 14:56",
+  "tarih": "2026-12-24 17:51",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -20,7 +20,7 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-24T14:55:04+03:00",
+   "zaman": "2026-12-24T17:49:45+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
