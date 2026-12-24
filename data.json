@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24 03:09",
+ "guncelleme": "2026-12-24 05:57",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 03:09",
+  "tarih": "2026-12-24 05:57",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -13,11 +13,16 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "baglanti": 50,
+  "kontrol": 8,
+  "kontrolHata": 6,
+  "degisen": 0,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-24T02:47:43+03:00",
+   "zaman": "2026-12-24T05:55:51+03:00",
    "baglanti": 50,
-   "alinan": 3,
+   "alinan": 0,
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
@@ -100,10 +105,9 @@
    "ÖSYM": "2026-12-24",
    "İŞKUR": "2026-12-24"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-24",
-  "hata": 0
+  "hata": 6
  },
  "bolumler": [
   {
