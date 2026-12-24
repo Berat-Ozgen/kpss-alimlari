@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-24 09:26",
+ "guncelleme": "2026-12-24 11:51",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 09:26",
+  "tarih": "2026-12-24 11:51",
   "ulasildi": true,
-  "yeni": 3,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true,
@@ -13,15 +13,19 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "baglanti": 50,
+  "kontrol": 8,
+  "kontrolHata": 6,
+  "degisen": 0,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-24T08:50:25+03:00",
+   "zaman": "2026-12-24T11:50:24+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
-  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 1,
@@ -101,10 +105,9 @@
    "ÖSYM": "2026-12-24",
    "İŞKUR": "2026-12-24"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-24",
-  "hata": 0
+  "hata": 6
  },
  "bolumler": [
   {
