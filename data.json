@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24 05:57",
+ "guncelleme": "2026-12-24 08:52",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 05:57",
+  "tarih": "2026-12-24 08:52",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -17,10 +17,10 @@
   "kontrol": 8,
   "kontrolHata": 6,
   "degisen": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 4,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-24T05:55:51+03:00",
+   "zaman": "2026-12-24T08:50:25+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
@@ -29,8 +29,8 @@
   "portallar": {
    "ÖSYM": {
     "adet": 1,
-    "deneme": "2026-12-24T03:09+03:00",
-    "basari": "2026-12-24T03:09+03:00",
+    "deneme": "2026-12-24T08:52+03:00",
+    "basari": "2026-12-24T08:52+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -88,12 +88,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-24T03:09+03:00",
-    "basari": "2026-12-24T03:09+03:00",
+    "deneme": "2026-12-24T08:52+03:00",
+    "basari": "2026-12-24T08:52+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-24T03:09+03:00",
+    "deneme": "2026-12-24T08:52+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    }
@@ -6777,32 +6777,7 @@
    ],
    "pl": "kk",
    "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Maliye",
-     "Çalışma Ekonomisi",
-     "Ekonometri",
-     "Uluslararası Ticaret",
-     "Bankacılık ve Finans",
-     "İstatistik",
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "Makine Mühendisliği",
-     "İnşaat Mühendisliği",
-     "Endüstri Mühendisliği",
-     "Çevre Mühendisliği",
-     "Ziraat Mühendisliği",
-     "Jeoloji Mühendisliği",
-     "Su Ürünleri Mühendisliği",
-     "Şehir ve Bölge Planlama"
-    ],
-    "bolumKismi": true
-   },
+   "kosul": {},
    "il": "Çeşitli iller",
    "kaynak": "https://www.memurlar.net/ilan/87159/",
    "kAd": "memurlar.net",
