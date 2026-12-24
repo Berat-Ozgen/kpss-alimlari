@@ -11124,6 +11124,241 @@
 "kAd": "Resmî Gazete",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true
+},
+"ilg-2336853": {
+"id": "ilg-2336853",
+"kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": 30,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3",
+"P14",
+"P19",
+"P24",
+"P29",
+"P34",
+"P39"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3, P14, P19, P24, P29, P34, P39; en az 70 puan.",
+"bas": "2026-12-24",
+"bit": "2026-12-31",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "• Yazılı sınava katılmaya hak kazanan adaylar, 03-18 Mart 2027 tarihleri arasında e-Devlet şifreleri ile",
+"sartlar": [
+"Üniversitelerin en az dört yıllık lisans eğitimi veren aşağıdaki bölümlerinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarının birinden…",
+"puan türlerinden, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından 2025 veya 2026 yılında A Grubu kadrolar için yapılan ve son başvuru tarihi itibarıyla geçerlilik süresi dolmamış olan Kamu Personeli Seçme…",
+"Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğmuş olanlar başvurabilecektir).",
+"Sürücü belgesi kimlik belgesi olarak kabul edilmeyecektir.",
+"Başarılı sayılabilmek için en az 70 (yetmiş) puan alınması gerekmektedir."
+],
+"pl": "kk",
+"sv": "Yazılı + sözlü",
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Çevre Mühendisliği",
+"İnşaat Mühendisliği",
+"Mimarlık",
+"Şehir ve Bölge Planlama",
+"Harita Mühendisliği",
+"Orman Mühendisliği",
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "Yarışma sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla 35 yaşını doldurmamış olmak (01.01.1992 ve daha sonra doğmuş olanlar başvurabilecektir).",
+"bolum": "• Çevre Mühendisliği mezunu 7 (yedi) adet,"
+}
+},
+"il": "Ankara",
+"kaynak": "https://www.ilan.gov.tr/ilan/2336853/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cevre- sehircilik ve iklim degisikligi bakanligi-cevre-ve-sehircilik-uzman-yardimcisi-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2336848": {
+"id": "ilg-2336848",
+"kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+"unvan": "Büro Personeli, Destek Personeli",
+"kisi": 13,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+"bas": "2026-12-24",
+"bit": "2027-01-07",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "İlan metninde",
+"sartlar": [
+"Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Ofis Teknolojileri ve Yönetimi, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak.",
+"Çalışma Ekonomisi ve Endüstri İlişkileri, Ekonometri, İktisat, İşletme, Maliye, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun olmak.",
+"6) Başvurularda tüm pozisyon ünvanları için ilgili puan türünden en az 60 puan almış olmak gerekmektedir."
+],
+"pl": "kk",
+"sv": "İlan metninde",
+"kosul": {
+"bolum": [
+"Büro Yönetimi ve Yönetici Asistanlığı",
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Ofis Teknolojileri ve Yönetimi, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak."
+}
+},
+"il": "Ankara",
+"kaynak": "https://www.ilan.gov.tr/ilan/2336848/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-haci-bayram-veli-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Büro Personeli",
+"kosul": {
+"bolum": [
+"Büro Yönetimi ve Yönetici Asistanlığı"
+],
+"kanit": {
+"bolum": "s.n.: 1 ünvan: büro personeli başvuru kodu: bp01 cinsiyet: - aranan nitelikler: büro yönetimi, büro yönetimi ve sekreterlik, büro yönetimi ve yönetici asistanlığı, ofis teknolojileri ve yönetimi, büro hizmetleri ve yönetici asistanlığı ön lisans programlarının birinden mezun olmak."
+}
+},
+"o": "Önlisans",
+"min": 60,
+"kisi": 3
+},
+{
+"ad": "Büro Personeli",
+"kosul": {
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri"
+],
+"kanit": {
+"bolum": "s.n.: 2 ünvan: büro personeli başvuru kodu: bp02 cinsiyet: - aranan nitelikler: çalışma ekonomisi ve endüstri ilişkileri, ekonometri, iktisat, işletme, maliye, siyaset bilimi ve kamu yönetimi, uluslararası ilişkiler lisans programlarının birinden mezun olmak."
+}
+},
+"o": "Lisans",
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Destek Personeli",
+"kosul": {},
+"o": "Lise",
+"min": 60,
+"kisi": 6
+},
+{
+"ad": "Destek Personeli",
+"kosul": {},
+"o": "Lise",
+"min": 60,
+"kisi": 2
+}
+],
+"ver": 5
+},
+"ilg-2336844": {
+"id": "ilg-2336844",
+"kurum": "Samsun Üniversitesi",
+"unvan": "Büro Personeli",
+"kisi": 1,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P93; en az 60 puan.",
+"bas": "2026-12-24",
+"bit": "2027-01-07",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "İlan metninde",
+"sartlar": [
+"Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak.",
+"1.İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir).",
+"2.Belgelerin teslimini müteakip 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu hükümleri gereğince arşiv araştırması yapılacak ve sonucuna göre yerleştirme işlemi yapılacaktır.",
+"3.İlanda belirtilen KPSS puan türünde en az 60 puan almış olmak."
+],
+"pl": "kk",
+"sv": "İlan metninde",
+"kosul": {
+"yasMax": 30,
+"yasRef": "1997-01-08",
+"yasRefNot": "8.01.1997 tarihine göre",
+"dogumSonra": "1997-01-08",
+"bolum": [
+"Büro Yönetimi ve Yönetici Asistanlığı"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "1.İlanın son başvuru tarihi itibarıyla 30 yaşını doldurmamış olmak (08.01.1997 ve sonraki tarihlerde doğmuş olanlar başvuru yapabilir).",
+"bolum": "Büro Yönetimi, Büro Yönetimi ve Sekreterlik, Büro Yönetimi ve Yönetici Asistanlığı, Büro Hizmetleri ve Sekreterlik, Büro Hizmetleri ve Yönetici Asistanlığı ön lisans programlarının birinden mezun olmak."
+}
+},
+"il": "Samsun",
+"kaynak": "https://www.ilan.gov.tr/ilan/2336844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-samsun universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-24",
@@ -12168,7 +12403,7 @@
 }
 }
 },
-"sonRG": "2026-12-24T05:57+03:00",
+"sonRG": "2026-12-24T09:26+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
 "memSonraki": 1798113025,

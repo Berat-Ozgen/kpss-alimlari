@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-24 08:52",
+ "guncelleme": "2026-12-24 09:26",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 08:52",
+  "tarih": "2026-12-24 09:26",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 3,
   "kaynaklar": {
    "memurlar.net": true,
    "Resmî Gazete": true,
@@ -13,11 +13,6 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
-  "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 6,
-  "degisen": 0,
-  "ocrSayfa": 4,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-24T08:50:25+03:00",
@@ -26,6 +21,7 @@
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 1,
@@ -105,9 +101,10 @@
    "ÖSYM": "2026-12-24",
    "İŞKUR": "2026-12-24"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-24",
-  "hata": 6
+  "hata": 0
  },
  "bolumler": [
   {
@@ -6239,14 +6236,14 @@
    "tur": "Sözleşmeli (4/B)",
    "req": [
     {
-     "o": "Lisans",
+     "o": "Önlisans",
      "pt": [
-      "*"
+      "P93"
      ],
      "min": 60
     }
    ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "puan": "Puan türü: P93; en az 60 puan.",
    "bas": "2026-12-24",
    "bit": "2027-01-07",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
@@ -6277,6 +6274,108 @@
    "ocr": true,
    "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-13.pdf",
    "k2Ad": "Resmî Gazete"
+  },
+  {
+   "id": "m87359",
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 13,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+   "bas": "2026-12-24",
+   "bit": "2027-01-07",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "İlan metninde",
+   "sartlar": [
+    "6) Başvurularda tüm pozisyon unvanları için ilgili puan türünden en az 60 puan almış olmak gerekmektedir."
+   ],
+   "pl": "kk",
+   "sv": "İlan metninde",
+   "kosul": {},
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87359/ankara-haci-bayram-veli-universitesi-13-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2336848/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-haci-bayram-veli-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Büro Personeli",
+     "kosul": {
+      "bolum": [
+       "Büro Yönetimi ve Yönetici Asistanlığı"
+      ],
+      "kanit": {
+       "bolum": "s.n.: 1 ünvan: büro personeli başvuru kodu: bp01 cinsiyet: - aranan nitelikler: büro yönetimi, büro yönetimi ve sekreterlik, büro yönetimi ve yönetici asistanlığı, ofis teknolojileri ve yönetimi, büro hizmetleri ve yönetici asistanlığı ön lisans programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "min": 60,
+     "kisi": 3
+    },
+    {
+     "ad": "Büro Personeli",
+     "kosul": {
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri"
+      ],
+      "kanit": {
+       "bolum": "s.n.: 2 ünvan: büro personeli başvuru kodu: bp02 cinsiyet: - aranan nitelikler: çalışma ekonomisi ve endüstri ilişkileri, ekonometri, iktisat, işletme, maliye, siyaset bilimi ve kamu yönetimi, uluslararası ilişkiler lisans programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "min": 60,
+     "kisi": 2
+    },
+    {
+     "ad": "Destek Personeli",
+     "kosul": {},
+     "o": "Lise",
+     "min": 60,
+     "kisi": 6
+    },
+    {
+     "ad": "Destek Personeli",
+     "kosul": {},
+     "o": "Lise",
+     "min": 60,
+     "kisi": 2
+    }
+   ]
   },
   {
    "id": "m87169",
@@ -6377,55 +6476,6 @@
    },
    "il": "Ankara",
    "kaynak": "https://www.memurlar.net/ilan/87193/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  {
-   "id": "m87359",
-   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 13,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
-   "bas": "2026-12-24",
-   "bit": "2027-01-08",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "İlan metninde",
-   "sartlar": [
-    "6) Başvurularda tüm pozisyon unvanları için ilgili puan türünden en az 60 puan almış olmak gerekmektedir."
-   ],
-   "pl": "kk",
-   "sv": "İlan metninde",
-   "kosul": {},
-   "il": "Ankara",
-   "kaynak": "https://www.memurlar.net/ilan/87359/ankara-haci-bayram-veli-universitesi-13-sozlesmeli-personel-alacak.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
