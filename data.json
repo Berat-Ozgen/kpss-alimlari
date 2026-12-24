@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-24 11:51",
+ "guncelleme": "2026-12-24 14:57",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-24 11:51",
+  "tarih": "2026-12-24 14:56",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -20,7 +20,7 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-24T11:50:24+03:00",
+   "zaman": "2026-12-24T14:55:04+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
@@ -29,8 +29,8 @@
   "portallar": {
    "ÖSYM": {
     "adet": 1,
-    "deneme": "2026-12-24T08:52+03:00",
-    "basari": "2026-12-24T08:52+03:00",
+    "deneme": "2026-12-24T14:56+03:00",
+    "basari": "2026-12-24T14:56+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -88,12 +88,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-24T08:52+03:00",
-    "basari": "2026-12-24T08:52+03:00",
+    "deneme": "2026-12-24T14:56+03:00",
+    "basari": "2026-12-24T14:56+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-24T08:52+03:00",
+    "deneme": "2026-12-24T14:56+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    }
