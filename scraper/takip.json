@@ -299,7 +299,7 @@
 "2026-12-11",
 "2026-12-25"
 ],
-"k": "2026-12-23T05:53+03:00"
+"k": "2026-12-25T11:50+03:00"
 },
 "m87227": {
 "p": "c8f86cf4d75b",
@@ -309,7 +309,7 @@
 "2026-12-14",
 "2026-12-29"
 ],
-"k": "2026-12-23T05:53+03:00"
+"k": "2026-12-25T11:50+03:00"
 },
 "m87203": {
 "p": "75cea655da2f",
@@ -557,7 +557,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-25T08:46+03:00"
+"k": "2026-12-25T11:49+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -581,7 +581,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-25T08:46+03:00"
+"k": "2026-12-25T11:50+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -592,7 +592,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-25T08:47+03:00"
+"k": "2026-12-25T11:50+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -653,7 +653,7 @@
 "2027-03-20",
 "2027-04-03"
 ],
-"k": "2026-12-25T08:47+03:00"
+"k": "2026-12-25T11:50+03:00"
 },
 "m87279": {
 "p": "195862b50719",
@@ -667,7 +667,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-25T08:47+03:00"
+"k": "2026-12-25T11:50+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -898,6 +898,16 @@
 "2027-05-05"
 ],
 "k": "2026-12-25T08:47+03:00"
+},
+"m87367": {
+"p": "3f80dd5fb155",
+"ds": [
+"1992-01-01",
+"2027-04-02",
+"2027-05-06",
+"2027-05-07"
+],
+"k": "2026-12-25T11:50+03:00"
 }
 },
 "oto": {
@@ -11951,6 +11961,159 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
+},
+"ilg-2338756": {
+"id": "ilg-2338756",
+"kurum": "Şırnak Üniversitesi",
+"unvan": "Mühendis, Koruma ve Güvenlik Görevlisi ve 2 kadro daha",
+"kisi": 16,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+},
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+"bas": "2026-12-25",
+"bit": "2027-01-11 13:00",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"-Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans Bölümlerin birinden mezun olmak.",
+"-2026 yılı Kamu Personeli Seçme Sınavından (P3) en az 70 puan almış olmak.",
+"-Fakültelerin Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği veya Elektrik-Elektronik Mühendisliği lisans bölümlerin birinden mezun olmak.",
+"-Herhangi bir önlisans proğramından mezun olmak.",
+"-2026 KPSS P93 puan türünden en az 70 (yetmiş) puan almış olmak."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"bolum": [
+"Makine Mühendisliği",
+"Metalurji ve Malzeme Mühendisliği",
+"Elektrik-Elektronik Mühendisliği",
+"Elektronik Teknolojisi"
+],
+"bolumAcik": true,
+"bolumKismi": true,
+"kanit": {
+"bolum": "-Fakültelerin Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği lisans Bölümlerin birinden mezun olmak."
+}
+},
+"il": "Şırnak",
+"kaynak": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Mühendis",
+"kosul": {
+"bolum": [
+"Makine Mühendisliği",
+"Metalurji ve Malzeme Mühendisliği"
+],
+"kanit": {
+"bolum": "2026 kpss puan türü: kpss p3 aranan nitelikler: -fakültelerin makine mühendisliği, makine ve imalat mühendisliği, makine ve malzeme mühendisliği lisans bölümlerin birinden mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Mühendis",
+"kosul": {
+"bolum": [
+"Elektrik-Elektronik Mühendisliği"
+],
+"kanit": {
+"bolum": "2026 kpss puan türü: kpss p3 aranan nitelikler: -fakültelerin elektrik mühendisliği, elektrik ve elektronik mühendisliği veya elektrik-elektronik mühendisliği lisans bölümlerin birinden mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Koruma ve Güvenlik Görevlisi",
+"kosul": {
+"bolumAcik": true,
+"kanit": {
+"bolum": "2026 kpss puan türü: kpss p93 aranan nitelikler: -herhangi bir önlisans proğramından mezun olmak."
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70,
+"kisi": 3
+},
+{
+"ad": "Destek Personeli",
+"kosul": {},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 5
+},
+{
+"ad": "Destek Personeli",
+"kosul": {},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 5
+},
+{
+"ad": "Teknisyen",
+"kosul": {
+"bolum": [
+"Elektronik Teknolojisi"
+],
+"kanit": {
+"bolum": "2026 kpss puan türü: kpss p94 aranan nitelikler: - ortaöğretim kurumlarının elektrik-elektronik teknolojisi alanı ve dallarından, endüstriyel otomasyon teknolojileri alanı mezun olmak."
+}
+},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 1
+}
+],
+"ver": 5
 }
 },
 "sonYeni": "2026-12-25",
@@ -12998,10 +13161,10 @@
 "sonRG": "2026-12-25T09:59+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798199200,
+"memSonraki": 1798210187,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-25T08:46:40+03:00",
+"zaman": "2026-12-25T11:49:47+03:00",
 "baglanti": 50,
 "alinan": 0,
 "kontrolHata": 6

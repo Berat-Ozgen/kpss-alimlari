@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-25 09:59",
+ "guncelleme": "2026-12-25 11:51",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-25 09:58",
+  "tarih": "2026-12-25 11:51",
   "ulasildi": true,
-  "yeni": 4,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -13,18 +13,20 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "baglanti": 50,
+  "kontrol": 8,
+  "kontrolHata": 6,
+  "degisen": 0,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-25T08:46:40+03:00",
+   "zaman": "2026-12-25T11:49:47+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
-  "yeniIdler": [
-   "ilg-2338457",
-   "ilg-2338511"
-  ],
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
@@ -105,14 +107,13 @@
    "İŞKUR": "2026-12-25"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-25T08:46:40+03:00",
-   "ilan.gov.tr": "2026-12-25T09:59+03:00",
+   "memurlar.net": "2026-12-25T11:49:47+03:00",
+   "ilan.gov.tr": "2026-12-25T11:51+03:00",
    "Resmî Gazete": "2026-12-25T09:59+03:00"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-25",
-  "hata": 0
+  "hata": 6
  },
  "bolumler": [
   {
@@ -6693,7 +6694,7 @@
      "pt": [
       "P3"
      ],
-     "min": 60
+     "min": 70
     },
     {
      "o": "Önlisans",
@@ -6730,7 +6731,98 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2338756/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sirnak-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "bolum": [
+       "Makine Mühendisliği",
+       "Metalurji ve Malzeme Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "2026 kpss puan türü: kpss p3 aranan nitelikler: -fakültelerin makine mühendisliği, makine ve imalat mühendisliği, makine ve malzeme mühendisliği lisans bölümlerin birinden mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "2026 kpss puan türü: kpss p3 aranan nitelikler: -fakültelerin elektrik mühendisliği, elektrik ve elektronik mühendisliği veya elektrik-elektronik mühendisliği lisans bölümlerin birinden mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Koruma ve Güvenlik Görevlisi",
+     "kosul": {
+      "bolumAcik": true,
+      "kanit": {
+       "bolum": "2026 kpss puan türü: kpss p93 aranan nitelikler: -herhangi bir önlisans proğramından mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Destek Personeli",
+     "kosul": {},
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 5
+    },
+    {
+     "ad": "Destek Personeli",
+     "kosul": {},
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 5
+    },
+    {
+     "ad": "Teknisyen",
+     "kosul": {
+      "bolum": [
+       "Elektronik Teknolojisi"
+      ],
+      "kanit": {
+       "bolum": "2026 kpss puan türü: kpss p94 aranan nitelikler: - ortaöğretim kurumlarının elektrik-elektronik teknolojisi alanı ve dallarından, endüstriyel otomasyon teknolojileri alanı mezun olmak."
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "ilg-2316148",
