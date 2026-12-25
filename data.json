@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-25 17:52",
+ "guncelleme": "2026-12-25 20:57",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-25 17:50",
+  "tarih": "2026-12-25 20:54",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -20,7 +20,7 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-25T17:49:05+03:00",
+   "zaman": "2026-12-25T20:53:24+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
@@ -29,8 +29,8 @@
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-25T17:51+03:00",
-    "basari": "2026-12-25T17:51+03:00",
+    "deneme": "2026-12-25T20:57+03:00",
+    "basari": "2026-12-25T20:57+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -41,7 +41,7 @@
      },
      "Ankara": {
       "kod": "ankara",
-      "adet": 18
+      "adet": 17
      },
      "Antalya": {
       "kod": "antalya",
@@ -88,12 +88,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-25T17:51+03:00",
-    "basari": "2026-12-25T17:51+03:00",
+    "deneme": "2026-12-25T20:57+03:00",
+    "basari": "2026-12-25T20:57+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-25T17:51+03:00",
+    "deneme": "2026-12-25T20:57+03:00",
     "ok": false,
     "hata": "ConnectionError"
    }
@@ -106,8 +106,8 @@
    "İŞKUR": "2026-12-25"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-25T17:49:05+03:00",
-   "ilan.gov.tr": "2026-12-25T17:50+03:00",
+   "memurlar.net": "2026-12-25T20:53:24+03:00",
+   "ilan.gov.tr": "2026-12-25T20:54+03:00",
    "Resmî Gazete": "2026-12-25T14:48+03:00"
   },
   "duyuru": 0,
