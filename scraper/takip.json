@@ -11750,6 +11750,207 @@
 "kAd": "Resmî Gazete",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true
+},
+"ilg-2338511": {
+"id": "ilg-2338511",
+"kurum": "Kültür ve Turizm Bakanlığı Döner Sermaye İşletmesi Merkez Müdürlüğü",
+"unvan": "Sözleşmeli personel",
+"kisi": 7,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P94; en az 70 puan.",
+"bas": "2026-12-25",
+"bit": "2027-01-08 18:00",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"Son başvuru tarihi itibariyle 18 yaşını tamamlamış olmak,",
+"Yükseköğretim kurumlarının lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden ya da buna…",
+"Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP3 puan türünden en az 70 ve daha yukarı puan almak kaydıyla, müracaat edenlerin en…",
+"Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan türünden en az 60 ve daha yukarı puan almak kaydıyla, müracaat edenlerin en…",
+"En az D1 sınıfında 01.01.2023 tarihi öncesinde alınmış geçerli sürücü belgesine sahip olmak,"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMin": 18,
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Maliye",
+"Çalışma Ekonomisi",
+"Muhasebe ve Vergi Uygulamaları",
+"Kimya Mühendisliği"
+],
+"bolumKismi": true,
+"cinsiyet": "erkek",
+"ehliyet": "var",
+"kanit": {
+"bolum": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden ya da buna denkliği Yükseköğretim Kurulunca kabul edilen yurt dışındaki öğretim kurumlarından…",
+"cinsiyet": "Erkek olmak,"
+}
+},
+"il": "Çeşitli iller",
+"kaynak": "https://www.ilan.gov.tr/ilan/2338511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2338471": {
+"id": "ilg-2338471",
+"kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 60 puan.",
+"bas": "2026-12-30",
+"bit": "2027-01-06 17:00",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "6 Eylül 2026 tarihli Kamu Personeli Seçme Sınavı.",
+"sartlar": [
+"KPSSP3 puan türünden en az 70 puan.",
+"c) 18 yaşını tamamlamış olmak,",
+"Sözlü sınavda, adayların belirlenmiş sınav konularında 100 tam puan üzerinden en az 60 puan alanlar başarılı sayılır."
+],
+"pl": "kk",
+"sv": "Yazılı + sözlü",
+"kosul": {
+"yasMin": 18,
+"yasMax": 27,
+"yasRef": "2027-05-03",
+"yasRefNot": "3.05.2027 tarihine göre",
+"dogumSonra": "2001-05-03",
+"kanit": {
+"yas": "a) Hava Trafik Kontrol Kursunun Başlayacağı 03/05/2027 tarihi itibariyle, 27 yaşından gün almamış olmak (03/05/2001 ve sonrasında doğmuş olmak.),"
+}
+},
+"il": "",
+"kaynak": "https://www.ilan.gov.tr/ilan/2338471/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-trafik-kontroloru-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2338457": {
+"id": "ilg-2338457",
+"kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P93; en az 70 puan.",
+"bas": "2026-12-30",
+"bit": "2027-01-06 17:00",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "4 Ekim 2026 tarihli Kamu Personeli Seçme Sınavı (Ön lisans).",
+"sartlar": [
+"KPSS P93 puan türünden en az 70 puan.",
+"b) 18 yaşını tamamlamış olmak,",
+"e) İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarından mezun olmak,",
+"h) C veya CE sınıfı sürücü belgesine sahip olmak,",
+"- Boy Kilo ve Vücut Kitle İndeksi Değerlendirmesi"
+],
+"pl": "kk",
+"sv": "Yazılı sınav",
+"kosul": {
+"yasMin": 18,
+"dogumSonra": "1997-01-07",
+"ehliyet": "var"
+},
+"il": "",
+"kaynak": "https://www.ilan.gov.tr/ilan/2338457/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-arff-memuru-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2338450": {
+"id": "ilg-2338450",
+"kurum": "İçişleri Bakanlığı",
+"unvan": "Stajyer kontrolör kadrosunda personel",
+"kisi": 10,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P9"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P9; en az 70 puan.",
+"bas": "2026-12-25",
+"bit": "2027-03-22",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "İçişleri Bakanlığı merkez teşkilatında Genel İdare Hizmetleri Sınıfında boş bulunan 10 Stajyer Kontrolör kadrosunda personel istihdam edilmek üzere 05 Mayıs 2027 tarihinde Ankara’da giriş (sözlü) sınavı yapılacaktır.",
+"sartlar": [
+"3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar),",
+"4- 2025-2026 yıllarına ait Kamu Personel Seçme Sınavı KPSSP(9) puan türünden en az 70 ve üzerinde KPSS puanı almış olmak kaydıyla ilan edilen kadro sayısının en fazla dört katı aday arasına girmek. (Sıralamaya giren…",
+"kimlik kartı, nüfus cüzdanı, sürücü belgesi veya geçerlilik süresi bitmemiş pasaport) herhangi birini yanlarında bulundurmaları gerekmektedir.",
+"Giriş (sözlü) sınavı 100 tam puan üzerinden değerlendirilir ve en az 70 puan alan adaylar başarılı sayılır.",
+"Giriş (sözlü) sınavından en az 70 puan almış olmak, sınav sonuçlarına göre asıl ve yedek aday sıralamasına giremeyen adaylar için herhangi bir hak teşkil etmeyecektir."
+],
+"pl": "kk",
+"sv": "İlan metninde",
+"kosul": {
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"#iibf"
+],
+"kanit": {
+"yas": "3- Giriş (sözlü) sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (01.01.1992 tarihinden sonra doğanlar),",
+"bolum": "2- En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt içi ve yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak,"
+}
+},
+"il": "Ankara",
+"kaynak": "https://www.ilan.gov.tr/ilan/2338450/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-stajyer-kontrolor-giris-sinav-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-25",
@@ -12794,7 +12995,7 @@
 }
 }
 },
-"sonRG": "2026-12-25T05:57+03:00",
+"sonRG": "2026-12-25T09:59+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
 "memSonraki": 1798199200,
@@ -12809,8 +13010,8 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-25T05:57+03:00",
-"basari": "2026-12-25T05:57+03:00",
+"deneme": "2026-12-25T09:59+03:00",
+"basari": "2026-12-25T09:59+03:00",
 "ok": true
 },
 "İŞKUR": {
@@ -12868,12 +13069,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-25T05:57+03:00",
-"basari": "2026-12-25T05:57+03:00",
+"deneme": "2026-12-25T09:59+03:00",
+"basari": "2026-12-25T09:59+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-25T05:57+03:00",
+"deneme": "2026-12-25T09:59+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 }

@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-25 08:48",
+ "guncelleme": "2026-12-25 09:59",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-25 08:48",
+  "tarih": "2026-12-25 09:58",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 4,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -13,11 +13,6 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
-  "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 6,
-  "degisen": 0,
-  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-25T08:46:40+03:00",
@@ -26,11 +21,15 @@
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [
+   "ilg-2338457",
+   "ilg-2338511"
+  ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-25T05:57+03:00",
-    "basari": "2026-12-25T05:57+03:00",
+    "deneme": "2026-12-25T09:59+03:00",
+    "basari": "2026-12-25T09:59+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -88,12 +87,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-25T05:57+03:00",
-    "basari": "2026-12-25T05:57+03:00",
+    "deneme": "2026-12-25T09:59+03:00",
+    "basari": "2026-12-25T09:59+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-25T05:57+03:00",
+    "deneme": "2026-12-25T09:59+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    }
@@ -107,12 +106,13 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-25T08:46:40+03:00",
-   "ilan.gov.tr": "2026-12-25T08:48+03:00",
-   "Resmî Gazete": "2026-12-25T05:57+03:00"
+   "ilan.gov.tr": "2026-12-25T09:59+03:00",
+   "Resmî Gazete": "2026-12-25T09:59+03:00"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-25",
-  "hata": 6
+  "hata": 0
  },
  "bolumler": [
   {
@@ -6153,6 +6153,48 @@
    "ver": 5
   },
   {
+   "id": "ilg-2338457",
+   "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P93; en az 70 puan.",
+   "bas": "2026-12-30",
+   "bit": "2027-01-06 17:00",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "4 Ekim 2026 tarihli Kamu Personeli Seçme Sınavı (Ön lisans).",
+   "sartlar": [
+    "KPSS P93 puan türünden en az 70 puan.",
+    "b) 18 yaşını tamamlamış olmak,",
+    "e) İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarından mezun olmak,",
+    "h) C veya CE sınıfı sürücü belgesine sahip olmak,",
+    "- Boy Kilo ve Vücut Kitle İndeksi Değerlendirmesi"
+   ],
+   "pl": "kk",
+   "sv": "Yazılı sınav",
+   "kosul": {
+    "yasMin": 18,
+    "dogumSonra": "1997-01-07",
+    "ehliyet": "var"
+   },
+   "il": "",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2338457/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-devlet-hava-meydanlari-isletmesi-arff-memuru-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
    "id": "m87357",
    "kurum": "Samsun Üniversitesi",
    "unvan": "Sözleşmeli personel",
@@ -6516,6 +6558,70 @@
    "oto": true,
    "ver": 5,
    "ocr": true
+  },
+  {
+   "id": "ilg-2338511",
+   "kurum": "Kültür ve Turizm Bakanlığı Döner Sermaye İşletmesi Merkez Müdürlüğü",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 7,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P94; en az 70 puan.",
+   "bas": "2026-12-25",
+   "bit": "2027-01-08 18:00",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Son başvuru tarihi itibariyle 18 yaşını tamamlamış olmak,",
+    "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden ya da buna…",
+    "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP3 puan türünden en az 70 ve daha yukarı puan almak kaydıyla, müracaat edenlerin en…",
+    "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2026 yılında yapılan, Kamu Personeli Seçme Sınavının KPSS (B) Grubu için KPSSP94 puan türünden en az 60 ve daha yukarı puan almak kaydıyla, müracaat edenlerin en…",
+    "En az D1 sınıfında 01.01.2023 tarihi öncesinde alınmış geçerli sürücü belgesine sahip olmak,"
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMin": 18,
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Muhasebe ve Vergi Uygulamaları",
+     "Kimya Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "cinsiyet": "erkek",
+    "ehliyet": "var",
+    "kanit": {
+     "bolum": "Yükseköğretim kurumlarının lisans düzeyinde eğitim veren İktisat, İşletme, Maliye, Muhasebe, Çalışma Ekonomisi ve Endüstri İlişkileri, Kamu Yönetimi veya Siyaset Bilimi ve Kamu Yönetimi bölümlerinden ya da buna denkliği Yükseköğretim Kurulunca kabul edilen yurt dışındaki öğretim kurumlarından…",
+     "cinsiyet": "Erkek olmak,"
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2338511/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-sozlesmeli-personel-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
   },
   {
    "id": "hmb10",
@@ -8975,7 +9081,9 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-8.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2338450/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-icisleri bakanligindan-stajyer-kontrolor-giris-sinav-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87368",
