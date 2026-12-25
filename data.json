@@ -1,36 +1,39 @@
 {
- "guncelleme": "2026-12-25 23:48",
+ "guncelleme": "2026-12-26 02:55",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-25 23:48",
+  "tarih": "2026-12-26 02:54",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 4,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
-   "Resmî Gazete": false,
+   "Resmî Gazete": true,
    "ÖSYM": true,
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "yeniIdler": [
+   "m87386"
+  ],
   "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 8,
+  "kontrol": 7,
+  "kontrolHata": 6,
   "degisen": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 1,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-25T23:46:51+03:00",
+   "zaman": "2026-12-26T02:52:45+03:00",
    "baglanti": 50,
-   "alinan": 0,
-   "kontrolHata": 8
+   "alinan": 1,
+   "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-25T20:57+03:00",
-    "basari": "2026-12-25T20:57+03:00",
+    "deneme": "2026-12-26T02:55+03:00",
+    "basari": "2026-12-26T02:55+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -41,7 +44,7 @@
      },
      "Ankara": {
       "kod": "ankara",
-      "adet": 17
+      "adet": 15
      },
      "Antalya": {
       "kod": "antalya",
@@ -88,31 +91,31 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-25T20:57+03:00",
-    "basari": "2026-12-25T20:57+03:00",
+    "deneme": "2026-12-26T02:55+03:00",
+    "basari": "2026-12-26T02:55+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-25T20:57+03:00",
+    "deneme": "2026-12-26T02:55+03:00",
     "ok": false,
-    "hata": "ConnectionError"
+    "hata": "ConnectTimeout"
    }
   },
   "sonErisim": {
-   "memurlar.net": "2026-12-25",
-   "Resmî Gazete": "2026-12-25",
-   "ilan.gov.tr": "2026-12-25",
-   "ÖSYM": "2026-12-25",
-   "İŞKUR": "2026-12-25"
+   "memurlar.net": "2026-12-26",
+   "Resmî Gazete": "2026-12-26",
+   "ilan.gov.tr": "2026-12-26",
+   "ÖSYM": "2026-12-26",
+   "İŞKUR": "2026-12-26"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-25T23:46:51+03:00",
-   "ilan.gov.tr": "2026-12-25T23:48+03:00",
-   "Resmî Gazete": "2026-12-25T14:48+03:00"
+   "memurlar.net": "2026-12-26T02:52:45+03:00",
+   "ilan.gov.tr": "2026-12-26T02:54+03:00",
+   "Resmî Gazete": "2026-12-26T02:55+03:00"
   },
   "duyuru": 0,
-  "sonYeni": "2026-12-25",
-  "hata": 8
+  "sonYeni": "2026-12-26",
+  "hata": 6
  },
  "bolumler": [
   {
@@ -497,91 +500,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "bandirma7",
-   "kurum": "Bandırma Onyedi Eylül Üniversitesi",
-   "unvan": "Destek personeli – temizlik, badana-boya, fayans-karo",
-   "kisi": 7,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "2026 KPSS P94'te en az 60.",
-   "bas": "2026-11-30 09:00",
-   "bit": "2026-12-15 13:00",
-   "yer": "Kariyer Kapısı (e-Devlet)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.memurlar.net/ilan/87112/",
-   "kAd": "memurlar.net",
-   "sinav": "Sınav yok; KPSS sıralaması.",
-   "sartlar": [
-    "Lise mezunu olmak.",
-    "Vardiyalı çalışmaya uygun olmak; badana ve fayans kadrolarında mesleki belge."
-   ],
-   "not": "",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "degisim": [
-    {
-     "t": "2026-12-16",
-     "tip": "iptal",
-     "ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
-     "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-11.pdf"
-    }
-   ],
-   "iptal": true,
-   "kosul": {
-    "cinsiyet": "erkek",
-    "kanit": {
-     "cinsiyet": "2- Cinsiyeti erkek olmak."
-    }
-   },
-   "il": "Balıkesir"
-  },
-  {
-   "id": "meb-ags",
-   "kurum": "Millî Eğitim Bakanlığı",
-   "unvan": "Millî Eğitim Akademisi hazırlık eğitimi – öğretmen adayı",
-   "kisi": 15000,
-   "tur": "Öğretmen (MEB-AGS)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "AGS"
-     ],
-     "min": 50
-    }
-   ],
-   "puan": "2026 MEB-AGS'de başvurulan alan için en az 50 (KPSS puanı kullanılmıyor).",
-   "bas": "2026-12-09",
-   "bit": "2026-12-15 16:00",
-   "yer": "akademibasvuru.meb.gov.tr – e-Devlet bilgileriyle",
-   "basvuru": "https://akademibasvuru.meb.gov.tr",
-   "kaynak": "https://meb.gov.tr/hazirlik-egitimine-alinacak-15-bin-ogretmen-adayi-icin-alan-bazinda-kontenjan-dagilimi-belli-oldu/haber/42684/tr",
-   "kAd": "MEB duyurusu",
-   "sinav": "Asıl ve yedek listeler 17 Aralık 2026; akademide hazırlık eğitimi 22 Şubat 2027'de başlar.",
-   "sartlar": [
-    "65 öğretmenlik alanında kontenjan var; en büyük pay sınıf öğretmenliğinde (3.976).",
-    "Bu kontenjan doğrudan atama değil, akademiye kabul; atama hazırlık eğitiminden sonra."
-   ],
-   "not": "Öğretmen alımları artık KPSS ile değil MEB-AGS ile yapılıyor; KPSS ile ilgilenenler için bilgi amaçlı listede.",
-   "pl": "meb",
-   "sv": "AGS puanıyla",
-   "vurgu": {
-    "etiket": "Öğretmen adayları",
-    "baslik": "MEB Akademi: 15.000 öğretmen adayı",
-    "ek": "MEB-AGS 50+"
-   },
-   "kosul": {},
-   "il": ""
-  },
   {
    "id": "kgm14",
    "kurum": "Karayolları Genel Müdürlüğü",
@@ -7824,7 +7742,65 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-11.pdf",
+   "k2Ad": "Resmî Gazete"
+  },
+  {
+   "id": "m87386",
+   "kurum": "Çandır Belediyesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 1,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-02-01",
+   "bit": "2027-02-04",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "sözlü sınav 25/02/2027 tarihinde saat 14:30’da başlamak üzere Atatürk Mah.",
+   "sartlar": [
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "ehliyet": "B",
+    "kanit": {
+     "ehliyet": "BAŞVURU ÖZEL ŞARTLARI: a) İlan edilen pozisyonlar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu öğrenimle ilgili olarak 2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım…"
+    }
+   },
+   "il": "Yozgat",
+   "kaynak": "https://www.memurlar.net/ilan/87386/candir-belediyesi-1-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   },
   {
    "id": "m87352",
@@ -7873,7 +7849,9 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "ilg-2308476",
@@ -7977,7 +7955,9 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "rg-20261219-4-12",
