@@ -1,5 +1,5 @@
 // Sürümü scripts/surum.py ile güncelle.
-const VERSION = 'kpss-alimlari-v1.2.0';
+const VERSION = 'kpss-alimlari-v1.3.0';
 const FILES = [
   'index.html',
   'style.css',

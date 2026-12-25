@@ -161,7 +161,11 @@ def tara(ag, takip, durum, oto, simdi=None):
     oku = Okuyucu(ag.s).al
     for ad, tara_bir in KAYNAKLAR.items():
         once = bilgi.get(ad, {})
-        if not once or simdi - dt.datetime.fromisoformat(once["deneme"]) >= dt.timedelta(hours=3):
+        try:
+            bekle = simdi - dt.datetime.fromisoformat(once["deneme"]) < dt.timedelta(hours=3)
+        except (KeyError, TypeError, ValueError):
+            bekle = False
+        if not bekle:
             try:
                 yeni, detay = tara_bir(oku, simdi.date())
                 for x in yeni:
@@ -176,5 +180,5 @@ def tara(ag, takip, durum, oto, simdi=None):
                 hata = str(exc)[:90] if type(exc) is ValueError else type(exc).__name__
                 bilgi[ad] = dict(once, deneme=tarih, ok=False, hata=hata)
                 print(ad, "okunamadı", hata)
-        durum["kaynaklar"][ad] = bilgi[ad]["ok"]
+        durum["kaynaklar"][ad] = bool(bilgi[ad].get("ok"))
     durum["portallar"] = bilgi

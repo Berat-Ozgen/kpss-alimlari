@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 from pathlib import Path
 from urllib import robotparser
@@ -957,10 +958,10 @@ def memurlar_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict,
     return True
 
 
-def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
+def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict, gun=GUN) -> bool:
     ag = RGErisim(ag)
     ulasti, sayac = False, 0
-    for i in range(GUN + 1):
+    for i in range(gun + 1):
         if ag.vazgecti:
             break
         g = bugun() - dt.timedelta(days=i)
@@ -985,7 +986,6 @@ def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
             veri = ag.al(link, ikili=link.lower().endswith(".pdf"))
             if veri is None:
                 continue
-            gorulen["rg:" + kod] = bugun().isoformat()
             try:
                 if isinstance(veri, bytes):
                     metin = pdf_metin(veri)
@@ -1002,11 +1002,13 @@ def rg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict) -> bool:
             try:
                 if DUZ_METIN.search(t0):
                     dz = duzeltme_ayristir(rg_kurum(baslik), metin, link, g)
+                    gorulen["rg:" + kod] = bugun().isoformat()
                     dz["kurum"] = rg_kurum(baslik)
                     duyurular.append(dz)
                     log(f"  ~ duyuru ({dz['tip']}): {dz['kurum'][:90]}")
                     continue
                 k = rg_ayristir(kod, baslik, metin, g, link)
+                gorulen["rg:" + kod] = bugun().isoformat()
             except Exception as e:
                 log(f"  ! {kod} ayrıştırılamadı: {e}")
                 continue
@@ -1146,7 +1148,6 @@ def ilg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict, gun: in
             r = (d or {}).get("result") or {}
             if not r.get("content"):
                 continue
-            gorulen[anahtar_] = bugun().isoformat()
             yeni_sayi += 1
             url = ILG + (a.get("urlStr") or f"/ilan/{a['id']}")
             try:
@@ -1157,11 +1158,13 @@ def ilg_tara(ag, oto: dict, gorulen: dict, duyurular: list, durum: dict, gun: in
                     ilk = next((x.strip() for x in metin.split("\n") if x.strip()), "")
                     kurum = rg_kurum(ilk) if re.search(r"(ndan|nden|dan|den):?$", ilk) else _kurum_adi(a.get("advertiserName", ""))
                     dz = duzeltme_ayristir(kurum, metin, url, yayin)
+                    gorulen[anahtar_] = bugun().isoformat()
                     dz["kurum"] = kurum
                     duyurular.append(dz)
                     log(f"  ~ ilan.gov.tr duyuru ({dz['tip']}): {kurum[:90]}")
                     continue
                 k = ilg_ayristir(a, r["content"])
+                gorulen[anahtar_] = bugun().isoformat()
             except Exception as e:
                 log(f"  ! ilan.gov.tr {a.get('adNo')} ayrıştırılamadı: {e}")
                 continue
@@ -1463,6 +1466,51 @@ def birlestir(manuel: list, oto: list, durum: dict, dlar: dict = None, tam: dict
             "durum": durum, "bolumler": kosullar.liste(), "ilanlar": ilanlar}
 
 
+def tarama_gunu(son, ad):
+    """Kesintiden dönüşte, normal pencereyi en çok ilk tarama kadar genişlet."""
+    try:
+        ara = (bugun() - dt.date.fromisoformat(son[ad])).days
+    except (KeyError, ValueError, TypeError):
+        return GUN
+    return max(GUN, min(GUN_ILK, ara + 1))
+
+
+def resmi_tara(ad, tara, ag, oto, gorulen, duyurular, durum, gun):
+    # Hatalı yanıt başka bir kaynağın sonuçlarını veya 'görüldü' listesini bozmasın.
+    yeni, okunan, ekler, sayilar = {}, dict(gorulen), [], {"yeni": 0}
+    try:
+        if not tara(ag, yeni, okunan, ekler, sayilar, gun):
+            return False
+        for id_, x in yeni.items():
+            if x["id"] != id_ or not x["kurum"] or not x["unvan"] or not isinstance(x["req"], list):
+                raise ValueError("Geçersiz ilan")
+            bitis(x)
+    except Exception as exc:
+        ag.hata += 1
+        log(f"::warning::{ad} taranamadı ({type(exc).__name__})")
+        return False
+    oto.update(yeni)
+    gorulen.update(okunan)
+    duyurular.extend(ekler)
+    durum["yeni"] += sayilar["yeni"]
+    if sayilar.get("yeniIdler"):
+        durum.setdefault("yeniIdler", []).extend(sayilar["yeniIdler"])
+    return True
+
+
+def yaz(yol, metin):
+    # Okuyucular yarım yazılmış dosya görmesin.
+    f = tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=yol.parent, delete=False)
+    gecici = Path(f.name)
+    try:
+        with f:
+            f.write(metin)
+        gecici.chmod(0o644)
+        gecici.replace(yol)
+    finally:
+        gecici.unlink(missing_ok=True)
+
+
 def main():
     cevrimdisi = "--cevrimdisi" in sys.argv
     manuel = oku(MANUAL, {"ilanlar": []}).get("ilanlar", [])
@@ -1537,32 +1585,41 @@ def main():
             durum["memSonBasari"] = takip["memSonBasari"]
         if takip.get("memSonDogrudanHata"):
             durum["memSonDogrudanHata"] = takip["memSonDogrudanHata"]
-        durum["kaynaklar"]["memurlar.net"] = not takip.get("memHata")
+        durum["kaynaklar"]["memurlar.net"] = bool(takip.get("memSonBasari")) and not takip.get("memHata")
         if takip.get("memHata"):
             durum["not"] = "memurlar.net " + takip["memHata"]
-        global RG_SURE
-        if ilk:
-            RG_SURE = min(RG_SURE, 120)  # geniş tarama günü süreyi memurlar.net'e bırak
-        if ilk or sure_doldu(takip.get("sonRG", "")):
-            durum["kaynaklar"]["Resmî Gazete"] = rg_tara(ag, oto, gorulen, duyurular, durum)
-            takip["sonRG"] = dt.datetime.now(TZ).isoformat(timespec="minutes")
-        else:  # Resmî Gazete günde bir kez yayımlanır; birkaç saatte bir bakmak yeter
-            durum["kaynaklar"]["Resmî Gazete"] = (onceki.get("durum", {}).get("kaynaklar") or {}).get("Resmî Gazete", False)
-        if takip.get("ilgVer") != ILG_VER:   # ayrıştırıcı değişti: okunmuş ilanları yeniden oku
-            for a_ in [a_ for a_ in gorulen if a_.startswith("ilg:")]:
-                del gorulen[a_]
-            takip.pop("ilgIlk", None)
-        ilg_ilk = not takip.get("ilgIlk")
-        durum["kaynaklar"]["ilan.gov.tr"] = ilg_tara(ag, oto, gorulen, duyurular, durum, GUN_ILK if ilg_ilk else GUN)
-        if ilg_ilk and durum["kaynaklar"]["ilan.gov.tr"]:
-            takip["ilgIlk"], takip["ilgVer"] = bugun().isoformat(), ILG_VER
-        portallar.tara(ag, takip, durum, oto)
-        durum["ulasildi"] = any(v for k, v in durum["kaynaklar"].items() if k != "İŞKUR")
+        # Önbellekteki bir sonuç, bu turda gerçekten erişilmiş gibi görünmesin.
         son = takip.setdefault("erisim", {})
-        for k_, v_ in durum["kaynaklar"].items():
-            if v_ and k_ not in portallar.KAYNAKLAR and (k_ != "memurlar.net" or mem_tara):
-                son[k_] = bugun().isoformat()
+        saatler = dict(onceki.get("durum", {}).get("basariSaatleri", {}))
+        if takip.get("memSonBasari"):
+            saatler["memurlar.net"] = takip["memSonBasari"]["zaman"]
+            if mem_tara and not takip.get("memHata"):
+                son["memurlar.net"] = bugun().isoformat()
+        kaynak = durum["kaynaklar"]
+        rg, ilg = "Resmî Gazete", "ilan.gov.tr"
+        if takip.get("ilgVer") != ILG_VER:
+            gorulen = {k: v for k, v in gorulen.items() if not k.startswith("ilg:")}
+            takip.pop("ilgIlk", None)
+        gun = tarama_gunu(son, ilg) if takip.get("ilgIlk") else GUN_ILK
+        kaynak[ilg] = resmi_tara(ilg, ilg_tara, ag, oto, gorulen, duyurular, durum, gun)
+        if kaynak[ilg]:
+            takip.setdefault("ilgIlk", bugun().isoformat())
+            takip["ilgVer"] = ILG_VER
+            saatler[ilg] = dt.datetime.now(TZ).isoformat(timespec="minutes")
+            son[ilg] = saatler[ilg][:10]
+        if sure_doldu(takip.get("sonRG", "")):
+            kaynak[rg] = resmi_tara(rg, rg_tara, ag, oto, gorulen, duyurular, durum,
+                                    tarama_gunu(son, rg))
+            takip["sonRG"] = dt.datetime.now(TZ).isoformat(timespec="minutes")
+            if kaynak[rg]:
+                saatler[rg] = takip["sonRG"]
+                son[rg] = saatler[rg][:10]
+        else:
+            kaynak[rg] = (onceki.get("durum", {}).get("kaynaklar") or {}).get(rg, False)
+        portallar.tara(ag, takip, durum, oto)
+        durum["ulasildi"] = any(v for k, v in kaynak.items() if k != "İŞKUR")
         durum["sonErisim"] = dict(son)
+        durum["basariSaatleri"] = dict(saatler)
         durum["ocrSayfa"] = durum.get("ocrSayfa", 0) + ocr.sayfa
         hepsi = list(manuel) + list(oto.values())
         bagli = 0
@@ -1584,8 +1641,15 @@ def main():
 
     veri = birlestir(manuel, list(oto.values()), durum, dlar, takip.get("tam", {}),
                      None if cevrimdisi else onceki.get("ilanlar", []))
-    DATA.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
-    FEED.write_text(rss(veri), encoding="utf-8")
+    if not durum["ulasildi"] and not cevrimdisi and onceki.get("ilanlar"):
+        veri["guncelleme"] = onceki.get("guncelleme")
+        veri["ilanlar"] = onceki["ilanlar"]
+        durum.pop("yeniIdler", None)
+        durum["yeni"] = 0
+    if not veri["ilanlar"] and onceki.get("ilanlar") and not cevrimdisi:
+        raise RuntimeError("Boş sonuç yayımlanmadı. Son dolu liste korundu.")
+    icerik = json.dumps(veri, ensure_ascii=False, indent=1, allow_nan=False)
+    besleme = rss(veri)
 
     # Takip dosyasını temizle: listeden çıkmış ilanların kayıtlarını at
     sinir = bugun() - dt.timedelta(days=KAPANAN_SAKLA + 5)
@@ -1600,10 +1664,11 @@ def main():
         for f in OCR_DIR.glob("*.txt"):
             if f.stem not in acik_no:
                 f.unlink()
-    TAKIP.write_text(json.dumps(takip, ensure_ascii=False, indent=0), encoding="utf-8")
+    yaz(TAKIP, json.dumps(takip, ensure_ascii=False, indent=0))
     eski = (bugun() - dt.timedelta(days=120)).isoformat()
-    SEEN.write_text(json.dumps({k: v for k, v in gorulen.items() if v >= eski}, ensure_ascii=False, indent=0),
-                    encoding="utf-8")
+    yaz(SEEN, json.dumps({k: v for k, v in gorulen.items() if v >= eski}, ensure_ascii=False, indent=0))
+    yaz(FEED, besleme)
+    yaz(DATA, icerik)
     log(f"Bitti: {len(veri['ilanlar'])} ilan yazıldı, {durum['yeni']} yeni, "
         f"{durum.get('degisen', 0)} değişen, {durum.get('duyuru', 0)} duyuru bağlandı.")
 

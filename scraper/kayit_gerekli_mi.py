@@ -26,6 +26,8 @@ def main():
         return 1
     if not eski or eski.get("ilanlar") != yeni.get("ilanlar"):
         return 1
+    if eski.get("durum", {}).get("kaynaklar") != yeni.get("durum", {}).get("kaynaklar"):
+        return 1
     son = int(subprocess.run(["git", "log", "-1", "--format=%ct"], capture_output=True, text=True).stdout.strip() or 0)
     return 0 if time.time() - son < 3 * 3600 else 1
 

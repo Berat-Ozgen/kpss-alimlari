@@ -1,5 +1,9 @@
 # Sürüm geçmişi
 
+## v1.3.0 — 25 Aralık 2026
+
+- Resmî kaynakların kesintiden sonra eksik günleri taraması, kaynak bazında son başarılı kontrol ve GitHub gerektirmeyen yerel otomatik güncelleme eklendi.
+
 ## v1.2.0 — 23 Aralık 2026
 
 - Geçmiş taban puanlar ekranına yedi dönemlik ÖSYM arşivi, puan karşılaştırması, dönem grafiği ve CSV indirme eklendi.

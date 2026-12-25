@@ -2,7 +2,7 @@
 
 **Site:** https://berat-ozgen.github.io/kpss-alimlari/
 
-Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki resmî portallar bölümünde görünür. GitHub Actions taramayı çalıştırır ve GitHub Pages sonuçları yayımlar.
+Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki resmî portallar bölümünde görünür. Web sürümü için taramayı GitHub Actions, yayını GitHub Pages yapar. İlanlar için ChatGPT oturumu, ücretli API, kişisel erişim anahtarı veya açık bir bilgisayar gerekmez. GitHub kullanmadan kendi bilgisayarında çalıştırmak için aşağıdaki yerel sürümü kullanabilirsin.
 
 ## Profil eşleştirmesi
 
@@ -45,17 +45,17 @@ Simgeye dokununca tam ekran açılır. İnternet yokken son indirilen liste gör
 
 - İş akışı 20 dakikada bir çalışacak şekilde zamanlanmıştır. GitHub çalışmaları geciktirebilir. **Actions → İlanları güncelle → Run workflow** ile elle başlatılabilir.
 - `scraper/kpss_scraper.py` Memurlar.net [son ilan listesini](https://www.memurlar.net/son-dakika-ilanlar) okur, daha önce görmediği ilanları açar, metninde KPSS (ya da MEB-AGS) geçenleri ayıklar; kurum, kişi sayısı, son başvuru tarihi, puan türleri, asgari puan, öğrenim düzeyi, başvuru yeri ve sınav şeklini metinden çıkarır. Akademik kadrolar ve KPSS'siz işçi ilanları atlanır.
-- Memurlar.net’in son ilan listesi üç saatte bir ayrı bir ortamda kontrol edilir. Her taramada robots.txt okunur. Erişim reddedilirse yeni sonuç üretilmez. Listeden düşmüş ilanlar için tam kapsama garanti edilemez.
+- Memurlar.net erişim izni varsa doğrudan kontrol edilir. Dışarıdan bir tarama paketi gelmesi gerekmez. Her taramada robots.txt okunur. Erişim reddedilirse yeni sonuç üretilmez. Listeden düşmüş ilanlar için tam kapsama garanti edilemez.
 - Sonuç `data.json`'a yazılır ve site yeniden yayımlanır. Son başvuru tarihinin üzerinden 10 gün geçen ilanlar listeden düşer.
 
 ## Memurlar.net aktarımı
 
-GitHub sunucusunda doğrudan erişim reddedildiği için zamanlanmış görev, erişim izni bulunan ortamda `python scraper/memurlar_aktar.py` çalıştırır. Python bağımlılıkları `scraper/requirements.txt` dosyasındadır. Türkçe tablo okuma için Tesseract ve Türkçe dil verisi kullanılabilir.
+GitHub sunucusundan erişim reddedilebilir. İsteğe bağlı ek kaynak olarak erişime izin verilen bir ortamdaki ayrı görev `python scraper/memurlar_aktar.py` çalıştırır. Python bağımlılıkları `scraper/requirements.txt` dosyasındadır. Türkçe tablo okuma için Tesseract ve Türkçe dil verisi kullanılabilir.
 
 Görev yalnızca `scraper/memurlar_son.json` dosyasını günceller. Dosyada tarama zamanı, bağlantı sayısı, yeni veya değişen kayıtlar ve takip bilgileri bulunur. Ham sayfa veya oturum bilgisi kaydedilmez. GitHub Actions yeni veriyi bir kez işler ve resmî kaynaklarla birleştirir. Aynı veri yeniden işlenirse son erişim zamanı ilerlemez.
 
 - `data.json` içindeki `durum.memSonBasari` son başarılı taramayı, `memSonDogrudanHata` önceki doğrudan erişim sorununu, `kontrolHata` ise tekrar okunamayan sayfaların sayısını gösterir.
-- Altı saat boyunca yeni sonuç gelmezse bir sonraki iş akışı doğrudan erişimi dener. Bu da başarısız olursa kaynak uyarısı yeniden görünür. Diğer iki kaynak çalışmayı sürdürür.
+- Altı saat boyunca yeni sonuç gelmezse bir sonraki iş akışı doğrudan erişimi dener. Bu da başarısız olursa kaynak uyarısı yeniden görünür. Resmî kaynaklar kendi takvimlerinde taranır. Yalnız Memurlar.net’te bulunan ilanlar erişim yokken eksik kalabilir.
 - Yayım öncesi denetim için `python scraper/test_aktar.py` çalıştırılabilir.
 
 ## Elle ilan ekleme ya da düzeltme
@@ -85,14 +85,25 @@ Otomatik toplanan ilanlar **"Otomatik eklendi"** etiketiyle görünür; metinden
 - **Kaynak uyarısı** durumunda Actions içinde “İlanları topla” adımını incele. Memurlar.net hata nedeni ve son başarılı tarih data.json dosyasında görülebilir.
 - **Otomatik çalışma durdu:** GitHub, 60 gün hiç değişiklik olmayan herkese açık depolarda zamanlanmış çalışmaları kapatabilir. Normalde bot her gün kayıt yaptığı için bu olmaz. Olursa **Actions** sekmesinde **Enable workflow** düğmesine bas.
 
-## Kendi bilgisayarında çalıştırma (isteğe bağlı)
+## GitHub olmadan yerel kullanım
 
+[Uygulamayı ZIP olarak indir](https://github.com/Berat-Ozgen/kpss-alimlari/archive/refs/heads/main.zip) ve yazma iznin olan bir klasöre çıkar. Klasörü başka bir bilgisayara da kopyalayabilirsin. Python 3.12 önerilir. İlk kurulumda bağımlılıkları indirmek ve güncel ilanları almak için internet gerekir.
+
+**Windows** üzerinde Python kuruluysa `Baslat.cmd` dosyasına çift tıkla. İlk açılışta uygulamaya özel bir Python ortamı hazırlanır. Sonraki açılışlarda mevcut ortam kullanılır.
+
+**macOS veya Linux** üzerinde proje klasöründe ilk iki komutu bir kez çalıştır. Son satır uygulamayı başlatır.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scraper/requirements.txt
+.venv/bin/python baslat.py
 ```
-pip install -r scraper/requirements.txt
-python scraper/kpss_scraper.py          # ilanları topla, data.json'ı güncelle
-python scraper/test_ayristirma.py       # ayrıştırıcı testleri
-python -m http.server 8000              # sonra tarayıcıda http://localhost:8000
-```
+
+- [Yerel uygulama](http://127.0.0.1:8765/) otomatik açılır. Yalnız bu bilgisayardan erişilebilir. Durdurmak için terminalde Ctrl+C kullan.
+- Program açık kaldığı sürece açılışta ve yaklaşık 20 dakikada bir kontrol yapılır. Uzun süren taramalar üst üste binmez. Resmî Gazete ve ek portallar yaklaşık üç saatte bir kontrol edilir. Memurlar.net erişim kurallarına ve bekleme sürelerine uyar.
+- Yerel sürüm ilk açılışta depodaki listeyi ve takip verisini kopyalar. Sonraki sonuçları sadece `.yerel` altında saklar. GitHub’a yüklemez, mesaj göndermez, dış tarama paketi beklemez. İnternet yokken kayıtlı listeyi açabilirsin. Web ve yerel sürümdeki profil ve favoriler ayrı saklanır.
+- Kesinti sonrasında ilan.gov.tr ile Resmî Gazete için arama aralığı son başarılı erişime göre en fazla 30 güne kadar genişler. Sayfa sınırları ve kaynak kesintileri nedeniyle eksiksiz tarama garanti edilmez. Açılır kaynak bölümünde son başarılı kontrolleri görebilirsin.
+- Bu otomatik işlem ilanları kapsar. Uygulama kodu ve geçmiş taban puan arşivi yeni sürümle değişir.
 
 ## Sınırlamalar
 

@@ -368,7 +368,28 @@ function detailBody(x) {
 </div>`;
 }
 function renderPortals() {
-  const info = META.durum?.portallar || {};
+  const status = META.durum || {};
+  const info = status.portallar || {};
+  const stamp = (s) => (s ? fy(s.slice(0, 16).replace('T', ' ')) : '');
+  const sources = status.kaynaklar || {};
+  const count = Object.values(sources).filter(Boolean).length;
+  const total = Object.keys(sources).length;
+  $('sourceSummary').textContent = total
+    ? 'Kaynaklar · ' + count + '/' + total + ' okundu'
+    : 'Kaynak durumları';
+  for (const [name, id] of [
+    ['ilan.gov.tr', 'ilgInfo'],
+    ['Resmî Gazete', 'rgInfo'],
+    ['memurlar.net', 'memInfo'],
+  ]) {
+    const last = status.basariSaatleri?.[name] ||
+      (name === 'memurlar.net' && status.memSonBasari?.zaman) || status.sonErisim?.[name];
+    const date = stamp(last);
+    $(id).textContent = [
+      sources[name] === false ? 'Erişilemedi' : sources[name] ? 'Okundu' : 'Bekleniyor',
+      date && (sources[name] ? date : 'Son kayıt ' + date),
+    ].filter(Boolean).join(' · ');
+  }
   const iskur = info['İŞKUR'];
   const cities = Object.entries(iskur?.iller || {}).sort(([a], [b]) => a.localeCompare(b, 'tr'));
   for (const [name, id] of [
@@ -377,7 +398,7 @@ function renderPortals() {
     ['İŞKUR', 'iskurInfo'],
   ]) {
     const item = info[name];
-    const date = item?.basari?.slice(0, 16).replace('T', ' ');
+    const date = stamp(item?.basari);
     const label =
       name === 'İŞKUR'
         ? cities.length + ' ilde ilan'
@@ -1135,11 +1156,16 @@ $('refresh').onclick = () => load(true);
 function resume() {
   if (document.hidden) return;
   if (D.length) tick();
-  if (Date.now() - lastLoaded > 20 * 60000) load();
+  if (Date.now() - lastLoaded >= 20 * 60000) {
+    load();
+    if ('serviceWorker' in navigator)
+      navigator.serviceWorker.getRegistration().then((reg) => reg?.update()).catch(() => {});
+  }
 }
 document.addEventListener('visibilitychange', resume);
 window.addEventListener('online', () => load());
 setInterval(resume, 60000);
 if (location.hash === '#puanlar') route();
 load();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(console.warn);
+if ('serviceWorker' in navigator)
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(console.warn);
