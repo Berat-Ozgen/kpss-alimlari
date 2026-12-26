@@ -1,71 +1,12 @@
 {
  "surum": 1,
- "zaman": "2026-12-26T02:52:45+03:00",
+ "zaman": "2026-12-26T05:49:53+03:00",
  "baglanti": 50,
- "oto": {
-  "m87386": {
-   "id": "m87386",
-   "kurum": "Çandır Belediyesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 1,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2027-02-01",
-   "bit": "2027-02-04",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "sözlü sınav 25/02/2027 tarihinde saat 14:30’da başlamak üzere Atatürk Mah.",
-   "sartlar": [
-    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
-    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
-    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "ehliyet": "B",
-    "kanit": {
-     "ehliyet": "BAŞVURU ÖZEL ŞARTLARI: a) İlan edilen pozisyonlar için, mezun olunan okul itibarıyla öğrenim şartını taşımak ve bu öğrenimle ilgili olarak 2026 yılı Kamu Personel Seçme Sınavından (KPSS) alım…"
-    }
-   },
-   "il": "Yozgat",
-   "kaynak": "https://www.memurlar.net/ilan/87386/candir-belediyesi-1-sozlesmeli-personel-alacak.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  }
- },
- "gorulen": {
-  "87386": "2026-12-26"
- },
+ "oto": {},
+ "gorulen": {},
  "duyurular": [],
  "d": {},
- "ocr": 1,
+ "ocr": 0,
  "h": {
   "m87236": {
    "p": "e17efba0d246",
@@ -77,7 +18,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-26T02:53+03:00"
+   "k": "2026-12-26T05:50+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -88,7 +29,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-26T02:53+03:00"
+   "k": "2026-12-26T05:50+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -99,32 +40,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-26T02:53+03:00"
-  },
-  "m87272": {
-   "p": "9483243641cd",
-   "ds": [
-    "2008-12-31",
-    "2021-12-17",
-    "2026-12-17",
-    "2027-01-04",
-    "2027-01-06",
-    "2027-01-12",
-    "2027-01-20",
-    "2027-01-29"
-   ],
-   "k": "2026-12-26T02:53+03:00"
-  },
-  "m87271": {
-   "p": "03fb9e0c64e9",
-   "ds": [
-    "1992-01-01",
-    "2027-03-01",
-    "2027-03-12",
-    "2027-04-03",
-    "2027-04-04"
-   ],
-   "k": "2026-12-26T02:53+03:00"
+   "k": "2026-12-26T05:50+03:00"
   },
   "m87270": {
    "p": "002396617437",
@@ -135,7 +51,7 @@
     "2027-03-20",
     "2027-04-03"
    ],
-   "k": "2026-12-26T02:53+03:00"
+   "k": "2026-12-26T05:50+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -149,7 +65,40 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-26T02:53+03:00"
+   "k": "2026-12-26T05:50+03:00"
+  },
+  "m87353": {
+   "p": "827a238b3a13",
+   "ds": [
+    "1983-10-13",
+    "2027-02-01",
+    "2027-02-03",
+    "2027-02-10",
+    "2027-02-16"
+   ],
+   "k": "2026-12-26T05:50+03:00"
+  },
+  "m87352": {
+   "p": "5283c19b31d1",
+   "ds": [
+    "1983-10-13",
+    "2027-02-01",
+    "2027-02-05",
+    "2027-03-01",
+    "2027-03-03"
+   ],
+   "k": "2026-12-26T05:50+03:00"
+  },
+  "m87386": {
+   "p": "9631f279a246",
+   "ds": [
+    "1983-10-13",
+    "2027-02-01",
+    "2027-02-04",
+    "2027-02-15",
+    "2027-02-25"
+   ],
+   "k": "2026-12-26T05:50+03:00"
   }
  },
  "tam": {},
