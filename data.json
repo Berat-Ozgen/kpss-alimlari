@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-26 02:55",
+ "guncelleme": "2026-12-26 05:51",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-26 02:54",
+  "tarih": "2026-12-26 05:51",
   "ulasildi": true,
-  "yeni": 4,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -13,19 +13,16 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
-  "yeniIdler": [
-   "m87386"
-  ],
   "baglanti": 50,
-  "kontrol": 7,
+  "kontrol": 8,
   "kontrolHata": 6,
   "degisen": 0,
-  "ocrSayfa": 1,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-26T02:52:45+03:00",
+   "zaman": "2026-12-26T05:49:53+03:00",
    "baglanti": 50,
-   "alinan": 1,
+   "alinan": 0,
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
@@ -109,8 +106,8 @@
    "İŞKUR": "2026-12-26"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-26T02:52:45+03:00",
-   "ilan.gov.tr": "2026-12-26T02:54+03:00",
+   "memurlar.net": "2026-12-26T05:49:53+03:00",
+   "ilan.gov.tr": "2026-12-26T05:51+03:00",
    "Resmî Gazete": "2026-12-26T02:55+03:00"
   },
   "duyuru": 0,
