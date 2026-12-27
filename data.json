@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-28 00:07",
+ "guncelleme": "2026-12-28 02:56",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-28 00:03",
+  "tarih": "2026-12-28 02:56",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 4,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -13,17 +13,24 @@
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
+  "yeniIdler": [
+   "m87391",
+   "m87388",
+   "m87396"
+  ],
+  "baglanti": 50,
+  "kontrol": 5,
+  "kontrolHata": 6,
+  "degisen": 0,
+  "ocrSayfa": 10,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-27T23:52:50+03:00",
+   "zaman": "2026-12-28T02:54:27+03:00",
    "baglanti": 50,
-   "alinan": 0,
-   "kontrolHata": 8
+   "alinan": 4,
+   "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
-  "yeniIdler": [
-   "rg-20261228-4-4"
-  ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
@@ -97,21 +104,20 @@
    }
   },
   "sonErisim": {
-   "memurlar.net": "2026-12-27",
+   "memurlar.net": "2026-12-28",
    "Resmî Gazete": "2026-12-28",
    "ilan.gov.tr": "2026-12-28",
    "ÖSYM": "2026-12-28",
    "İŞKUR": "2026-12-28"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-27T23:52:50+03:00",
-   "ilan.gov.tr": "2026-12-28T00:03+03:00",
+   "memurlar.net": "2026-12-28T02:54:27+03:00",
+   "ilan.gov.tr": "2026-12-28T02:56+03:00",
    "Resmî Gazete": "2026-12-28T00:07+03:00"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-28",
-  "hata": 0
+  "hata": 6
  },
  "bolumler": [
   {
@@ -6535,10 +6541,10 @@
    ]
   },
   {
-   "id": "rg-20261228-4-4",
+   "id": "m87387",
    "kurum": "Hakkari Üniversitesi",
-   "unvan": "Sözleşmeli personel",
-   "kisi": null,
+   "unvan": "Sözleşmeli Canlı Model",
+   "kisi": 1,
    "tur": "Sözleşmeli (4/B)",
    "req": [
     {
@@ -6563,16 +6569,79 @@
    "basvuru": "https://www.turkiye.gov.tr",
    "sinav": "Sözlü sınav",
    "sartlar": [
-    "5) Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince, sözleşme yapmaya hak"
+    "5) Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince, sözleşme yapmaya hak kazanan adaylar hakkında yapılacak olan arşiv araştıması sonucu olumlu olmak."
    ],
    "pl": "edevlet",
    "sv": "Sözlü sınav",
    "kosul": {},
    "il": "Hakkari",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-4.pdf",
-   "kAd": "Resmî Gazete",
+   "kaynak": "https://www.memurlar.net/ilan/87387/hakkari-universitesi-1-sozlesmeli-canli-model-alacak.html",
+   "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "ver": 5,
+   "ocr": true,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-4.pdf",
+   "k2Ad": "Resmî Gazete"
+  },
+  {
+   "id": "m87391",
+   "kurum": "Uşak Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 15,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 70 puan.",
+   "bas": "2026-12-28",
+   "bit": "2027-01-11",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "3- 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırmasının olumlu sonuçlanmış olması."
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "bolum": [
+     "Tıbbi Görüntüleme Teknikleri",
+     "Bilgisayar Teknolojisi"
+    ],
+    "bolumAcik": true,
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "-yiiksek6gretim kurumlarimin radyoloji, tibbi goriintiileme teknikleri 6n lisans programindan mezun olmak."
+    }
+   },
+   "il": "Uşak",
+   "kaynak": "https://www.memurlar.net/ilan/87391/usak-universitesi-15-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   },
   {
    "id": "ilg-2316148",
@@ -6694,6 +6763,58 @@
    "ver": 5
   },
   {
+   "id": "m87388",
+   "kurum": "Strateji ve Bütçe Başkanlığı",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 38,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P1",
+      "P4",
+      "P12",
+      "P14",
+      "P19",
+      "P29",
+      "P34"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P1, P4, P12, P14, P19, P29, P34; taban puan ilan metninde.",
+   "bas": "2026-12-28",
+   "bit": "2027-01-11 18:00",
+   "yer": "Şahsen – adres ilan metninde",
+   "basvuru": null,
+   "sinav": "Sınava katılmaya hak kazandığı tespit edilen adayların listesi 19/01/2027 tarihinden itibaren",
+   "sartlar": [
+    "kimlik numarası yazılı kimlik kartı / nüfus cüzdanı, sürücü belgesi veya pasaport) bulundurmaları gerekmektedir.",
+    "Sözlü sınavda başarılı sayılmak için, Sınav Komisyonu Başkan ve Üyelerinin 100 tam puan üzerinden verdikleri puanların aritmetik ortalamasının en az 70 olması şarttır."
+   ],
+   "pl": "sahsen",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "bolum": [
+     "Hukuk",
+     "Maliye",
+     "Sosyoloji"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "Asıl listedeki adaylardan müracaat etmeyenler veya hukuki nedenlerle ataması yapılamayanlar olduğu takdirde, gerekli görülürse bu kadrolara aynı öğrenim dalına ilişkin yedek listedeki adaylardan başarı puanı sırasına göre atama yapılabilir."
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87388/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
    "id": "m87174",
    "kurum": "İstanbul Zeytinburnu Belediyesi",
    "unvan": "Zabıta Memuru",
@@ -6785,6 +6906,68 @@
      "link": "https://www.memurlar.net/ilan/87174/"
     }
    ]
+  },
+  {
+   "id": "m87396",
+   "kurum": "Gebze Teknik Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": 6,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+   "bas": "2026-12-28",
+   "bit": "2027-01-13",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların “(Ek fıkra: RG-7/7/2022-31889-CK-2022/310/1 md.) Yükseköğretim Kurulunca Araştırma Üniversitesi olarak belirlenen yükseköğretim kurumlarının Cumhurbaşkanlığınca…",
+   "sartlar": [
+    "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yapılacak olan arşiv araştırması sonucu olumlu olmak,",
+    ") ve Kariyer Kapısı internet adresinden öğrenebilecek olup sözlü sınavda kimlik tespitinde kullanılmak üzere adayların kimlik kartı veya sürücü belgesi veya pasaport belgesini yanlarında bulundurmaları gerekmektedir."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "İktisat",
+     "Siyaset Bilimi",
+     "Maliye"
+    ],
+    "bolumKismi": true,
+    "cinsiyet": "erkek",
+    "cinsiyetKismi": true,
+    "kanit": {
+     "bolum": "universitelerin uluslararasi [liskiler, siyaset bilimi, siyaset bilimi ve uluslararasi iliskiler, siyaset bilimi ve kamu yonetimi, kamu y6netimi, iktisat, ekonomi, ısletme, maliye veya calisma ekonomisi ve endiistri ıliskileri lisans programlarindan herhangi birinden mezun olmak,"
+    }
+   },
+   "il": "Kocaeli",
+   "kaynak": "https://www.memurlar.net/ilan/87396/gebze-teknik-universitesi-6-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   },
   {
    "id": "m87159",
