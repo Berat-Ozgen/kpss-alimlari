@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-27 11:57",
+ "guncelleme": "2026-12-27 14:50",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-27 11:56",
+  "tarih": "2026-12-27 14:50",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -20,7 +20,7 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-27T11:55:10+03:00",
+   "zaman": "2026-12-27T14:49:15+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
@@ -106,8 +106,8 @@
    "İŞKUR": "2026-12-27"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-27T11:55:10+03:00",
-   "ilan.gov.tr": "2026-12-27T11:56+03:00",
+   "memurlar.net": "2026-12-27T14:49:15+03:00",
+   "ilan.gov.tr": "2026-12-27T14:50+03:00",
    "Resmî Gazete": "2026-12-27T11:56+03:00"
   },
   "duyuru": 0,
