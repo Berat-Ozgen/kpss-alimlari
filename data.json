@@ -1,23 +1,18 @@
 {
- "guncelleme": "2026-12-27 23:54",
+ "guncelleme": "2026-12-28 00:07",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-27 23:54",
+  "tarih": "2026-12-28 00:03",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
    "Resmî Gazete": true,
-   "ÖSYM": false,
+   "ÖSYM": true,
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
-  "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 8,
-  "degisen": 0,
-  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-27T23:52:50+03:00",
@@ -26,13 +21,15 @@
    "kontrolHata": 8
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [
+   "rg-20261228-4-4"
+  ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-27T20:55+03:00",
-    "basari": "2026-12-27T11:56+03:00",
-    "ok": false,
-    "hata": "HTTP 302"
+    "deneme": "2026-12-28T00:07+03:00",
+    "basari": "2026-12-28T00:07+03:00",
+    "ok": true
    },
    "İŞKUR": {
     "iller": {
@@ -42,7 +39,7 @@
      },
      "Ankara": {
       "kod": "ankara",
-      "adet": 15
+      "adet": 14
      },
      "Antalya": {
       "kod": "antalya",
@@ -89,31 +86,32 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-27T20:55+03:00",
-    "basari": "2026-12-27T20:55+03:00",
+    "deneme": "2026-12-28T00:07+03:00",
+    "basari": "2026-12-28T00:07+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-27T20:55+03:00",
+    "deneme": "2026-12-28T00:07+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    }
   },
   "sonErisim": {
    "memurlar.net": "2026-12-27",
-   "Resmî Gazete": "2026-12-27",
-   "ilan.gov.tr": "2026-12-27",
-   "ÖSYM": "2026-12-27",
-   "İŞKUR": "2026-12-27"
+   "Resmî Gazete": "2026-12-28",
+   "ilan.gov.tr": "2026-12-28",
+   "ÖSYM": "2026-12-28",
+   "İŞKUR": "2026-12-28"
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-27T23:52:50+03:00",
-   "ilan.gov.tr": "2026-12-27T23:54+03:00",
-   "Resmî Gazete": "2026-12-27T20:55+03:00"
+   "ilan.gov.tr": "2026-12-28T00:03+03:00",
+   "Resmî Gazete": "2026-12-28T00:07+03:00"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
-  "sonYeni": "2026-12-27",
-  "hata": 8
+  "sonYeni": "2026-12-28",
+  "hata": 0
  },
  "bolumler": [
   {
@@ -498,209 +496,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "kgm14",
-   "kurum": "Karayolları Genel Müdürlüğü",
-   "unvan": "Sözleşmeli mühendis, tekniker ve büro personeli",
-   "kisi": 14,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 70
-    }
-   ],
-   "puan": "2026 KPSS (B): lisans P3, önlisans P93; en az 70.",
-   "bas": "2026-12-03",
-   "bit": "2026-12-17",
-   "yer": "Yalnızca Kariyer Kapısı; şahsen ve posta kabul edilmez",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.memurlar.net/ilan/87150/karayollari-genel-mudurlugu-14-sozlesmeli-personel-alacak.html",
-   "kAd": "memurlar.net",
-   "sinav": "Yazılı ya da sözlü sınav yok; KPSS sıralaması. Sonuçlar Kariyer Kapısı ve kgm.gov.tr'de.",
-   "sartlar": [
-    "Merkez ve taşra teşkilatında görev.",
-    "Unvana göre ilgili lisans ya da önlisans bölümünden mezun olmak."
-   ],
-   "not": "",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {
-    "bolum": [
-     "Elektrik-Elektronik Mühendisliği",
-     "Elektronik ve Haberleşme Mühendisliği",
-     "İnşaat Mühendisliği",
-     "Harita Mühendisliği",
-     "Makine Mühendisliği",
-     "Metalurji ve Malzeme Mühendisliği",
-     "İnşaat Teknolojisi",
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Maliye",
-     "Çalışma Ekonomisi",
-     "Bankacılık ve Finans",
-     "Muhasebe ve Finans",
-     "İletişim",
-     "Matematik",
-     "İstatistik",
-     "Bilgisayar Teknolojisi",
-     "Muhasebe ve Vergi Uygulamaları",
-     "Pazarlama"
-    ],
-    "bolumKismi": true,
-    "ehliyet": "B",
-    "kanit": {
-     "bolum": "elektrik mühendisliği, elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, mikroelektronik mühendisliği, elektronik ve haberleşme mühendisliği, haberleşme mühendisliği, telekomünikasyon mühendisliği lisans programlarının herhangi",
-     "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak"
-    }
-   },
-   "kadrolar": [
-    {
-     "ad": "Elektrik Elektronik Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "Elektrik-Elektronik Mühendisliği",
-       "Elektronik ve Haberleşme Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "elektrik mühendisliği, elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektronik mühendisliği, mikroelektronik mühendisliği, elektronik ve haberleşme mühendisliği, haberleşme mühendisliği, telekomünikasyon mühendisliği lisans programlarının herhangi"
-      }
-     },
-     "kisi": 2,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "İnşaat Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "İnşaat Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "İnşaat Mühendisliği lisans programından mezun olmak."
-      }
-     },
-     "kisi": 4,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "Harita Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "Harita Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "Geomatik Mühendisliği lisans programlarının herhangi birinden mezun olmak."
-      }
-     },
-     "kisi": 2,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "Makine Mühendisi",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "Makine Mühendisliği",
-       "Metalurji ve Malzeme Mühendisliği"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "makine mühendisliği, makine ve imalat mühendisliği, makine ve üretim mühendisliği, makine ve malzeme mühendisliği lisans programlarının birinden mezun olmak."
-      }
-     },
-     "kisi": 1,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "İnşaat Teknikeri",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "İnşaat Teknolojisi"
-      ],
-      "kanit": {
-       "ehliyet": "B Sınıfı sürücü belgesine sahip olmak.",
-       "bolum": "nitelik ve özel şartlar: inşaat, inşaat teknikerliği, inşaat teknolojisi, beton teknolojisi veya hazır beton teknolojisi ön lisans programlarının herhangi birinden mezun olmak."
-      }
-     },
-     "kisi": 1,
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 70
-    },
-    {
-     "ad": "Büro Personeli (Lisans Mezunu)",
-     "kosul": {
-      "ehliyet": "B",
-      "bolum": [
-       "İktisat",
-       "İşletme",
-       "Kamu Yönetimi",
-       "Siyaset Bilimi",
-       "Uluslararası İlişkiler",
-       "Maliye",
-       "Çalışma Ekonomisi",
-       "Bankacılık ve Finans",
-       "Muhasebe ve Finans",
-       "İletişim",
-       "Matematik",
-       "İstatistik",
-       "Bilgisayar Teknolojisi",
-       "Muhasebe ve Vergi Uygulamaları",
-       "Pazarlama"
-      ],
-      "kanit": {
-       "ehliyet": "2) İnşaat teknikeri pozisyonları için B sınıfı sürücü belgesine sahip olmak",
-       "bolum": "nitelik ve özel şartlar: ekonomi, iktisat, iş idaresi ve iktisat ekonomi ve idari bilimler, ekonomi-yönetim bilimleri, ekonomi politik ve toplum felsefesi, uluslararası ekonomi, çalışma ekonomisi ve endüstri ilişkileri veya çalışma ekonomisi, işletme, işletmecilik, işletme-maliye, iş idaresi,…"
-      }
-     },
-     "kisi": 4,
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    }
-   ],
-   "il": ""
-  },
   {
    "id": "hsk8",
    "kurum": "Hâkimler ve Savcılar Kurulu",
@@ -6738,6 +6533,46 @@
      "kisi": 1
     }
    ]
+  },
+  {
+   "id": "rg-20261228-4-4",
+   "kurum": "Hakkari Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": null,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2026-12-28",
+   "bit": "2027-01-11",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "5) Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince, sözleşme yapmaya hak"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {},
+   "il": "Hakkari",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261228-4-4.pdf",
+   "kAd": "Resmî Gazete",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true
   },
   {
    "id": "ilg-2316148",
