@@ -1,233 +1,12 @@
 {
  "surum": 1,
- "zaman": "2026-12-28T02:54:27+03:00",
+ "zaman": "2026-12-28T05:50:50+03:00",
  "baglanti": 50,
- "oto": {
-  "m87396": {
-   "id": "m87396",
-   "kurum": "Gebze Teknik Üniversitesi",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 6,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
-   "bas": "2026-12-28",
-   "bit": "2027-01-13",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların “(Ek fıkra: RG-7/7/2022-31889-CK-2022/310/1 md.) Yükseköğretim Kurulunca Araştırma Üniversitesi olarak belirlenen yükseköğretim kurumlarının Cumhurbaşkanlığınca…",
-   "sartlar": [
-    "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yapılacak olan arşiv araştırması sonucu olumlu olmak,",
-    ") ve Kariyer Kapısı internet adresinden öğrenebilecek olup sözlü sınavda kimlik tespitinde kullanılmak üzere adayların kimlik kartı veya sürücü belgesi veya pasaport belgesini yanlarında bulundurmaları gerekmektedir."
-   ],
-   "pl": "kk",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "İktisat",
-     "Siyaset Bilimi",
-     "Maliye"
-    ],
-    "bolumKismi": true,
-    "cinsiyet": "erkek",
-    "cinsiyetKismi": true,
-    "kanit": {
-     "bolum": "universitelerin uluslararasi [liskiler, siyaset bilimi, siyaset bilimi ve uluslararasi iliskiler, siyaset bilimi ve kamu yonetimi, kamu y6netimi, iktisat, ekonomi, ısletme, maliye veya calisma ekonomisi ve endiistri ıliskileri lisans programlarindan herhangi birinden mezun olmak,"
-    }
-   },
-   "il": "Kocaeli",
-   "kaynak": "https://www.memurlar.net/ilan/87396/gebze-teknik-universitesi-6-sozlesmeli-personel-alacak.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87391": {
-   "id": "m87391",
-   "kurum": "Uşak Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 15,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 70
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 70
-    }
-   ],
-   "puan": "Puan türü: P3, P93, P94; en az 70 puan.",
-   "bas": "2026-12-28",
-   "bit": "2027-01-11",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sınavsız",
-   "sartlar": [
-    "3- 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırmasının olumlu sonuçlanmış olması."
-   ],
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {
-    "bolum": [
-     "Tıbbi Görüntüleme Teknikleri",
-     "Bilgisayar Teknolojisi"
-    ],
-    "bolumAcik": true,
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "-yiiksek6gretim kurumlarimin radyoloji, tibbi goriintiileme teknikleri 6n lisans programindan mezun olmak."
-    }
-   },
-   "il": "Uşak",
-   "kaynak": "https://www.memurlar.net/ilan/87391/usak-universitesi-15-sozlesmeli-personel-alacak.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87388": {
-   "id": "m87388",
-   "kurum": "Strateji ve Bütçe Başkanlığı",
-   "unvan": "Uzman Yardımcısı",
-   "kisi": 38,
-   "tur": "Uzman / müfettiş yardımcısı",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P1",
-      "P4",
-      "P12",
-      "P14",
-      "P19",
-      "P29",
-      "P34"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü: P1, P4, P12, P14, P19, P29, P34; taban puan ilan metninde.",
-   "bas": "2026-12-28",
-   "bit": "2027-01-11 18:00",
-   "yer": "Şahsen – adres ilan metninde",
-   "basvuru": null,
-   "sinav": "Sınava katılmaya hak kazandığı tespit edilen adayların listesi 19/01/2027 tarihinden itibaren",
-   "sartlar": [
-    "kimlik numarası yazılı kimlik kartı / nüfus cüzdanı, sürücü belgesi veya pasaport) bulundurmaları gerekmektedir.",
-    "Sözlü sınavda başarılı sayılmak için, Sınav Komisyonu Başkan ve Üyelerinin 100 tam puan üzerinden verdikleri puanların aritmetik ortalamasının en az 70 olması şarttır."
-   ],
-   "pl": "sahsen",
-   "sv": "Yazılı + sözlü",
-   "kosul": {
-    "bolum": [
-     "Hukuk",
-     "Maliye",
-     "Sosyoloji"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "Asıl listedeki adaylardan müracaat etmeyenler veya hukuki nedenlerle ataması yapılamayanlar olduğu takdirde, gerekli görülürse bu kadrolara aynı öğrenim dalına ilişkin yedek listedeki adaylardan başarı puanı sırasına göre atama yapılabilir."
-    }
-   },
-   "il": "Ankara",
-   "kaynak": "https://www.memurlar.net/ilan/87388/strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87387": {
-   "id": "m87387",
-   "kurum": "Hakkari Üniversitesi",
-   "unvan": "Sözleşmeli Canlı Model",
-   "kisi": 1,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-12-28",
-   "bit": "2027-01-11",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "5) Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince, sözleşme yapmaya hak kazanan adaylar hakkında yapılacak olan arşiv araştıması sonucu olumlu olmak."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {},
-   "il": "Hakkari",
-   "kaynak": "https://www.memurlar.net/ilan/87387/hakkari-universitesi-1-sozlesmeli-canli-model-alacak.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  }
- },
- "gorulen": {
-  "87396": "2026-12-28",
-  "87391": "2026-12-28",
-  "87388": "2026-12-28",
-  "87387": "2026-12-28"
- },
+ "oto": {},
+ "gorulen": {},
  "duyurular": [],
  "d": {},
- "ocr": 10,
+ "ocr": 0,
  "h": {
   "m87236": {
    "p": "e17efba0d246",
@@ -239,7 +18,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-28T02:55+03:00"
+   "k": "2026-12-28T05:50+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -250,7 +29,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-28T02:55+03:00"
+   "k": "2026-12-28T05:51+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -261,7 +40,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-28T02:55+03:00"
+   "k": "2026-12-28T05:51+03:00"
   },
   "m87270": {
    "p": "002396617437",
@@ -272,7 +51,7 @@
     "2027-03-20",
     "2027-04-03"
    ],
-   "k": "2026-12-28T02:55+03:00"
+   "k": "2026-12-28T05:51+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -286,7 +65,35 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-28T02:55+03:00"
+   "k": "2026-12-28T05:51+03:00"
+  },
+  "m87396": {
+   "p": "eca9f6564fab",
+   "ds": [
+    "1978-06-06",
+    "2022-07-07"
+   ],
+   "k": "2026-12-28T05:51+03:00"
+  },
+  "m87391": {
+   "p": "609ab4503df8",
+   "ds": [
+    "1978-06-06",
+    "2026-12-28",
+    "2027-01-11"
+   ],
+   "k": "2026-12-28T05:51+03:00"
+  },
+  "m87388": {
+   "p": "b94060325a1d",
+   "ds": [
+    "2026-12-28",
+    "2027-01-11",
+    "2027-01-19",
+    "2027-02-05",
+    "2027-02-14"
+   ],
+   "k": "2026-12-28T05:51+03:00"
   }
  },
  "tam": {},
