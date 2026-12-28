@@ -124,7 +124,13 @@
 "Resmî Gazete": "2026-12-28",
 "ilan.gov.tr": "2026-12-28",
 "ÖSYM": "2026-12-28",
-"İŞKUR": "2026-12-28"
+"İŞKUR": "2026-12-28",
+"Adalet Bakanlığı PGM": "2026-12-28",
+"Ceza ve Tevkifevleri": "2026-12-28",
+"Sağlık Bakanlığı YHGM": "2026-12-28",
+"Strateji ve Bütçe Başkanlığı": "2026-12-28",
+"Çukurova Üniversitesi": "2026-12-28",
+"Adana Büyükşehir Belediyesi": "2026-12-28"
 },
 "h": {
 "tob24": {
@@ -13525,10 +13531,9 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-28T04:23+03:00",
-"basari": "2026-12-28T00:07+03:00",
-"ok": false,
-"hata": "HTTP 302"
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
 },
 "İŞKUR": {
 "iller": {
@@ -13593,6 +13598,106 @@
 "deneme": "2026-12-28T04:23+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
+},
+"Adalet Bakanlığı PGM": {
+"duyurular": [
+{
+"baslik": "2026 Yılı Sözleşmeli Mühendis Alımı İlanı",
+"url": "https://pgm.adalet.gov.tr/Home/SayfaDetay/2026-yili-sozlesmeli-muhendis-alimi-ilani14122026041148",
+"tarih": "2026-12-15",
+"tur": "Alım"
+},
+{
+"baslik": "Sözleşmeli Bilişim Personeli Alımı İlanı",
+"url": "https://pgm.adalet.gov.tr/Home/SayfaDetay/sozlesmeli-bilisim-personeli-alimi-ilani14122026022516",
+"tarih": "2026-12-15",
+"tur": "Alım"
+}
+],
+"incelenen": 6,
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
+},
+"Ceza ve Tevkifevleri": {
+"duyurular": [
+{
+"baslik": "334 Sözleşmeli Personel Yerleştirme Sonuçlarına İlişkin Duyuru",
+"url": "https://cte.adalet.gov.tr/Home/SayfaDetay/334-sozlesmeli-personel-yerlestirme-sonuclarina-iliskin-duyuru19112026033155",
+"tarih": "2026-11-19",
+"tur": "Sonuç"
+}
+],
+"incelenen": 6,
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
+},
+"Sağlık Bakanlığı YHGM": {
+"duyurular": [
+{
+"baslik": "Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 8.939 Sürekli İşçi Alım İlanı",
+"url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
+"tarih": null,
+"tur": "Alım"
+},
+{
+"baslik": "38.000 Personel İstihdamına İlişkin Duyuru",
+"url": "https://yhgm.saglik.gov.tr/TR-129242/38000-personel-istihdamina-iliskin-duyuru.html",
+"tarih": null,
+"tur": "Alım"
+},
+{
+"baslik": "Müfettiş Yardımcılığı Giriş Sınavı Duyurusu",
+"url": "https://yhgm.saglik.gov.tr/TR-128795/mufettis-yardimciligi-giris-sinavi-duyurusu.html",
+"tarih": null,
+"tur": "Sınav"
+}
+],
+"incelenen": 15,
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
+},
+"Strateji ve Bütçe Başkanlığı": {
+"duyurular": [
+{
+"baslik": "Strateji ve Bütçe Başkanlığına Sınavla Strateji ve Bütçe Uzman Yardımcısı Alınacaktır",
+"url": "https://www.sbb.gov.tr/strateji-ve-butce-baskanligina-sinavla-strateji-ve-butce-uzman-yardimcisi-alinacaktir-28122026/",
+"tarih": "2026-12-28",
+"tur": "Alım"
+},
+{
+"baslik": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınav Sonuçları Açıklanmıştır",
+"url": "https://www.sbb.gov.tr/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinav-sonuclari-aciklanmistir-10122026/",
+"tarih": "2026-12-10",
+"tur": "Sonuç"
+},
+{
+"baslik": "Sözleşmeli Bilişim Personeli Sözlü/Uygulamalı Sınavına Katılmaya Hak Kazanan Adaylar ve Sınav Tarihlerine İlişkin Duyuru",
+"url": "https://www.sbb.gov.tr/sozlesmeli-bilisim-personeli-sozlu-uygulamali-sinavina-katilmaya-hak-kazanan-adaylar-ve-sinav-tarihlerine-iliskin-duyuru/",
+"tarih": "2026-11-11",
+"tur": "Sonuç"
+}
+],
+"incelenen": 10,
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
+},
+"Çukurova Üniversitesi": {
+"duyurular": [],
+"incelenen": 15,
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
+},
+"Adana Büyükşehir Belediyesi": {
+"duyurular": [],
+"incelenen": 5,
+"deneme": "2026-12-28T06:32+03:00",
+"basari": "2026-12-28T06:32+03:00",
+"ok": true
 }
 }
 }
