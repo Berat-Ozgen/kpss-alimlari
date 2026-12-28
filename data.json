@@ -1,28 +1,18 @@
 {
- "guncelleme": "2026-12-28 02:56",
+ "guncelleme": "2026-12-28 04:24",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-28 02:56",
+  "tarih": "2026-12-28 04:23",
   "ulasildi": true,
-  "yeni": 4,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
    "Resmî Gazete": true,
-   "ÖSYM": true,
+   "ÖSYM": false,
    "İŞKUR": true,
    "Kariyer Kapısı": false
   },
-  "yeniIdler": [
-   "m87391",
-   "m87388",
-   "m87396"
-  ],
-  "baglanti": 50,
-  "kontrol": 5,
-  "kontrolHata": 6,
-  "degisen": 0,
-  "ocrSayfa": 10,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-28T02:54:27+03:00",
@@ -34,9 +24,10 @@
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-28T00:07+03:00",
+    "deneme": "2026-12-28T04:23+03:00",
     "basari": "2026-12-28T00:07+03:00",
-    "ok": true
+    "ok": false,
+    "hata": "HTTP 302"
    },
    "İŞKUR": {
     "iller": {
@@ -93,12 +84,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-28T00:07+03:00",
-    "basari": "2026-12-28T00:07+03:00",
+    "deneme": "2026-12-28T04:23+03:00",
+    "basari": "2026-12-28T04:23+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-28T00:07+03:00",
+    "deneme": "2026-12-28T04:23+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    }
@@ -112,12 +103,13 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-28T02:54:27+03:00",
-   "ilan.gov.tr": "2026-12-28T02:56+03:00",
-   "Resmî Gazete": "2026-12-28T00:07+03:00"
+   "ilan.gov.tr": "2026-12-28T04:23+03:00",
+   "Resmî Gazete": "2026-12-28T04:23+03:00"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-28",
-  "hata": 6
+  "hata": 0
  },
  "bolumler": [
   {
