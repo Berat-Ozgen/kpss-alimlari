@@ -1,5 +1,13 @@
 # Sürüm geçmişi
 
+## v1.4.0 — 28 Aralık 2026
+
+- Altı kurumun işe alım, sınav ve sonuç duyuruları için aranabilir bir bölüm eklendi.
+- İlan kaynağı ve son gün filtreleri, kompakt görünüm, masaüstünde iki sütunlu kartlar ve cihazda başvuru takibi eklendi.
+- Kaynakların erişim durumu ve son başarılı kontrol zamanı görünür hale getirildi.
+- Geçmiş taban puanlar ekranına dönem bazında puan karşılaştırması eklendi.
+- ÖSYM duyuru arşivi, güvenli yönlendirme ve yıl geçişi düzeltildi. İptal duyurusu olan ilanlar açık ilan, kontenjan ve takvim hesaplarından çıkarıldı.
+
 ## v1.3.0 — 25 Aralık 2026
 
 - Resmî kaynakların kesintiden sonra eksik günleri taraması, kaynak bazında son başarılı kontrol ve GitHub gerektirmeyen yerel otomatik güncelleme eklendi.

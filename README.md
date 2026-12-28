@@ -2,7 +2,15 @@
 
 **Site:** https://berat-ozgen.github.io/kpss-alimlari/
 
-Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki resmî portallar bölümünde görünür. Web sürümü için taramayı GitHub Actions, yayını GitHub Pages yapar. İlanlar için ChatGPT oturumu, ücretli API, kişisel erişim anahtarı veya açık bir bilgisayar gerekmez. GitHub kullanmadan kendi bilgisayarında çalıştırmak için aşağıdaki yerel sürümü kullanabilirsin.
+Site Memurlar.net, Resmî Gazete ve ilan.gov.tr kayıtlarını ÖSYM tercih duyurularıyla birleştirir. İŞKUR il sayıları ve Kariyer Kapısı erişim durumu ana sayfadaki **Kaynaklar** bölümünde görünür. Web sürümü için taramayı GitHub Actions, yayını GitHub Pages yapar. İlanlar için ChatGPT oturumu, ücretli API, kişisel erişim anahtarı veya açık bir bilgisayar gerekmez. GitHub kullanmadan kendi bilgisayarında çalıştırmak için aşağıdaki yerel sürümü kullanabilirsin.
+
+## Kaynaklar ve başvuru takibi
+
+**Kaynaklar** altı ilan ve başvuru kaynağı ile altı kurum panosunun son kontrol durumunu gösterir. Portallar ve kurum panoları üç saat arayla kontrol edilir. Bir sayfa okunamazsa önceki başarılı kayıt korunur.
+
+**Duyurular** Adalet Bakanlığı PGM, Ceza ve Tevkifevleri, Sağlık Bakanlığı YHGM, Strateji ve Bütçe Başkanlığı, Çukurova Üniversitesi ve Adana Büyükşehir Belediyesinin ilgili duyurularını ayrı listeler. Başlık, kurum veya türle ara. Tarihi okunabilen duyurular son 60 gün ile sınırlıdır. Tarihi belirtilmeyenler daha eski olabilir. KPSS şartını ve başvuru süresini kurumun sayfasında doğrula. Duyurular ve İŞKUR il sayıları ilan toplamlarına katılmaz.
+
+İlan listesindeki **Son gün** filtresi Türkiye saatiyle bugün kapanan açık ilanları gösterir. İlan detayında bir başvuru durumu seçmek ilanı **Kaydedilenler** bölümüne ekler. Bu işlem başvuru göndermez. Durum, ilan adı ve görünüm tercihi yalnızca kullanılan tarayıcıda tutulur. Kaydı kaldırmak takip bilgisini de siler.
 
 ## Profil eşleştirmesi
 
@@ -18,6 +26,7 @@ Eşleştirme testlerini çalıştırmak için `node --test tests/match.test.js` 
 
 - Lisans P3, ön lisans P93, ortaöğretim P94 dosyaları ayrı yüklenir. Profil puanı ve elle girilen puan cihazda işlenir. CSV yalnızca filtrelenmiş kamu verisini içerir.
 - Karşılaştırma için puanlar 100.000 ile çarpılmış tam sayılar olarak tutulur. Tabanı olmayan programlarda puan alanları `null` değerindedir. Grafikte her programın tabanı bir kez sayılır. Dönem ve puan eşiği liste ile özeti süzer, grafik tüm dönemleri korur.
+- **Puanımın yettiği** grafiği her dönem için girdiğin puana eşit veya daha düşük tabanı olan programların oranını gösterir. Tabanı olmayan programlar hesaplamaya katılmaz. Oran atama olasılığını ölçmez.
 - Arşiv sürümle güncellenir. Yeni dönem için ÖSYM sonuçlarındaki üç min–maks tablosu ile sayısal özetin bağlantılarını ve doğrulanmış verilerini `taban/P3.json`, `taban/P93.json` ve `taban/P94.json` dosyalarına ekle. İlan taraması bu dosyalara yazmaz.
 - Her dönem için satırlar sırasıyla program kodu, kurum dizini, yer dizini, unvan dizini, kontenjan, yerleşen, taban, tavan ve PDF sayfasını taşır. Dizinler sıfırdan başlar. Dönem ve program kodu birlikte benzersizdir.
 - Yeni veriyi resmî toplamlarla karşılaştırıp `tests/taban.test.js` içindeki beklenen değerleri ve sayfadaki tarih aralığını güncelle. `node --test tests/*.test.js` tüm profil ve arşiv testlerini çalıştırır.

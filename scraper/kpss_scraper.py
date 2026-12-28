@@ -1532,6 +1532,7 @@ def main():
         durum["ulasildi"] = onceki.get("durum", {}).get("ulasildi", True)
         durum["kaynaklar"] = onceki.get("durum", {}).get("kaynaklar", {})
         durum["portallar"] = takip.get("portallar", {})
+        durum["panolar"] = onceki.get("durum", {}).get("panolar", {})
         durum["sonErisim"] = onceki.get("durum", {}).get("sonErisim", {})
     else:
         ag = Ag()
@@ -1617,7 +1618,7 @@ def main():
         else:
             kaynak[rg] = (onceki.get("durum", {}).get("kaynaklar") or {}).get(rg, False)
         portallar.tara(ag, takip, durum, oto)
-        durum["ulasildi"] = any(v for k, v in kaynak.items() if k != "İŞKUR")
+        durum["ulasildi"] = any(v for k, v in kaynak.items() if k != "İŞKUR" and k not in portallar.PANOLAR)
         durum["sonErisim"] = dict(son)
         durum["basariSaatleri"] = dict(saatler)
         durum["ocrSayfa"] = durum.get("ocrSayfa", 0) + ocr.sayfa

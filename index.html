@@ -61,7 +61,7 @@
           <button data-stat="" title="Açık ve yaklaşan ilanlarda belirtilen toplam kontenjan">
             <i data-icon="users"></i><b id="slots">–</b>Kontenjan
           </button>
-          <button data-stat="hafta"><i data-icon="clock"></i><b id="urgent">–</b>Son 7 gün</button>
+          <button data-stat="hafta"><i data-icon="clock"></i><b id="urgent">–</b>7 gün içinde</button>
         </div>
       </section>
       <p id="error" hidden role="alert"></p>
@@ -72,6 +72,7 @@
             <div class="row">
               <h2><i data-icon="filter"></i>Filtreler</h2>
               <button data-reset>Temizle</button>
+              <button data-close id="closeFilters" aria-label="Filtreleri kapat"><i data-icon="x"></i></button>
             </div>
             <fieldset>
               <legend>Öğrenim düzeyi</legend>
@@ -80,6 +81,7 @@
             <div class="fields">
               <label>Şehir<select id="il"></select></label>
               <label>Alım türü<select id="tur"></select></label>
+              <label>İlan kaynağı<select id="source"></select></label>
               <div class="pair">
                 <label>Puan türü<select id="pt"></select></label
                 ><label
@@ -129,55 +131,17 @@
           <div id="chips">
             <button data-chip="">Tümü <span id="total"></span></button>
             <button data-chip="acik">Başvuruya açık</button>
-            <button data-chip="hafta"><i data-icon="clock"></i>Son 7 gün</button>
+            <button data-chip="bugun">Son gün</button>
+            <button data-chip="hafta"><i data-icon="clock"></i>7 gün içinde</button>
             <button data-chip="yakin">Yakında</button>
             <button data-chip="sinavsiz">Sınavsız</button>
           </div>
           <section class="panel" id="recommend" aria-label="Profil eşleşmeleri" hidden></section>
-          <details id="portals" class="panel">
-            <summary>
-              <i data-icon="government"></i> Otomatik güncelleme <span id="sourceSummary">Kaynaklar</span>
-            </summary>
-            <div id="portalBody">
-              <p>Her kaynağın son başarılı kontrolü aşağıda. Birine ulaşılamazsa diğerleri güncellenmeye devam eder.</p>
-              <div>
-                <a href="https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5" target="_blank" rel="noopener">ilan.gov.tr ↗</a>
-                <small id="ilgInfo"></small>
-              </div>
-              <div>
-                <a href="https://www.resmigazete.gov.tr/" target="_blank" rel="noopener">Resmî Gazete ↗</a>
-                <small id="rgInfo"></small>
-              </div>
-              <div>
-                <a href="https://www.memurlar.net/son-dakika-ilanlar" target="_blank" rel="noopener">Memurlar.net ↗</a>
-                <small id="memInfo"></small>
-              </div>
-              <div>
-                <a href="https://www.osym.gov.tr/" target="_blank" rel="noopener">ÖSYM ↗</a>
-                <small id="osymInfo"></small>
-              </div>
-              <div>
-                <a href="https://kariyerkapisi.gov.tr/isealim" target="_blank" rel="noopener"
-                  >Kariyer Kapısı ↗</a
-                >
-                <small id="kkInfo"></small>
-              </div>
-              <div>
-                <a
-                  href="https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/"
-                  target="_blank"
-                  rel="noopener"
-                  >İŞKUR ↗</a
-                >
-                <small id="iskurInfo"></small>
-              </div>
-              <p>
-                İŞKUR’daki kamu memuru ilanlarını şehir seçerek açabilirsin. KPSS şartı ayrıca kontrol
-                edilmelidir. Bu sayılar ilan toplamına dahil değildir.
-              </p>
-              <div id="cities"></div>
-            </div>
-          </details>
+          <div class="feedTools">
+            <button id="newsOpen" aria-haspopup="dialog"><i data-icon="news"></i>Duyurular <b id="newsCount">–</b></button>
+            <button id="sourceOpen" aria-haspopup="dialog"><i data-icon="government"></i>Kaynaklar <b id="sourceSummary">–</b></button>
+            <button id="density" aria-pressed="false" aria-label="Kompakt görünüm" title="Kompakt görünüm"><i data-icon="list"></i></button>
+          </div>
           <div id="criteria"></div>
           <div id="results" role="status" class="sr"></div>
           <div id="list"><p class="empty">İlanlar yükleniyor…</p></div>
@@ -217,6 +181,7 @@
                 <select id="histMetric" aria-label="Grafik değeri">
                   <option value="median">Medyan taban</option>
                   <option value="min">En düşük taban</option>
+                  <option value="ratio">Puanımın yettiği</option>
                 </select>
               </div>
               <div id="histChart"></div>
@@ -270,6 +235,8 @@
       </section>
       <section id="saved" hidden>
         <h1>Kaydedilenler</h1>
+        <div class="trackTools"><label>Başvuru durumu <select id="stageFilter"></select></label><span id="savedTotal" role="status"></span></div>
+        <p class="trackHint">Durumu ilan detayından değiştirebilirsin. Kayıtların yalnızca bu tarayıcıda saklanır.</p>
         <div id="savedList"></div>
       </section>
       <section hidden id="guide">
@@ -396,16 +363,41 @@
       Resmî bir kaynak değildir. Başvurmadan önce şartları ve süreleri ilanın resmî metninden doğrula.
       Saatler Türkiye saatidir.
       <div>
-        Kaynaklar · Resmî Gazete, ilan.gov.tr, Memurlar.net ve ÖSYM · Diğer portallar · İŞKUR ve Kariyer
-        Kapısı &nbsp; <a href="feed.xml">RSS</a> ·
+        <button id="footerSources">Kaynak durumu</button> · <a href="feed.xml">RSS</a> ·
         <a href="https://github.com/Berat-Ozgen/kpss-alimlari/issues?q=label%3Ayeni-ilan">Bildirimler</a>
       </div>
       <div>
         KPSS Alımları ·
-        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.3.0</a>
+        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.4.0</a>
         · Sürüm geçmişi
       </div>
     </footer>
+    <dialog id="news" aria-labelledby="newsTitle">
+      <div class="dialogHead"><h2 id="newsTitle">Kurum duyuruları</h2><button data-close aria-label="Kapat"><i data-icon="x"></i></button></div>
+      <section class="feedBody">
+        <p>Alım, sonuç ve sınav duyuruları açık ilan sayısına dahil edilmez. KPSS şartını ve başvuru süresini kurum sayfasında kontrol et.</p>
+        <div class="newsFilters">
+          <input type="search" placeholder="Duyuru ara…" id="newsQuery" aria-label="Duyuru ara">
+          <select id="newsOrg" aria-label="Duyuru yayımlayan kurum"><option value="">Tüm kurumlar</option></select>
+          <select id="newsType" aria-label="Duyuru türü"><option value="">Tüm türler</option><option>Alım</option><option>Sonuç</option><option>Sınav</option><option>Değişiklik</option></select>
+        </div>
+        <div class="row"><b id="newsFound" role="status"></b><button id="clearNews">Temizle</button></div>
+        <div id="newsItems"></div>
+      </section>
+    </dialog>
+    <dialog id="portals" aria-labelledby="sourceTitle">
+      <div class="dialogHead"><h2 id="sourceTitle">Kaynak durumu</h2><button data-close aria-label="Kapat"><i data-icon="x"></i></button></div>
+      <section class="feedBody">
+        <p id="health"></p>
+        <h3>İlan ve başvuru kaynakları</h3>
+        <div id="primarySources" class="sites"></div>
+        <h3>Kurum duyuruları</h3>
+        <div id="boardSources" class="sites"></div>
+        <h3>İŞKUR · İl bazında ilan sayısı</h3>
+        <p>Bu sayılar KPSS ilan toplamına dahil değildir. Şehir seçerek İŞKUR’u açabilirsin.</p>
+        <div id="cities"></div>
+      </section>
+    </dialog>
     <dialog id="drawer" aria-label="Filtreler"></dialog>
     <dialog id="detail" aria-labelledby="jobTitle">
       <div class="dialogHead">

@@ -206,19 +206,42 @@ const Taban = (() => {
           'Bu düzeyin tablosu yüklenemedi. <button type="button">Yeniden dene</button>';
     }
   }
+  function byTerm(rows, periods, metric, score) {
+    const groups = new Map(periods.map((p) => [p.donem, []]));
+    for (const row of rows) groups.get(row.term).push(row);
+    return [...groups].reverse().map(([term, group]) => {
+      if (metric !== 'ratio') {
+        const s = stats(group);
+        return { term, y: s[metric], n: s.count };
+      }
+      const scored = group.filter((r) => r.low != null);
+      const n = scored.length;
+      const hit = scored.filter((r) => r.low <= score).length;
+      return { term, y: n && score != null ? 100 * hit / n : null, n, hit };
+    });
+  }
   function chart(base, score) {
     const metric = value('Metric');
-    const series = table.periods
-      .slice()
-      .reverse()
-      .map((d) => {
-        const s = stats(base.filter((r) => r.term === d.donem));
-        return { term: d.donem, y: s[metric], n: s.count };
-      });
+    if (metric === 'ratio' && score == null) {
+      el('Chart').innerHTML = '<p>Dönemleri karşılaştırmak için puanını gir.</p>';
+      el('Legend').textContent = '';
+      return;
+    }
+    const series = byTerm(base, table.periods, metric, score);
     const values = series.map((p) => p.y).filter((n) => n != null);
     if (!values.length) {
       el('Chart').innerHTML = '<p>Bu seçimde puan oluşan program yok.</p>';
       el('Legend').textContent = '';
+      return;
+    }
+    if (metric === 'ratio') {
+      el('Chart').innerHTML = series.map(({term, y, hit, n}) => {
+        const desc = n ? nf(n) + ' programın ' + nf(hit) + ' tanesi' : 'Taban yok';
+        const pct = y == null ? '—' : y > 0 && y < 1 ? '&lt;%1' : y > 99 && y < 100 ? '&gt;%99' : '%' + Math.round(y);
+        return `<button data-period="${esc(term)}" title="${desc}" aria-pressed="${value('Term') === term}" aria-label="${esc(term)} · ${desc}">
+          <em style="height:${(y || 0) * 0.76}%"><strong>${pct}</strong></em><span>${esc(term)}</span></button>`;
+      }).join('');
+      el('Legend').textContent = 'Puanının tabana eşit veya üstünde olduğu programların oranı. Yerleşme olasılığını göstermez.';
       return;
     }
     if (score != null) values.push(score);
@@ -427,6 +450,6 @@ const Taban = (() => {
     profile = user;
     change(Object.keys(levels).find((t) => levels[t] === user.ogr) || pt || 'P3');
   }
-  return { show, read, parse, stats, select, fmt };
+  return { show, read, parse, stats, select, fmt, byTerm };
 })();
 if (typeof module !== 'undefined') module.exports = Taban;

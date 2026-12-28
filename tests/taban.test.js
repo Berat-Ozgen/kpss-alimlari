@@ -115,3 +115,15 @@ test('Bozuk toplam, yanlış düzey ve harici bağlantı reddedilir', () => {
   raw.donemler[0].pdf = 'https://example.com/document.pdf';
   assert.throws(() => parse(raw, 'P3'));
 });
+
+test('Dönem karşılaştırması eşit puanı sayar, boş tabanları dışarıda bırakır', () => {
+  const { byTerm } = require('../taban.js');
+  const periods = ['2026/1', '2025/2'].map((donem) => ({ donem }));
+  const rows = [7200000, 7200001, null].map((low) => ({ low, term: '2025/2' }));
+  assert.deepEqual(byTerm(rows, periods, 'ratio', 7200000), [
+    { term: '2025/2', y: 50, n: 2, hit: 1 },
+    { term: '2026/1', y: null, n: 0, hit: 0 },
+  ]);
+  assert.equal(byTerm(rows, periods, 'min')[0].y, 7200000);
+  assert.equal(byTerm(rows, periods, 'ratio', null)[0].y, null);
+});

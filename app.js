@@ -76,6 +76,7 @@ const fy = (s) => {
 };
 const nf = (n) => n.toLocaleString('tr-TR');
 const st = (x) => {
+  if (x.iptal) return { k: 'off', p: 100, t: 'İptal duyurusu', c: 'off' };
   const a = P(x.bas),
     b = P(x.bit, 1);
   const t0 = day(now);
@@ -93,7 +94,7 @@ const st = (x) => {
   return {
     k: 'open',
     g,
-    p: Math.round(((now - a) / (b - a)) * 100),
+    p: Math.min(100, Math.round(((now - a) / Math.max(1, b - a)) * 100)),
     t: g === 0 ? 'Son gün bugün' + ft(x.bit) : g === 1 ? 'Yarın son gün' : g + ' gün kaldı',
     c: g <= 3 ? 'hot' : '',
   };
@@ -105,6 +106,7 @@ let PTS = [],
 const DEF = {
   q: '',
   tur: 'Tümü',
+  source: '',
   il: 'Tümü',
   dur: 'aktif',
   sort: 'bit',
@@ -131,6 +133,8 @@ const save = () => {
   try {
     localStorage.setItem('kpss-f', JSON.stringify(F));
     localStorage.setItem('kpss-fav', JSON.stringify(FAV));
+    localStorage.setItem('kpss-stages', JSON.stringify([...stages]));
+    localStorage.setItem('kpss-saved-names', JSON.stringify([...savedNames]));
   } catch (e) {}
 };
 
@@ -138,6 +142,7 @@ const lvl = () => ProfileMatch.level(F.pt);
 
 const hz = (x, h) => {
   const s = x.status;
+  if (h === 'bugun') return s.k === 'open' && s.g === 0;
   return h === 'hafta'
     ? s.k === 'open' && s.g <= 7
     : h === 'acik'
@@ -283,19 +288,20 @@ const uyKutu = (x) => {
 };
 const kadroTablo = (x) => {
   if (!x.kadrolar?.length) return '';
-  const rows = match ? match(x).rows : x.kadrolar.map((role) => ({ role }));
+  const compare = match && !x.iptal;
+  const rows = compare ? match(x).rows : x.kadrolar.map((role) => ({ role }));
   const pt = (k) =>
     [k.o, (k.pt || []).filter((t) => t !== '*').join('/'), k.min != null ? k.min + '+' : '']
       .filter(Boolean)
       .join(' · ');
-  return `<details class="kd"><summary>${rows.length} kadro${match ? ' · Eşleşme ayrıntıları' : ''}</summary>
+  return `<details class="kd"><summary>${rows.length} kadro${compare ? ' · Eşleşme ayrıntıları' : ''}</summary>
  ${rows
    .map(
      (
        row,
      ) => `<details class="position"><summary><strong>${esc(row.role.ad)}${row.role.kisi ? ' · ' + esc(row.role.kisi) + ' kişi' : ''}</strong>
- <span>${esc(pt(row.role))}</span>${match ? `<b class="${row.k}">${GRADES[row.k]} · ${reason(row).a}</b>` : ''}</summary>
- ${match ? `<div class="uy">${explain(row)}</div>` : ''}
+ <span>${esc(pt(row.role))}</span>${compare ? `<b class="${row.k}">${GRADES[row.k]} · ${reason(row).a}</b>` : ''}</summary>
+ ${compare ? `<div class="uy">${explain(row)}</div>` : ''}
  <p>${esc(kosulTxt(row.role) || 'Ayrıntılar için resmî metne bak.')}</p></details>`,
    )
    .join('')}
@@ -325,6 +331,7 @@ const meta = () => {
         : fy(String(META.guncelleme)))
     : '';
   $('upd').title = META.plan || '';
+  $('hero').classList.toggle('outdated', !navigator.onLine || !$('error').hidden || gun >= 1 || META.durum?.ulasildi === false);
   const s = $('stale');
   const ul = META.durum && META.durum.ulasildi === false;
   if (gun != null && gun >= 3) {
@@ -352,10 +359,50 @@ const meta = () => {
   }
 };
 
+const stageNames = ['İnceliyorum', 'Başvurdum', 'Sonuç bekliyorum', 'Olumlu', 'Olumsuz'];
+let stages = new Map(), savedNames = new Map();
+try {
+  const names = JSON.parse(localStorage.getItem('kpss-saved-names') || '[]');
+  savedNames = new Map(names.filter(([id, name]) => FAV.includes(id) && typeof name === 'string'));
+} catch {}
+try {
+  const items = JSON.parse(localStorage.getItem('kpss-stages') || '[]');
+  stages = new Map(items.filter(([id, value]) => FAV.includes(id) && stageNames.includes(value)));
+} catch {}
+const stageOptions = (value) => stageNames.map((name) =>
+  `<option${value === name ? ' selected' : ''}>${name}</option>`).join('');
+$('stageFilter').innerHTML = '<option value="">Tümü</option>' + stageOptions();
+$('stageFilter').onchange = () => render();
+function remember(id) {
+  const item = D.find((x) => x.id === id);
+  if (item) savedNames.set(id, item.kurum + ' · ' + item.unvan);
+}
+$('savedList').onchange = $('details').onchange = (e) => {
+  const id = e.target.dataset.stage;
+  if (!id || !stageNames.includes(e.target.value)) return;
+  stages.set(id, e.target.value);
+  if (!FAV.includes(id)) FAV.push(id);
+  remember(id);
+  if ($('savedList').contains(e.target)) {
+    save();
+    render();
+    return;
+  }
+  const btn = $('details').querySelector('[data-fav]');
+  btn.textContent = 'Kaydı kaldır';
+  btn.setAttribute('aria-pressed', 'true');
+  $('stageFilter').value = '';
+  save();
+  render();
+};
 function detailBody(x) {
   const s = st(x),
     fv = FAV.includes(x.id);
-  return `<div class="body">${uyKutu(x)}${kadroTablo(x)}${flow(x)}<dl>
+  return `<div class="body">
+  <div class="trackTools"><label>Başvuru durumum
+    <select data-stage="${esc(x.id)}"><option value="" disabled ${fv ? '' : 'selected'}>Durum seç</option>${stageOptions(fv ? stages.get(x.id) || stageNames[0] : '')}</select>
+  </label><small>Seçimin Kaydedilenler’e eklenir.</small></div>
+  ${x.iptal ? '' : uyKutu(x)}${kadroTablo(x)}${x.iptal ? '' : flow(x)}<dl>
   <dt>Başvuru tarihleri</dt><dd>${fy(x.bas)} – ${fy(x.bit)}${x.bitEski ? ` <small>(ilk ilanda son gün ${fy(x.bitEski)})</small>` : ''}</dd>
   <dt>Nereden</dt><dd>${esc(x.yer)}</dd>${x.il ? `<dt>İl</dt><dd>${esc(x.il)}</dd>` : ''}
   <dt>Puan şartı</dt><dd>${esc(x.puan)}${x.tur === 'Merkezi yerleştirme' ? ' <a href="#puanlar">Geçmiş taban puanları incele →</a>' : ''}</dd>
@@ -367,58 +414,86 @@ function detailBody(x) {
   <div class="acts">${x.basvuru && s.k !== 'off' ? `<a class="btn pri" href="${esc(x.basvuru)}" target="_blank" rel="noopener">Başvuru sayfası ↗</a>` : ''}<a class="btn" href="${esc(x.kaynak)}" target="_blank" rel="noopener">İlan metni – ${esc(x.kAd)} ↗</a>${x.kaynak2 ? `<a class="btn" href="${esc(x.kaynak2)}" target="_blank" rel="noopener">${esc(x.k2Ad || 'Resmî metin')} ↗</a>` : ''}<button class="btn" type="button" data-fav="${esc(x.id)}" aria-pressed="${fv}">${fv ? 'Kaydı kaldır' : 'Kaydet'}</button></div>
 </div>`;
 }
-function renderPortals() {
-  const status = META.durum || {};
-  const info = status.portallar || {};
-  const stamp = (s) => (s ? fy(s.slice(0, 16).replace('T', ' ')) : '');
-  const sources = status.kaynaklar || {};
-  const count = Object.values(sources).filter(Boolean).length;
-  const total = Object.keys(sources).length;
-  $('sourceSummary').textContent = total
-    ? 'Kaynaklar · ' + count + '/' + total + ' okundu'
-    : 'Kaynak durumları';
-  for (const [name, id] of [
-    ['ilan.gov.tr', 'ilgInfo'],
-    ['Resmî Gazete', 'rgInfo'],
-    ['memurlar.net', 'memInfo'],
-  ]) {
-    const last = status.basariSaatleri?.[name] ||
-      (name === 'memurlar.net' && status.memSonBasari?.zaman) || status.sonErisim?.[name];
-    const date = stamp(last);
-    $(id).textContent = [
-      sources[name] === false ? 'Erişilemedi' : sources[name] ? 'Okundu' : 'Bekleniyor',
-      date && (sources[name] ? date : 'Son kayıt ' + date),
-    ].filter(Boolean).join(' · ');
-  }
-  const iskur = info['İŞKUR'];
-  const cities = Object.entries(iskur?.iller || {}).sort(([a], [b]) => a.localeCompare(b, 'tr'));
-  for (const [name, id] of [
-    ['ÖSYM', 'osymInfo'],
-    ['Kariyer Kapısı', 'kkInfo'],
-    ['İŞKUR', 'iskurInfo'],
-  ]) {
-    const item = info[name];
-    const date = stamp(item?.basari);
-    const label =
-      name === 'İŞKUR'
-        ? cities.length + ' ilde ilan'
-        : name === 'ÖSYM'
-          ? item?.adet + ' tercih duyurusu'
-          : item?.adet + ' KPSS ilanı';
-    $(id).textContent = item?.ok
-      ? label + ' · ' + date
-      : date
-        ? 'Son kayıt gösteriliyor · ' + date
-        : 'Otomatik veri alınamadı. Resmî sayfayı açabilirsin.';
-  }
-  const base = 'https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/';
-  $('cities').innerHTML = cities
-    .map(([city, row]) => {
-      const params = new URLSearchParams({ idId: row.kod, il: city });
-      return `<a href="${base}?${esc(params)}" target="_blank" rel="noopener">${esc(city)} <b>${esc(row.adet)}</b></a>`;
-    })
-    .join('');
+const coreSources = {
+  'ilan.gov.tr': 'https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5',
+  'Resmî Gazete': 'https://www.resmigazete.gov.tr/',
+  'memurlar.net': 'https://www.memurlar.net/son-dakika-ilanlar',
+  'ÖSYM': 'https://www.osym.gov.tr/Duyurular/Index',
+  'Kariyer Kapısı': 'https://kariyerkapisi.gov.tr/isealim',
+  'İŞKUR': 'https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/',
+};
+let bulletins = [];
+function drawNews() {
+  const q = fold($('newsQuery').value).split(/\s+/);
+  const org = $('newsOrg').value, type = $('newsType').value;
+  const found = bulletins.filter((x) => (!org || x.org === org) && (!type || x.tur === type) &&
+    q.every((word) => x.search.includes(word)));
+  $('newsFound').textContent = found.length + ' duyuru';
+  $('newsItems').innerHTML = found.map((x) =>
+    `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">
+      <span><em>${esc(x.tur)}</em>${esc(x.org)}</span>
+      <strong>${esc(x.baslik)} ↗</strong>
+      <small>${x.tarih ? 'Yayın · ' + fy(x.tarih) : 'Yayın tarihi belirtilmedi'}${x.old ? ' · Son kayıt' : ''}</small>
+    </a>`).join('') || '<p>Bu seçimde duyuru yok. Kaynak durumundan kurum sayfalarını açabilirsin.</p>';
 }
+function renderPortals() {
+  const status = META.durum || {}, info = status.portallar || {}, sources = status.kaynaklar || {};
+  const stamp = (s) => s ? fy(s.slice(0, 16).replace('T', ' ')) : '';
+  const boards = Object.entries(status.panolar || {}).filter(([, url]) =>
+    /^https:\/\/[a-z0-9.-]+\.(gov|edu|bel)\.tr\//i.test(url));
+  const names = [...Object.keys(coreSources), ...boards.map(([name]) => name)];
+  const count = names.filter((name) => sources[name]).length;
+  $('sourceSummary').textContent = count + '/' + names.length;
+  $('sourceOpen').setAttribute('aria-label', 'Kaynaklar · ' + names.length + ' kaynaktan ' + count + ' tanesi okundu');
+  $('health').textContent = names.length + ' kaynaktan ' + count +
+    ' tanesi son kontrolde okundu. Erişim sorunu varsa son başarılı kayıt korunur.';
+  const cities = Object.entries(info['İŞKUR']?.iller || {}).sort(([a], [b]) => a.localeCompare(b, 'tr'));
+  const site = ([name, href]) => {
+    const data = info[name], ok = sources[name];
+    const last = data?.basari || status.basariSaatleri?.[name] || status.sonErisim?.[name];
+    const note = data?.hata || (name === 'memurlar.net' ? status.not : '');
+    const problem = /Timeout/i.test(note) ? 'Zaman aşımı' :
+      /40[136]|izin vermedi/.test(note) ? 'Erişim reddedildi' :
+      /429/.test(note) ? 'İstek sınırı' : 'Erişilemedi';
+    const desc = name === 'memurlar.net' ? status.memSonBasari?.ortam :
+      name === 'İŞKUR' ? cities.length + ' ilde ilan' :
+      data?.incelenen ? data.incelenen + ' başlık tarandı' : '';
+    return `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">
+      <b>${esc(name)} ↗</b>
+      <span class="${ok ? 'read' : 'unavailable'}">${ok ? 'Okundu' : ok === false ? problem : 'Bekleniyor'}</span>
+      <small>${esc([last && (ok ? '' : 'Son başarı · ') + stamp(last), ok && desc].filter(Boolean).join(' · ') || 'Henüz başarılı kayıt yok')}</small></a>`;
+  };
+  $('primarySources').innerHTML = Object.entries(coreSources).map(site).join('');
+  $('boardSources').innerHTML = boards.map(site).join('') || '<p>İlk tarama bekleniyor.</p>';
+  $('cities').innerHTML = cities.map(([city, row]) => {
+    const params = new URLSearchParams({ idId: row.kod, il: city });
+    return `<a href="${coreSources['İŞKUR']}?${esc(params)}" target="_blank" rel="noopener">${esc(city)} <b>${esc(row.adet)}</b></a>`;
+  }).join('');
+  const prev = $('newsOrg').value;
+  $('newsOrg').replaceChildren(new Option('Tüm kurumlar', ''));
+  bulletins = [];
+  for (const [org, base] of boards) {
+    $('newsOrg').add(new Option(org, org));
+    for (const x of info[org]?.duyurular || []) {
+      if (!x.url?.startsWith(new URL(base).origin + '/')) continue;
+      bulletins.push({ ...x, org, old: !sources[org], search: fold(org + ' ' + x.baslik) });
+    }
+  }
+  if (boards.some(([name]) => name === prev)) $('newsOrg').value = prev;
+  bulletins.sort((a, b) => (b.tarih || '').localeCompare(a.tarih || ''));
+  $('newsCount').textContent = bulletins.length;
+  if ($('news').open) drawNews();
+}
+$('newsOpen').onclick = () => {
+  drawNews();
+  $('news').showModal();
+};
+$('sourceOpen').onclick = $('footerSources').onclick = () => $('portals').showModal();
+$('newsQuery').oninput = $('newsOrg').onchange = $('newsType').onchange = drawNews;
+$('clearNews').onclick = () => {
+  $('newsQuery').value = $('newsOrg').value = $('newsType').value = '';
+  drawNews();
+};
 
 function ingest(j) {
   META = j || {};
@@ -453,6 +528,9 @@ function ingest(j) {
     ),
   ];
   BOL = Array.isArray(META.bolumler) ? META.bolumler.filter((b) => b && b.ad) : [];
+  const names = [...new Set(D.flatMap((x) => [x.kAd, x.k2Ad]).filter(Boolean))].sort((a,b) => a.localeCompare(b,'tr'));
+  $('source').replaceChildren(new Option('Tüm kaynaklar', ''), ...names.map((n) => new Option(n,n)));
+  if (!names.includes(F.source)) F.source = '';
   $('tur').innerHTML = TURS.map((t) => `<option>${esc(t)}</option>`).join('');
   $('il').innerHTML = ILS.map(
     (t) => `<option value="${esc(t)}">${t === 'Tümü' ? 'Tüm iller' : esc(t)}</option>`,
@@ -465,6 +543,8 @@ function ingest(j) {
 }
 
 const icons = {
+  news: 'M4 4h14v15a2 2 0 0 0 4 0V8h-4M4 4v15q0 2 2 2h14M8 9h6m-6 4h6m-6 4h3',
+  list: 'M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13',
   trend: 'M3 3v18h18M6 15l5-6 4 3 6-8m-6 0h6v6',
   download: 'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
   grid: 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
@@ -524,6 +604,7 @@ function indexJobs() {
         x.unvan,
         x.il,
         x.tur,
+        x.kAd, x.k2Ad,
         x.sv,
         x.puan,
         ...x.sartlar,
@@ -564,17 +645,29 @@ function facts(x) {
 function card(x) {
   const s = x.status,
     saved = FAV.includes(x.id),
-    f = match ? ozet(x) : null;
+    f = match && !x.iptal ? ozet(x) : null;
   return `<article class="job panel">
  <div class="jobhead">${heading(x)}
  <button data-fav="${esc(x.id)}" aria-label="${saved ? 'Kaydı kaldır' : 'Kaydet'} · ${esc(x.kurum)}" aria-pressed="${saved}">${icon('bookmark')}</button></div>
  <a href="#ilan-${encodeURIComponent(x.id)}" class="hit" aria-label="${esc(x.kurum + ' · ' + x.unvan)}"></a>
  ${facts(x)}
+ ${saved && stages.has(x.id) ? `<span class="progressTag">${esc(stages.get(x.id))}</span>` : ''}
  <div class="deadline"><span>${icon('calendar')}Son başvuru <strong>${fy(x.bit)}</strong></span><b class="${s.k} ${s.c}">${icon('clock')}${esc(s.t)}</b></div>
  ${x.iptal || yeniDeg(x) || f?.t ? `<div class="notes">${x.iptal ? '<b class="no">İptal duyurusu var</b>' : yeniDeg(x) ? '<b>İlan güncellendi</b>' : ''}${f?.t ? `<b class="${f.k}">${esc(f.t)}</b>${f.note ? `<span class="matchNote">${esc(f.note)}</span>` : ''}` : ''}</div>` : ''}
  </article>`;
 }
-const batch = 10;
+const batch = 12;
+function compact(on) {
+  $('list').classList.toggle('compact', on);
+  $('density').setAttribute('aria-pressed', String(on));
+  $('density').title = on ? 'Kart görünümü' : 'Kompakt görünüm';
+}
+try { compact(localStorage.getItem('kpss-compact') === '1'); } catch {}
+$('density').onclick = () => {
+  const on = !$('list').classList.contains('compact');
+  compact(on);
+  try { localStorage.setItem('kpss-compact', on ? '1' : '0'); } catch {}
+};
 let limit = batch,
   view = '',
   matches = [],
@@ -594,7 +687,7 @@ const sorters = {
 };
 const sync = () => {
   $('puan').setCustomValidity('');
-  for (const k of ['q', 'tur', 'il', 'sort', 'pt', 'puan']) $(k).value = F[k];
+  for (const k of ['q', 'tur', 'il', 'source', 'sort', 'pt', 'puan']) $(k).value = F[k];
   $('uygun').checked = F.uygun;
   $('degisen').checked = F.hiz.includes('degisen');
   $('closed').checked = F.dur === 'hepsi';
@@ -604,6 +697,7 @@ function renderList() {
   const base = D.filter(
     (x) =>
       (F.dur === 'hepsi' || x.status.k !== 'off') &&
+      (!F.source || x.kAd === F.source || x.k2Ad === F.source) &&
       (F.tur === 'Tümü' || F.tur === x.tur) &&
       (F.il === 'Tümü' || F.il === x.il || x.il === 'Çeşitli iller') &&
       terms.every((t) => x.search.includes(t)) &&
@@ -614,8 +708,12 @@ function renderList() {
   const forLevel = (arr, o) => (o === 'Tümü' ? arr : arr.filter((x) => x.edu.includes(o)));
   const current = forLevel(filtered, F.ogr);
   renderSummary(current);
-  const visible = (x) =>
-    !match || ((!F.uygun || match(x).k !== 'no') && (!F.group || match(x).k === F.group));
+  const visible = (x) => {
+    if (!match || (!F.group && !F.uygun)) return true;
+    if (x.iptal) return false;
+    const grade = match(x).k;
+    return (!F.uygun || grade !== 'no') && (!F.group || grade === F.group);
+  };
   matches = current.filter(visible).sort(sorters[F.sort] || byDeadline);
   $('total').textContent = forLevel(base, F.ogr).filter(visible).length;
   $('levels').innerHTML = ['Tümü', ...OG]
@@ -630,6 +728,7 @@ function renderList() {
     F.ogr,
     F.il,
     F.tur,
+    F.source,
     F.pt && [F.pt, F.puan].join(' '),
     F.uygun && 'Uyumsuzlar gizli',
     F.group && GRADES[F.group],
@@ -666,7 +765,7 @@ function renderSummary(list) {
     return;
   }
   const counts = { ok: 0, bak: 0, no: 0 };
-  for (const x of list) counts[match(x).k]++;
+  for (const x of list) if (!x.iptal) counts[match(x).k]++;
   box.innerHTML = `<div class="row"><button data-smart aria-pressed="${F.sort === 'smart'}">${icon('sort')} Bana göre sırala</button><button data-edit>${icon('user')} Profilim</button></div>
  ${F.pt ? `<small>Deneme · ${esc(F.pt)} ${esc(F.puan)} <button data-end-trial>Denemeyi bitir</button></small>` : ''}
  <div class="buckets">${Object.keys(counts)
@@ -705,7 +804,7 @@ $('levels').onchange = (e) => {
   update();
   $('levels').querySelector(':checked').focus({ preventScroll: true });
 };
-for (const k of ['il', 'tur', 'sort', 'pt', 'puan'])
+for (const k of ['il', 'tur', 'source', 'sort', 'pt', 'puan'])
   $(k).onchange = (e) => {
     if (
       k === 'puan' &&
@@ -910,6 +1009,7 @@ function calendar() {
     m = selected.getMonth();
   const dates = new Map();
   D.forEach((x) => {
+    if (x.iptal) return;
     const k = +day(new Date(x.end));
     if (!dates.has(k)) dates.set(k, []);
     dates.get(k).push(x);
@@ -948,22 +1048,29 @@ function render() {
   if (view === 'puanlar') Taban.show(PR);
   if (view === 'takvim') calendar();
   if (view === 'kayitli') {
-    const jobs = D.filter((x) => FAV.includes(x.id)).sort(byDeadline);
-    const missing = FAV.filter((id) => !D.some((x) => x.id === id));
+    const selectedStage = $('stageFilter').value;
+    const jobs = D.filter((x) => FAV.includes(x.id) &&
+      (!selectedStage || (stages.get(x.id) || stageNames[0]) === selectedStage)).sort(byDeadline);
+    const missing = FAV.filter((id) => !D.some((x) => x.id === id) &&
+      (!selectedStage || (stages.get(id) || stageNames[0]) === selectedStage));
+    $('savedTotal').textContent = jobs.length + ' ilan' + (missing.length ? ' · ' + missing.length + ' arşiv' : '');
     $('savedList').innerHTML =
       jobs.map(card).join('') +
         missing
           .map(
             (id) =>
-              `<div class="panel empty">${esc(id)} artık listede yok. <button data-fav="${esc(id)}">Kaydı kaldır</button></div>`,
+              `<div class="panel empty">${esc(savedNames.get(id) || id)} artık listede yok.
+                <label>Başvuru durumum <select data-stage="${esc(id)}">${stageOptions(stages.get(id) || stageNames[0])}</select></label>
+                <button data-fav="${esc(id)}">Kaydı kaldır</button></div>`,
           )
           .join('') ||
-      '<div class="panel empty">Henüz kaydettiğin ilan yok. İlanın sağ üstündeki simgeye dokunarak buraya ekleyebilirsin.<br><a href="#ilanlar">İlanlara dön</a></div>';
+      (selectedStage ? '<div class="panel empty">Bu durumda kayıt yok.</div>' :
+      '<div class="panel empty">Henüz kaydettiğin ilan yok. İlanın sağ üstündeki simgeye dokunarak buraya ekleyebilirsin.<br><a href="#ilanlar">İlanlara dön</a></div>');
   }
 }
 function route() {
   let hash = location.hash.slice(1);
-  if (!D.length && hash !== 'puanlar' && !view) return;
+  if (!D.length && !['puanlar', 'rehber'].includes(hash) && !view) return;
   const id = hash.startsWith('ilan-') ? hash.slice(5) : '';
   const target =
     id && view ? view : ['takvim', 'kayitli', 'rehber', 'puanlar'].includes(hash) ? hash : 'ilanlar';
@@ -987,7 +1094,7 @@ function route() {
     window.scrollTo(0, 0);
   }
   if (!id) {
-    $('detail').close();
+    if ($('detail').open) $('detail').close();
     return;
   }
   const x = D.find((x) => encodeURIComponent(x.id) === id);
@@ -997,8 +1104,10 @@ function route() {
   }
   $('details').innerHTML =
     `<div class="jobhead" id="jobTitle">${heading(x)}</div>${facts(x)}${x.iptal ? '<p class="not">İptal duyurusunu kontrol et.</p>' : ''}${detailBody(x)}`;
-  $('detail').showModal();
-  $('detail').scrollTop = 0;
+  if (!$('detail').open) {
+    $('detail').showModal();
+    $('detail').scrollTop = 0;
+  }
 }
 function clearDetailLink() {
   if (location.hash.startsWith('#ilan-')) history.replaceState(null, '', '#' + view);
@@ -1076,7 +1185,13 @@ document.addEventListener('click', (e) => {
   if ('fav' in d) {
     const remove = FAV.includes(d.fav);
     FAV = remove ? FAV.filter((id) => id !== d.fav) : [...FAV, d.fav];
+    if (remove) {
+      stages.delete(d.fav);
+      savedNames.delete(d.fav);
+    } else remember(d.fav);
     if (b.closest('dialog')) {
+      const sel = $('details').querySelector('[data-stage]');
+      if (sel) sel.value = remove ? '' : stageNames[0];
       b.textContent = remove ? 'Kaydet' : 'Kaydı kaldır';
       b.setAttribute('aria-pressed', !remove);
     } else notify(remove ? 'Kayıt kaldırıldı' : 'İlan kaydedildi');
@@ -1121,6 +1236,10 @@ async function load(manual = false) {
     $('error').hidden = true;
     ingest(j);
     indexJobs();
+    if (FAV.length) {
+      FAV.forEach(remember);
+      save();
+    }
     refreshMatches();
     if (F.hiz.includes('fav')) {
       F.hiz = F.hiz.filter((h) => h !== 'fav');
@@ -1129,7 +1248,7 @@ async function load(manual = false) {
     }
     sync();
     tick();
-    if (!view || $('detail').open) route();
+    route();
     if (!navigator.onLine || r.headers.get('X-Offline')) {
       $('error').textContent = 'Çevrimdışı kayıt gösteriliyor. Son güncelleme ' + fy(j.guncelleme);
       $('error').hidden = false;
@@ -1150,6 +1269,7 @@ async function load(manual = false) {
     clearTimeout(timer);
     busy = false;
     $('refresh').disabled = false;
+    if (D.length) meta();
   }
 }
 $('refresh').onclick = () => load(true);
@@ -1164,8 +1284,9 @@ function resume() {
 }
 document.addEventListener('visibilitychange', resume);
 window.addEventListener('online', () => load());
+window.addEventListener('offline', () => { if (D.length) meta(); });
 setInterval(resume, 60000);
-if (location.hash === '#puanlar') route();
+if (['#puanlar', '#rehber'].includes(location.hash)) route();
 load();
 if ('serviceWorker' in navigator)
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(console.warn);

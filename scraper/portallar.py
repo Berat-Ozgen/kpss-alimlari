@@ -2,19 +2,33 @@
 import datetime as dt
 import re
 import time
+from functools import partial
 from urllib.parse import urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
+from kurumlar import AYLAR as AY, PANOLAR, oku_pano
+
 TR = ZoneInfo("Europe/Istanbul")
 OSYM = "https://www.osym.gov.tr"
 ISKUR = "https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/"
 KAPI = "https://kariyerkapisi.gov.tr"
 API = "https://api.kariyerkapisi.gov.tr/api/ilan/GetIseAlimPage"
-AY = "ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık".split()
 DONEM = re.compile(r"\bKPSS\s*[-–]\s*(20\d\d)/(\d{1,2})\b", re.I)
+
+
+KOKLER = {urlsplit(u).netloc for u in (OSYM, ISKUR, API, *(x[0] for x in PANOLAR.values()))}
+
+
+def yonlendir(url, r):
+    hedef = urljoin(url, r.headers.get("Location", ""))
+    u = urlsplit(hedef)
+    if (u.scheme != "https" or u.netloc != urlsplit(url).netloc or hedef == url
+            or "\\" in hedef or re.search("captcha|login|giris-yap|access-denied", u.path, re.I)):
+        raise ValueError("Güvenli olmayan yönlendirme")
+    return hedef
 
 
 class Okuyucu:
@@ -27,13 +41,18 @@ class Okuyucu:
     def al(self, url, sorgu=None):
         u = urlsplit(url)
         kok = f"{u.scheme}://{u.netloc}"
-        if kok not in (OSYM, "https://www.iskur.gov.tr", "https://api.kariyerkapisi.gov.tr"):
+        if u.scheme != "https" or u.netloc not in KOKLER:
             raise ValueError("Beklenmeyen adres")
         ua = self.session.headers["User-Agent"]
         if kok not in self.kurallar:
-            r = self.session.get(kok + "/robots.txt", timeout=(6, 25))
-            if any(urlsplit(h.url).netloc != u.netloc for h in [*r.history, r]):
-                raise ValueError("robots yönlendirmesi")
+            adres = kok + "/robots.txt"
+            for _ in range(4):
+                r = self.session.get(adres, timeout=(9, 25), allow_redirects=False)
+                if r.status_code not in (301, 302, 303, 307, 308):
+                    break
+                adres = yonlendir(adres, r)
+            else:
+                raise ValueError("robots yönlendirme sınırı")
             robot = RobotFileParser()
             if r.status_code == 404:
                 robot.allow_all = True
@@ -44,13 +63,19 @@ class Okuyucu:
             self.kurallar[kok] = robot
             self.son[kok] = time.monotonic()
         robot = self.kurallar[kok]
-        if not robot.can_fetch(ua, url) or (url.startswith(ISKUR) and u.query):
-            raise ValueError("robots.txt izin vermedi")
-        ara = max(5 if url == ISKUR else 1.5, robot.crawl_delay(ua) or 0)
-        time.sleep(max(0, self.son[kok] + ara - time.monotonic()))
-        r = self.session.request("POST" if sorgu else "GET", url, json=sorgu,
-                                 timeout=(6, 30), allow_redirects=False)
-        self.son[kok] = time.monotonic()
+        for _ in range(4):
+            if not robot.can_fetch(ua, url) or (kok == "https://www.iskur.gov.tr" and urlsplit(url).query):
+                raise ValueError("robots.txt izin vermedi")
+            ara = max(5 if url == ISKUR else 1.5, robot.crawl_delay(ua) or 0)
+            time.sleep(max(0, self.son[kok] + ara - time.monotonic()))
+            r = self.session.request("POST" if sorgu else "GET", url, json=sorgu,
+                                     timeout=(9, 30), allow_redirects=False)
+            self.son[kok] = time.monotonic()
+            if sorgu or r.status_code not in (301, 302, 303, 307, 308):
+                break
+            url = yonlendir(url, r)
+        else:
+            raise ValueError("Yönlendirme sınırı")
         if r.status_code != 200:
             raise ValueError(f"HTTP {r.status_code}")
         return r.json() if sorgu else BeautifulSoup(r.content, "html.parser", from_encoding="utf-8")
@@ -79,8 +104,9 @@ def aralik(metin):
     if not m:
         raise ValueError("Tercih tarihleri belirsiz")
     a, ay1, b, ay2, yil = m.groups()
-    bas = dt.date(int(yil), AY.index(ay1 or ay2)+1, int(a))
     bit = dt.date(int(yil), AY.index(ay2)+1, int(b))
+    ilk_ay = AY.index(ay1 or ay2)+1
+    bas = dt.date(bit.year - int(ilk_ay > bit.month), ilk_ay, int(a))
     if not 0 <= (bit-bas).days <= 45:
         raise ValueError("Tercih aralığı geçersiz")
 
@@ -92,17 +118,24 @@ def aralik(metin):
 
 
 def osym(oku, gun):
-    liste = oku(OSYM + "/Home/Index").select(".duyurularUL a[href], .announcement-item a[href]")
+    liste = oku(OSYM + "/Duyurular/Index").select("a.duyuru-list-item[href], .announcement-item a[href]")
     if not liste:
         raise ValueError("ÖSYM duyuru listesi okunamadı")
     adresler, kayit = set(), []
     for a in liste:
-        ad = " ".join(a.stripped_strings)
+        tarih = a.select_one(".duyuru-list-date")
+        if tarih:
+            parts = tarih.get_text(" ", strip=True).replace("İ", "i").lower().split()
+            if len(parts) == 3 and parts[1] in AY:
+                yayin = dt.date(int(parts[2]), AY.index(parts[1])+1, int(parts[0]))
+                if not 0 <= (gun-yayin).days <= 60:
+                    continue
+        ad = " ".join((a.select_one(".duyuru-list-title") or a).stripped_strings)
         m = DONEM.search(ad)
         if not m or not re.search(r"tercih.{0,12}alınması", ad, re.I):
             continue
         url = urljoin(OSYM, a["href"].strip())
-        if not url.startswith(OSYM + "/") or url in adresler:
+        if not url.startswith(OSYM + "/") or url in adresler or len(adresler) >= 5:
             continue
         adresler.add(url)
         sayfa = oku(url)
@@ -119,8 +152,6 @@ def osym(oku, gun):
                           puan="Kadroya göre tercih kılavuzunda", req=[], sinav="Merkezi yerleştirme",
                           sartlar=["Öğrenim ve nitelik kodlarını tercih kılavuzundan kontrol et."],
                           oto=True))
-        if len(adresler) >= 5:
-            break
     return kayit, {"adet": len(kayit)}
 
 
@@ -151,7 +182,8 @@ def kariyer(oku, gun):
     return kayit, {"adet": len(kayit)}
 
 
-KAYNAKLAR = {"ÖSYM": osym, "İŞKUR": iskur, "Kariyer Kapısı": kariyer}
+KAYNAKLAR = {"ÖSYM": osym, "İŞKUR": iskur, "Kariyer Kapısı": kariyer,
+             **{ad: partial(oku_pano, ad) for ad in PANOLAR}}
 
 
 def tara(ag, takip, durum, oto, simdi=None):
@@ -162,7 +194,10 @@ def tara(ag, takip, durum, oto, simdi=None):
     for ad, tara_bir in KAYNAKLAR.items():
         once = bilgi.get(ad, {})
         try:
-            bekle = simdi - dt.datetime.fromisoformat(once["deneme"]) < dt.timedelta(hours=3)
+            sure = dt.timedelta(hours=3)
+            if ad == "ÖSYM" and once.get("hata") == "HTTP 302":
+                sure = dt.timedelta(0)
+            bekle = simdi - dt.datetime.fromisoformat(once["deneme"]) < sure
         except (KeyError, TypeError, ValueError):
             bekle = False
         if not bekle:
@@ -175,10 +210,14 @@ def tara(ag, takip, durum, oto, simdi=None):
                     oto[x["id"]] = x
                 bilgi[ad] = dict(detay, deneme=tarih, basari=tarih, ok=True)
                 takip.setdefault("erisim", {})[ad] = simdi.date().isoformat()
-                print(ad, "okundu", len(yeni), "kayıt", len(detay.get("iller", {})), "il")
+                if ad in PANOLAR:
+                    print(ad, detay["incelenen"], "başlık okundu,", len(detay["duyurular"]), "duyuru")
+                else:
+                    print(ad, "okundu", len(yeni), "kayıt", len(detay.get("iller", {})), "il")
             except Exception as exc:
                 hata = str(exc)[:90] if type(exc) is ValueError else type(exc).__name__
                 bilgi[ad] = dict(once, deneme=tarih, ok=False, hata=hata)
                 print(ad, "okunamadı", hata)
         durum["kaynaklar"][ad] = bool(bilgi[ad].get("ok"))
     durum["portallar"] = bilgi
+    durum["panolar"] = {ad: veri[0] for ad, veri in PANOLAR.items()}

@@ -1661,58 +1661,6 @@ html {
   scroll-padding-bottom: 85px;
 }
 
-#portals {
-  margin-bottom: 14px;
-  font-size: 13px;
-  border-radius: 13px;
-}
-#portals summary {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 15px;
-  font-weight: 800;
-  cursor: pointer;
-}
-#portals summary::-webkit-details-marker {
-  display: none;
-}
-#portals summary .ico {
-  color: var(--teal);
-}
-#portals summary span,
-#portalBody small,
-#portalBody p {
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--mut);
-}
-#portals summary::after {
-  content: '+';
-  margin-left: auto;
-  font-size: 18px;
-  line-height: 1;
-  color: var(--teal);
-}
-#portals[open] summary::after {
-  content: '−';
-}
-#portalBody {
-  padding: 0 15px 14px;
-}
-#portalBody > div {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 5px 12px;
-  padding: 9px 0;
-  border-top: 1px solid var(--line);
-}
-#portalBody #cities {
-  border: 0;
-  gap: 8px;
-  padding-bottom: 0;
-}
 #cities a {
   padding: 7px 10px;
   background: var(--tint);
@@ -1721,17 +1669,7 @@ html {
 #cities b {
   margin-left: 4px;
 }
-@media (max-width: 540px) {
-  #portals summary {
-    font-size: 0;
-    gap: 4px;
-  }
-  #portals summary span {
-    font-weight: 700;
-    font-size: 12px;
-    color: var(--ink);
-  }
-}
+
 
 /* Profil ve eşleşme özeti */
 #settings {
@@ -2532,3 +2470,178 @@ html {
     display: none;
   }
 }
+
+/* İlan akışı */
+#hero.outdated .stamp:before {
+  background: #e29127;
+  box-shadow: 0 0 0 4px #e291272a;
+}
+#hero { margin-bottom: 18px; }
+#chips { margin-block: 12px; }
+#recommend { margin-bottom: 6px; }
+#recommend > button { min-height: 26px; }
+#filters { padding-block: 16px; }
+.feedTools, .trackTools, .trackTools label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.feedTools {
+  margin: 0 0 9px;
+  gap: 4px;
+}
+.feedTools button {
+  min-height: 40px;
+  padding: 0 9px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--ink);
+}
+.feedTools .ico { color: var(--teal); width: 17px; }
+.feedTools b, .progressTag, .sites span, #newsItems em {
+  padding: 3px 8px;
+  border-radius: 7px;
+  font-size: 12px;
+  color: var(--teal);
+  background: var(--tint);
+  font-style: normal;
+  font-weight: 800;
+}
+.feedTools b { background: var(--card); border: 1px solid var(--line); }
+.feedTools button:hover, .feedTools button[aria-pressed=true] { background: var(--tint); }
+#density { margin-left: auto; width: 40px; }
+#density svg { width: 20px; }
+#list {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px),1fr));
+}
+#list .empty { grid-column: 1/-1; }
+#list .job {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  padding: 17px;
+}
+#list .title h3 { font-size: 16px; }
+#list .title p { font-size: 13px; }
+#list .inst { width: 40px; height: 40px; border-radius: 12px; }
+#list .inst svg { width: 23px; }
+#list .jobhead { gap: 11px; }
+#list .facts { gap: 7px 12px; font-size: 12px; }
+#list .deadline { margin-top: auto; font-size: 0; }
+#list .deadline strong { font-size: 12px; }
+.deadline { flex-wrap: wrap; }
+.deadline span { gap: 3px; }
+.progressTag { align-self: start; display: inline-block; margin-bottom: 9px; }
+#list.compact { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+#list.compact .job { padding: 12px 16px; border-radius: 12px; }
+#list.compact .inst, #list.compact .matchNote { display: none; }
+#list.compact .deadline { padding: 0; border: 0; }
+#list.compact .title h3 { font-size: 15px; }
+#list.compact .facts { margin: 6px 0; }
+#list.compact .title p { margin-top: 0; }
+#list.compact .facts svg { display: none; }
+@media (min-width: 1050px) {
+  #list.compact .job {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    gap: 5px 12px;
+    padding-right: 62px;
+  }
+  #list.compact .deadline { grid-area: 1 / 2 / 3 / 3; flex-direction: column; margin: auto; align-items: end; }
+  #list.compact .facts, #list.compact .notes { margin: 0; }
+  #list.compact .job button { position: absolute; right: 18px; top: 16px; }
+  #list.compact .progressTag { justify-self: start; margin: 0; }
+}
+@media (max-width: 680px) {
+  #hero { margin-bottom: 12px; }
+  .search input { font-size: 16px; }
+  #list { gap: 10px; }
+  #list .job { padding: 14px; }
+  #list .inst { width: 36px; height: 36px; }
+  #chips { margin-block: 10px; }
+  #chips button { padding: 7px 12px; }
+  #recommend { padding-block: 7px; margin-bottom: 3px; }
+  .feedTools { margin-bottom: 4px; }
+  .feedTools button { padding: 0 4px; font-size: 12px; gap: 5px; }
+  .feedTools b { padding: 2px 6px; }
+  .feedTools { gap: 10px; }
+  #list.compact .job { padding: 10px 13px; }
+  .job button { width: 40px; }
+}
+@media (max-width: 375px) {
+  .feedTools button:not(#density) svg { display: none; }
+  .feedTools { gap: 4px; }
+  .month { padding: 10px 6px; }
+  #days button { min-width: 0; }
+}
+.trackTools { justify-content: space-between; background: var(--tint); padding: 11px 14px; border-radius: 14px; font-weight: 700; }
+.trackTools small, .trackHint { color: var(--mut); font-weight: 500; }
+.trackHint { margin: 12px 0 18px; font-size: 13px; }
+#saved { max-width: 900px; margin: auto; }
+.trackTools label { font-size: 13px; }
+.trackTools select, .newsFilters > * {
+  padding: 9px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 10px;
+  min-height: 42px;
+  font-size: 14px;
+}
+.feedBody { padding: 20px 24px 28px; }
+.feedBody h3 { margin: 20px 0 10px; font-size: 15px; }
+.feedBody p, .feedBody small { color: var(--mut); font-size: 13px; }
+.sites { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,290px),1fr)); gap: 8px; }
+.sites a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 13px;
+}
+.sites small { width: 100%; font-weight: 500; font-size: 12px; }
+.sites span { margin-left: auto; font-size: 11px; }
+.sites .read { color: var(--green); background: var(--mint); }
+.sites .unavailable { color: var(--clar); background: var(--warn); }
+#cities { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; font-size: 13px; }
+.newsFilters { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; margin: 16px 0; }
+#newsItems { margin-top: 10px; }
+#newsItems a { display: grid; gap: 6px; padding: 14px 0; border-top: 1px solid var(--line); }
+#newsItems strong { color: var(--ink); font-size: 15px; }
+#newsItems span { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+#newsItems small { font-size: 12px; font-weight: 500; }
+#newsItems a:hover strong, .sites a:hover b { text-decoration: underline; }
+@media (max-width: 680px) {
+  .feedBody { padding: 16px; }
+  .newsFilters { grid-template-columns: minmax(0, 1fr) auto; }
+  #newsQuery { grid-column: 1/-1; }
+  .newsFilters > *, .trackTools select { font-size: 16px; }
+}
+#closeFilters { display: none; }
+#drawer #closeFilters { display: inline-flex; width: 38px; min-height: 38px; }
+#drawer [data-reset] { margin-left: auto; }
+#savedList select { color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
+#histChart em {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  width: 70%;
+  color: var(--teal);
+  font-weight: 800;
+  font-style: normal;
+  border-bottom: 2px solid var(--teal);
+  background: linear-gradient(0deg, color-mix(in srgb, var(--teal) 27%, transparent), var(--tint));
+  border-radius: 6px 6px 0 0;
+  line-height: 1.5;
+}
+#histChart em strong { position: absolute; bottom: 100%; }
