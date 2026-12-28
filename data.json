@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-28 20:51",
+ "guncelleme": "2026-12-28 22:58",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-28 20:51",
+  "tarih": "2026-12-28 22:57",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -17,13 +17,8 @@
    "Sağlık Bakanlığı YHGM": true,
    "Strateji ve Bütçe Başkanlığı": true,
    "Çukurova Üniversitesi": true,
-   "Adana Büyükşehir Belediyesi": true
+   "Adana Büyükşehir Belediyesi": false
   },
-  "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 6,
-  "degisen": 0,
-  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-28T20:50:14+03:00",
@@ -35,8 +30,8 @@
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -94,12 +89,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -119,8 +114,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -133,8 +128,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -159,8 +154,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -185,23 +180,24 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-28T17:57+03:00",
-    "basari": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
+    "basari": "2026-12-28T22:57+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-28T17:57+03:00",
+    "deneme": "2026-12-28T22:57+03:00",
     "basari": "2026-12-28T17:57+03:00",
-    "ok": true
+    "ok": false,
+    "hata": "ReadTimeout"
    }
   },
   "panolar": {
@@ -227,12 +223,13 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-28T20:50:14+03:00",
-   "ilan.gov.tr": "2026-12-28T20:51+03:00",
-   "Resmî Gazete": "2026-12-28T17:57+03:00"
+   "ilan.gov.tr": "2026-12-28T22:57+03:00",
+   "Resmî Gazete": "2026-12-28T22:57+03:00"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-28",
-  "hata": 6
+  "hata": 0
  },
  "bolumler": [
   {
