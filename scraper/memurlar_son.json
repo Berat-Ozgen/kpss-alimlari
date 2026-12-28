@@ -1,20 +1,195 @@
 {
  "surum": 1,
- "zaman": "2026-12-28T23:46:16+03:00",
+ "zaman": "2026-12-29T02:50:04+03:00",
  "baglanti": 50,
- "oto": {},
- "gorulen": {},
+ "oto": {
+  "m87404": {
+   "id": "m87404",
+   "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 1,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P3; taban puan ilan metninde.",
+   "bas": "2026-12-29",
+   "bit": "2027-01-12",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "Yerleştirmeye hak kazanan adaylar için çalıştırılacağı birime göre “güvenlik soruşturması ve arşiv araştırması” ya da “arşiv araştırması” yaptırılacak olup sonucun olumlu olması halinde adaylarla sözleşme yapılacaktır.",
+    "5- “7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu” ile “Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik” uyarınca yaptırılacak “güvenlik soruşturması ve arşiv araştırması” ya da…"
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "bolum": [
+     "İktisat",
+     "Maliye"
+    ],
+    "bolumKismi": true
+   },
+   "il": "Rize",
+   "kaynak": "https://www.memurlar.net/ilan/87404/recep-tayyip-erdogan-universitesi-1-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  "m87400": {
+   "id": "m87400",
+   "kurum": "Hazine ve Maliye Bakanlığı",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 74,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P1",
+      "P2",
+      "P4",
+      "P14",
+      "P17",
+      "P18",
+      "P22",
+      "P23",
+      "P27",
+      "P28",
+      "P32",
+      "P33",
+      "P47",
+      "P48"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P1, P2, P4, P14, P17, P18, P22, P23, P27, P28, P32, P33, P47, P48; en az 70 puan.",
+   "bas": "2027-01-22",
+   "bit": "2027-01-22",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Giriş sınavı, yazılı ve sözlü olmak üzere iki aşamalı olup yazılı bölümü klasik usulle 20 Mart 2027 tarihinde Ankara’da gerçekleştirilecektir.",
+   "sartlar": [
+    "b) Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir),",
+    "ç) Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavına (KPSS) katılmış ve aşağıdaki tabloda her bir alan için belirtilen puan türlerinin herhangi…",
+    "d) Giriş sınavına son başvuru tarihinden önceki 5 (beş) yıl içerisinde, ÖSYM tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından (YDS/e-YDS) İngilizce dilinde en az 70 puan almış olmak veya di! yeterliği…",
+    "Giriş sınavının yazılı bölümüne katılmaya hak kazanan adaylar ile bunların sınava giriş yerlerine ilişkin duyuru, yazılı sınav tarihinden en az 10 gün önce Bakanlık internet sayfasında t",
+    "Yazılı sınav, 100 (yüz) tam puan üzerinden değerlendirilecek olup yazılı sınavı başarmış sayılmak için en az 70 (yetmiş) puan alınması şarttır."
+   ],
+   "pl": "kk",
+   "sv": "Yazılı + sözlü",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Maliye",
+     "Hukuk",
+     "İktisat",
+     "İstatistik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen genel şartlan taşımak, b) Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış…",
+     "bolum": "a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen genel şartlan taşımak, b) Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir), c) Aşağıdaki tabloda her bir alan…"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87400/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  "m87399": {
+   "id": "m87399",
+   "kurum": "Milli Saraylar İdaresi Başkanlığı",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 10,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3",
+      "P32"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P3, P32; taban puan ilan metninde.",
+   "bas": "2026-12-31",
+   "bit": "2027-01-31",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve…",
+    "Öğrenim Dalı: Müzecilik, Müzecilik ve Eski Eserleri Koruma, Müzecilik ve Kültürel Miras Yönetimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam Arkeolojisi, Klasik Arkeoloji, Protohistorya ve…",
+    "Öğrenim Dalı: İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Rölöve-Restorasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım veya Sanat Eserleri…",
+    "2) Üniversitelerin en az dört yıllık lisans eğitimi veren ve yukarıda Sınava İlişkin Bilgiler kısmında belirtilen bölümlerden birinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurtiçindeki…",
+    "3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)"
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "1992-01-01",
+    "yasRefNot": "1.01.1992 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Ekonometri",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "Arkeoloji",
+     "Sanat Tarihi",
+     "İnşaat Mühendisliği",
+     "Mimarlık",
+     "İç Mimarlık"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)",
+     "bolum": "1.grup: milli saraylar uzman yardımcısı (idari ve mali işler) öğrenim dalı: ekonometri, ekonomi, ekonomi ve finans, işletme-ekonomi, iktisat, çalışma ekonomisi ve endüstri ilişkileri, maliye, küresel siyaset ve uluslararası ilişkiler, islam ekonomisi ve finans, islam iktisadı ve finans, küresel…"
+    }
+   },
+   "il": "İstanbul",
+   "kaynak": "https://www.memurlar.net/ilan/87399/milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  }
+ },
+ "gorulen": {
+  "87404": "2026-12-29",
+  "87400": "2026-12-29",
+  "87399": "2026-12-29"
+ },
  "duyurular": [],
  "d": {},
- "ocr": 0,
+ "ocr": 2,
  "h": {
-  "m87086": {
-   "p": "443de368a7a2",
-   "ds": [
-    "2018-07-15"
-   ],
-   "k": "2026-12-28T23:46+03:00"
-  },
   "m87236": {
    "p": "e17efba0d246",
    "ds": [
@@ -25,7 +200,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-28T23:46+03:00"
+   "k": "2026-12-29T02:50+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -36,7 +211,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-28T23:46+03:00"
+   "k": "2026-12-29T02:50+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -47,18 +222,22 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-28T23:46+03:00"
+   "k": "2026-12-29T02:50+03:00"
   },
-  "m87270": {
-   "p": "002396617437",
+  "m87277": {
+   "p": "578927ea82d6",
    "ds": [
-    "1992-01-01",
-    "2026-12-18",
-    "2026-12-28",
-    "2027-03-20",
-    "2027-04-03"
+    "1983-10-13",
+    "2026-12-17",
+    "2027-02-15",
+    "2027-02-19",
+    "2027-03-03",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-23"
    ],
-   "k": "2026-12-28T23:46+03:00"
+   "k": "2026-12-17T04:05+03:00",
+   "tekrar": 1798588241
   },
   "m87279": {
    "p": "195862b50719",
@@ -72,30 +251,9 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-28T23:46+03:00"
-  },
-  "m87307": {
-   "p": "0879dd53fa81",
-   "ds": [
-    "1992-01-01",
-    "2026-12-28",
-    "2027-01-15",
-    "2027-02-01",
-    "2027-02-05",
-    "2027-02-12",
-    "2027-03-20",
-    "2027-03-21"
-   ],
-   "k": "2026-12-28T23:46+03:00"
-  },
-  "m87303": {
-   "p": "8e738e568d07",
-   "ds": [
-    "1978-06-06"
-   ],
-   "k": "2026-12-28T23:46+03:00"
+   "k": "2026-12-29T02:50+03:00"
   }
  },
  "tam": {},
- "kontrolHata": 6
+ "kontrolHata": 5
 }
