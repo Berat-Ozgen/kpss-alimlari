@@ -391,7 +391,7 @@
 "2027-01-20",
 "2027-02-01"
 ],
-"k": "2026-12-26T08:55+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87173": {
 "p": "bfad164af2f2",
@@ -563,7 +563,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -587,7 +587,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -598,7 +598,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -659,7 +659,7 @@
 "2027-03-20",
 "2027-04-03"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87279": {
 "p": "195862b50719",
@@ -673,7 +673,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -792,7 +792,7 @@
 "2027-03-01",
 "2027-03-03"
 ],
-"k": "2026-12-26T05:50+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87354": {
 "p": "650049558fdc",
@@ -924,7 +924,7 @@
 "2027-02-15",
 "2027-02-25"
 ],
-"k": "2026-12-26T05:50+03:00"
+"k": "2026-12-28T11:49+03:00"
 },
 "m87396": {
 "p": "eca9f6564fab",
@@ -12479,6 +12479,1023 @@
 "oto": true,
 "ver": 5,
 "ocr": true
+},
+"ilg-2340662": {
+"id": "ilg-2340662",
+"kurum": "Tekirdağ Büyükşehir Belediye Başkanlığı",
+"unvan": "Mühendis",
+"kisi": 12,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 70 puan.",
+"bas": "2027-02-01",
+"bit": "2027-02-05",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"-Lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak.",
+"-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tabloların nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak."
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"Elektrik-Elektronik Mühendisliği",
+"Makine Mühendisliği",
+"İnşaat Mühendisliği"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak."
+}
+},
+"il": "Tekirdağ",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340662/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tekirdag-buyuksehir-belediye-baskanligi-memur-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Mühendis",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"Elektrik-Elektronik Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 1 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 6 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 4
+},
+{
+"ad": "Mühendis",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"Makine Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 2 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 7 niteliği: -lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 4
+},
+{
+"ad": "Mühendis",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"İnşaat Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 3 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 8 niteliği: -lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 4
+}
+],
+"ver": 5
+},
+"ilg-2340565": {
+"id": "ilg-2340565",
+"kurum": "İzmir İli Dikili Belediye Başkanlığı",
+"unvan": "Mühendis, Mimar",
+"kisi": 3,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 70 puan.",
+"bas": "2027-02-08",
+"bit": "2027-02-10",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"Lisans düzeyinde eğitim veren fakültelerin İnşaat Mühendisliği programından mezun olmak.",
+"En az (B) sınıfı sürücü belgesine sahip olmak.",
+"Lisans düzeyinde eğitim veren fakültelerin Mimarlık programından mezun olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+],
+"pl": "osym",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İnşaat Mühendisliği",
+"Mimarlık"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "Lisans düzeyinde eğitim veren fakültelerin İnşaat Mühendisliği programından mezun olmak."
+}
+},
+"il": "İzmir",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340565/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-ili-dikili-belediye-baskanligi",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Mühendis",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"İnşaat Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 1 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 8 niteliği: lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 2
+},
+{
+"ad": "Mimar",
+"kosul": {
+"ehliyet": "B",
+"bolum": [
+"Mimarlık"
+],
+"kanit": {
+"bolum": "sıra no: 2 kadro ünvanı: mimar hizmet sınıfı: th kadro derecesi: 6 niteliği: lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+}
+],
+"ver": 5
+},
+"ilg-2340523": {
+"id": "ilg-2340523",
+"kurum": "Erzurum İli Pazaryolu Belediye Başkanlığı",
+"unvan": "Şehir Plancısı",
+"kisi": 1,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 70 puan.",
+"bas": "2027-02-01",
+"bit": "2027-02-03",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Memur kadroları alımı için sözlü sınav 23/02/2027 tarihinde saat 10:00’da başlamak üzere Pazaryolu Belediyesi 21 Haziran Mahallesi Değirmendere Sk.",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+"Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+],
+"pl": "osym",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"Şehir ve Bölge Planlama"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin şehir ve bölge planlama programından mezun olmak."
+}
+},
+"il": "Erzurum",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340523/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-erzurum-ili-pazaryolu-belediye-baskanligi-memur-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2340426": {
+"id": "ilg-2340426",
+"kurum": "Hakkari Üniversitesi",
+"unvan": "Sözleşmeli personel",
+"kisi": null,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2026-12-28",
+"bit": "2027-01-11",
+"yer": "e-Devlet üzerinden",
+"basvuru": "https://www.turkiye.gov.tr",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"5) Güvenlik Soruşturması ve Arşiv Araştırması Kanunu gereğince, sözleşme yapmaya hak kazanan adaylar hakkında yapılacak olan arşiv araştıması sonucu olumlu olmak."
+],
+"pl": "edevlet",
+"sv": "Sözlü sınav",
+"kosul": {},
+"il": "Hakkari",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340426/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hakkari universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2340423": {
+"id": "ilg-2340423",
+"kurum": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": 38,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P1",
+"P4",
+"P12",
+"P14",
+"P19",
+"P29",
+"P34"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P1, P4, P12, P14, P19, P29, P34; en az 70 puan.",
+"bas": "2026-12-28",
+"bit": "2027-01-11 18:00",
+"yer": "Şahsen – adres ilan metninde",
+"basvuru": null,
+"sinav": "Sınava katılmaya hak kazandığı tespit edilen adayların listesi 19/01/2027 tarihinden itibaren",
+"sartlar": [
+"c) Giriş sınavının yazılı kısmının yapılacağı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olması (01/01/1992 ve daha sonra doğmuş olmak),",
+"kimlik numarası yazılı kimlik kartı / nüfus cüzdanı, sürücü belgesi veya pasaport) bulundurmaları gerekmektedir.",
+"Sözlü sınavda başarılı sayılmak için, Sınav Komisyonu Başkan ve Üyelerinin 100 tam puan üzerinden verdikleri puanların aritmetik ortalamasının en az 70 olması şarttır."
+],
+"pl": "sahsen",
+"sv": "Yazılı + sözlü",
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"Kamu Yönetimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Sosyoloji",
+"İstatistik",
+"Elektrik-Elektronik Mühendisliği",
+"Endüstri Mühendisliği",
+"Çevre Mühendisliği",
+"Maden Mühendisliği"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "c) Giriş sınavının yazılı kısmının yapılacağı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olması (01/01/1992 ve daha sonra doğmuş olmak),",
+"bolum": "İktisat, Maliye, Kamu Yönetimi, Uluslararası İlişkiler, İstatistik, Hukuk, Sosyoloji, Çevre Mühendisliği, Elektrik-Elektronik Mühendisliği, Endüstri Mühendisliği, Maden Mühendisliği bölümlerinden veya yurtiçindeki veya yurtdışındaki yükseköğretim kurumlarının YÖK tarafından bu bölümlere denk kabul…"
+}
+},
+"il": "Ankara",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340423/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-strateji-ve-butce-baskanligindan-uzman-yardimcisi-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2340396": {
+"id": "ilg-2340396",
+"kurum": "Gebze Teknik Üniversitesi",
+"unvan": "Destek Personeli (Kadın), Destek Personeli (Erkek), Büro Personeli (Erkek/Kadın)",
+"kisi": 6,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+},
+{
+"o": "Önlisans",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+"bas": "2026-12-28",
+"bit": "2027-01-13",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yapılacak olan arşiv araştırması sonucu olumlu olmak,",
+"-2026 yılı Kamu Personeli Seçme Sınavından (KPSS-P94) en az 60 puan almış olmak,",
+"-Adayların son başvuru tarihi itibarıyla 25 yaşını tamamlamış olması gerekmektedir.",
+"Bu doğrultuda, 13 Ocak 2002 ve öncesi doğumlu adaylar başvuruda bulunabilecektir.",
+"Üniversitelerin Uluslararası İlişkiler, Siyaset Bilimi, Siyaset Bilimi ve Uluslararası İlişkiler, Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, İktisat, Ekonomi, İşletme, Maliye veya Çalışma Ekonomisi ve Endüstri…"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMin": 25,
+"yasMax": 35,
+"dogumSonra": "1992-01-14",
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi"
+],
+"bolumKismi": true,
+"cinsiyet": "kadin",
+"cinsiyetKismi": true,
+"kanit": {
+"yas": "-Adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olması gerekmektedir.",
+"bolum": "Üniversitelerin Uluslararası İlişkiler, Siyaset Bilimi, Siyaset Bilimi ve Uluslararası İlişkiler, Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, İktisat, Ekonomi, İşletme, Maliye veya Çalışma Ekonomisi ve Endüstri İlişkileri lisans programlarından herhangi birinden mezun olmak,"
+}
+},
+"il": "Kocaeli",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340396/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gebze-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Destek Personeli (Kadın)",
+"kosul": {
+"yasMin": 25,
+"cinsiyet": "kadin"
+},
+"o": "Önlisans",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Destek Personeli (Erkek)",
+"kosul": {
+"yasMin": 25,
+"cinsiyet": "erkek"
+},
+"o": "Önlisans",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 1
+},
+{
+"ad": "Destek Personeli (Erkek)",
+"kosul": {
+"cinsiyet": "erkek"
+},
+"o": "Önlisans",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Büro Personeli (Erkek/Kadın)",
+"kosul": {
+"yasMax": 35,
+"dogumSonra": "1992-01-14",
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi"
+],
+"kanit": {
+"yas": "ilan no: sp 202611 pozisyon adı/ cinsiyet: büro personeli (erkek/kadın) öğrenim: lisans sınav türü: sözlü aranılan özel şartlar: üniversitelerin uluslararası ilişkiler, siyaset bilimi, siyaset…",
+"bolum": "ilan no: sp 202611 pozisyon adı/ cinsiyet: büro personeli (erkek/kadın) öğrenim: lisans sınav türü: sözlü aranılan özel şartlar: üniversitelerin uluslararası ilişkiler, siyaset bilimi, siyaset bilimi ve uluslararası ilişkiler, siyaset bilimi ve kamu yönetimi, kamu yönetimi, iktisat, ekonomi,…"
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+}
+],
+"ver": 5
+},
+"ilg-2340395": {
+"id": "ilg-2340395",
+"kurum": "Uşak Üniversitesi",
+"unvan": "Büro Personeli, Destek Personeli ve 4 kadro daha",
+"kisi": 15,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+},
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3, P93, P94; en az 70 puan.",
+"bas": "2026-12-28",
+"bit": "2027-01-11",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"(en az 70 puan)",
+"-Yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak.",
+"-Ortaöğretim (Lise) kurumlarının herhangi bir alanından mezun olmak.",
+"-Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak.",
+"-Yükseköğretim kurumlarının Ağız ve Diş Sağlığı ön lisans programından mezun olmak."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"bolum": [
+"Diş Hekimliği",
+"Tıbbi Görüntüleme Teknikleri",
+"Bilgisayar Programcılığı",
+"Bilgisayar Teknolojisi",
+"İnşaat Teknolojisi"
+],
+"bolumAcik": true,
+"bolumKismi": true,
+"ehliyet": "D",
+"kanit": {
+"bolum": "-Yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak.",
+"ehliyet": "-Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak."
+}
+},
+"il": "Uşak",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Büro Personeli",
+"kosul": {
+"bolumAcik": true,
+"kanit": {
+"bolum": "ilan no: sp2026-5 ünvan: büro personeli öğrenim kpss puan türü: lisans 2026 kpss p3 (en az 70 puan) aranılan nitelikler: -yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 3
+},
+{
+"ad": "Destek Personeli",
+"kosul": {},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Destek Personeli (Şoför)",
+"kosul": {
+"ehliyet": "D",
+"kanit": {
+"ehliyet": "-Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak."
+}
+},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Sağlık Teknikeri",
+"kosul": {
+"bolum": [
+"Diş Hekimliği"
+],
+"kanit": {
+"bolum": "-Üniversitemiz Diş Hekimliği Fakültesinde çalıştırılacaktır."
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70,
+"kisi": 5
+},
+{
+"ad": "Sağlık Teknikeri",
+"kosul": {
+"bolum": [
+"Tıbbi Görüntüleme Teknikleri",
+"Diş Hekimliği"
+],
+"kanit": {
+"bolum": "ilan no: sp2026-9 ünvan: sağlık teknikeri öğrenim kpss puan türü: ön lisans 2026 kpss p93 (en az 70 puan) aranılan nitelikler: -yükseköğretim kurumlarının radyoloji, tıbbi görüntüleme teknikleri ön lisans programından mezun olmak."
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Tekniker",
+"kosul": {
+"bolum": [
+"Bilgisayar Programcılığı",
+"Bilgisayar Teknolojisi"
+],
+"kanit": {
+"bolum": "ilan no: sp2026-10 ünvan: tekniker öğrenim kpss puan türü: ön lisans 2026 kpss p93 (en az 70 puan) aranılan nitelikler: -yükseköğretim kurumlarının bilgisayar programcılığı, siber güvenlik analistliği ve operatörlüğü, bilişim güvenliği teknolojisi, büyük veri analistliği, bilgisayar teknolojisi…"
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 70,
+"kisi": 2
+},
+{
+"ad": "Teknisyen",
+"kosul": {
+"bolum": [
+"İnşaat Teknolojisi"
+],
+"kanit": {
+"bolum": "ilan no: sp2026-11 ünvan: teknisyen öğrenim kpss puan türü: ortaöğretim 2026 kpss p94 (en az 70 puan) aranılan nitelikler: -mesleki ve teknik ortaöğretim kurumlarının inşaat teknolojisi alanının inşaat altyapı, inşaat üstyapı, yapı duvar ve sıva sistemleri, yapı duvarcılığı, yapı yüzey kaplama,…"
+}
+},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 70,
+"kisi": 2
+}
+],
+"ver": 5
+},
+"ilg-2340393": {
+"id": "ilg-2340393",
+"kurum": "Yozgat İli Saraykent Belediye Başkanlığı",
+"unvan": "İtfaiye Eri",
+"kisi": 5,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 55
+},
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P93; en az 55 puan.",
+"bas": "2027-02-01",
+"bit": "2027-02-03",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Sözlü + uygulamalı",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"- Ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak.",
+"tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan…",
+"c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+],
+"pl": "osym",
+"sv": "Sözlü + uygulamalı",
+"kosul": {
+"yasMax": 30,
+"bolum": [
+"İktisat",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Çalışma Ekonomisi",
+"Harita ve Kadastro"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak."
+}
+},
+"il": "Yozgat",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340393/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saraykent-belediye-baskanligi-itfaiye-eri-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "İtfaiye Eri",
+"kosul": {
+"yasMax": 30,
+"ehliyet": "B",
+"bolum": [
+"İktisat",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Çalışma Ekonomisi"
+],
+"kanit": {
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+"bolum": "sıra no: 1 kadro ünvanı: itfaiye eri hizmet sınıfı: gih kadro derecesi: 10 niteliği: -lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 55,
+"kisi": 2
+},
+{
+"ad": "İtfaiye Eri",
+"kosul": {
+"yasMax": 30,
+"ehliyet": "B",
+"bolum": [
+"Harita ve Kadastro"
+],
+"kanit": {
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+"bolum": "sıra no: 2 kadro ünvanı: itfaiye eri hizmet sınıfı: gih kadro derecesi: 10 niteliği: - ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak."
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 60,
+"kisi": 3
+}
+],
+"ver": 5
+},
+"ilg-2340388": {
+"id": "ilg-2340388",
+"kurum": "Rize İli Pazar Belediye Başkanlığı",
+"unvan": "Zabıta Memuru",
+"kisi": 4,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 70 puan.",
+"bas": "2027-01-27",
+"bit": "2027-01-29",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Sözlü + uygulamalı",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim…",
+"- En az (B) sınıfı sürücü belgesine sahip olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan…",
+"c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,"
+],
+"pl": "osym",
+"sv": "Sözlü + uygulamalı",
+"kosul": {
+"yasMax": 30,
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim sistemleri programlarının birinden mezun olmak."
+}
+},
+"il": "Rize",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340388/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-zabita-memuru-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Zabıta Memuru",
+"kosul": {
+"yasMax": 30,
+"ehliyet": "B",
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri"
+],
+"kanit": {
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+"bolum": "sıra no: 1 kadro ünvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 9 niteliği: -lisans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim…"
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Zabıta Memuru",
+"kosul": {
+"yasMax": 30,
+"ehliyet": "B",
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri"
+],
+"kanit": {
+"yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+"bolum": "sıra no: 2 kadro ünvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 8 niteliği: -lisans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim…"
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70,
+"kisi": 3
+}
+],
+"ver": 5
+},
+"ilg-2340387": {
+"id": "ilg-2340387",
+"kurum": "Rize İli Pazar Belediye Başkanlığı",
+"unvan": "Mimar",
+"kisi": 1,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 80
+}
+],
+"puan": "Puan türü: P3; en az 80 puan.",
+"bas": "2027-02-15",
+"bit": "2027-02-17",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "yazılı sınav 26/02/2027 tarihinde saat 10:00’da başlamak üzere Pazar Mahallesi, Yılmaz Telatar Caddesi, No:1 Pazar/Rize adresinde bulunan Pazar Belediye Başkanlığı toplantı salonunda yapılacaktır.",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+],
+"pl": "osym",
+"sv": "Yazılı sınav",
+"kosul": {
+"bolum": [
+"Mimarlık"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak."
+}
+},
+"il": "Rize",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340387/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-memur-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2340385": {
+"id": "ilg-2340385",
+"kurum": "Bilecik İl Özel İdaresi",
+"unvan": "İnşaat Mühendisi, Elektrik-Elektronik Mühendisi, Mimar",
+"kisi": 4,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3; en az 60 puan.",
+"bas": "2027-02-08",
+"bit": "2027-02-12",
+"yer": "e-Devlet üzerinden",
+"basvuru": "https://www.turkiye.gov.tr",
+"sinav": "Sınava girmeye hak kazanan adaylar KPSS puanları ile 26/02/2027 tarihinde kurumumuzun genel ağ sayfasında http://www.bilecikozelidare.gov.tr adresinden ilan edilecektir.",
+"sartlar": [
+"İnşaat Mühendisliği Lisans Programı Bölümü veya bunlara denkliği Yükseköğretim Kurulu (YÖK) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak",
+"Elektrik-Elektronik Mühendisliği Lisans Programı Bölümü veya bunlara denkliği Yükseköğretim Kurulu (YÖK) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak",
+"Mimarlık Lisans Programı Bölümü veya bunlara denkliği Yükseköğretim Kurulu (YÖK) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak",
+"Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+],
+"pl": "edevlet",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İnşaat Mühendisliği",
+"Elektrik-Elektronik Mühendisliği",
+"Mimarlık"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "İnşaat Mühendisliği Lisans Programı Bölümü veya bunlara denkliği Yükseköğretim Kurulu (YÖK) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak"
+}
+},
+"il": "Bilecik",
+"kaynak": "https://www.ilan.gov.tr/ilan/2340385/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bilecik-il-ozel-idaresi-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "İnşaat Mühendisi",
+"kosul": {
+"bolum": [
+"İnşaat Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 1 kadro ünvanı: inşaat mühendisi hizmet sınıfı: th derecesi: 6 niteliği: inşaat mühendisliği lisans programı bölümü veya bunlara denkliği yükseköğretim kurulu (yök) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak cinsiyeti: kadın/ erkek kpss puan…"
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 60,
+"kisi": 2
+},
+{
+"ad": "Elektrik-Elektronik Mühendisi",
+"kosul": {
+"bolum": [
+"Elektrik-Elektronik Mühendisliği"
+],
+"kanit": {
+"bolum": "sıra no: 2 kadro ünvanı: elektrik-elektronik mühendisi hizmet sınıfı: th derecesi: 6 niteliği: elektrik-elektronik mühendisliği lisans programı bölümü veya bunlara denkliği yükseköğretim kurulu (yök) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak cinsiyeti:…"
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 60,
+"kisi": 1
+},
+{
+"ad": "Mimar",
+"kosul": {
+"bolum": [
+"Mimarlık"
+],
+"kanit": {
+"bolum": "sıra no: 3 kadro ünvanı: mimar derecesi: 6 niteliği: mimarlık lisans programı bölümü veya bunlara denkliği yükseköğretim kurulu (yök) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak cinsiyeti: kadın /erkek kpss puan türü: p3 kpss taban puanı: 60"
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 60,
+"kisi": 1
+}
+],
+"ver": 5
 }
 },
 "sonYeni": "2026-12-28",
@@ -13523,13 +14540,13 @@
 }
 }
 },
-"sonRG": "2026-12-28T08:49+03:00",
+"sonRG": "2026-12-28T11:51+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798458474,
+"memSonraki": 1798469357,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-28T08:47:54+03:00",
+"zaman": "2026-12-28T11:49:17+03:00",
 "baglanti": 50,
 "alinan": 0,
 "kontrolHata": 6
@@ -13538,8 +14555,8 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "İŞKUR": {
@@ -13597,12 +14614,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-28T08:49+03:00",
-"basari": "2026-12-28T08:49+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-28T08:49+03:00",
+"deneme": "2026-12-28T11:51+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -13622,8 +14639,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -13636,8 +14653,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
@@ -13662,8 +14679,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -13688,22 +14705,22 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-28T06:32+03:00",
-"basari": "2026-12-28T06:32+03:00",
+"deneme": "2026-12-28T11:51+03:00",
+"basari": "2026-12-28T11:51+03:00",
 "ok": true
 }
 }

@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-28 08:50",
+ "guncelleme": "2026-12-28 11:52",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-28 08:49",
+  "tarih": "2026-12-28 11:50",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 11,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -26,17 +26,18 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-28T08:47:54+03:00",
+   "zaman": "2026-12-28T11:49:17+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 6
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -94,12 +95,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-28T08:49+03:00",
-    "basari": "2026-12-28T08:49+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-28T08:49+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -119,8 +120,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -133,8 +134,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -159,8 +160,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -185,22 +186,22 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-28T06:32+03:00",
-    "basari": "2026-12-28T06:32+03:00",
+    "deneme": "2026-12-28T11:51+03:00",
+    "basari": "2026-12-28T11:51+03:00",
     "ok": true
    }
   },
@@ -226,9 +227,9 @@
    "Adana Büyükşehir Belediyesi": "2026-12-28"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-28T08:47:54+03:00",
-   "ilan.gov.tr": "2026-12-28T08:49+03:00",
-   "Resmî Gazete": "2026-12-28T08:49+03:00"
+   "memurlar.net": "2026-12-28T11:49:17+03:00",
+   "ilan.gov.tr": "2026-12-28T11:51+03:00",
+   "Resmî Gazete": "2026-12-28T11:51+03:00"
   },
   "duyuru": 0,
   "sonYeni": "2026-12-28",
@@ -6756,7 +6757,121 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340395/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-usak-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Büro Personeli",
+     "kosul": {
+      "bolumAcik": true,
+      "kanit": {
+       "bolum": "ilan no: sp2026-5 ünvan: büro personeli öğrenim kpss puan türü: lisans 2026 kpss p3 (en az 70 puan) aranılan nitelikler: -yükseköğretim kurumlarının herhangi bir lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Destek Personeli",
+     "kosul": {},
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Destek Personeli (Şoför)",
+     "kosul": {
+      "ehliyet": "D",
+      "kanit": {
+       "ehliyet": "-Geçerlilik süresi dolmamış D sınıfı sürücü belgesine sahip olmak."
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sağlık Teknikeri",
+     "kosul": {
+      "bolum": [
+       "Diş Hekimliği"
+      ],
+      "kanit": {
+       "bolum": "-Üniversitemiz Diş Hekimliği Fakültesinde çalıştırılacaktır."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 5
+    },
+    {
+     "ad": "Sağlık Teknikeri",
+     "kosul": {
+      "bolum": [
+       "Tıbbi Görüntüleme Teknikleri",
+       "Diş Hekimliği"
+      ],
+      "kanit": {
+       "bolum": "ilan no: sp2026-9 ünvan: sağlık teknikeri öğrenim kpss puan türü: ön lisans 2026 kpss p93 (en az 70 puan) aranılan nitelikler: -yükseköğretim kurumlarının radyoloji, tıbbi görüntüleme teknikleri ön lisans programından mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Tekniker",
+     "kosul": {
+      "bolum": [
+       "Bilgisayar Programcılığı",
+       "Bilgisayar Teknolojisi"
+      ],
+      "kanit": {
+       "bolum": "ilan no: sp2026-10 ünvan: tekniker öğrenim kpss puan türü: ön lisans 2026 kpss p93 (en az 70 puan) aranılan nitelikler: -yükseköğretim kurumlarının bilgisayar programcılığı, siber güvenlik analistliği ve operatörlüğü, bilişim güvenliği teknolojisi, büyük veri analistliği, bilgisayar teknolojisi…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Teknisyen",
+     "kosul": {
+      "bolum": [
+       "İnşaat Teknolojisi"
+      ],
+      "kanit": {
+       "bolum": "ilan no: sp2026-11 ünvan: teknisyen öğrenim kpss puan türü: ortaöğretim 2026 kpss p94 (en az 70 puan) aranılan nitelikler: -mesleki ve teknik ortaöğretim kurumlarının inşaat teknolojisi alanının inşaat altyapı, inşaat üstyapı, yapı duvar ve sıva sistemleri, yapı duvarcılığı, yapı yüzey kaplama,…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 2
+    }
+   ]
   },
   {
    "id": "ilg-2316148",
@@ -6895,10 +7010,10 @@
       "P29",
       "P34"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü: P1, P4, P12, P14, P19, P29, P34; taban puan ilan metninde.",
+   "puan": "Puan türü: P1, P4, P12, P14, P19, P29, P34; en az 70 puan.",
    "bas": "2026-12-28",
    "bit": "2027-01-11 18:00",
    "yer": "Şahsen – adres ilan metninde",
@@ -6927,7 +7042,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340423/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-strateji-ve-butce-baskanligindan-uzman-yardimcisi-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87174",
@@ -7039,13 +7156,6 @@
     {
      "o": "Önlisans",
      "pt": [
-      "P93"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
       "P94"
      ],
      "min": 60
@@ -7082,7 +7192,75 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340396/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gebze-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Destek Personeli (Kadın)",
+     "kosul": {
+      "yasMin": 25,
+      "cinsiyet": "kadin"
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 2
+    },
+    {
+     "ad": "Destek Personeli (Erkek)",
+     "kosul": {
+      "yasMin": 25,
+      "cinsiyet": "erkek"
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 1
+    },
+    {
+     "ad": "Destek Personeli (Erkek)",
+     "kosul": {
+      "cinsiyet": "erkek"
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P94"
+     ],
+     "min": 60,
+     "kisi": 2
+    },
+    {
+     "ad": "Büro Personeli (Erkek/Kadın)",
+     "kosul": {
+      "yasMax": 35,
+      "dogumSonra": "1992-01-14",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi"
+      ],
+      "kanit": {
+       "yas": "ilan no: sp 202611 pozisyon adı/ cinsiyet: büro personeli (erkek/kadın) öğrenim: lisans sınav türü: sözlü aranılan özel şartlar: üniversitelerin uluslararası ilişkiler, siyaset bilimi, siyaset…",
+       "bolum": "ilan no: sp 202611 pozisyon adı/ cinsiyet: büro personeli (erkek/kadın) öğrenim: lisans sınav türü: sözlü aranılan özel şartlar: üniversitelerin uluslararası ilişkiler, siyaset bilimi, siyaset bilimi ve uluslararası ilişkiler, siyaset bilimi ve kamu yönetimi, kamu yönetimi, iktisat, ekonomi,…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "m87159",
@@ -7611,12 +7789,12 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": 60
+     "min": 70
     }
    ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "puan": "Puan türü: P3; en az 70 puan.",
    "bas": "2027-01-27",
    "bit": "2027-01-29",
    "yer": "e-Devlet üzerinden",
@@ -7654,7 +7832,65 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340388/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri"
+      ],
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "bolum": "sıra no: 1 kadro ünvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 9 niteliği: -lisans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri"
+      ],
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "bolum": "sıra no: 2 kadro ünvanı: zabıta memuru hizmet sınıfı: gih kadro derecesi: 8 niteliği: -lisans düzeyinde eğitim veren fakültelerin işletme, iktisat, maliye, kamu yönetimi, siyaset bilimi ve kamu yönetimi, ekonometri, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, yönetim bilişim…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 3
+    }
+   ]
   },
   {
    "id": "ilg-2332299",
@@ -7778,19 +8014,19 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": 60
+     "min": 55
     },
     {
      "o": "Önlisans",
      "pt": [
-      "*"
+      "P93"
      ],
      "min": 60
     }
    ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "puan": "Puan türü: P3, P93; en az 55 puan.",
    "bas": "2027-02-01",
    "bit": "2027-02-03",
    "yer": "e-Devlet üzerinden",
@@ -7826,7 +8062,54 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340393/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saraykent-belediye-baskanligi-itfaiye-eri-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "İtfaiye Eri",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolum": [
+       "İktisat",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Çalışma Ekonomisi"
+      ],
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "bolum": "sıra no: 1 kadro ünvanı: itfaiye eri hizmet sınıfı: gih kadro derecesi: 10 niteliği: -lisans düzeyinde eğitim veren fakültelerin siyaset bilimi ve kamu yönetimi, çalışma ekonomisi, çalışma ekonomisi ve endüstri ilişkileri programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 55,
+     "kisi": 2
+    },
+    {
+     "ad": "İtfaiye Eri",
+     "kosul": {
+      "yasMax": 30,
+      "ehliyet": "B",
+      "bolum": [
+       "Harita ve Kadastro"
+      ],
+      "kanit": {
+       "yas": "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+       "bolum": "sıra no: 2 kadro ünvanı: itfaiye eri hizmet sınıfı: gih kadro derecesi: 10 niteliği: - ön lisans düzeyinde eğitim veren fakültelerin harita ve kadastro, adalet veya sivil savunma ve itfaiyecilik programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60,
+     "kisi": 3
+    }
+   ]
   },
   {
    "id": "m87354",
@@ -7838,12 +8121,12 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "puan": "Puan türü: P3; en az 70 puan.",
    "bas": "2027-02-01",
    "bit": "2027-02-03",
    "yer": "e-Devlet üzerinden",
@@ -7943,12 +8226,12 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "puan": "Puan türü: P3; en az 70 puan.",
    "bas": "2027-02-01",
    "bit": "2027-02-05",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
@@ -7982,7 +8265,63 @@
    "oto": true,
    "ver": 5,
    "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-13.pdf",
-   "k2Ad": "Resmî Gazete"
+   "k2Ad": "Resmî Gazete",
+   "kadrolar": [
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 1 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 6 niteliği: -lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 4
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Makine Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 2 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 7 niteliği: -lisans düzeyinde eğitim veren fakültelerin makine mühendisliği programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 4
+    },
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 3 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 8 niteliği: -lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 4
+    }
+   ]
   },
   {
    "id": "ilg-2308476",
@@ -8050,12 +8389,12 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "puan": "Puan türü: P3; en az 70 puan.",
    "bas": "2027-02-08",
    "bit": "2027-02-10",
    "yer": "e-Devlet üzerinden",
@@ -8088,7 +8427,45 @@
    "oto": true,
    "ver": 5,
    "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-12.pdf",
-   "k2Ad": "Resmî Gazete"
+   "k2Ad": "Resmî Gazete",
+   "kadrolar": [
+    {
+     "ad": "Mühendis",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 1 kadro ünvanı: mühendis hizmet sınıfı: th kadro derecesi: 8 niteliği: lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Mimar",
+     "kosul": {
+      "ehliyet": "B",
+      "bolum": [
+       "Mimarlık"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 2 kadro ünvanı: mimar hizmet sınıfı: th kadro derecesi: 6 niteliği: lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "rg-20261219-4-12",
@@ -8697,18 +9074,18 @@
    "id": "rg-20261227-4-6",
    "kurum": "Bilecik İl Özel İdaresi",
    "unvan": "Sözleşmeli personel",
-   "kisi": null,
+   "kisi": 4,
    "tur": "Sözleşmeli (4/B)",
    "req": [
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 60
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "puan": "Puan türü: P3; en az 60 puan.",
    "bas": "2027-02-08",
    "bit": "2027-02-12",
    "yer": "e-Devlet üzerinden",
@@ -8736,7 +9113,62 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261227-4-6.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340385/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bilecik-il-ozel-idaresi-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "İnşaat Mühendisi",
+     "kosul": {
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 1 kadro ünvanı: inşaat mühendisi hizmet sınıfı: th derecesi: 6 niteliği: inşaat mühendisliği lisans programı bölümü veya bunlara denkliği yükseköğretim kurulu (yök) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak cinsiyeti: kadın/ erkek kpss puan…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60,
+     "kisi": 2
+    },
+    {
+     "ad": "Elektrik-Elektronik Mühendisi",
+     "kosul": {
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 2 kadro ünvanı: elektrik-elektronik mühendisi hizmet sınıfı: th derecesi: 6 niteliği: elektrik-elektronik mühendisliği lisans programı bölümü veya bunlara denkliği yükseköğretim kurulu (yök) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak cinsiyeti:…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60,
+     "kisi": 1
+    },
+    {
+     "ad": "Mimar",
+     "kosul": {
+      "bolum": [
+       "Mimarlık"
+      ],
+      "kanit": {
+       "bolum": "sıra no: 3 kadro ünvanı: mimar derecesi: 6 niteliği: mimarlık lisans programı bölümü veya bunlara denkliği yükseköğretim kurulu (yök) tarafından yurt içindeki veya yurt dışındaki öğretim kurumlarının birinden mezun olmak cinsiyeti: kadın /erkek kpss puan türü: p3 kpss taban puanı: 60"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "m87351",
@@ -8748,12 +9180,12 @@
     {
      "o": "Lisans",
      "pt": [
-      "*"
+      "P3"
      ],
-     "min": null
+     "min": 80
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "puan": "Puan türü: P3; en az 80 puan.",
    "bas": "2027-02-15",
    "bit": "2027-02-17",
    "yer": "e-Devlet üzerinden",
@@ -8782,7 +9214,9 @@
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
-   "ver": 5
+   "ver": 5,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2340387/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-pazar-belediye-baskanligi-memur-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "rg-20261227-4-7",
