@@ -117,20 +117,36 @@
 "ozet": "İlan metninde önemli bir bilgi değişti (tarih ya da puan). Ayrıntıları ilan metninden kontrol et.",
 "link": "https://www.memurlar.net/ilan/87169/"
 }
+],
+"m87396": [
+{
+"t": "2026-12-29",
+"tip": "duzeltme",
+"ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+"link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-5.pdf"
+}
+],
+"m87272": [
+{
+"t": "2026-12-29",
+"tip": "iptal",
+"ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
+"link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-6.pdf"
+}
 ]
 },
 "erisim": {
-"memurlar.net": "2026-12-28",
-"Resmî Gazete": "2026-12-28",
-"ilan.gov.tr": "2026-12-28",
-"ÖSYM": "2026-12-28",
-"İŞKUR": "2026-12-28",
-"Adalet Bakanlığı PGM": "2026-12-28",
-"Ceza ve Tevkifevleri": "2026-12-28",
-"Sağlık Bakanlığı YHGM": "2026-12-28",
-"Strateji ve Bütçe Başkanlığı": "2026-12-28",
-"Çukurova Üniversitesi": "2026-12-28",
-"Adana Büyükşehir Belediyesi": "2026-12-28"
+"memurlar.net": "2026-12-29",
+"Resmî Gazete": "2026-12-29",
+"ilan.gov.tr": "2026-12-29",
+"ÖSYM": "2026-12-29",
+"İŞKUR": "2026-12-29",
+"Adalet Bakanlığı PGM": "2026-12-29",
+"Ceza ve Tevkifevleri": "2026-12-29",
+"Sağlık Bakanlığı YHGM": "2026-12-29",
+"Strateji ve Bütçe Başkanlığı": "2026-12-29",
+"Çukurova Üniversitesi": "2026-12-29",
+"Adana Büyükşehir Belediyesi": "2026-12-29"
 },
 "h": {
 "tob24": {
@@ -563,7 +579,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-28T23:46+03:00"
+"k": "2026-12-29T02:50+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -587,7 +603,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-28T23:46+03:00"
+"k": "2026-12-29T02:50+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -598,7 +614,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-28T23:46+03:00"
+"k": "2026-12-29T02:50+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -613,7 +629,7 @@
 "2027-03-23"
 ],
 "k": "2026-12-17T04:05+03:00",
-"tekrar": 1798491200
+"tekrar": 1798588241
 },
 "m87273": {
 "p": "79f90697b595",
@@ -673,7 +689,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-28T23:46+03:00"
+"k": "2026-12-29T02:50+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -1531,431 +1547,6 @@
 "oto": true,
 "ver": 5,
 "ocr": true
-},
-"m87158": {
-"id": "m87158",
-"kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
-"unvan": "Sözleşmeli Personel",
-"kisi": 406,
-"tur": "Sözleşmeli (4/B)",
-"req": [
-{
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": 70
-},
-{
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-}
-],
-"puan": "Puan türü: P3, P93, P94; taban puan ilan metninde.",
-"bas": "2026-12-04",
-"bit": "2026-12-13",
-"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-"basvuru": "https://kariyerkapisi.gov.tr/isealim",
-"sinav": "Sınavsız",
-"sartlar": [
-"6- Güvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak.",
-"a) Ortaöğretim (lise) kurumlannın herhangi bir alanından mezun olmak.",
-"c) İlanın yayımlandığı tarihten önce aşağıda yer alan SGK meslek kodlarına ait temizlik işlerinde en az 140 (yüzkırk) gün çalışmış olmak. (Adaylardan tecrübe şartını özel sektördeki çalışmalarından sağlayanların…",
-"a) Ortaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak.",
-"d) En az D sınıfı sürücü belgesine ve SRC belgesine sahip olmak."
-],
-"pl": "kk",
-"sv": "Sınavsız",
-"kosul": {
-"bolum": [
-"Gıda Mühendisliği",
-"Gıda Teknolojisi",
-"Bilgisayar Mühendisliği",
-"Bilgisayar Programcılığı",
-"Bilgisayar Teknolojisi",
-"İklimlendirme ve Soğutma",
-"Elektronik Teknolojisi",
-"Hukuk",
-"Biyoloji",
-"Moleküler Biyoloji ve Genetik",
-"Yazılım Mühendisliği",
-"Harita Mühendisliği",
-"İnşaat Mühendisliği",
-"Elektrik-Elektronik Mühendisliği",
-"Makine Mühendisliği",
-"Metalurji ve Malzeme Mühendisliği",
-"Su Ürünleri Mühendisliği",
-"Orman Mühendisliği",
-"Endüstri Mühendisliği",
-"İşletme",
-"Elektrik",
-"Harita ve Kadastro",
-"Veteriner"
-],
-"bolumKismi": true,
-"cinsiyet": "erkek",
-"ehliyet": "D",
-"ehliyetKismi": true,
-"kanit": {
-"yas": "7- Başvuru bilgilerinin doğruluğu, fotoğrafın uygunluğu ve başvuru onaylandıktan sonra ortaya çıkabilecek yanlışlıktan veya eksiklikten aday sorumludur.",
-"bolum": "a) Gıda Mühendisliği veya Gıda İşleme Mühendisliği lisans programlannın birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
-"cinsiyet": "h) Cinsiyeti erkek olmak.",
-"ehliyet": "d) En az D sınıfı sürücü belgesine ve SRC belgesine sahip olmak."
-}
-},
-"kadrolar": [
-{
-"ad": "Destek Personeli (Temizlik)",
-"kosul": {},
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-},
-{
-"ad": "Destek Personeli (Şoför)",
-"kosul": {
-"ehliyet": "D",
-"kanit": {
-"ehliyet": "d) En az D sınıfı sürücü belgesine ve SRC belgesine sahip olmak."
-}
-},
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-},
-{
-"ad": "Mühendis (Gıda)",
-"kosul": {
-"bolum": [
-"Gıda Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Gıda Mühendisliği veya Gıda İşleme Mühendisliği lisans programlannın birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Tekniker (Gıda)",
-"kosul": {
-"bolum": [
-"Gıda Teknolojisi",
-"Bilgisayar Mühendisliği",
-"Bilgisayar Programcılığı",
-"Bilgisayar Teknolojisi"
-],
-"kanit": {
-"bolum": "a) Gıda Teknolojisi, Gıda Teknikerliği, Fermantasyon, Fermantasyon Teknikerliği, Fermente Ürünler ön lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": 70
-},
-{
-"ad": "Teknisyen (Tesisat Teknolojisi ve İklimlendirme)",
-"kosul": {
-"bolum": [
-"İklimlendirme ve Soğutma"
-],
-"kanit": {
-"bolum": "a) Ortaöğretim kurumlarının Tesisat Teknolojisi Alanı ve Dalları ile Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarından mezun olmak."
-}
-},
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-},
-{
-"ad": "Teknisyen (Elektrik-Elektronik)",
-"kosul": {
-"bolum": [
-"Elektronik Teknolojisi"
-],
-"kanit": {
-"bolum": "a) Ortaöğretim kuramlarının Elektrik-Elektronik Teknolojisi Alani ve Dallarından mezun olmak."
-}
-},
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-},
-{
-"ad": "Avukat",
-"kosul": {
-"bolum": [
-"Hukuk"
-],
-"kanit": {
-"bolum": "a) Hukuk lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Biolog",
-"kosul": {
-"bolum": [
-"Biyoloji",
-"Moleküler Biyoloji ve Genetik"
-],
-"kanit": {
-"bolum": "a) Biyoloji, Tıbbi Biyolojik Bilimler, Biyoloji Bilimleri ve Biyomühendislik, Moleküler Biyoloji, Moleküler Biyoloji ve Genetik, Biyoteknoloji ve Moleküler Biyoloji lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı…"
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Destek Personeli (Temizlik)",
-"kosul": {
-"ehliyet": "B",
-"kanit": {
-"ehliyet": "d) En az B sınıfı sürücü belgesine sahip olmak."
-}
-},
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-},
-{
-"ad": "Koruma ve Güvenlik Gürevlisi",
-"kosul": {
-"cinsiyet": "erkek",
-"kanit": {
-"cinsiyet": "h) Cinsiyeti erkek olmak."
-}
-},
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 50
-},
-{
-"ad": "Mühendis (Bilgisayar)",
-"kosul": {
-"bolum": [
-"Bilgisayar Mühendisliği",
-"Yazılım Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Bilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği lisans programlarının birinden ya…"
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Mühendis (Harita)",
-"kosul": {
-"bolum": [
-"Harita Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Jeodezi ve Fotogrametri Mühendisliği, Jeodezi ve Haritacılık Mühendisliği, Harita Mühendisliği, Geomatik Mühendisliği lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak,"
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Mühendis (İnşaat)",
-"kosul": {
-"bolum": [
-"İnşaat Mühendisliği"
-],
-"kanit": {
-"bolum": "a) İnşaat Mühendisliği lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Mühendis (Elektrik-Elektronik)",
-"kosul": {
-"bolum": [
-"Elektrik-Elektronik Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Elektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği lisans programlarının birinden yada bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Mühendis (Makine)",
-"kosul": {
-"bolum": [
-"Makine Mühendisliği",
-"Metalurji ve Malzeme Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Makine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Üretim Mühendisliği, Makine ve Malzeme Mühendisliği lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Mühendis (Su Ürünleri)",
-"kosul": {
-"bolum": [
-"Su Ürünleri Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Su Ürünleri veya Su Ürünleri Mühendisliği lisans programlarının birinden yada bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Mühendis (Orman)",
-"kosul": {
-"bolum": [
-"Orman Mühendisliği",
-"Endüstri Mühendisliği"
-],
-"kanit": {
-"bolum": "a) Orman Mühendisliği lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-},
-{
-"ad": "Orman Muhafaza Memuru",
-"kosul": {
-"bolum": [
-"İşletme"
-],
-"cinsiyet": "erkek",
-"kanit": {
-"bolum": "Ormancılık ve Orman Ürünleri, Orman İşletmeciliği, Ormancılık, Orman Ürünleri, Odun Dışı Orman Ürünleri, Fidan Yetiştiriciliği, Fidan Yetiştirme, Fidan ve Fidecilik, Budama ve Aşılama, Avcılık ve Yaban Hayatı, Av ve Yaban Hayatı programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu…",
-"cinsiyet": "ç) Cinsiyeti erkek olmak."
-}
-},
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": 70
-},
-{
-"ad": "Tekniker (Av ve Yaban Hayvanı)",
-"kosul": {
-"bolum": [
-"Elektrik",
-"Elektronik Teknolojisi"
-],
-"kanit": {
-"bolum": "a) Elektrik, Elektrik Teknolojisi, Elektronik, Elektrik-Elektronik, Endüstriyel Elektronik, Elektronik Teknolojisi, Elektrik ve Elektronik Teknolojisi, Elektrik-Elektronik Teknikerliği, Deniz Elektroniği, Dijital Dönüşüm Elektroniği ön lisans programlarının birinden ya da bunlara denkliği…"
-}
-},
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": 70
-},
-{
-"ad": "Tekniker (Harita)",
-"kosul": {
-"bolum": [
-"Harita ve Kadastro"
-],
-"kanit": {
-"bolum": "a) Harita, Harita Kadastro, Harita ve Maden Ölçme, Harita Teknikerliği, Harita ve Kadastro ön lisans programlarının birinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak."
-}
-},
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": 70
-},
-{
-"ad": "Veteriner Hekim",
-"kosul": {
-"bolum": [
-"Veteriner"
-],
-"ehliyet": "B",
-"kanit": {
-"yas": "7- Başvuru bilgilerinin doğruluğu, fotoğrafın uygunluğu ve başvuru onaylandıktan sonra ortaya çıkabilecek yanlışlıktan veya eksiklikten aday sorumludur.",
-"bolum": "a) Veteriner lisans programından ya da buna denkliği Yükseköğretim Kurulu tarafından onaylanmış yurt içi veya yurt dışı programlardan mezun olmak.",
-"ehliyet": "Destek Personeli (Şoför) pozisyonu için en az B sınıfı sürücü belgesi,"
-}
-},
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": 70
-}
-],
-"kaynak": "https://ilan.memurlar.net/ilan/87158/",
-"kAd": "memurlar.net",
-"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-"oto": true,
-"ver": 3
 },
 "m87143": {
 "id": "m87143",
@@ -13496,9 +13087,299 @@
 }
 ],
 "ver": 5
+},
+"m87404": {
+"id": "m87404",
+"kurum": "Recep Tayyip Erdoğan Üniversitesi",
+"unvan": "Sözleşmeli Personel",
+"kisi": 1,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": null
+}
+],
+"puan": "Puan türü: P3; taban puan ilan metninde.",
+"bas": "2026-12-29",
+"bit": "2027-01-12",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"Yerleştirmeye hak kazanan adaylar için çalıştırılacağı birime göre “güvenlik soruşturması ve arşiv araştırması” ya da “arşiv araştırması” yaptırılacak olup sonucun olumlu olması halinde adaylarla sözleşme yapılacaktır.",
+"5- “7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu” ile “Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik” uyarınca yaptırılacak “güvenlik soruşturması ve arşiv araştırması” ya da…"
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"bolum": [
+"İktisat",
+"Maliye"
+],
+"bolumKismi": true
+},
+"il": "Rize",
+"kaynak": "https://www.memurlar.net/ilan/87404/recep-tayyip-erdogan-universitesi-1-sozlesmeli-personel-alacak.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5,
+"ocr": true
+},
+"m87400": {
+"id": "m87400",
+"kurum": "Hazine ve Maliye Bakanlığı",
+"unvan": "Uzman Yardımcısı",
+"kisi": 74,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P1",
+"P2",
+"P4",
+"P14",
+"P17",
+"P18",
+"P22",
+"P23",
+"P27",
+"P28",
+"P32",
+"P33",
+"P47",
+"P48"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P1, P2, P4, P14, P17, P18, P22, P23, P27, P28, P32, P33, P47, P48; en az 70 puan.",
+"bas": "2027-01-22",
+"bit": "2027-01-22",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Giriş sınavı, yazılı ve sözlü olmak üzere iki aşamalı olup yazılı bölümü klasik usulle 20 Mart 2027 tarihinde Ankara’da gerçekleştirilecektir.",
+"sartlar": [
+"b) Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir),",
+"ç) Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2025 veya 2026 yıllarında yapılan Kamu Personel Seçme Sınavına (KPSS) katılmış ve aşağıdaki tabloda her bir alan için belirtilen puan türlerinin herhangi…",
+"d) Giriş sınavına son başvuru tarihinden önceki 5 (beş) yıl içerisinde, ÖSYM tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından (YDS/e-YDS) İngilizce dilinde en az 70 puan almış olmak veya di! yeterliği…",
+"Giriş sınavının yazılı bölümüne katılmaya hak kazanan adaylar ile bunların sınava giriş yerlerine ilişkin duyuru, yazılı sınav tarihinden en az 10 gün önce Bakanlık internet sayfasında t",
+"Yazılı sınav, 100 (yüz) tam puan üzerinden değerlendirilecek olup yazılı sınavı başarmış sayılmak için en az 70 (yetmiş) puan alınması şarttır."
+],
+"pl": "kk",
+"sv": "Yazılı + sözlü",
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Maliye",
+"Hukuk",
+"İktisat",
+"İstatistik"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen genel şartlan taşımak, b) Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış…",
+"bolum": "a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen genel şartlan taşımak, b) Giriş sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş (35) yaşını doldurmamış olmak (01/01/1992 tarih ve sonraki doğumlular başvurabilecektir), c) Aşağıdaki tabloda her bir alan…"
 }
 },
-"sonYeni": "2026-12-28",
+"il": "Ankara",
+"kaynak": "https://www.memurlar.net/ilan/87400/hazine-ve-maliye-bakanligi-74-uzman-yardimcisi-alacak.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5,
+"ocr": true
+},
+"m87399": {
+"id": "m87399",
+"kurum": "Milli Saraylar İdaresi Başkanlığı",
+"unvan": "Uzman Yardımcısı",
+"kisi": 10,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3",
+"P32"
+],
+"min": null
+}
+],
+"puan": "Puan türü: P3, P32; taban puan ilan metninde.",
+"bas": "2026-12-31",
+"bit": "2027-01-31",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve…",
+"Öğrenim Dalı: Müzecilik, Müzecilik ve Eski Eserleri Koruma, Müzecilik ve Kültürel Miras Yönetimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam Arkeolojisi, Klasik Arkeoloji, Protohistorya ve…",
+"Öğrenim Dalı: İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Rölöve-Restorasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım veya Sanat Eserleri…",
+"2) Üniversitelerin en az dört yıllık lisans eğitimi veren ve yukarıda Sınava İlişkin Bilgiler kısmında belirtilen bölümlerden birinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurtiçindeki…",
+"3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri",
+"Bankacılık ve Finans",
+"Muhasebe ve Finans",
+"Arkeoloji",
+"Sanat Tarihi",
+"İnşaat Mühendisliği",
+"Mimarlık",
+"İç Mimarlık"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)",
+"bolum": "1.grup: milli saraylar uzman yardımcısı (idari ve mali işler) öğrenim dalı: ekonometri, ekonomi, ekonomi ve finans, işletme-ekonomi, iktisat, çalışma ekonomisi ve endüstri ilişkileri, maliye, küresel siyaset ve uluslararası ilişkiler, islam ekonomisi ve finans, islam iktisadı ve finans, küresel…"
+}
+},
+"il": "İstanbul",
+"kaynak": "https://www.memurlar.net/ilan/87399/milli-saraylar-idaresi-baskanligi-10-uzman-yardimcisi-alacak.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"rg-20261229-4-1": {
+"id": "rg-20261229-4-1",
+"kurum": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3",
+"P32"
+],
+"min": null
+}
+],
+"puan": "Puan türü: P3, P32; taban puan ilan metninde.",
+"bas": "2026-12-31",
+"bit": "2027-01-31",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027)",
+"sartlar": [
+"bölümlerinin birinden mezun olmak",
+"lisans bölümlerinin birinden mezun olmak",
+"birinden mezun olmak",
+"kabul edilen yurtiçindeki veya yurtdışındaki öğretim kurumlarından mezun olmak, (Adayların,",
+"itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri",
+"Bankacılık ve Finans",
+"Muhasebe ve Finans",
+"Arkeoloji",
+"Sanat Tarihi",
+"İnşaat Mühendisliği",
+"Mimarlık",
+"İç Mimarlık"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)",
+"bolum": "1.grup: milli saraylar uzman yardımcısı (idari ve mali işler) öğrenim dalı: ekonometri, ekonomi, ekonomi ve finans, işletme-ekonomi, iktisat, çalışma ekonomisi ve endüstri ilişkileri, maliye, küresel siyaset ve uluslararası ilişkiler, islam ekonomisi ve finans, islam iktisadı ve finans, küresel…"
+}
+},
+"il": "İstanbul",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+},
+"rg-20261229-4-14": {
+"id": "rg-20261229-4-14",
+"kurum": "Yozgat İli Çandır Belediye Başkanlığı",
+"unvan": "Sözleşmeli personel",
+"kisi": null,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2027-02-01",
+"bit": "2027-02-04",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"programlarının birinden mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip",
+"tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici",
+"sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+],
+"pl": "osym",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İnşaat Mühendisliği",
+"Harita Mühendisliği"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden mezun olmak."
+}
+},
+"il": "Yozgat",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-14.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+}
+},
+"sonYeni": "2026-12-29",
 "geriDoldurma": "2026-12-14",
 "tam": {
 "tob24": {
@@ -14540,23 +14421,23 @@
 }
 }
 },
-"sonRG": "2026-12-28T22:57+03:00",
+"sonRG": "2026-12-29T02:52+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798512376,
+"memSonraki": 1798523404,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-28T23:46:16+03:00",
+"zaman": "2026-12-29T02:50:04+03:00",
 "baglanti": 50,
-"alinan": 0,
-"kontrolHata": 6
+"alinan": 3,
+"kontrolHata": 5
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "İŞKUR": {
@@ -14567,7 +14448,7 @@
 },
 "Ankara": {
 "kod": "ankara",
-"adet": 13
+"adet": 12
 },
 "Antalya": {
 "kod": "antalya",
@@ -14614,12 +14495,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -14639,8 +14520,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -14653,8 +14534,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
@@ -14679,8 +14560,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -14705,24 +14586,23 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T22:57+03:00",
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-28T22:57+03:00",
-"basari": "2026-12-28T17:57+03:00",
-"ok": false,
-"hata": "ReadTimeout"
+"deneme": "2026-12-29T02:52+03:00",
+"basari": "2026-12-29T02:52+03:00",
+"ok": true
 }
 }
 }
