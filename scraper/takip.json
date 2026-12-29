@@ -343,7 +343,7 @@
 "2027-01-25",
 "2027-01-29"
 ],
-"k": "2026-12-27T14:49+03:00"
+"k": "2026-12-29T17:47+03:00"
 },
 "m87200": {
 "p": "21eb598bc372",
@@ -579,7 +579,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-29T17:46+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -603,7 +603,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-29T17:46+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -614,7 +614,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-29T17:46+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -689,7 +689,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-29T17:46+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -919,7 +919,7 @@
 "2027-03-26",
 "2027-05-05"
 ],
-"k": "2026-12-27T11:55+03:00"
+"k": "2026-12-29T17:46+03:00"
 },
 "m87367": {
 "p": "3f80dd5fb155",
@@ -929,7 +929,7 @@
 "2027-05-06",
 "2027-05-07"
 ],
-"k": "2026-12-27T11:55+03:00"
+"k": "2026-12-29T17:47+03:00"
 },
 "m87386": {
 "p": "9631f279a246",
@@ -13574,6 +13574,53 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
+},
+"m87415": {
+"id": "m87415",
+"kurum": "Kayseri Bünyan Belediyesi",
+"unvan": "Memur",
+"kisi": 2,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2027-02-08",
+"bit": "2027-02-10",
+"yer": "e-Devlet üzerinden",
+"basvuru": "https://www.turkiye.gov.tr",
+"sinav": "Memur kadroları alımı için sözlü sınav 25/02/2027 tarihinde saat 10:00’da başlamak üzere Bayramlı Mahallesi Şehit Dursun Ergen Caddesi No:4 Bünyan/Kayseri adresindeki Bünyan Belediye Başkanlığı 1.",
+"sartlar": [
+"- Lisans düzeyinde eğitim veren fakültelerin işletme, basım teknolojileri, aile ve tüketici bilimleri programlarının birinden mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+"Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+],
+"pl": "edevlet",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İşletme"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "- Lisans düzeyinde eğitim veren fakültelerin işletme, basım teknolojileri, aile ve tüketici bilimleri programlarının birinden mezun olmak."
+}
+},
+"il": "Kayseri",
+"kaynak": "https://www.memurlar.net/ilan/87415/kayseri-bunyan-belediyesi-2-memur-alacak.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-29",
@@ -14621,12 +14668,12 @@
 "sonRG": "2026-12-29T14:51+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798566596,
+"memSonraki": 1798577190,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-29T14:49:56+03:00",
+"zaman": "2026-12-29T17:46:30+03:00",
 "baglanti": 50,
-"alinan": 0,
+"alinan": 1,
 "kontrolHata": 4
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",
