@@ -1,22 +1,74 @@
 {
  "surum": 1,
- "zaman": "2026-12-29T14:49:56+03:00",
+ "zaman": "2026-12-29T17:46:30+03:00",
  "baglanti": 50,
- "oto": {},
- "gorulen": {},
+ "oto": {
+  "m87415": {
+   "id": "m87415",
+   "kurum": "Kayseri Bünyan Belediyesi",
+   "unvan": "Memur",
+   "kisi": 2,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-02-08",
+   "bit": "2027-02-10",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Memur kadroları alımı için sözlü sınav 25/02/2027 tarihinde saat 10:00’da başlamak üzere Bayramlı Mahallesi Şehit Dursun Ergen Caddesi No:4 Bünyan/Kayseri adresindeki Bünyan Belediye Başkanlığı 1.",
+   "sartlar": [
+    "- Lisans düzeyinde eğitim veren fakültelerin işletme, basım teknolojileri, aile ve tüketici bilimleri programlarının birinden mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "İşletme"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "- Lisans düzeyinde eğitim veren fakültelerin işletme, basım teknolojileri, aile ve tüketici bilimleri programlarının birinden mezun olmak."
+    }
+   },
+   "il": "Kayseri",
+   "kaynak": "https://www.memurlar.net/ilan/87415/kayseri-bunyan-belediyesi-2-memur-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  }
+ },
+ "gorulen": {
+  "87415": "2026-12-29"
+ },
  "duyurular": [],
  "d": {},
  "ocr": 0,
  "h": {
-  "m87227": {
-   "p": "c8f86cf4d75b",
+  "m87203": {
+   "p": "75cea655da2f",
    "ds": [
-    "1978-06-06",
-    "2007-06-28",
-    "2026-12-14",
-    "2026-12-29"
+    "1965-07-14",
+    "2022-07-01",
+    "2026-12-21",
+    "2026-12-31",
+    "2027-01-25",
+    "2027-01-29"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:47+03:00"
   },
   "m87236": {
    "p": "e17efba0d246",
@@ -28,7 +80,7 @@
     "2027-01-14",
     "2027-01-29"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:46+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -39,7 +91,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:46+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -50,7 +102,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:46+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -64,43 +116,27 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:46+03:00"
   },
-  "m87371": {
-   "p": "9cbe4b8a844f",
+  "m87368": {
+   "p": "02f123894134",
    "ds": [
-    "2001-05-03",
-    "2004-09-26",
-    "2018-07-08",
-    "2022-01-06",
-    "2026-09-06",
-    "2026-12-30",
-    "2027-01-06",
-    "2027-05-03"
+    "1992-01-01",
+    "2027-03-22",
+    "2027-03-26",
+    "2027-05-05"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:46+03:00"
   },
-  "m87370": {
-   "p": "d5701c1b7e7d",
-   "ds": [
-    "1997-01-07",
-    "2004-09-26",
-    "2023-12-27",
-    "2026-10-04",
-    "2026-12-30",
-    "2027-01-06"
-   ],
-   "k": "2026-12-29T14:50+03:00"
-  },
-  "m87369": {
-   "p": "074f8090d9a3",
+  "m87367": {
+   "p": "3f80dd5fb155",
    "ds": [
     "1992-01-01",
     "2027-04-02",
-    "2027-05-03",
-    "2027-05-04"
+    "2027-05-06",
+    "2027-05-07"
    ],
-   "k": "2026-12-29T14:50+03:00"
+   "k": "2026-12-29T17:47+03:00"
   }
  },
  "tam": {},
