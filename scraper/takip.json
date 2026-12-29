@@ -250,7 +250,7 @@
 "2027-02-08",
 "2027-02-27"
 ],
-"k": "2026-12-27T05:51+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "karatay9": {
 "p": "262d668781a9",
@@ -478,7 +478,7 @@
 "2027-01-08",
 "2027-04-11"
 ],
-"k": "2026-12-27T02:55+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "munzur10": {
 "p": "21eb598bc372",
@@ -579,7 +579,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-29T08:46+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -603,7 +603,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-29T08:46+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -614,7 +614,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-29T08:46+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -689,7 +689,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-29T08:46+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -864,7 +864,7 @@
 "2026-12-25",
 "2027-01-01"
 ],
-"k": "2026-12-27T05:51+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "m87372": {
 "p": "c2fb21ceb3cf",
@@ -873,7 +873,7 @@
 "2026-12-25",
 "2027-01-08"
 ],
-"k": "2026-12-27T05:51+03:00"
+"k": "2026-12-29T11:48+03:00"
 },
 "m87371": {
 "p": "9cbe4b8a844f",
@@ -13408,6 +13408,172 @@
 "kAd": "Resmî Gazete",
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true
+},
+"ilg-2342097": {
+"id": "ilg-2342097",
+"kurum": "Yozgat İli Çandır Belediye Başkanlığı",
+"unvan": "Mühendis",
+"kisi": 1,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 65
+}
+],
+"puan": "Puan türü: P3; en az 65 puan.",
+"bas": "2027-02-01",
+"bit": "2027-02-04",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "sözlü sınav 25/02/2027 tarihinde saat 14:30’da başlamak üzere Atatürk Mah.",
+"sartlar": [
+"-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+"Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+],
+"pl": "osym",
+"sv": "Sözlü sınav",
+"kosul": {
+"bolum": [
+"İnşaat Mühendisliği",
+"Harita Mühendisliği"
+],
+"bolumKismi": true,
+"ehliyet": "B",
+"kanit": {
+"bolum": "-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık, geomatik mühendisliği veya inşaat mühendisliği programlarının birinden mezun olmak."
+}
+},
+"il": "Yozgat",
+"kaynak": "https://www.ilan.gov.tr/ilan/2342097/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yozgat ili candir belediye baskanligindan-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2342071": {
+"id": "ilg-2342071",
+"kurum": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3",
+"P32"
+],
+"min": null
+}
+],
+"puan": "Puan türü: P3, P32; taban puan ilan metninde.",
+"bas": "2026-12-31",
+"bit": "2027-01-31",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve…",
+"Öğrenim Dalı: Müzecilik, Müzecilik ve Eski Eserleri Koruma, Müzecilik ve Kültürel Miras Yönetimi, Sanat Tarihi, Tarih, Arkeoloji, Arkeoloji ve Sanat Tarihi, Türk-İslam Arkeolojisi, Klasik Arkeoloji, Protohistorya ve…",
+"Öğrenim Dalı: İnşaat Mühendisliği, Mimarlık, İç Mimarlık, Kültür Varlıklarını Koruma ve Onarım, Restorasyon ve Konservasyon, Rölöve-Restorasyon, Taşınabilir Kültür Varlıklarını Koruma ve Onarım veya Sanat Eserleri…",
+"2) Üniversitelerin en az dört yıllık lisans eğitimi veren ve yukarıda Sınava İlişkin Bilgiler kısmında belirtilen bölümlerden birinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurtiçindeki…",
+"3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "1992-01-01",
+"yasRefNot": "1.01.1992 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Çalışma Ekonomisi",
+"Ekonometri",
+"Bankacılık ve Finans",
+"Muhasebe ve Finans",
+"Arkeoloji",
+"Sanat Tarihi",
+"İnşaat Mühendisliği",
+"Mimarlık",
+"İç Mimarlık"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "3) Giriş (sözlü) sınavının yapılacağı yılın Ocak ayının birinci günü (1 Ocak 2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 tarihinde veya bu tarihten sonra doğmuş olmak)",
+"bolum": "Öğrenim Dalı: Ekonometri, Ekonomi, Ekonomi ve Finans, İşletme-Ekonomi, İktisat, Çalışma Ekonomisi ve Endüstri İlişkileri, Maliye, Küresel Siyaset ve Uluslararası İlişkiler, İslam Ekonomisi ve Finans, İslam İktisadı ve Finans, Küresel Siyaset ve Uluslararası İlişkiler, Uluslararası İlişkiler,…"
+}
+},
+"il": "İstanbul",
+"kaynak": "https://www.ilan.gov.tr/ilan/2342071/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-saraylar-idaresi-baskanligi-uzman-yardimcisi-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2342034": {
+"id": "ilg-2342034",
+"kurum": "Recep Tayyip Erdoğan Üniversitesi",
+"unvan": "Sözleşmeli personel",
+"kisi": null,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P3; en az 70 puan.",
+"bas": "2026-12-29",
+"bit": "2027-01-12",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"Yerleştirmeye hak kazanan adaylar için çalıştırılacağı birime göre “güvenlik soruşturması ve arşiv araştırması” ya da “arşiv araştırması” yaptırılacak olup sonucun olumlu olması halinde adaylarla sözleşme yapılacaktır.",
+"5- “7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu” ile “Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik” uyarınca yaptırılacak “güvenlik soruşturması ve arşiv araştırması” ya da…",
+"1-Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun…",
+"2-2026 yılı KPSSP3 puan türünden en az 70 puan almış olmak."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Maliye",
+"Muhasebe ve Vergi Uygulamaları"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "1-Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun olmak."
+}
+},
+"il": "Rize",
+"kaynak": "https://www.ilan.gov.tr/ilan/2342034/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-recep tayyip erdogan universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-29",
@@ -14452,13 +14618,13 @@
 }
 }
 },
-"sonRG": "2026-12-29T05:54+03:00",
+"sonRG": "2026-12-29T11:50+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798544763,
+"memSonraki": 1798555702,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-29T08:46:03+03:00",
+"zaman": "2026-12-29T11:48:22+03:00",
 "baglanti": 50,
 "alinan": 0,
 "kontrolHata": 4
@@ -14467,8 +14633,8 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "İŞKUR": {
@@ -14526,12 +14692,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -14551,8 +14717,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -14565,8 +14731,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
@@ -14591,8 +14757,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -14617,22 +14783,22 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-29T05:54+03:00",
-"basari": "2026-12-29T05:54+03:00",
+"deneme": "2026-12-29T11:50+03:00",
+"basari": "2026-12-29T11:50+03:00",
 "ok": true
 }
 }
