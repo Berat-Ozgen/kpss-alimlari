@@ -64,6 +64,11 @@
           <button data-stat="hafta"><i data-icon="clock"></i><b id="urgent">–</b>7 gün içinde</button>
         </div>
       </section>
+      <div id="visitChoice" role="group" aria-label="Ziyaret sayımı" hidden>
+        <p><b>Anonim ziyaret sayımına izin verir misin?</b> Yalnızca günlük tarayıcı ve sayfa açılışı sayılarını tutuyoruz. Tercihini ve son sayım gününü bu cihazda saklarız. Tercihini sayfanın altından değiştirebilirsin.</p>
+        <button id="visitNo">Hayır</button>
+        <button id="visitYes">İzin ver</button>
+      </div>
       <p id="error" hidden role="alert"></p>
       <p id="stale" hidden class="not"></p>
       <div id="layout">
@@ -368,8 +373,9 @@
       </div>
       <div>
         KPSS Alımları ·
-        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.4.0</a>
+        <a href="https://github.com/Berat-Ozgen/kpss-alimlari/blob/main/CHANGELOG.md" id="release">v1.5.0</a>
         · Sürüm geçmişi
+        <button id="visitSettings" hidden>Ziyaret sayımı</button>
       </div>
     </footer>
     <dialog id="news" aria-labelledby="newsTitle">

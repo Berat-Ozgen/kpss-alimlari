@@ -1290,3 +1290,65 @@ if (['#puanlar', '#rehber'].includes(location.hash)) route();
 load();
 if ('serviceWorker' in navigator)
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(console.warn);
+
+// İsteğe bağlı ziyaret sayımı. Profil, arama, URL veya kimlik gönderilmez.
+(function visits() {
+  if (location.origin !== 'https://berat-ozgen.github.io' ||
+      !location.pathname.startsWith('/kpss-alimlari/')) return;
+  const pref = 'kpss-count-consent', last = 'kpss-count-day';
+  const box = document.getElementById('visitChoice');
+  const settings = document.getElementById('visitSettings');
+  const yes = document.getElementById('visitYes'), no = document.getElementById('visitNo');
+  if (!box || !settings || !yes || !no) return;
+  let sent = false;
+  const render = (edit = false) => {
+    const value = localStorage.getItem(pref);
+    box.hidden = !edit && ['yes', 'no'].includes(value);
+    settings.hidden = false;
+    settings.textContent = 'Ziyaret sayımı' + (value === 'yes' ? ' · Açık' : value === 'no' ? ' · Kapalı' : '');
+    yes.setAttribute('aria-pressed', String(value === 'yes'));
+    no.setAttribute('aria-pressed', String(value === 'no'));
+  };
+  async function count() {
+    if (sent || document.hidden || !navigator.onLine || localStorage.getItem(pref) !== 'yes') return;
+    sent = true;
+    const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
+    const response = await fetch('https://kpss-sayac-berat.hospitabletiger128.chatgpt.site/count', {
+      method: 'POST', body: localStorage.getItem(last) === today ? '0' : '1',
+      credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error', keepalive: true,
+    });
+    if (!response.ok) return;
+    const day = await response.text();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(day) && localStorage.getItem(pref) === 'yes')
+      localStorage.setItem(last, day);
+  }
+  async function check() {
+    try {
+      if (localStorage.getItem(pref) !== 'yes' || sent) return;
+      if (navigator.locks) await navigator.locks.request(last, count);
+      else await count();
+    } catch { /* Sayaç çalışmasa da ilanlar kullanılabilir. */ }
+  }
+  function choose(value) {
+    try {
+      localStorage.setItem(pref, value);
+      if (value === 'no') localStorage.removeItem(last);
+      render();
+      check();
+    } catch { box.hidden = settings.hidden = true; }
+  }
+  try { render(); } catch { return; }
+  yes.onclick = () => choose('yes');
+  no.onclick = () => choose('no');
+  settings.onclick = () => {
+    render(true);
+    box.scrollIntoView({ block: 'center' });
+    no.focus({ preventScroll: true });
+  };
+  document.addEventListener('visibilitychange', check);
+  window.addEventListener('online', check);
+  window.addEventListener('storage', (event) => {
+    if (event.key === pref || event.key === null) { render(); check(); }
+  });
+  check();
+})();

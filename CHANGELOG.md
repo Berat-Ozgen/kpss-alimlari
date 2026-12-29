@@ -1,5 +1,9 @@
 # Sürüm geçmişi
 
+## v1.5.0 — 29 Aralık 2026
+
+- Ziyaretçiler anonim sayıma izin verebilir ve tercihlerini sayfanın altından değiştirebilir.
+
 ## v1.4.0 — 28 Aralık 2026
 
 - Altı kurumun işe alım, sınav ve sonuç duyuruları için aranabilir bir bölüm eklendi.
