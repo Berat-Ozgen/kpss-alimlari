@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-29 05:55",
+ "guncelleme": "2026-12-29 08:47",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-29 05:53",
+  "tarih": "2026-12-29 08:47",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -19,12 +19,17 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
+  "baglanti": 50,
+  "kontrol": 8,
+  "kontrolHata": 4,
+  "degisen": 0,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-29T05:49:20+03:00",
+   "zaman": "2026-12-29T08:46:03+03:00",
    "baglanti": 50,
    "alinan": 0,
-   "kontrolHata": 5
+   "kontrolHata": 4
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
@@ -221,14 +226,13 @@
    "Adana Büyükşehir Belediyesi": "2026-12-29"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-29T05:49:20+03:00",
-   "ilan.gov.tr": "2026-12-29T05:53+03:00",
+   "memurlar.net": "2026-12-29T08:46:03+03:00",
+   "ilan.gov.tr": "2026-12-29T08:47+03:00",
    "Resmî Gazete": "2026-12-29T05:54+03:00"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-29",
-  "hata": 0
+  "hata": 4
  },
  "bolumler": [
   {
