@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-29 17:47",
+ "guncelleme": "2026-12-29 20:50",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-29 17:47",
+  "tarih": "2026-12-29 20:49",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -19,26 +19,23 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
-  "yeniIdler": [
-   "m87415"
-  ],
   "baglanti": 50,
-  "kontrol": 7,
+  "kontrol": 8,
   "kontrolHata": 4,
   "degisen": 0,
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-29T17:46:30+03:00",
+   "zaman": "2026-12-29T20:47:50+03:00",
    "baglanti": 50,
-   "alinan": 1,
+   "alinan": 0,
    "kontrolHata": 4
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
     "basari": "2026-12-29T11:50+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -98,12 +95,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -123,8 +120,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -137,12 +134,18 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
     "duyurular": [
+     {
+      "baslik": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
+      "url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
+      "tarih": null,
+      "tur": "Alım"
+     },
      {
       "baslik": "Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 8.939 Sürekli İşçi Alım İlanı",
       "url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
@@ -163,8 +166,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -189,22 +192,22 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-29T14:51+03:00",
-    "basari": "2026-12-29T14:51+03:00",
+    "deneme": "2026-12-29T20:49+03:00",
+    "basari": "2026-12-29T20:49+03:00",
     "ok": true
    }
   },
@@ -230,9 +233,9 @@
    "Adana Büyükşehir Belediyesi": "2026-12-29"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-29T17:46:30+03:00",
-   "ilan.gov.tr": "2026-12-29T17:47+03:00",
-   "Resmî Gazete": "2026-12-29T14:51+03:00"
+   "memurlar.net": "2026-12-29T20:47:50+03:00",
+   "ilan.gov.tr": "2026-12-29T20:49+03:00",
+   "Resmî Gazete": "2026-12-29T20:49+03:00"
   },
   "duyuru": 0,
   "sonYeni": "2026-12-29",

@@ -365,7 +365,7 @@
 "2027-01-26",
 "2027-02-04"
 ],
-"k": "2026-12-27T14:49+03:00"
+"k": "2026-12-29T20:48+03:00"
 },
 "m87194": {
 "p": "89b5673c220f",
@@ -387,7 +387,7 @@
 "2027-01-18",
 "2027-01-24"
 ],
-"k": "2026-12-27T17:53+03:00"
+"k": "2026-12-29T20:48+03:00"
 },
 "m87175": {
 "p": "a2bcf1eafcba",
@@ -579,7 +579,7 @@
 "2027-01-14",
 "2027-01-29"
 ],
-"k": "2026-12-29T17:46+03:00"
+"k": "2026-12-29T20:47+03:00"
 },
 "m87234": {
 "p": "400490f971bd",
@@ -603,7 +603,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-29T17:46+03:00"
+"k": "2026-12-29T20:48+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -614,7 +614,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-29T17:46+03:00"
+"k": "2026-12-29T20:48+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -689,7 +689,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-29T17:46+03:00"
+"k": "2026-12-29T20:48+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -753,7 +753,7 @@
 "2026-12-23",
 "2027-01-06"
 ],
-"k": "2026-12-27T14:49+03:00"
+"k": "2026-12-29T20:48+03:00"
 },
 "m87351": {
 "p": "a06bcb0fc56b",
@@ -1007,6 +1007,17 @@
 "2027-01-31"
 ],
 "k": "2026-12-29T05:49+03:00"
+},
+"m87415": {
+"p": "0cf002ce7a05",
+"ds": [
+"1983-10-13",
+"2027-02-08",
+"2027-02-10",
+"2027-02-18",
+"2027-02-25"
+],
+"k": "2026-12-29T20:48+03:00"
 }
 },
 "oto": {
@@ -14665,22 +14676,22 @@
 }
 }
 },
-"sonRG": "2026-12-29T14:51+03:00",
+"sonRG": "2026-12-29T20:49+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798577190,
+"memSonraki": 1798588070,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-29T17:46:30+03:00",
+"zaman": "2026-12-29T20:47:50+03:00",
 "baglanti": 50,
-"alinan": 1,
+"alinan": 0,
 "kontrolHata": 4
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
 "basari": "2026-12-29T11:50+03:00",
 "ok": false,
 "hata": "Tercih tarihleri belirsiz"
@@ -14740,12 +14751,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -14765,8 +14776,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -14779,12 +14790,18 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
 "duyurular": [
+{
+"baslik": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
+"url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
+"tarih": null,
+"tur": "Alım"
+},
 {
 "baslik": "Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 8.939 Sürekli İşçi Alım İlanı",
 "url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
@@ -14805,8 +14822,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -14831,22 +14848,22 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-29T14:51+03:00",
-"basari": "2026-12-29T14:51+03:00",
+"deneme": "2026-12-29T20:49+03:00",
+"basari": "2026-12-29T20:49+03:00",
 "ok": true
 }
 }
