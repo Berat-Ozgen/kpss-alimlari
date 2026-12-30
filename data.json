@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-30 11:58",
+ "guncelleme": "2026-12-30 14:50",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-30 11:55",
+  "tarih": "2026-12-30 14:49",
   "ulasildi": true,
-  "yeni": 3,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -26,15 +26,12 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-30T11:54:40+03:00",
+   "zaman": "2026-12-30T14:48:47+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
-  "yeniIdler": [
-   "ilg-2343881"
-  ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
@@ -236,8 +233,8 @@
    "Adana Büyükşehir Belediyesi": "2026-12-30"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-30T11:54:40+03:00",
-   "ilan.gov.tr": "2026-12-30T11:56+03:00",
+   "memurlar.net": "2026-12-30T14:48:47+03:00",
+   "ilan.gov.tr": "2026-12-30T14:50+03:00",
    "Resmî Gazete": "2026-12-30T11:58+03:00"
   },
   "duyuru": 0,
