@@ -1,14 +1,14 @@
 {
- "guncelleme": "2026-12-30 10:18",
+ "guncelleme": "2026-12-30 11:58",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-30 10:18",
+  "tarih": "2026-12-30 11:55",
   "ulasildi": true,
-  "yeni": 2,
+  "yeni": 3,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
-   "Resmî Gazete": false,
+   "Resmî Gazete": true,
    "ÖSYM": false,
    "İŞKUR": true,
    "Kariyer Kapısı": false,
@@ -17,21 +17,28 @@
    "Sağlık Bakanlığı YHGM": true,
    "Strateji ve Bütçe Başkanlığı": true,
    "Çukurova Üniversitesi": true,
-   "Adana Büyükşehir Belediyesi": false
+   "Adana Büyükşehir Belediyesi": true
   },
+  "baglanti": 50,
+  "kontrol": 8,
+  "kontrolHata": 3,
+  "degisen": 0,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-30T08:48:13+03:00",
+   "zaman": "2026-12-30T11:54:40+03:00",
    "baglanti": 50,
    "alinan": 0,
-   "kontrolHata": 5
+   "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
-  "yeniIdler": [],
+  "yeniIdler": [
+   "ilg-2343881"
+  ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
     "basari": "2026-12-29T11:50+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -91,12 +98,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -116,8 +123,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -130,8 +137,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -162,8 +169,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -188,24 +195,23 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T08:54+03:00",
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-30T08:54+03:00",
-    "basari": "2026-12-30T03:02+03:00",
-    "ok": false,
-    "hata": "ReadTimeout"
+    "deneme": "2026-12-30T11:58+03:00",
+    "basari": "2026-12-30T11:58+03:00",
+    "ok": true
    }
   },
   "panolar": {
@@ -230,14 +236,13 @@
    "Adana Büyükşehir Belediyesi": "2026-12-30"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-30T08:48:13+03:00",
-   "ilan.gov.tr": "2026-12-30T10:18+03:00",
-   "Resmî Gazete": "2026-12-30T03:02+03:00"
+   "memurlar.net": "2026-12-30T11:54:40+03:00",
+   "ilan.gov.tr": "2026-12-30T11:56+03:00",
+   "Resmî Gazete": "2026-12-30T11:58+03:00"
   },
-  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-30",
-  "hata": 0
+  "hata": 3
  },
  "bolumler": [
   {
@@ -7777,6 +7782,13 @@
      "min": 70
     },
     {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70
+    },
+    {
      "o": "Lise",
      "pt": [
       "P94"
@@ -7816,7 +7828,622 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2343928/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ticaret-bakanligi-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Sözleşmeli Muayene Memuru (Erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-23",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Uluslararası Ticaret",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans",
+       "Lojistik"
+      ],
+      "cinsiyet": "erkek",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli muayene memuru (erkek) teşkilatı: taşra alım usulü: kpss ve sözlü sınav il/ilçe: kura yöntemi öğrenim durumu: lisans kpss puan türü: p3 özel…",
+       "bolum": "çalışma ekonomisi ve endüstri ilişkileri, ekonometri, ekonomi, finans ve bankacılık, gümrük işletme, iktisat, işletme, kamu yönetimi, maliye, muhasebe ve finans yönetimi, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler, uluslararası ilişkiler, uluslararası ticaret ve…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 24
+    },
+    {
+     "ad": "Sözleşmeli Muayene Memuru (Kadın)",
+     "kosul": {
+      "dogumSonra": "1992-01-23",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Uluslararası Ticaret",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans",
+       "Lojistik"
+      ],
+      "cinsiyet": "kadin",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli muayene memuru (kadın) teşkilatı: taşra alım usulü: kpss ve sözlü sınav il/ilçe: kura yöntemi öğrenim durumu: lisans kpss puan türü: p3 özel…",
+       "bolum": "çalışma ekonomisi ve endüstri ilişkileri, ekonometri, ekonomi, finans ve bankacılık, gümrük işletme, iktisat, işletme, kamu yönetimi, maliye, muhasebe ve finans yönetimi, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler, uluslararası ilişkiler, uluslararası ticaret ve…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 6
+    },
+    {
+     "ad": "Sözleşmeli Gümrük Muhafaza Memuru (Erkek)",
+     "kosul": {
+      "dogumSonra": "1998-01-11",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Uluslararası Ticaret",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans",
+       "Lojistik"
+      ],
+      "cinsiyet": "erkek",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli gümrük muhafaza memuru (erkek) teşkilatı: taşra alım usulü: kpss ve sözlü sınav il/ilçe: kura yöntemi öğrenim durumu: lisans kpss puan türü: p3…",
+       "bolum": "çalışma ekonomisi ve endüstri ilişkileri, ekonometri, ekonomi, finans ve bankacılık, gümrük işletme, iktisat, işletme, kamu yönetimi, maliye, muhasebe ve finans yönetimi, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler, uluslararası ilişkiler, uluslararası ticaret ve…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 135
+    },
+    {
+     "ad": "Sözleşmeli Gümrük Muhafaza Memuru (Kadın)",
+     "kosul": {
+      "dogumSonra": "1998-01-11",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Uluslararası Ticaret",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans",
+       "Lojistik"
+      ],
+      "cinsiyet": "kadin",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli gümrük muhafaza memuru (kadın) teşkilatı: taşra alım usulü: kpss ve sözlü sınav il/ilçe: kura yöntemi öğrenim durumu: lisans kpss puan türü: p3…",
+       "bolum": "çalışma ekonomisi ve endüstri ilişkileri, ekonometri, ekonomi, finans ve bankacılık, gümrük işletme, iktisat, işletme, kamu yönetimi, maliye, muhasebe ve finans yönetimi, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler, uluslararası ilişkiler, uluslararası ticaret ve…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 15
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım-erkek) teşkilatı: merkez alım usulü: kpss puan üstünlüğü esas alınmak suretiyle il/ilçe: ankara…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 25
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Temizlik, Basit Bakım Onarım)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (temizlik, basit bakım onarım) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: ankara…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: aydın öğrenim…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: balıkesir…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: muğla öğrenim…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: şırnak…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: tekirdağ…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför-erkek)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "kanit": {
+       "yas": "istihdam türü: sözleşmeli kadro/ pozisyon: sözleşmeli destek personeli (şoför-erkek) teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: van öğrenim…"
+      }
+     },
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Memur",
+     "kosul": {
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Uluslararası Ticaret",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans",
+       "Lojistik"
+      ],
+      "kanit": {
+       "bolum": "çalışma ekonomisi ve endüstri ilişkileri, ekonometri, ekonomi, finans ve bankacılık, gümrük işletme, iktisat, işletme, kamu yönetimi, maliye, muhasebe ve finans yönetimi, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler, uluslararası ilişkiler, uluslararası ticaret ve…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 10
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: muğla/marmaris öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: çanakkale/tüm ilçeler öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: izmir/tüm ilçeler öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: bursa/tüm ilçeler öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: balıkesir/ayvalık öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: mersin/taşucu öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve işletme,…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: istanbul/tüm ilçeler öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Makinist",
+     "kosul": {
+      "bolum": [
+       "İşletme"
+      ],
+      "bolumKismi": true,
+      "kanit": {
+       "bolum": "istihdam türü: kadrolu kadro/ pozisyon: makinist teşkilatı: taşra alım usulü: kpss puan üstünlüğü ve tercih sıraları esas alınmak suretiyle il/ilçe: trabzon/tüm ilçeler öğrenim durumu: ön lisans kpss puan türü: p93 özel şartlar: a) gemi makineleri işletmeciliği, gemi inşaatı, deniz ulaştırma ve…"
+      }
+     },
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 70,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "m87173",
@@ -8142,12 +8769,13 @@
     {
      "o": "Lisans",
      "pt": [
+      "P1",
       "P24"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü: P24; taban puan ilan metninde.",
+   "puan": "Puan türü: P1, P24; en az 70 puan.",
    "bas": "2026-12-31",
    "bit": "2027-01-30",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
@@ -8183,7 +8811,104 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2343938/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-patent-ve-marka-kurumu-uzman-yardimcisi-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Sınai Mülkiyet Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "yasRef": "2027-01-01",
+      "yasRefNot": "1.01.2027 tarihine göre",
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği",
+       "Bilgisayar Teknolojisi"
+      ],
+      "kanit": {
+       "yas": "5) Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 ve daha sonra doğanlar başvurabilecektir).",
+       "bolum": "gruplar: 1.grup fakülte/bölüm: bilgisayar bilimleri bilgisayar bilimleri ve mühendisliği bilgisayar mühendisliği bilgisayar teknolojisi ve bilişim sistemleri bilgisayar ve yazılım mühendisliği bilgisayar sistemleri mühendisliği bilişim sistemleri ve teknolojileri yazılım mühendisliği yapay zeka…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "kisi": 11,
+     "min": 70
+    },
+    {
+     "ad": "Sınai Mülkiyet Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "yasRef": "2027-01-01",
+      "yasRefNot": "1.01.2027 tarihine göre",
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği",
+       "Elektronik ve Haberleşme Mühendisliği"
+      ],
+      "kanit": {
+       "yas": "5) Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 ve daha sonra doğanlar başvurabilecektir).",
+       "bolum": "gruplar: 2.grup fakülte/bölüm: elektronik ve haberleşme mühendisliği elektrik-elektronik mühendisliği elektrik mühendisliği elektronik mühendisliği ünvanı: sınai mülkiyet uzman yardımcısı sınıf: gih derece: 7 kpss puan türü: kpssp1 kpss taban puanı: 70 yds taban puanı: 70"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "kisi": 3,
+     "min": 70
+    },
+    {
+     "ad": "Sınai Mülkiyet Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "yasRef": "2027-01-01",
+      "yasRefNot": "1.01.2027 tarihine göre",
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Makine Mühendisliği",
+       "Mekatronik Mühendisliği",
+       "Mekatronik"
+      ],
+      "kanit": {
+       "yas": "5) Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 ve daha sonra doğanlar başvurabilecektir).",
+       "bolum": "gruplar: 3.grup fakülte/bölüm: endüstriyel tasarım mühendisliği makine mühendisliği mekatronik mühendisliği mekatronik sistemler mühendisliği ünvanı: sınai mülkiyet uzman yardımcısı sınıf: gih derece: 7 kpss puan türü: kpssp1 kpss taban puanı: 70 yds taban puanı: 70"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "kisi": 1,
+     "min": 70
+    },
+    {
+     "ad": "Sınai Mülkiyet Uzman Yardımcısı",
+     "kosul": {
+      "yasMax": 35,
+      "yasRef": "2027-01-01",
+      "yasRefNot": "1.01.2027 tarihine göre",
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "İşletme"
+      ],
+      "kanit": {
+       "yas": "5) Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 ve daha sonra doğanlar başvurabilecektir).",
+       "bolum": "gruplar: 4.grup fakülte/bölüm: işletme ünvanı: sınai mülkiyet uzman yardımcısı sınıf: gih derece: 7 kpss puan türü: kpssp24 kpss taban puanı: 70 yds taban puanı: 70"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P24"
+     ],
+     "kisi": 3,
+     "min": 70
+    }
+   ]
   },
   {
    "id": "m87399",
@@ -8315,6 +9040,596 @@
    "oto": true,
    "ver": 5,
    "ocr": true
+  },
+  {
+   "id": "ilg-2343881",
+   "kurum": "Millî Savunma Bakanlığı",
+   "unvan": "Milli Savunma Uzman Yardımcısı (1), Milli Savunma Uzman Yardımcısı (2) ve 23 kadro daha",
+   "kisi": 68,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P1",
+      "P3",
+      "P4",
+      "P7",
+      "P12",
+      "P13",
+      "P16",
+      "P18",
+      "P22",
+      "P23",
+      "P28",
+      "P29",
+      "P31",
+      "P33",
+      "P34",
+      "P35",
+      "P36",
+      "P43",
+      "P48"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P1, P3, P4, P7, P12, P16, P22; en az 60 puan.",
+   "bas": "2026-12-30",
+   "bit": "2027-02-01",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "başvuru, evrak kontrol, sınav ücreti yatırma, sözlü sınav, sağlık raporu işlemleri ile güvenlik soruşturması ve arşiv araştırması aşamalarından oluşmaktadır.",
+    "g) Sınav ücretini yatırdığı halde seçim aşamalarına katılmayan, giremeyen, sınava alınmayan, sınavdan çıkarılan, sınavı geçersiz sayılan, sınav aşamalarının herhangi birinde başarısız olan, sağlık kurulu raporu ile…",
+    "Uluslararası İlişkiler, Uluslararası İlişkiler ve Avrupa Birliği, Küresel ve Uluslararası ilişkiler, Küresel Siyaset ve Uluslararası ilişkiler, Siyaset Bilimi, Siyaset Bilimi ve Uluslararası İlişkiler, Kamu Yönetimi,…",
+    "ÖSYM tarafından 2022 yılı ve sonrasında yapılan İngilizce Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS/e-YDS) veya Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM) tarafından eşdeğerliği kabul edilen veya…",
+    "Hukuk lisans programından mezun olmak."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Çalışma Ekonomisi",
+     "Ekonometri",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "Hukuk",
+     "Makine Mühendisliği",
+     "Mekatronik Mühendisliği",
+     "Elektrik-Elektronik Mühendisliği",
+     "Elektronik ve Haberleşme Mühendisliği",
+     "Endüstri Mühendisliği",
+     "Matematik",
+     "Bilgisayar Mühendisliği",
+     "Yazılım Mühendisliği",
+     "İletişim",
+     "İstatistik",
+     "İnşaat Mühendisliği",
+     "Çevre Mühendisliği",
+     "Metalurji ve Malzeme Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "Uluslararası İlişkiler, Uluslararası İlişkiler ve Avrupa Birliği, Küresel ve Uluslararası ilişkiler, Küresel Siyaset ve Uluslararası ilişkiler, Siyaset Bilimi, Siyaset Bilimi ve Uluslararası İlişkiler, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, İşletme, Muhasebe ve Finans Yönetimi, Yönetim…"
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2343881/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "kadrolar": [
+    {
+     "ad": "Milli Savunma Uzman Yardımcısı (1)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler",
+       "Maliye",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Bankacılık ve Finans",
+       "Muhasebe ve Finans"
+      ],
+      "kanit": {
+       "bolum": "no.: 1 ünvanı: milli savunma uzman yardımcısı (1) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p12, p13, p18, p23, p28, p29, p31, p34, p36, p43, p48 kpss taban puan: 70 kurumu/ kuvveti: msb adaylarda aranan nitelikler: uluslararası ilişkiler, uluslararası ilişkiler ve avrupa birliği, küresel…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P12",
+      "P13",
+      "P18",
+      "P23",
+      "P28",
+      "P29",
+      "P31",
+      "P34",
+      "P36",
+      "P43",
+      "P48"
+     ],
+     "min": 70,
+     "kisi": 18
+    },
+    {
+     "ad": "Milli Savunma Uzman Yardımcısı (2)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Hukuk"
+      ],
+      "kanit": {
+       "bolum": "no.: 2 ünvanı: milli savunma uzman yardımcısı (2) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p4 kpss taban puan: 70 kurumu/ kuvveti: msb adaylarda aranan nitelikler: hukuk lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P4"
+     ],
+     "min": 70,
+     "kisi": 5
+    },
+    {
+     "ad": "Milli Savunma Uzman Yardımcısı (3)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Makine Mühendisliği",
+       "Mekatronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 3 ünvanı: milli savunma uzman yardımcısı (3) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: msb adaylarda aranan nitelikler: makine mühendisliği, makine ve imalat mühendisliği veya mekatronik mühendisliği lisans programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Milli Savunma Uzman Yardımcısı (4)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği",
+       "Elektronik ve Haberleşme Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 4 ünvanı: milli savunma uzman yardımcısı (4) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: msb adaylarda aranan nitelikler: elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, elektronik mühendisliği,…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Milli Savunma Uzman Yardımcısı (5)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Endüstri Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 5 ünvanı: milli savunma uzman yardımcısı (5) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: msb adaylarda aranan nitelikler: endüstri mühendisliği, endüstri sistemleri mühendisliği veya endüstri ve sistem mühendisliği lisans programlarının birinden…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Milli Savunma Uzman Yardımcısı (6)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Matematik",
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 6 ünvanı: milli savunma uzman yardımcısı (6) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: msb adaylarda aranan nitelikler: bilgisayar mühendisliği, bilişim sistemleri mühendisliği, yazılım mühendisliği veya matematik mühendisliği lisans…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 5
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (1)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Hukuk"
+      ],
+      "kanit": {
+       "bolum": "no.: 7 ünvanı: silahlı kuvvetler uzman yardımcısı (1) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p4 kpss taban puan: 70 kurumu/ kuvveti: gnkur bşk.lığı adaylarda aranan nitelikler: hukuk lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P4"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (2)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "İletişim"
+      ],
+      "kanit": {
+       "bolum": "no.: 8 ünvanı: silahlı kuvvetler uzman yardımcısı (2) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p3 kpss taban puan: 70 kurumu/ kuvveti: gnkur bşk.lığı adaylarda aranan nitelikler: halkla ilişkiler ve tanıtım, gazetecilik, radyo, televizyon ve sinema, yeni medya ve iletişim programlarının…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (3)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler"
+      ],
+      "kanit": {
+       "bolum": "no.: 9 ünvanı: silahlı kuvvetler uzman yardımcısı (3) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p7, p34 kpss taban puan: 70 kurumu/ kuvveti: gnkur bşk.lığı adaylarda aranan nitelikler: uluslararası ilişkiler, uluslararası ilişkiler ve avrupa birliği, küresel ve uluslararası ilişkiler,…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P7",
+      "P34"
+     ],
+     "min": 70,
+     "kisi": 7
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (4)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Hukuk"
+      ],
+      "kanit": {
+       "bolum": "no.: 10 ünvanı: silahlı kuvvetler uzman yardımcısı (4) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p4 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: hukuk lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P4"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (5)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Matematik",
+       "İstatistik",
+       "Bilgisayar Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 11 ünvanı: silahlı kuvvetler uzman yardımcısı (5) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: istatistik, istatistik ve bilgisayar bilimleri, matematik ve istatistik lisans programlarının birinden mezun…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 4
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (6)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Siyaset Bilimi",
+       "Uluslararası İlişkiler"
+      ],
+      "kanit": {
+       "bolum": "no.: 12 ünvanı: silahlı kuvvetler uzman yardımcısı (6) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p7, p34, p35 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: uluslararası ilişkiler, küresel siyaset ve uluslararası ilişkiler, siyaset bilimi ve uluslararası…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P7",
+      "P34",
+      "P35"
+     ],
+     "min": 70,
+     "kisi": 3
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (7)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "İnşaat Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 13 ünvanı: silahlı kuvvetler uzman yardımcısı (7) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: inşaat mühendisliği lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (8)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Çalışma Ekonomisi",
+       "Ekonometri"
+      ],
+      "kanit": {
+       "bolum": "no.: 14 ünvanı: silahlı kuvvetler uzman yardımcısı (8) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p16, p18, p23, p43 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: iktisat, işletme, ekonometri, işletme yönetimi, çalışma ekonomisi ve endüstri ilişkileri lisans…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P16",
+      "P18",
+      "P23",
+      "P43"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (9)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği",
+       "Elektronik ve Haberleşme Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 15 ünvanı: silahlı kuvvetler uzman yardımcısı (9) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: elektrik ve elektronik mühendisliği, elektrik-elektronik mühendisliği, elektrik mühendisliği, elektronik…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (10)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Makine Mühendisliği",
+       "Mekatronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 16 ünvanı: silahlı kuvvetler uzman yardımcısı (10) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: makine mühendisliği, makine ve imalat mühendisliği, mekatronik mühendisliği lisans programlarının birinden…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (11)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 17 ünvanı: silahlı kuvvetler uzman yardımcısı (11) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: k.k.k.lığı adaylarda aranan nitelikler: bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği lisans programlarının birinden mezun…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (12)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Hukuk"
+      ],
+      "kanit": {
+       "bolum": "no.: 18 ünvanı: silahlı kuvvetler uzman yardımcısı (12) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p4 kpss taban puan: 70 kurumu/ kuvveti: dz.k.k.lığı adaylarda aranan nitelikler: hukuk lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P4"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (13)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği",
+       "Elektronik ve Haberleşme Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 19 ünvanı: silahlı kuvvetler uzman yardımcısı (13) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: dz.k.k.lığı adaylarda aranan nitelikler: elektrik ve elektronik mühendisliği, elektronik ve haberleşme mühendisliği, elektronik mühendisliği lisans…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (14)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Çevre Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 20 ünvanı: silahlı kuvvetler uzman yardımcısı (14) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: dz.k.k.lığı adaylarda aranan nitelikler: çevre mühendisliği lisans programından mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (15)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "İktisat",
+       "Maliye",
+       "İstatistik"
+      ],
+      "kanit": {
+       "bolum": "no.: 21 ünvanı: silahlı kuvvetler uzman yardımcısı (15) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p22, p23, p33 kpss taban puan: 70 kurumu/ kuvveti: dz.k.k.lığı adaylarda aranan nitelikler: maliye, istatistik, iktisat lisans programlarının birinden mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P22",
+      "P23",
+      "P33"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (16)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 22 ünvanı: silahlı kuvvetler uzman yardımcısı (16) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: hv.k.k.lığı adaylarda aranan nitelikler: bilgisayar mühendisliği veya yazılım mühendisliği lisans programlarının herhangi birinden mezun olmak."
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (17)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği",
+       "Makine Mühendisliği",
+       "İnşaat Mühendisliği",
+       "Metalurji ve Malzeme Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 23 ünvanı: silahlı kuvvetler uzman yardımcısı (17) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: hv.k.k.lığı adaylarda aranan nitelikler: inşaat mühendisliği, elektrik-elektronik mühendisliği, makine mühendisliği, makine ve imalat mühendisliği veya…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 2
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (18)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Bilgisayar Mühendisliği",
+       "Yazılım Mühendisliği",
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 24 ünvanı: silahlı kuvvetler uzman yardımcısı (18) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: hv.k.k.lığı adaylarda aranan nitelikler: elektrik-elektronik mühendisliği, bilgisayar mühendisliği, bilgisayar bilimleri mühendisliği veya yazılım…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Silahlı Kuvvetler Uzman Yardımcısı (19)",
+     "kosul": {
+      "dogumSonra": "1992-01-01",
+      "bolum": [
+       "Elektrik-Elektronik Mühendisliği"
+      ],
+      "kanit": {
+       "bolum": "no.: 25 ünvanı: silahlı kuvvetler uzman yardımcısı (19) sınıfı: gih kadro derecesi: 9 kpss puan türü: kpss p1 kpss taban puan: 70 kurumu/ kuvveti: hv.k.k.lığı adaylarda aranan nitelikler: elektrik-elektronik mühendisliği, uçak elektrik-elektronik veya havacılık elektrik ve elektroniği lisans…"
+      }
+     },
+     "o": "Lisans",
+     "pt": [
+      "P1"
+     ],
+     "min": 70,
+     "kisi": 1
+    }
+   ],
+   "ver": 5
   },
   {
    "id": "m87353",
