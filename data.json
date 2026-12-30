@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-30 08:55",
+ "guncelleme": "2026-12-30 10:18",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-30 08:49",
+  "tarih": "2026-12-30 10:18",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 2,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -19,11 +19,6 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": false
   },
-  "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 5,
-  "degisen": 0,
-  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-30T08:48:13+03:00",
@@ -32,6 +27,7 @@
    "kontrolHata": 5
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
@@ -235,12 +231,13 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-30T08:48:13+03:00",
-   "ilan.gov.tr": "2026-12-30T08:49+03:00",
+   "ilan.gov.tr": "2026-12-30T10:18+03:00",
    "Resmî Gazete": "2026-12-30T03:02+03:00"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-30",
-  "hata": 8
+  "hata": 0
  },
  "bolumler": [
   {
@@ -9530,9 +9527,9 @@
     {
      "o": "Lisans",
      "pt": [
-      "P6"
+      "*"
      ],
-     "min": null
+     "min": 70
     }
    ],
    "puan": "Puan türü: P6; taban puan ilan metninde.",
@@ -9572,7 +9569,67 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2343877/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-guney-ege-kalkinma-ajansi-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr",
+   "kadrolar": [
+    {
+     "ad": "Uzman Personel",
+     "kosul": {
+      "yasMax": 50,
+      "bolum": [
+       "Şehir ve Bölge Planlama"
+      ],
+      "kanit": {
+       "yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+       "bolum": "personelin unvanı: uzman personel öğrenim dalı: şehir ve bölge planlama sözlü sınava çağrılması planlanan aday sayısı: 5 kişi"
+      }
+     },
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Uzman Personel",
+     "kosul": {
+      "yasMax": 50,
+      "bolum": [
+       "İktisat",
+       "İşletme",
+       "Kamu Yönetimi",
+       "Siyaset Bilimi",
+       "Çalışma Ekonomisi",
+       "Ekonometri",
+       "Bankacılık ve Finans"
+      ],
+      "kanit": {
+       "yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+       "bolum": "personelin unvanı: uzman personel öğrenim dalı: ekonomi, ekonometri, işletme, çalışma ekonomisi ve endüstri ilişkileri, siyaset bilimi ve kamu yönetimi, bankacılık, finans ve bankacılık sözlü sınava çağrılması planlanan aday sayısı: 5 kişi"
+      }
+     },
+     "min": 70,
+     "kisi": 1
+    },
+    {
+     "ad": "Uzman Personel",
+     "kosul": {
+      "yasMax": 50,
+      "bolum": [
+       "İşletme",
+       "Endüstri Mühendisliği",
+       "Gıda Mühendisliği",
+       "Ziraat Mühendisliği",
+       "Enerji Sistemleri Mühendisliği"
+      ],
+      "kanit": {
+       "yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+       "bolum": "personelin unvanı: uzman personel öğrenim dalı: endüstri mühendisliği, gıda mühendisliği, işletme mühendisliği, yapay zeka ve veri mühendisliği, ziraat mühendisliği, yönetim bilişim sistemleri, bilişim sistemleri mühendisliği, enerji sistemleri mühendisliği, yapay zeka mühendisliği sözlü sınava…"
+      }
+     },
+     "o": "Lisans",
+     "min": 70,
+     "kisi": 1
+    }
+   ]
   },
   {
    "id": "m87351",
@@ -9782,28 +9839,14 @@
    "tur": "Kadrolu memur",
    "req": [
     {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
      "o": "Lise",
      "pt": [
-      "*"
+      "P94"
      ],
-     "min": null
+     "min": 70
     }
    ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "puan": "Puan türü: P94; en az 70 puan.",
    "bas": "2027-02-17",
    "bit": "2027-02-19",
    "yer": "e-Devlet üzerinden",
@@ -9827,7 +9870,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2341540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mucur-belediye-baskanligi-memur-alim-duyurusu",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87271",

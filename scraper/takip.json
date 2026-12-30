@@ -13957,6 +13957,156 @@
 "oto": true,
 "ver": 5,
 "ocr": true
+},
+"ilg-2343877": {
+"id": "ilg-2343877",
+"kurum": "Güney Ege Kalkınma Ajansı",
+"unvan": "Uzman Personel",
+"kisi": 3,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P1, P6; taban puan ilan metninde.",
+"bas": "2027-02-01",
+"bit": "2027-02-15 23:59",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"ç) Güvenlik soruşturması ve/veya arşiv araştırması yapılmış olmak,",
+"a) Tablo 2’de yer alan en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının veya bunlara denkliği Yüksek Öğretim Kurulu (YÖK) tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim…",
+"ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50 yaşını doldurmamış…",
+"Sözlü sınava girmeye hak kazanan adaylar, Ajansın internet sayfasında belirtilen tarih ve saatte kimlik kartı veya sürücü belgesi ile sınav yerinde hazır bulunacaklardır.",
+"Sınav başarı notu 100 (yüz) puan üzerinden en az 70 (yetmiş)’tir."
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 50,
+"bolum": [
+"Mimarlık",
+"#iibf",
+"#muh",
+"Bankacılık ve Finans",
+"Muhasebe ve Vergi Uygulamaları",
+"İstatistik"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+"bolum": "c) İktisadi ve idari bilimler, mimarlık ve mühendislik fakülteleri altında yer alan bölümlerin öğrenim dalları veya bu dallarla ilgili alanlarda doktora mezunu olmak,"
+}
+},
+"il": "Çeşitli iller",
+"kaynak": "https://www.ilan.gov.tr/ilan/2343877/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-guney-ege-kalkinma-ajansi-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Uzman Personel",
+"kosul": {
+"yasMax": 50,
+"bolum": [
+"Şehir ve Bölge Planlama"
+],
+"kanit": {
+"yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+"bolum": "personelin unvanı: uzman personel öğrenim dalı: şehir ve bölge planlama sözlü sınava çağrılması planlanan aday sayısı: 5 kişi"
+}
+},
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Uzman Personel",
+"kosul": {
+"yasMax": 50,
+"bolum": [
+"İktisat",
+"İşletme",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Çalışma Ekonomisi",
+"Ekonometri",
+"Bankacılık ve Finans"
+],
+"kanit": {
+"yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+"bolum": "personelin unvanı: uzman personel öğrenim dalı: ekonomi, ekonometri, işletme, çalışma ekonomisi ve endüstri ilişkileri, siyaset bilimi ve kamu yönetimi, bankacılık, finans ve bankacılık sözlü sınava çağrılması planlanan aday sayısı: 5 kişi"
+}
+},
+"min": 70,
+"kisi": 1
+},
+{
+"ad": "Uzman Personel",
+"kosul": {
+"yasMax": 50,
+"bolum": [
+"İşletme",
+"Endüstri Mühendisliği",
+"Gıda Mühendisliği",
+"Ziraat Mühendisliği",
+"Enerji Sistemleri Mühendisliği"
+],
+"kanit": {
+"yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başarılı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+"bolum": "personelin unvanı: uzman personel öğrenim dalı: endüstri mühendisliği, gıda mühendisliği, işletme mühendisliği, yapay zeka ve veri mühendisliği, ziraat mühendisliği, yönetim bilişim sistemleri, bilişim sistemleri mühendisliği, enerji sistemleri mühendisliği, yapay zeka mühendisliği sözlü sınava…"
+}
+},
+"o": "Lisans",
+"min": 70,
+"kisi": 1
+}
+],
+"ver": 5
+},
+"ilg-2341540": {
+"id": "ilg-2341540",
+"kurum": "Mucur Belediye Başkanlığı",
+"unvan": "Memur",
+"kisi": 1,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 70
+}
+],
+"puan": "Puan türü: P94; en az 70 puan.",
+"bas": "2027-02-17",
+"bit": "2027-02-19",
+"yer": "ÖSYM Aday İşlemleri Sistemi",
+"basvuru": "https://ais.osym.gov.tr",
+"sinav": "Memur kadroları alımı için yazılı sınav 18/03/2027 tarihinde saat 10:00’da başlamak üzere Mucur Belediyesi Milli Egemenlik Cad.",
+"sartlar": [
+"-Herhangi bir ortaöğretim kurumundan (Lise ve dengi okul) mezun olmak.",
+"-En az (B) sınıfı sürücü belgesine sahip olmak.",
+"13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+"Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+],
+"pl": "osym",
+"sv": "Yazılı sınav",
+"kosul": {
+"ehliyet": "B"
+},
+"il": "Kırşehir",
+"kaynak": "https://www.ilan.gov.tr/ilan/2341540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mucur-belediye-baskanligi-memur-alim-duyurusu",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-30",
