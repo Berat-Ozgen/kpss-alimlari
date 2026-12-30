@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-30 14:50",
+ "guncelleme": "2026-12-30 17:54",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-30 14:49",
+  "tarih": "2026-12-30 17:52",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -26,16 +26,17 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-30T14:48:47+03:00",
+   "zaman": "2026-12-30T17:51:46+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
     "basari": "2026-12-29T11:50+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -95,12 +96,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -120,8 +121,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -134,8 +135,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -166,8 +167,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -192,22 +193,22 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-30T11:58+03:00",
-    "basari": "2026-12-30T11:58+03:00",
+    "deneme": "2026-12-30T17:53+03:00",
+    "basari": "2026-12-30T17:53+03:00",
     "ok": true
    }
   },
@@ -233,9 +234,9 @@
    "Adana Büyükşehir Belediyesi": "2026-12-30"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-30T14:48:47+03:00",
-   "ilan.gov.tr": "2026-12-30T14:50+03:00",
-   "Resmî Gazete": "2026-12-30T11:58+03:00"
+   "memurlar.net": "2026-12-30T17:51:46+03:00",
+   "ilan.gov.tr": "2026-12-30T17:53+03:00",
+   "Resmî Gazete": "2026-12-30T17:53+03:00"
   },
   "duyuru": 0,
   "sonYeni": "2026-12-30",
@@ -7266,7 +7267,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2344810/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-malatya-turgut-ozal-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87159",
