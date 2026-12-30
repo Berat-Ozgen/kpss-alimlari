@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-30 23:58",
+ "guncelleme": "2026-12-31 00:41",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-30 23:56",
+  "tarih": "2026-12-31 00:40",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -19,11 +19,6 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
-  "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 3,
-  "degisen": 0,
-  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
    "zaman": "2026-12-30T23:54:16+03:00",
@@ -221,8 +216,8 @@
   },
   "sonErisim": {
    "memurlar.net": "2026-12-30",
-   "Resmî Gazete": "2026-12-30",
-   "ilan.gov.tr": "2026-12-30",
+   "Resmî Gazete": "2026-12-31",
+   "ilan.gov.tr": "2026-12-31",
    "ÖSYM": "2026-12-29",
    "İŞKUR": "2026-12-30",
    "Adalet Bakanlığı PGM": "2026-12-30",
@@ -234,12 +229,13 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-30T23:54:16+03:00",
-   "ilan.gov.tr": "2026-12-30T23:56+03:00",
-   "Resmî Gazete": "2026-12-30T23:57+03:00"
+   "ilan.gov.tr": "2026-12-31T00:40+03:00",
+   "Resmî Gazete": "2026-12-31T00:41+03:00"
   },
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-30",
-  "hata": 3
+  "hata": 1
  },
  "bolumler": [
   {
@@ -624,55 +620,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "tob128",
-   "kurum": "Tarım ve Orman Bakanlığı",
-   "unvan": "Sözleşmeli personel – taşra teşkilatı, 58 il",
-   "kisi": 128,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 50
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 50
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 50
-    }
-   ],
-   "puan": "2026 KPSS (B): lisans P3, önlisans P93, ortaöğretim P94; en az 50.",
-   "bas": "2026-12-14",
-   "bit": "2026-12-20 23:59",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://sanayigazetesi.com.tr/ekonomi/tarim-ve-orman-bakanligi-128-personel-alimi-2026-kpss-kac-puanla-hangi-kadrolara-alim-yapilacak-273224",
-   "kAd": "Sanayi Gazetesi",
-   "sinav": "Mülakat yok; KPSS puan sıralamasıyla yerleştirme.",
-   "sartlar": [
-    "Unvanlar: veteriner hekim 46, ziraat mühendisi 18, büro personeli 14, harita mühendisi 10, gıda mühendisi 8, avukat 8, koruma ve güvenlik 6, şoför 5, aşçı 3, temizlik 3, su ürünleri mühendisi 2, biyolog 2, kimyager 2, balıkçılık teknolojisi mühendisi 1.",
-    "65 yaşını dolduranlar ve SGK'dan emeklilik ya da yaşlılık aylığı alanlar atanamaz.",
-    "Güvenlik soruşturması ve arşiv araştırması olumlu olmalı.",
-    "Mavi Kart sahipleri, KKTC ve yabancı uyruklular başvuramaz."
-   ],
-   "not": "",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {},
-   "il": ""
-  },
   {
    "id": "m87027",
    "kurum": "İçişleri Bakanlığı",
