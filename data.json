@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-29 23:51",
+ "guncelleme": "2026-12-30 03:03",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-29 23:49",
+  "tarih": "2026-12-30 03:00",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 6,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -19,23 +19,31 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
+  "yeniIdler": [
+   "m87424",
+   "m87436",
+   "m87423",
+   "m87422",
+   "m87425",
+   "m87421"
+  ],
   "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 4,
+  "kontrol": 3,
+  "kontrolHata": 3,
   "degisen": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 17,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-29T23:48:21+03:00",
+   "zaman": "2026-12-30T02:54:22+03:00",
    "baglanti": 50,
-   "alinan": 0,
-   "kontrolHata": 4
+   "alinan": 6,
+   "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
     "basari": "2026-12-29T11:50+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -48,7 +56,7 @@
      },
      "Ankara": {
       "kod": "ankara",
-      "adet": 12
+      "adet": 11
      },
      "Antalya": {
       "kod": "antalya",
@@ -95,12 +103,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -120,8 +128,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -134,8 +142,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -166,8 +174,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -192,22 +200,22 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-29T23:50+03:00",
-    "basari": "2026-12-29T23:50+03:00",
+    "deneme": "2026-12-30T03:02+03:00",
+    "basari": "2026-12-30T03:02+03:00",
     "ok": true
    }
   },
@@ -220,26 +228,26 @@
    "Adana Büyükşehir Belediyesi": "https://www.adana.bel.tr/tr/duyuru"
   },
   "sonErisim": {
-   "memurlar.net": "2026-12-29",
-   "Resmî Gazete": "2026-12-29",
-   "ilan.gov.tr": "2026-12-29",
+   "memurlar.net": "2026-12-30",
+   "Resmî Gazete": "2026-12-30",
+   "ilan.gov.tr": "2026-12-30",
    "ÖSYM": "2026-12-29",
-   "İŞKUR": "2026-12-29",
-   "Adalet Bakanlığı PGM": "2026-12-29",
-   "Ceza ve Tevkifevleri": "2026-12-29",
-   "Sağlık Bakanlığı YHGM": "2026-12-29",
-   "Strateji ve Bütçe Başkanlığı": "2026-12-29",
-   "Çukurova Üniversitesi": "2026-12-29",
-   "Adana Büyükşehir Belediyesi": "2026-12-29"
+   "İŞKUR": "2026-12-30",
+   "Adalet Bakanlığı PGM": "2026-12-30",
+   "Ceza ve Tevkifevleri": "2026-12-30",
+   "Sağlık Bakanlığı YHGM": "2026-12-30",
+   "Strateji ve Bütçe Başkanlığı": "2026-12-30",
+   "Çukurova Üniversitesi": "2026-12-30",
+   "Adana Büyükşehir Belediyesi": "2026-12-30"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-29T23:48:21+03:00",
-   "ilan.gov.tr": "2026-12-29T23:49+03:00",
-   "Resmî Gazete": "2026-12-29T23:50+03:00"
+   "memurlar.net": "2026-12-30T02:54:22+03:00",
+   "ilan.gov.tr": "2026-12-30T03:00+03:00",
+   "Resmî Gazete": "2026-12-30T03:02+03:00"
   },
   "duyuru": 0,
-  "sonYeni": "2026-12-29",
-  "hata": 4
+  "sonYeni": "2026-12-30",
+  "hata": 3
  },
  "bolumler": [
   {
@@ -6038,6 +6046,55 @@
    ]
   },
   {
+   "id": "m87424",
+   "kurum": "Sağlık Bakanlığı",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 29061,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2026-12-30",
+   "bit": "2027-01-07",
+   "yer": "ÖSYM Aday İşlemleri Sistemi",
+   "basvuru": "https://ais.osym.gov.tr",
+   "sinav": "İlan metninde",
+   "sartlar": [
+    "Şartlar için ilan metnini oku."
+   ],
+   "pl": "osym",
+   "sv": "İlan metninde",
+   "kosul": {},
+   "il": "",
+   "kaynak": "https://www.memurlar.net/ilan/87424/saglik-bakanligi-29-061-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
    "id": "m87169",
    "kurum": "Gerede Belediyesi",
    "unvan": "Zabıta Memuru",
@@ -7176,6 +7233,50 @@
    ]
   },
   {
+   "id": "m87436",
+   "kurum": "Malatya Turgut Özal Üniversitesi",
+   "unvan": "Sözleşmeli Personel",
+   "kisi": 3,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P93; taban puan ilan metninde.",
+   "bas": "2026-12-30",
+   "bit": "2027-01-13",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "4) 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak.",
+    "6) Boy uzunluğunun santimetre cinsinden son iki rakamı ile ki loşu arasındaki fark 15 ten fazla, 13’len az olmamak",
+    "7) Başvuru süresi içerisinde alınmış olması kaydıyla beden kitle endeksini gösterir belge sunmak (resmi sağlık kuruluştarından/merkezlerinden başvuru süresi içerisinde alınan belgede boy uzunluğu ve kilo bilgileri…"
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {},
+   "il": "Malatya",
+   "kaynak": "https://www.memurlar.net/ilan/87436/malatya-turgut-ozal-universitesi-3-sozlesmeli-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
    "id": "m87159",
    "kurum": "Kuzey Anadolu Kalkınma Ajansı",
    "unvan": "Personel",
@@ -7672,6 +7773,62 @@
    "ocr": true
   },
   {
+   "id": "m87423",
+   "kurum": "Ticaret Bakanlığı",
+   "unvan": "Personel",
+   "kisi": 245,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P3, P94; en az 70 puan.",
+   "bas": "2027-01-11",
+   "bit": "2027-01-22 17:00",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "f) Tercih edilecek pozisyon veya kadroya göre Güvenlik Soruşturması ve Arşiv Araştırması veya Arşiv Araştırması olumlu sonuçlanmak,",
+    "Sözlü sınavda en az 70 (yetmiş) puan alanlar başarılı sayılacaktır."
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "bolum": [
+     "İktisat",
+     "Siyaset Bilimi",
+     "Maliye",
+     "Ekonometri",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "Lojistik"
+    ],
+    "bolumKismi": true,
+    "cinsiyet": "erkek",
+    "cinsiyetKismi": true
+   },
+   "il": "",
+   "kaynak": "https://www.memurlar.net/ilan/87423/ticaret-bakanligi-245-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
    "id": "m87173",
    "kurum": "Safranbolu Belediyesi",
    "unvan": "Sözleşmeli",
@@ -7986,6 +8143,59 @@
    "ver": 5
   },
   {
+   "id": "m87422",
+   "kurum": "Türk Patent ve Marka Kurumu",
+   "unvan": "Sınai Mülkiyet Uzman Yardımcısı",
+   "kisi": 18,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P24"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P24; taban puan ilan metninde.",
+   "bas": "2026-12-31",
+   "bit": "2027-01-30",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "2) En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler, mühendislik, fen, fen edebiyat, eczacılık, güzel sanatlar fakülteleri veya fakültelerin tasarım bölümleri…",
+    "5) Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 ve daha sonra doğanlar başvurabilecektir)."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 35,
+    "yasRef": "2027-01-01",
+    "yasRefNot": "1.01.2027 tarihine göre",
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "Hukuk",
+     "İktisat",
+     "İşletme",
+     "Eczacılık",
+     "#iibf"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "5) Giriş sınavının yapıldığı yılın ocak ayının birinci günü (01/01/2027) itibarıyla 35 (otuz beş) yaşını doldurmamış olmak (01/01/1992 ve daha sonra doğanlar başvurabilecektir).",
+     "bolum": "2) En az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler, mühendislik, fen, fen edebiyat, eczacılık, güzel sanatlar fakülteleri veya fakültelerin tasarım bölümleri ya da bunlara denkliği Yükseköğretim Kumlu tarafından kabul edilen yurtiçindeki…"
+    }
+   },
+   "il": "",
+   "kaynak": "https://www.memurlar.net/ilan/87422/turk-patent-ve-marka-kurumu-18-sinai-mulkiyet-uzman-yardimcisi-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  },
+  {
    "id": "m87399",
    "kurum": "Milli Saraylar İdaresi Başkanlığı",
    "unvan": "Uzman Yardımcısı",
@@ -8053,6 +8263,68 @@
    "ver": 5,
    "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
    "k2Ad": "Resmî Gazete"
+  },
+  {
+   "id": "m87425",
+   "kurum": "Milli Savunma Bakanlığı",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 68,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P1",
+      "P3",
+      "P4",
+      "P12",
+      "P22"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P1, P3, P4, P12, P22; en az 60 puan.",
+   "bas": "2026-12-30",
+   "bit": "2027-02-01",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "başvuru, evrak kontrol, sınav ücreti yatırma, sözlü sınav, sağlık raporu işlemleri ile güvenlik soruşturması ve arşiv araştırması aşamalarından oluşmaktadır.",
+    "g) Sınav ücretini yatırdığı halde seçim aşamalarına katılmayan, giremeyen, sınava alınmayan, sınavdan çıkarılan, sınavı geçersiz sayılan, sınav aşamalarının herhangi birinde başarısız olan, sağlık kurulu raporu ile…"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "İktisat",
+     "Siyaset Bilimi",
+     "Maliye",
+     "Ekonometri",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Finans",
+     "Hukuk",
+     "Matematik",
+     "İletişim",
+     "Bilgisayar Mühendisliği",
+     "Mekatronik Mühendisliği",
+     "Mekatronik",
+     "İstatistik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "BAŞVURU ŞARTLARI a) 657 sayılı Devlet Memurları Kanunumun 48'inci maddesindeki genel şartları taşımak, b) 01.01.1992 tarihi ve sonrasında doğmuş olmak, e) Nitelik tablosunda belirtilen her bir kadro…",
+     "bolum": "bilgisayar miihendisligi, bilisim sistemleri mithendisligi, yazim mithendisligi veya matematik mihendisligi lisans programlarmm birinden mezun olmak."
+    }
+   },
+   "il": "Ankara",
+   "kaynak": "https://www.memurlar.net/ilan/87425/milli-savunma-bakanligi-uzman-yardimcisi-alim-ilani.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   },
   {
    "id": "m87353",
@@ -9254,6 +9526,60 @@
      "kisi": 1
     }
    ]
+  },
+  {
+   "id": "m87421",
+   "kurum": "Güney Ege Kalkınma Ajansı",
+   "unvan": "Uzman Personel",
+   "kisi": 3,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P6"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü: P6; taban puan ilan metninde.",
+   "bas": "2027-02-01",
+   "bit": "2027-02-15 23:59",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "ç) Güvenlik soruşturması vc/vcya arşiv araştırması yapılmış olmak,",
+    "a) Tablo 2’de yer alan en az dört yıllık lisans eğitimi veren yükseköğretim kurumlarınııı veya bunlara denkliği Yüksek Öğretim Kumlu (YÖK) tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim…",
+    "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başardı olarak çalışmış ve başvuru tarihi itibarıyla 50 yaşını doldurmamış…",
+    "Ajansın internet sayfasında belirtilen tarih ve saatte kimlik kartı veya sürücü belgesi ile sınav yerinde hazır bulunacaklardır.",
+    "Sınav başarı notu 100 (yüz) puan üzerinden en az 70 (yetmiş)’tir."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "yasMax": 50,
+    "bolum": [
+     "Mimarlık",
+     "#iibf",
+     "#muh",
+     "Bankacılık ve Finans",
+     "Muhasebe ve Vergi Uygulamaları",
+     "İstatistik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "ç) İş tecrübesi ile başvuru yapacak uzman personel adayları için, kamu kesimi veya özel kesimde aşağıdaki konularda en az 5 (beş) yıl fiilen başardı olarak çalışmış ve başvuru tarihi itibarıyla 50…",
+     "bolum": "a) Ajansın faaliyet alanlarıyla ilgili konularda bilgi ve deneyim sahibi olmak, b) Mezun olunan bölüm öğrenim dallan veya bu dallarla ilgili alanlarda yüksek lisans mezunu olmak, c) İktisadi ve idari bilimler, mimarlık ve mühendislik fakülteleri altında yer alan bölümlerin öğrenim dalları veya bu…"
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.memurlar.net/ilan/87421/guney-ege-kalkinma-ajansi-3-uzman-personel-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   },
   {
    "id": "m87351",
