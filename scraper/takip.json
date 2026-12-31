@@ -6,6 +6,12 @@
 "tip": "iptal",
 "ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
 "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-11.pdf"
+},
+{
+"t": "2026-12-31",
+"tip": "duzeltme",
+"ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+"link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-4.pdf"
 }
 ],
 "ktb20": [
@@ -140,13 +146,13 @@
 "Resmî Gazete": "2026-12-31",
 "ilan.gov.tr": "2026-12-31",
 "ÖSYM": "2026-12-29",
-"İŞKUR": "2026-12-30",
-"Adalet Bakanlığı PGM": "2026-12-30",
-"Ceza ve Tevkifevleri": "2026-12-30",
-"Sağlık Bakanlığı YHGM": "2026-12-30",
-"Strateji ve Bütçe Başkanlığı": "2026-12-30",
-"Çukurova Üniversitesi": "2026-12-30",
-"Adana Büyükşehir Belediyesi": "2026-12-30"
+"İŞKUR": "2026-12-31",
+"Adalet Bakanlığı PGM": "2026-12-31",
+"Ceza ve Tevkifevleri": "2026-12-31",
+"Sağlık Bakanlığı YHGM": "2026-12-31",
+"Strateji ve Bütçe Başkanlığı": "2026-12-31",
+"Çukurova Üniversitesi": "2026-12-31",
+"Adana Büyükşehir Belediyesi": "2026-12-31"
 },
 "h": {
 "tob24": {
@@ -15940,6 +15946,224 @@
 "oto": true,
 "ver": 5,
 "ocr": true
+},
+"rg-20261231-4-1": {
+"id": "rg-20261231-4-1",
+"kurum": "Danıştay Başkanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P94; en az 60 puan.",
+"bas": "2027-01-04",
+"bit": "2027-01-15 23:59",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"KPSS-P94 puan türünden en az 60 puan almış olmak, Teknisyen (Sıhhi Tesisat) için KPSS-P94",
+"puan türünden en az 70 puan almış olmak.",
+"4) Güvenlik Soruşturması ve Arşiv Araştırması sonucu olumlu olmak.",
+"dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli",
+"mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "2027-12-31",
+"yasRefNot": "31.12.2027 tarihine göre",
+"bolum": [
+"Aşçılık",
+"İklimlendirme ve Soğutma"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "2) danıştay personeli atama ve nakil yönetmeliğinin genel şartlar başlıklı 5'inci maddesinin 1'inci fıkrasının (b) bendinde yer alan \"ilk defa devlet memurluğuna atanacaklar için başkanlık…",
+"bolum": "a) ortaöğretim kurumlarının yiyecek içecek hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup işkur, milli eğitim bakanlığı, mesleki yeterlilik kurumu veya üniversiteler tarafından verilen kasaplık ile ilgili belgeye sahip olmak."
+}
+},
+"il": "",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-1.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+},
+"rg-20261231-4-2": {
+"id": "rg-20261231-4-2",
+"kurum": "Yükseköğretim Kurulu Başkanlığı",
+"unvan": "Yükseköğretim kurulu uzman yardımcısı",
+"kisi": 11,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2027-01-01",
+"bit": "2027-02-24",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"sözlü sınavdan en az 10 gün önce ilan edilecektir.",
+"kurumlarından mezun olmak",
+"dışındaki yükseköğretim kurumlarından mezun olmak.",
+"yükseköğretim kurumlarından mezun olmak.",
+"01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "2027-01-01",
+"yasRefNot": "1.01.2027 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"İktisat",
+"Maliye"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+"bolum": "alan kodu kpss puan türü eğitimi kadro sayısı a-1 p4 en az dört yıllık lisans eğitimi veren hukuk fakültelerinden veya buna denkliği/eşdeğerliği yükseköğretim kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak"
+}
+},
+"il": "",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+},
+"rg-20261231-4-5": {
+"id": "rg-20261231-4-5",
+"kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3",
+"P4",
+"P14",
+"P19",
+"P24",
+"P29",
+"P34",
+"P39"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P4, P14, P19, P24, P29, P34, P39; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-13 23:59",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Yazılı + sözlü",
+"sartlar": [
+"Kimlik Kartı, Sürücü Belgesi, Pasaport) ile girebilecek olup, ayrıca bir sınav giriş",
+"100 tam puan üzerinden en az 60 puan alınması ve tüm sınav gruplarının ortalama notunun en az",
+"sözlü sınavın tarihi ve yapılacağı yer, sözlü sınavdan en az 15 gün önce, sınava girmeye hak",
+"üzerinden verdikleri puanların aritmetik ortalamasının en az 70 (yetmiş) olması şarttır."
+],
+"pl": "kk",
+"sv": "Yazılı + sözlü",
+"kosul": {
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"#iibf",
+"Orman Mühendisliği"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "2.grup siyasal bilgiler, iktisadi ve idari bilimler, işletme ve iktisat fakülteleri mezunları"
+}
+},
+"il": "Ankara",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
+},
+"rg-20261231-4-49": {
+"id": "rg-20261231-4-49",
+"kurum": "İnönü Üniversitesi",
+"unvan": "Sözleşmeli personel",
+"kisi": null,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P93, P94; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-14",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"mezun olmak.",
+"ç) Temizlik hizmeti ile ilgili en az 90 (doksan) gün tecrübe",
+"türünden en az 60 (altmış) puan almış olmak."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"bolum": [
+"Diş Hekimliği",
+"Elektronik Teknolojisi"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "-ağız diş sağlığı, ağız ve diş sağlığı, diş hekimliği-hijyen, diş teknik sekreterliği ön lisans programlarının birinden mezun olmak."
+}
+},
+"il": "Malatya",
+"kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-49.pdf",
+"kAd": "Resmî Gazete",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true
 }
 },
 "sonYeni": "2026-12-31",
@@ -16984,7 +17208,7 @@
 }
 }
 },
-"sonRG": "2026-12-31T00:41+03:00",
+"sonRG": "2026-12-31T05:27+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
 "memSonraki": 1798696119,
@@ -16999,7 +17223,7 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
 "basari": "2026-12-29T11:50+03:00",
 "ok": false,
 "hata": "Tercih tarihleri belirsiz"
@@ -17059,12 +17283,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -17084,8 +17308,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -17098,8 +17322,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
@@ -17130,8 +17354,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -17156,22 +17380,22 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-30T23:57+03:00",
-"basari": "2026-12-30T23:57+03:00",
+"deneme": "2026-12-31T05:27+03:00",
+"basari": "2026-12-31T05:27+03:00",
 "ok": true
 }
 }
