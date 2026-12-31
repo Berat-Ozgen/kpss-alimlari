@@ -1,35 +1,87 @@
 {
  "surum": 1,
- "zaman": "2026-12-31T23:46:20+03:00",
+ "zaman": "2027-01-01T02:54:25+03:00",
  "baglanti": 50,
- "oto": {},
- "gorulen": {},
+ "oto": {
+  "m87578": {
+   "id": "m87578",
+   "kurum": "Akdağmadeni Belediyesi",
+   "unvan": "Memur ve İtfaiye Eri",
+   "kisi": 2,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "*"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2027-02-08",
+   "bit": "2027-02-10",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan…",
+    "c) İtfaiye eri kadrolarına başvuracaklar için sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+    "d) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında ilgili unvan için belirtilen sürücü belgesi sınıfına sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "a) 08/02/2027 - 10/02/2027 tarihleri arasında, mesai günlerinde saat 08.30-17.30 arasında, yukarıda sayılan belgeler ile birlikte, boy ve kilo ölçümünü yapmak üzere İbrahimağa Mahallesi Dumlupınar Caddesi No:2…"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "kanit": {
+     "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
+    }
+   },
+   "il": "Yozgat",
+   "kaynak": "https://www.memurlar.net/ilan/87578/akdagmadeni-belediyesi-2-memur-ve-itfaiye-eri-alim-ilani.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
+  }
+ },
+ "gorulen": {
+  "87578": "2027-01-01"
+ },
  "duyurular": [],
  "d": {},
- "ocr": 0,
+ "ocr": 1,
  "h": {
-  "m87196": {
-   "p": "292ff78d9681",
+  "m87243": {
+   "p": "df9ab65a5e8d",
    "ds": [
-    "1983-10-13",
-    "2027-01-18",
-    "2027-01-20",
-    "2027-01-26",
-    "2027-02-04"
+    "2026-09-07",
+    "2026-09-11",
+    "2027-02-15",
+    "2027-02-19",
+    "2027-03-03",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-23"
    ],
-   "k": "2026-12-31T23:46+03:00"
-  },
-  "m87193": {
-   "p": "184d30f1b46a",
-   "ds": [
-    "1992-01-01",
-    "2027-01-01",
-    "2027-01-08",
-    "2027-01-12",
-    "2027-01-18",
-    "2027-01-24"
-   ],
-   "k": "2026-12-31T23:46+03:00"
+   "k": "2027-01-01T02:54+03:00"
   },
   "m87268": {
    "p": "f3aa31c64138",
@@ -40,7 +92,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-31T23:46+03:00"
+   "k": "2027-01-01T02:54+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -51,7 +103,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-31T23:46+03:00"
+   "k": "2027-01-01T02:54+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -65,38 +117,39 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-31T23:46+03:00"
+   "k": "2027-01-01T02:54+03:00"
   },
-  "m87321": {
-   "p": "25ee5e72e6a5",
-   "ds": [
-    "1978-06-06",
-    "2004-09-26",
-    "2026-12-23",
-    "2027-01-06"
-   ],
-   "k": "2026-12-31T23:46+03:00"
-  },
-  "m87367": {
-   "p": "3f80dd5fb155",
-   "ds": [
-    "1992-01-01",
-    "2027-04-02",
-    "2027-05-06",
-    "2027-05-07"
-   ],
-   "k": "2026-12-31T23:46+03:00"
-  },
-  "m87415": {
-   "p": "0cf002ce7a05",
+  "m87351": {
+   "p": "a06bcb0fc56b",
    "ds": [
     "1983-10-13",
-    "2027-02-08",
-    "2027-02-10",
-    "2027-02-18",
-    "2027-02-25"
+    "2027-02-15",
+    "2027-02-17",
+    "2027-02-22",
+    "2027-02-26"
    ],
-   "k": "2026-12-31T23:46+03:00"
+   "k": "2027-01-01T02:54+03:00"
+  },
+  "m87350": {
+   "p": "b2db698a14a6",
+   "ds": [
+    "1983-10-13",
+    "2027-01-27",
+    "2027-01-29",
+    "2027-02-04",
+    "2027-02-09"
+   ],
+   "k": "2027-01-01T02:54+03:00"
+  },
+  "m87436": {
+   "p": "c11f9481d1eb",
+   "ds": [
+    "1978-06-06",
+    "2021-06-26",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "k": "2027-01-01T02:54+03:00"
   }
  },
  "tam": {},
