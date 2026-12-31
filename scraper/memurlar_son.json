@@ -1,384 +1,12 @@
 {
  "surum": 1,
- "zaman": "2026-12-31T02:48:39+03:00",
+ "zaman": "2026-12-31T05:55:10+03:00",
  "baglanti": 50,
- "oto": {
-  "m87481": {
-   "id": "m87481",
-   "kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 3,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü: P3, P93, P94; taban puan ilan metninde.",
-   "bas": "2026-12-31",
-   "bit": "2027-01-14",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sınavsız",
-   "sartlar": [
-    "8- “Güvenlik Soruşturması ve Arşiv Araştırması Kanunu” ve “Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik” gereğince sözleşme yapmaya hak kazanan adaylar hakkında ilgisine göre Arşiv Araştırması…",
-    "Sözleşme yapmaya hak kazanan adaylar için yapılacak olan güvenlik soruşturması veya arşiv araştırması sonucunun olumlu olması halinde kendileriyle sözleşme yapılacaktır."
-   ],
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {
-    "cinsiyet": "erkek",
-    "cinsiyetKismi": true
-   },
-   "il": "Gaziantep",
-   "kaynak": "https://www.memurlar.net/ilan/87481/gaziantep-islam-bilim-ve-teknoloji-universitesi-3-sozlesmeli-personel-alim-ilani.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87478": {
-   "id": "m87478",
-   "kurum": "İzmir Demokrasi Üniversitesi",
-   "unvan": "Sözleşmeli Personel",
-   "kisi": 8,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü ilan metninde; en az 60 puan.",
-   "bas": "2026-12-31",
-   "bit": "2027-01-14",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sınavsız",
-   "sartlar": [
-    "Belirtilen öğrenim düzeyinden mezun olmak, hizmetin gereği ilave nitelikler olarak belirlenen özel şartları taşımak ve belgelendirmek,",
-    "7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu ile Güvenlik Soruşturması ve Arşiv Araştırma",
-    "Yükseköğretim kurumlarının “Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği” lisans programlarından birinden mezun olmak,",
-    "2026 Yılı KPSS (P3) puan türünden en az 70 (yetmiş) puan almış olmak,",
-    "Yükseköğretim kurumlarının “Maliye, Muhasebe, Muhasebe ve Finans Yönetimi, İktisat, Ekonomi, İşletme, Siyaset Bilimi, Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler,…"
-   ],
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {
-    "yasMax": 40,
-    "bolum": [
-     "Bilgisayar Mühendisliği",
-     "Yazılım Mühendisliği",
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Maliye",
-     "Çalışma Ekonomisi",
-     "Bankacılık ve Finans",
-     "Muhasebe ve Finans",
-     "Muhasebe ve Vergi Uygulamaları"
-    ],
-    "bolumAcik": true,
-    "bolumKismi": true,
-    "kanit": {
-     "yas": "Son başvuru tarihi itibariyle 40 yaşını doldurmamış olmak, d.",
-     "bolum": "Destek Personeli kadrolarına başvuran adaylar için 2026 KPSS (P94) puanı esas alındığından başvuru tarihi itibariyle herhangi bir önlisans veya lisans programlarında aktif veya pasif kayıtlı öğrenci…"
-    }
-   },
-   "il": "İzmir",
-   "kaynak": "https://www.memurlar.net/ilan/87478/izmir-demokrasi-universitesi-8-sozlesmeli-personel-alim-ilani.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87471": {
-   "id": "m87471",
-   "kurum": "Yükseköğretim Kurulu Başkanlığı",
-   "unvan": "Uzman Yardımcısı",
-   "kisi": 11,
-   "tur": "Uzman / müfettiş yardımcısı",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2027-01-01",
-   "bit": "2027-02-16",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "Sözlü sınava katılmaya hak kazanan adaylar ile sınavın yapılacağı adres ve tarih, Yükseköğretim Kurulu Başkanlığı internet sitesinde, sözlü sınavdan en az 10 gün önce ilan edilecektir.",
-    "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.)",
-    "puan üzerinden verdikleri notların aritmetik ortalamasının en az 70 olması şarttır."
-   ],
-   "pl": "kk",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "yasMax": 35,
-    "yasRef": "2027-01-01",
-    "yasRefNot": "1.01.2027 tarihine göre",
-    "dogumSonra": "1992-01-01",
-    "bolum": [
-     "Hukuk",
-     "Siyaset Bilimi",
-     "İktisat",
-     "Maliye"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "yas": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak."
-    }
-   },
-   "il": "",
-   "kaynak": "https://www.memurlar.net/ilan/87471/yuksekogretim-kurulu-baskanligi-11-uzman-yardimcisi-alim-ilani.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87470": {
-   "id": "m87470",
-   "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 5 Uzman Yardımcısı Alım İlan",
-   "unvan": "Ayrıntılar ilan metninde",
-   "kisi": null,
-   "tur": "Uzman / müfettiş yardımcısı",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3",
-      "P12"
-     ],
-     "min": 75
-    }
-   ],
-   "puan": "Puan türü: P3, P12; en az 75 puan.",
-   "bas": "2027-01-04",
-   "bit": "2027-02-19 23:59",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Giriş sınavı 18/03/2027 - 19/03/2027 tarihleri arasında TİKA Başkanlığı Gazi Mustafa Kemal Bulvarı No: 140 Çankaya/ANKARA adresinde yapılacaktır.",
-   "sartlar": [
-    "2) En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının yukarıda belirtilen fakülte veya bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki ve yurt dışındaki…",
-    "3) Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (1 Ocak 1992 tarihinde ve bu tarihten sonra doğmuş olanlar),",
-    "a) Birinci grupta yer alanlar için KPSS P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32, P33, P34, P35, P36, P37, P39, P40, P41, P42 puan türlerinden birinden en…",
-    "b) İkinci grupta yer alanlar için KPSS P3 puan türünden en az 75 puan almış olmak,",
-    "c) Üçüncü grupta yer alanlar için KPSS P3 puan türünden en az 75 puan almış olmak,"
-   ],
-   "pl": "kk",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "dogumSonra": "1992-01-01",
-    "bolum": [
-     "İktisat",
-     "İşletme",
-     "#iibf",
-     "Elektrik-Elektronik Mühendisliği",
-     "#muh",
-     "Makine Mühendisliği"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "yas": "3) Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (1 Ocak 1992 tarihinde ve bu tarihten sonra doğmuş olanlar),",
-     "bolum": "grup (3 kişi) siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları"
-    }
-   },
-   "il": "",
-   "kaynak": "https://www.memurlar.net/ilan/87470/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5
-  },
-  "m87469": {
-   "id": "m87469",
-   "kurum": "TCDD Taşımacılık AŞ",
-   "unvan": "Eski Hükümlü Daimi İşçi",
-   "kisi": 51,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-12-31",
-   "bit": "2027-01-04",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "Şartlar için ilan metnini oku."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "Elektronik Teknolojisi"
-    ],
-    "bolumKismi": true,
-    "cinsiyet": "erkek",
-    "kanit": {
-     "bolum": "tcdd tasımacılık ıskur unvan egıtım duzeyı program unvan makine, elektrik, elektronik teknolojisi, rayli sistemler",
-     "cinsiyet": "7) Sadece 18-50 yaş arası erkek adaylar başvuru yapacaktır."
-    }
-   },
-   "il": "Çeşitli iller",
-   "kaynak": "https://www.memurlar.net/ilan/87469/tcdd-tasimacilik-as-51-eski-hukumlu-daimi-isci-alim-ilani.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  },
-  "m87468": {
-   "id": "m87468",
-   "kurum": "TCDD Taşımacılık AŞ",
-   "unvan": "Makinist İşçi",
-   "kisi": 171,
-   "tur": "Kadrolu memur",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "*"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
-   "bas": "2026-12-31",
-   "bit": "2027-01-04",
-   "yer": "e-Devlet üzerinden",
-   "basvuru": "https://www.turkiye.gov.tr",
-   "sinav": "Sözlü sınav",
-   "sartlar": [
-    "Şartlar için ilan metnini oku."
-   ],
-   "pl": "edevlet",
-   "sv": "Sözlü sınav",
-   "kosul": {
-    "bolum": [
-     "Lojistik"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "bolum": "1 Makinist is¢i Tren Makini YUK DAIRESI Kapikule Lojistik Madurlaga EDIRNE Onlisans 10"
-    }
-   },
-   "il": "Çeşitli iller",
-   "kaynak": "https://www.memurlar.net/ilan/87468/tcdd-tasimacilik-as-171-makinist-isci-alim-ilani.html",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true
-  }
- },
- "gorulen": {
-  "87481": "2026-12-31",
-  "87478": "2026-12-31",
-  "87471": "2026-12-31",
-  "87470": "2026-12-31",
-  "87469": "2026-12-31",
-  "87468": "2026-12-31"
- },
+ "oto": {},
+ "gorulen": {},
  "duyurular": [],
  "d": {},
- "ocr": 8,
+ "ocr": 0,
  "h": {
   "m87268": {
    "p": "f3aa31c64138",
@@ -389,7 +17,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-31T02:49+03:00"
+   "k": "2026-12-31T05:55+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -400,7 +28,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-31T02:49+03:00"
+   "k": "2026-12-31T05:55+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -414,7 +42,58 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-31T02:49+03:00"
+   "k": "2026-12-31T05:55+03:00"
+  },
+  "m87481": {
+   "p": "b4e3139146df",
+   "ds": [
+    "2026-12-31",
+    "2027-01-14",
+    "2027-01-21"
+   ],
+   "k": "2026-12-31T05:55+03:00"
+  },
+  "m87478": {
+   "p": "dcb500243d74",
+   "ds": [
+    "1978-06-28",
+    "2023-11-06",
+    "2026-12-31",
+    "2027-01-14"
+   ],
+   "k": "2026-12-31T05:55+03:00"
+  },
+  "m87471": {
+   "p": "6a920afb3ae3",
+   "ds": [
+    "1992-01-01",
+    "2027-01-01",
+    "2027-02-01",
+    "2027-02-16",
+    "2027-02-24"
+   ],
+   "k": "2026-12-31T05:55+03:00"
+  },
+  "m87470": {
+   "p": "433bf1ff3886",
+   "ds": [
+    "1965-07-14",
+    "1992-01-01",
+    "2027-01-04",
+    "2027-02-19",
+    "2027-03-18",
+    "2027-03-19"
+   ],
+   "k": "2026-12-31T05:55+03:00"
+  },
+  "m87469": {
+   "p": "6e7eae721245",
+   "ds": [
+    "2026-10-30",
+    "2026-12-31",
+    "2027-01-04"
+   ],
+   "k": "2026-12-31T05:55+03:00"
   }
  },
  "tam": {},
