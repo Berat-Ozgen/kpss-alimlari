@@ -1,29 +1,154 @@
 {
  "surum": 1,
- "zaman": "2026-12-31T14:51:03+03:00",
+ "zaman": "2026-12-31T17:46:51+03:00",
  "baglanti": 50,
  "oto": {
-  "m87559": {
-   "id": "m87559",
-   "kurum": "Emniyet",
-   "unvan": "Kadrolu personel",
-   "kisi": 38,
+  "m87577": {
+   "id": "m87577",
+   "kurum": "Karaman Ermenek Belediyesi",
+   "unvan": "Mimar ve 1 mühendis",
+   "kisi": 1,
    "tur": "Kadrolu memur",
    "req": [
     {
      "o": "Lisans",
      "pt": [
-      "P3"
+      "*"
      ],
-     "min": 60
-    },
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-02-15",
+   "bit": "2027-02-19",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği programlarının birinden mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "-Lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak.",
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "ç) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Harita Mühendisliği",
+     "Mimarlık"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği, jeodezi ve fotogrametri mühendisliği, geomatik mühendisliği programlarının birinden mezun olmak."
+    }
+   },
+   "il": "Karaman",
+   "kaynak": "https://www.memurlar.net/ilan/87577/karaman-ermenek-belediyesi-1-mimar-ve-1-muhendis-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  "m87576": {
+   "id": "m87576",
+   "kurum": "Manisa Turgutlu Belediyesi mühendis alacak",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2027-02-22",
+   "bit": "2027-02-26",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Memur kadrosu alımı için sözlü sınav 25/03/2027 tarihinde saat 10:00’da başlamak üzere Turan Mah.",
+   "sartlar": [
+    "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+    "-En az (B) sınıfı sürücü belgesine sahip olmak.",
+    "b) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (B) sınıfı sürücü belgesine sahip olmak,",
+    "d) Sürücü belgesinin fotokopisi veya noter onaylı örneği veya barkotlu/kare kodlu geçici sürücü belgesi (Aslı ibraz edilmek kaydıyla suretleri Belediyemizce tasdik edilebilir),",
+    "Sınavda başarılı sayılmak için sınav kurulu üyelerince verilen puanların aritmetik ortalamasının en az 60 olması şarttır."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "İnşaat Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "ehliyet": "B",
+    "kanit": {
+     "bolum": "-Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak."
+    }
+   },
+   "il": "Manisa",
+   "kaynak": "https://www.memurlar.net/ilan/87576/manisa-turgutlu-belediyesi-muhendis-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  "m87575": {
+   "id": "m87575",
+   "kurum": "Antalya Büyükşehir Belediyesi",
+   "unvan": "İtfaiye eri",
+   "kisi": 100,
+   "tur": "Kadrolu memur",
+   "req": [
     {
      "o": "Önlisans",
      "pt": [
-      "P93"
+      "*"
      ],
      "min": 60
-    },
+    }
+   ],
+   "puan": "Puan türü ilan metninde; en az 60 puan.",
+   "bas": "2027-02-15",
+   "bit": "2027-02-27",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "-İtfaiyecilik ve yangın güvenliği, sivil savunma ve itfaiyecilik veya itfaiyecilik ve sivil savunma önlisans programlarının birinden mezun olmak,",
+    "-En az (C) sınıfı sürücü belgesine sahip olmak.",
+    "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu arasında (+,-) 10 kg’dan…",
+    "c) Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak,",
+    "e) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu hükümlerince verilen ve tablonun nitelik kısmında belirtilen en az (C) sınıfı sürücü belgesine sahip olmak,"
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 30,
+    "ehliyet": "C",
+    "kanit": {
+     "yas": "tartılma ve ölçülme aç karnına, soyunuk ve çıplak ayakla olmak kaydıyla erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak ve boyun 1 metreden fazla olan kısmı ile kilosu…"
+    }
+   },
+   "il": "Antalya",
+   "kaynak": "https://www.memurlar.net/ilan/87575/antalya-buyuksehir-belediyesi-100-itfaiye-eri-alacak.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  "m87574": {
+   "id": "m87574",
+   "kurum": "Danıştay Başkanlığı",
+   "unvan": "Kadrolu Personel",
+   "kisi": 6,
+   "tur": "Kadrolu memur",
+   "req": [
     {
      "o": "Lise",
      "pt": [
@@ -32,37 +157,36 @@
      "min": 60
     }
    ],
-   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
-   "bas": "2026-12-31",
-   "bit": "2027-01-17",
+   "puan": "Puan türü: P94; en az 60 puan.",
+   "bas": "2027-01-04",
+   "bit": "2027-01-15 23:59",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sözlü + uygulamalı",
+   "sinav": "Sözlü sınav",
    "sartlar": [
-    "Elektrik teknisyeni kadrosu için 2026 KPSS-P94 puan türünden en az 60 puan şartı aranıyor.",
-    "Avukat kadrosu için 2026 KPSS-P3 puan türünden en az 70 puan isteniyor.",
-    "Psikolog kadrosu için 2026 KPSS-P3 puan türünden en az 70 puan ve psikoloji lisans mezuniyeti şartı aranıyor.",
-    "Adayların en az 60 KPSS-P3 puanı olması ve ilgili dilin mütercim-tercümanlık veya çeviribilim bölümünden mezun olması gerekiyor.",
-    "Teknisyen için KPSS-P94'ten en az 60 puan, meslek lisesi Elektrik-Elektronik Teknolojisi alanı mezuniyeti, EKAT, yüksekte çalışma ve iş güvenliği sertifikaları isteniyor."
+    "3) 2026-KPSS-(B) Grubu ortaöğretim sonuçlarına göre, Hizmetli, Hizmetli (Kasap) için KPSS-P94 puan türünden en az 60 puan almış olmak, Teknisyen (Sıhhi Tesisat) için KPSS-P94 puan türünden en az 70 puan almış olmak.",
+    "4) Güvenlik Soruşturması ve Arşiv Araştırması sonucu olumlu olmak.",
+    "a) Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya…",
+    "a) Ortaöğretim Kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya…"
    ],
    "pl": "kk",
-   "sv": "Sözlü + uygulamalı",
+   "sv": "Sözlü sınav",
    "kosul": {
-    "yasMax": 36,
+    "yasMax": 35,
+    "yasRef": "2027-12-31",
+    "yasRefNot": "31.12.2027 tarihine göre",
     "bolum": [
-     "Elektronik Teknolojisi",
-     "Hukuk",
-     "Psikoloji",
-     "Mütercim-Tercümanlık"
+     "Aşçılık",
+     "İklimlendirme ve Soğutma"
     ],
     "bolumKismi": true,
     "kanit": {
-     "yas": "Adayların elektrik alanında en az 2 yıl sigortalı çalışmış olması ve 36 yaşından gün almamış olması gerekiyor.",
-     "bolum": "Adayların meslek liselerinin Elektrik-Elektronik Teknolojisi alanı Elektrik Tesisatları ve Pano Montörlüğü dalından mezun olması gerekiyor."
+     "yas": "2) Danıştay Personeli Atama ve Nakil Yönetmeliğinin Genel Şartlar Başlıklı 5'inci maddesinin 1'inci fıkrasının (b) bendinde yer alan \"İlk Defa Devlet Memurluğuna atanacaklar için Başkanlık…",
+     "bolum": "a) Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya Üniversiteler tarafından verilen kasaplık ile ilgili belgeye sahip olmak."
     }
    },
-   "il": "Çeşitli iller",
-   "kaynak": "https://www.memurlar.net/ilan/87559/emniyet-38-kadrolu-personel-alacak-avukat-psikolog-teknisyen.html",
+   "il": "",
+   "kaynak": "https://www.memurlar.net/ilan/87574/danistay-baskanligi-6-kadrolu-personel-alim-ilani.html",
    "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
@@ -70,7 +194,10 @@
   }
  },
  "gorulen": {
-  "87559": "2026-12-31"
+  "87577": "2026-12-31",
+  "87576": "2026-12-31",
+  "87575": "2026-12-31",
+  "87574": "2026-12-31"
  },
  "duyurular": [],
  "d": {},
@@ -85,7 +212,7 @@
     "2027-01-25",
     "2027-01-28"
    ],
-   "k": "2026-12-31T14:51+03:00"
+   "k": "2026-12-31T17:47+03:00"
   },
   "m87278": {
    "p": "bfad164af2f2",
@@ -96,7 +223,7 @@
     "2027-02-08",
     "2027-02-22"
    ],
-   "k": "2026-12-31T14:51+03:00"
+   "k": "2026-12-31T17:47+03:00"
   },
   "m87279": {
    "p": "195862b50719",
@@ -110,53 +237,16 @@
     "2027-04-07",
     "2027-04-08"
    ],
-   "k": "2026-12-31T14:51+03:00"
+   "k": "2026-12-31T17:47+03:00"
   },
-  "m87371": {
-   "p": "9cbe4b8a844f",
+  "m87559": {
+   "p": "4246ffbbc775",
    "ds": [
-    "2001-05-03",
-    "2004-09-26",
-    "2018-07-08",
-    "2022-01-06",
-    "2026-09-06",
-    "2026-12-30",
-    "2027-01-06",
-    "2027-05-03"
+    "2026-12-31",
+    "2027-01-09",
+    "2027-01-17"
    ],
-   "k": "2026-12-31T14:51+03:00"
-  },
-  "m87370": {
-   "p": "d5701c1b7e7d",
-   "ds": [
-    "1997-01-07",
-    "2004-09-26",
-    "2023-12-27",
-    "2026-10-04",
-    "2026-12-30",
-    "2027-01-06"
-   ],
-   "k": "2026-12-31T14:51+03:00"
-  },
-  "m87369": {
-   "p": "074f8090d9a3",
-   "ds": [
-    "1992-01-01",
-    "2027-04-02",
-    "2027-05-03",
-    "2027-05-04"
-   ],
-   "k": "2026-12-31T14:51+03:00"
-  },
-  "m87368": {
-   "p": "02f123894134",
-   "ds": [
-    "1992-01-01",
-    "2027-03-22",
-    "2027-03-26",
-    "2027-05-05"
-   ],
-   "k": "2026-12-31T14:51+03:00"
+   "k": "2026-12-31T17:47+03:00"
   }
  },
  "tam": {},
