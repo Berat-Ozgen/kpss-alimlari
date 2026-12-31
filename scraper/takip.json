@@ -256,7 +256,7 @@
 "2027-02-08",
 "2027-02-27"
 ],
-"k": "2026-12-29T11:48+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "karatay9": {
 "p": "262d668781a9",
@@ -475,7 +475,7 @@
 "2027-01-08",
 "2027-04-11"
 ],
-"k": "2026-12-29T11:48+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "munzur10": {
 "p": "21eb598bc372",
@@ -591,7 +591,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-31T08:50+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -602,7 +602,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-31T08:50+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -677,7 +677,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-31T08:50+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -852,7 +852,7 @@
 "2026-12-25",
 "2027-01-01"
 ],
-"k": "2026-12-29T11:48+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "m87372": {
 "p": "c2fb21ceb3cf",
@@ -861,7 +861,7 @@
 "2026-12-25",
 "2027-01-08"
 ],
-"k": "2026-12-29T11:48+03:00"
+"k": "2026-12-31T11:55+03:00"
 },
 "m87371": {
 "p": "9cbe4b8a844f",
@@ -1131,6 +1131,16 @@
 "2027-01-04"
 ],
 "k": "2026-12-31T08:50+03:00"
+},
+"m87532": {
+"p": "a8e7ce3a0e0e",
+"ds": [
+"1992-01-01",
+"2026-12-31",
+"2027-01-13",
+"2027-02-10"
+],
+"k": "2026-12-31T11:55+03:00"
 }
 },
 "oto": {
@@ -16283,6 +16293,293 @@
 "oto": true,
 "ver": 5,
 "ocr": true
+},
+"ilg-2345338": {
+"id": "ilg-2345338",
+"kurum": "İzmir Demokrasi Üniversitesi",
+"unvan": "Sözleşmeli personel",
+"kisi": 8,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"*"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"*"
+],
+"min": 60
+}
+],
+"puan": "Puan türü ilan metninde; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-14",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"Belirtilen öğrenim düzeyinden mezun olmak, hizmetin gereği ilave nitelikler olarak belirlenen özel şartları taşımak ve belgelendirmek,",
+"7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu ile Güvenlik Soruşturması ve Arşiv Araştırma Yönetmeliği uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak,",
+"programlarından birinden mezun olmak,",
+"2026 Yılı KPSS (P3) puan türünden en az 70 (yetmiş) puan almış olmak,",
+"Bilimi, Siyaset Bilimi ve Kamu Yönetimi, Kamu Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası İlişkiler, Çalışma Ekonomisi ve Endüstri İlişkileri” lisans programlarından birinden mezun olmak,"
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"yasMax": 40,
+"bolum": [
+"Bilgisayar Mühendisliği",
+"Yazılım Mühendisliği",
+"İktisat",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"Uluslararası İlişkiler",
+"Çalışma Ekonomisi"
+],
+"bolumAcik": true,
+"bolumKismi": true,
+"kanit": {
+"yas": "Son başvuru tarihi itibariyle 40 yaşını doldurmamış olmak,",
+"bolum": "Destek Personeli kadrolarına başvuran adaylar için 2026 KPSS (P94) puanı esas alındığından başvuru tarihi itibariyle herhangi bir önlisans veya lisans programlarında aktif veya pasif kayıtlı öğrenci…"
+}
+},
+"il": "İzmir",
+"kaynak": "https://www.ilan.gov.tr/ilan/2345338/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-demokrasi-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2342222": {
+"id": "ilg-2342222",
+"kurum": "Yükseköğretim Kurulu Başkanlığı'",
+"unvan": "Yükseköğretim kurulu uzman yardımcısı",
+"kisi": 11,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2027-01-01",
+"bit": "2027-02-24",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"Sözlü sınava katılmaya hak kazanan adaylar ile sınavın yapılacağı adres ve tarih, Yükseköğretim Kurulu Başkanlığı internet sitesinde, sözlü sınavdan en az 10 gün önce ilan edilecektir.",
+"En az dört yıllık lisans eğitimi veren hukuk fakültelerinden veya buna denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak",
+"En az dört yıllık lisans eğitimi veren kamu yönetimi veya siyaset bilimi ve kamu yönetimi programlarından veya bunlara denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki…",
+"En az dört yıllık lisans eğitimi veren ekonomi, iktisat veya maliye programlarından veya bunlara denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim…",
+"01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.)"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "2027-01-01",
+"yasRefNot": "1.01.2027 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"İktisat",
+"Maliye"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+"bolum": "En az dört yıllık lisans eğitimi veren hukuk fakültelerinden veya buna denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak"
+}
+},
+"il": "",
+"kaynak": "https://www.ilan.gov.tr/ilan/2342222/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kurulu-uzman-yardimcisi-alim-duyurusu",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2345229": {
+"id": "ilg-2345229",
+"kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3",
+"P4",
+"P14",
+"P19",
+"P24",
+"P29",
+"P34",
+"P39"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P4, P14, P19, P24, P29, P34, P39; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-13 23:59",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "b) Yazılı sınava katılmaya hak kazanan adaylar ile sınava ilişkin diğer hususlar en geç 10.02.2027 tarihine kadar Doğa Koruma ve Milli Parklar Genel Müdürlüğü resmi internet adresi ile Kariyer Kapısı-Kamu İşe Alım…",
+"sartlar": [
+"b.Tabloda belirtilen lisans programlarından ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak",
+"Giriş Sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak. (01.01.1992 ve daha sonra doğanlar başvurabilecektir.)",
+"Kimlik Kartı, Sürücü Belgesi, Pasaport) ile girebilecek olup, ayrıca bir sınav giriş belgesi/kartı düzenlenmeyecektir.",
+"3.Yazılı sınavda başarılı sayılmak ve sözlü sınava katılabilmek için her sınav grubundan 100 tam puan üzerinden en az 60 puan alınması ve tüm sınav gruplarının ortalama notunun en az 70 puan olması gerekir.",
+"1.Sözlü sınav Doğa Koruma ve Milli Parklar Genel Müdürlüğü tarafından yapılacak olup, sözlü sınavın tarihi ve yapılacağı yer, sözlü sınavdan en az 15 gün önce, sınava girmeye hak kazanan adaylar Genel Müdürlüğün resmî…"
+],
+"pl": "kk",
+"sv": "Yazılı + sözlü",
+"kosul": {
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"İktisat",
+"İşletme",
+"#iibf",
+"Orman Mühendisliği"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "Hukuk fakültesi mezunları"
+}
+},
+"il": "Ankara",
+"kaynak": "https://www.ilan.gov.tr/ilan/2345229/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-doga-koruma-ve-milli-parklar-genel-mudurlugu-uzman-yardimcisi-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2345208": {
+"id": "ilg-2345208",
+"kurum": "Yükseköğretim Kurulu Başkanlığı",
+"unvan": "Yükseköğretim kurulu uzman yardımcısı",
+"kisi": 11,
+"tur": "Uzman / müfettiş yardımcısı",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"*"
+],
+"min": null
+}
+],
+"puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+"bas": "2027-01-01",
+"bit": "2027-02-24",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"Sözlü sınava katılmaya hak kazanan adaylar ile sınavın yapılacağı adres ve tarih, Yükseköğretim Kurulu Başkanlığı internet sitesinde, sözlü sınavdan en az 10 gün önce ilan edilecektir.",
+"En az dört yıllık lisans eğitimi veren hukuk fakültelerinden veya buna denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak",
+"En az dört yıllık lisans eğitimi veren kamu yönetimi veya siyaset bilimi ve kamu yönetimi programlarından veya bunlara denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki…",
+"En az dört yıllık lisans eğitimi veren ekonomi, iktisat veya maliye programlarından veya bunlara denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim…",
+"01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak. (01.01.1992 tarihinde veya bu tarihten sonra doğmuş olmak.)"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "2027-01-01",
+"yasRefNot": "1.01.2027 tarihine göre",
+"dogumSonra": "1992-01-01",
+"bolum": [
+"Hukuk",
+"Kamu Yönetimi",
+"Siyaset Bilimi",
+"İktisat",
+"Maliye"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "01.01.2027 tarihi itibarıyla 35 yaşını doldurmamış olmak.",
+"bolum": "En az dört yıllık lisans eğitimi veren hukuk fakültelerinden veya buna denkliği/eşdeğerliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak"
+}
+},
+"il": "",
+"kaynak": "https://www.ilan.gov.tr/ilan/2345208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kurulu-baskanligi-uzman-yardimcisi-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2345204": {
+"id": "ilg-2345204",
+"kurum": "Danıştay Başkanlığı",
+"unvan": "Ayrıntılar ilan metninde",
+"kisi": null,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P94; en az 60 puan.",
+"bas": "2027-01-04",
+"bit": "2027-01-15 23:59",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü sınav",
+"sartlar": [
+"3) 2026-KPSS-(B) Grubu ortaöğretim sonuçlarına göre, Hizmetli, Hizmetli (Kasap) için KPSS-P94 puan türünden en az 60 puan almış olmak, Teknisyen (Sıhhi Tesisat) için KPSS-P94 puan türünden en az 70 puan almış olmak.",
+"4) Güvenlik Soruşturması ve Arşiv Araştırması sonucu olumlu olmak.",
+"a) Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya…",
+"a) Ortaöğretim Kurumlarının Tesisat Teknolojisi ve İklimlendirme Alanı ve Dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya…"
+],
+"pl": "kk",
+"sv": "Sözlü sınav",
+"kosul": {
+"yasMax": 35,
+"yasRef": "2027-12-31",
+"yasRefNot": "31.12.2027 tarihine göre",
+"bolum": [
+"Aşçılık",
+"İklimlendirme ve Soğutma"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "2) Danıştay Personeli Atama ve Nakil Yönetmeliğinin Genel Şartlar Başlıklı 5'inci maddesinin 1'inci fıkrasının (b) bendinde yer alan \"İlk Defa Devlet Memurluğuna atanacaklar için Başkanlık…",
+"bolum": "a) Ortaöğretim kurumlarının Yiyecek İçecek Hizmetleri alanının aşçılık, kasaplık dallarından mezun olmak veya herhangi bir ortaöğretim kurumundan mezun olup İŞKUR, Milli Eğitim Bakanlığı, Mesleki Yeterlilik Kurumu veya Üniversiteler tarafından verilen kasaplık ile ilgili belgeye sahip olmak."
+}
+},
+"il": "",
+"kaynak": "https://www.ilan.gov.tr/ilan/2345204/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danistay-baskanligi-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
 }
 },
 "sonYeni": "2026-12-31",
@@ -17330,13 +17627,13 @@
 "sonRG": "2026-12-31T08:58+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798717811,
+"memSonraki": 1798728896,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-31T08:50:11+03:00",
+"zaman": "2026-12-31T11:54:56+03:00",
 "baglanti": 50,
-"alinan": 1,
-"kontrolHata": 5
+"alinan": 0,
+"kontrolHata": 3
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",
 "portallar": {

@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-31 08:59",
+ "guncelleme": "2026-12-31 11:57",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-31 08:51",
+  "tarih": "2026-12-31 11:56",
   "ulasildi": true,
-  "yeni": 1,
+  "yeni": 5,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -19,20 +19,20 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
-  "yeniIdler": [],
   "baglanti": 50,
-  "kontrol": 7,
-  "kontrolHata": 5,
+  "kontrol": 8,
+  "kontrolHata": 3,
   "degisen": 0,
-  "ocrSayfa": 1,
+  "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-31T08:50:11+03:00",
+   "zaman": "2026-12-31T11:54:56+03:00",
    "baglanti": 50,
-   "alinan": 1,
-   "kontrolHata": 5
+   "alinan": 0,
+   "kontrolHata": 3
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
@@ -235,13 +235,13 @@
    "Adana Büyükşehir Belediyesi": "2026-12-31"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-31T08:50:11+03:00",
-   "ilan.gov.tr": "2026-12-31T08:51+03:00",
+   "memurlar.net": "2026-12-31T11:54:56+03:00",
+   "ilan.gov.tr": "2026-12-31T11:57+03:00",
    "Resmî Gazete": "2026-12-31T08:58+03:00"
   },
   "duyuru": 0,
   "sonYeni": "2026-12-31",
-  "hata": 5
+  "hata": 3
  },
  "bolumler": [
   {
@@ -7451,7 +7451,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2345338/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-izmir-demokrasi-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87481",
@@ -7721,7 +7723,9 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-1.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2345204/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-danistay-baskanligi-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "gib40",
@@ -11667,7 +11671,9 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-2.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2342222/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yuksekogretim-kurulu-uzman-yardimcisi-alim-duyurusu",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87271",
