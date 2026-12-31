@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-31 05:56",
+ "guncelleme": "2026-12-31 08:59",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-31 05:56",
+  "tarih": "2026-12-31 08:51",
   "ulasildi": true,
-  "yeni": 0,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -15,27 +15,28 @@
    "Adalet Bakanlığı PGM": true,
    "Ceza ve Tevkifevleri": true,
    "Sağlık Bakanlığı YHGM": true,
-   "Strateji ve Bütçe Başkanlığı": true,
+   "Strateji ve Bütçe Başkanlığı": false,
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
+  "yeniIdler": [],
   "baglanti": 50,
-  "kontrol": 8,
-  "kontrolHata": 3,
+  "kontrol": 7,
+  "kontrolHata": 5,
   "degisen": 0,
-  "ocrSayfa": 0,
+  "ocrSayfa": 1,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2026-12-31T05:55:10+03:00",
+   "zaman": "2026-12-31T08:50:11+03:00",
    "baglanti": 50,
-   "alinan": 0,
-   "kontrolHata": 3
+   "alinan": 1,
+   "kontrolHata": 5
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
     "basari": "2026-12-29T11:50+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -95,12 +96,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-31T05:27+03:00",
-    "basari": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
+    "basari": "2026-12-31T08:58+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -120,8 +121,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-31T05:27+03:00",
-    "basari": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
+    "basari": "2026-12-31T08:58+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -134,8 +135,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-31T05:27+03:00",
-    "basari": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
+    "basari": "2026-12-31T08:58+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -166,8 +167,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-31T05:27+03:00",
-    "basari": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
+    "basari": "2026-12-31T08:58+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -192,22 +193,23 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
     "basari": "2026-12-31T05:27+03:00",
-    "ok": true
+    "ok": false,
+    "hata": "ReadTimeout"
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-31T05:27+03:00",
-    "basari": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
+    "basari": "2026-12-31T08:58+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-31T05:27+03:00",
-    "basari": "2026-12-31T05:27+03:00",
+    "deneme": "2026-12-31T08:58+03:00",
+    "basari": "2026-12-31T08:58+03:00",
     "ok": true
    }
   },
@@ -233,13 +235,13 @@
    "Adana Büyükşehir Belediyesi": "2026-12-31"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-31T05:55:10+03:00",
-   "ilan.gov.tr": "2026-12-31T05:56+03:00",
-   "Resmî Gazete": "2026-12-31T05:27+03:00"
+   "memurlar.net": "2026-12-31T08:50:11+03:00",
+   "ilan.gov.tr": "2026-12-31T08:51+03:00",
+   "Resmî Gazete": "2026-12-31T08:58+03:00"
   },
   "duyuru": 0,
   "sonYeni": "2026-12-31",
-  "hata": 3
+  "hata": 5
  },
  "bolumler": [
   {
@@ -7279,10 +7281,10 @@
    "k2Ad": "ilan.gov.tr"
   },
   {
-   "id": "rg-20261231-4-5",
-   "kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
-   "unvan": "Ayrıntılar ilan metninde",
-   "kisi": null,
+   "id": "m87532",
+   "kurum": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "unvan": "Uzman Yardımcısı",
+   "kisi": 9,
    "tur": "Uzman / müfettiş yardımcısı",
    "req": [
     {
@@ -7305,12 +7307,13 @@
    "bit": "2027-01-13 23:59",
    "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
    "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Yazılı + sözlü",
+   "sinav": "b) Yazılı sınava katılmaya hak kazanan adaylar ile sınava ilişkin diğer hususlar en geç 10.02.2027 tarihine kadar Doğa Koruma ve Milli Parklar Genel Müdürlüğü resmi internet adresi ile Kariyer Kapısı-Kamu İşe Alım…",
    "sartlar": [
-    "Kimlik Kartı, Sürücü Belgesi, Pasaport) ile girebilecek olup, ayrıca bir sınav giriş",
-    "100 tam puan üzerinden en az 60 puan alınması ve tüm sınav gruplarının ortalama notunun en az",
-    "sözlü sınavın tarihi ve yapılacağı yer, sözlü sınavdan en az 15 gün önce, sınava girmeye hak",
-    "üzerinden verdikleri puanların aritmetik ortalamasının en az 70 (yetmiş) olması şarttır."
+    "Tabloda belirtilen lisans programlarından ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak",
+    "Giriş Sınavının yapıldığı yılın Ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak. (01.01.1992 ve daha sonra doğanlar başvurabilecektir.)",
+    "Kimlik Kartı, Sürücü Belgesi, Pasaport) ile girebilecek olup, ayrıca bir sınav giriş belgesi/kartı düzenlenmeyecektir.",
+    "Yazılı sınavda başarılı sayılmak ve sözlü sınava katılabilmek için her sınav grubundan 100 tam puan üzerinden en az 60 puan alınması ve tüm sınav gruplarının ortalama notunun en az 70 puan olması gerekir.",
+    "Sözlü sınav Doğa Koruma ve Milli Parklar Genel Müdürlüğü tarafından yapılacak olup, sözlü sınavın tarihi ve yapılacağı yer, sözlü sınavdan en az 15 gün önce, sınava girmeye hak kazanan adaylar Genel Müdürlüğün resmî…"
    ],
    "pl": "kk",
    "sv": "Yazılı + sözlü",
@@ -7325,14 +7328,18 @@
     ],
     "bolumKismi": true,
     "kanit": {
-     "bolum": "2.grup siyasal bilgiler, iktisadi ve idari bilimler, işletme ve iktisat fakülteleri mezunları"
+     "bolum": "Hukuk fakültesi mezunları için;"
     }
    },
    "il": "Ankara",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
-   "kAd": "Resmî Gazete",
+   "kaynak": "https://www.memurlar.net/ilan/87532/doga-koruma-ve-milli-parklar-genel-mudurlugu-9-uzman-yardimcisi-alim-ilani.html",
+   "kAd": "memurlar.net",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "ver": 5,
+   "ocr": true,
+   "kaynak2": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-5.pdf",
+   "k2Ad": "Resmî Gazete"
   },
   {
    "id": "m87159",
