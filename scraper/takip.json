@@ -591,7 +591,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-31T11:55+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -602,7 +602,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-31T11:55+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -677,7 +677,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-31T11:55+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -875,7 +875,7 @@
 "2027-01-06",
 "2027-05-03"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87370": {
 "p": "d5701c1b7e7d",
@@ -887,7 +887,7 @@
 "2026-12-30",
 "2027-01-06"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87369": {
 "p": "074f8090d9a3",
@@ -897,7 +897,7 @@
 "2027-05-03",
 "2027-05-04"
 ],
-"k": "2026-12-29T14:50+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87368": {
 "p": "02f123894134",
@@ -907,7 +907,7 @@
 "2027-03-26",
 "2027-05-05"
 ],
-"k": "2026-12-29T17:46+03:00"
+"k": "2026-12-31T14:51+03:00"
 },
 "m87367": {
 "p": "3f80dd5fb155",
@@ -16580,6 +16580,294 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
+},
+"m87559": {
+"id": "m87559",
+"kurum": "Emniyet",
+"unvan": "Kadrolu personel",
+"kisi": 38,
+"tur": "Kadrolu memur",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": 60
+},
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": 60
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-17",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sözlü + uygulamalı",
+"sartlar": [
+"Elektrik teknisyeni kadrosu için 2026 KPSS-P94 puan türünden en az 60 puan şartı aranıyor.",
+"Avukat kadrosu için 2026 KPSS-P3 puan türünden en az 70 puan isteniyor.",
+"Psikolog kadrosu için 2026 KPSS-P3 puan türünden en az 70 puan ve psikoloji lisans mezuniyeti şartı aranıyor.",
+"Adayların en az 60 KPSS-P3 puanı olması ve ilgili dilin mütercim-tercümanlık veya çeviribilim bölümünden mezun olması gerekiyor.",
+"Teknisyen için KPSS-P94'ten en az 60 puan, meslek lisesi Elektrik-Elektronik Teknolojisi alanı mezuniyeti, EKAT, yüksekte çalışma ve iş güvenliği sertifikaları isteniyor."
+],
+"pl": "kk",
+"sv": "Sözlü + uygulamalı",
+"kosul": {
+"yasMax": 36,
+"bolum": [
+"Elektronik Teknolojisi",
+"Hukuk",
+"Psikoloji",
+"Mütercim-Tercümanlık"
+],
+"bolumKismi": true,
+"kanit": {
+"yas": "Adayların elektrik alanında en az 2 yıl sigortalı çalışmış olması ve 36 yaşından gün almamış olması gerekiyor.",
+"bolum": "Adayların meslek liselerinin Elektrik-Elektronik Teknolojisi alanı Elektrik Tesisatları ve Pano Montörlüğü dalından mezun olması gerekiyor."
+}
+},
+"il": "Çeşitli iller",
+"kaynak": "https://www.memurlar.net/ilan/87559/emniyet-38-kadrolu-personel-alacak-avukat-psikolog-teknisyen.html",
+"kAd": "memurlar.net",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"ver": 5
+},
+"ilg-2345778": {
+"id": "ilg-2345778",
+"kurum": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+"unvan": "Mühendis (Erkek), Tekniker (Erkek), Teknisyen (Erkek)",
+"kisi": 3,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"min": null
+},
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": null
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": null
+}
+],
+"puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-14",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"8- “Güvenlik Soruşturması ve Arşiv Araştırması Kanunu” ve “Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik” gereğince sözleşme yapmaya hak kazanan adaylar hakkında ilgisine göre Arşiv Araştırması…",
+"1-Fakültelerin Makine Mühendisliği Bölümünden mezun olmak.",
+"1- Yükseköğretim kurumlarının Bilgisayar Programcılığı ön lisans programından mezun olmak.",
+"4- Müracaat tarihi itibariyle 35 yaşını doldurmamış olmak.",
+"1-Ortaöğretim Kurumlarının İnşaat Teknolojisi Alanı ve Dallarından mezun olmak."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"yasMax": 35,
+"bolum": [
+"Makine Mühendisliği",
+"Bilgisayar Programcılığı",
+"İnşaat Teknolojisi"
+],
+"bolumKismi": true,
+"cinsiyet": "erkek",
+"cinsiyetKismi": true,
+"kanit": {
+"yas": "3-Başvuru bitimi tarihi itibarıyla 35 (otuz beş) yaşını bitirmemiş olmak.",
+"bolum": "1-Fakültelerin Makine Mühendisliği Bölümünden mezun olmak."
+}
+},
+"il": "Gaziantep",
+"kaynak": "https://www.ilan.gov.tr/ilan/2345778/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziantep-islam-bilim-ve-teknoloji-universitesi-rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Mühendis (Erkek)",
+"kosul": {
+"yasMax": 35,
+"bolum": [
+"Makine Mühendisliği"
+],
+"cinsiyet": "erkek",
+"kanit": {
+"yas": "3-Başvuru bitimi tarihi itibarıyla 35 (otuz beş) yaşını bitirmemiş olmak.",
+"bolum": "ilan kodu: mh1 ünvan/cinsiyet: mühendis (erkek) mezuniyet durumu ve kpss puan türü: lisans (kpss p3) aranan nitelikler: 1-fakültelerin makine mühendisliği bölümünden mezun olmak."
+}
+},
+"o": "Lisans",
+"pt": [
+"P3"
+],
+"kisi": 1
+},
+{
+"ad": "Tekniker (Erkek)",
+"kosul": {
+"yasMax": 35,
+"bolum": [
+"Bilgisayar Programcılığı"
+],
+"cinsiyet": "erkek",
+"kanit": {
+"yas": "(Meslek kodunu gösterir barkotlu SGK Hizmet Dökümü ile belgelendirmek.) 4- Müracaat tarihi itibariyle 35 yaşını doldurmamış olmak.",
+"bolum": "ilan kodu: tk4 ünvan/cinsiyet: tekniker (erkek) mezuniyet durumu ve kpss puan türü: önlisans kpss p93) aranan nitelikler: 1- yükseköğretim kurumlarının bilgisayar programcılığı ön lisans programından mezun olmak."
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"kisi": 1
+},
+{
+"ad": "Teknisyen (Erkek)",
+"kosul": {
+"yasMax": 35,
+"bolum": [
+"İnşaat Teknolojisi"
+],
+"cinsiyet": "erkek",
+"kanit": {
+"yas": "4-Müracaat tarihi itibariyle 35 yaşını doldurmamış olmak.",
+"bolum": "ilan kodu: tn1 ünvan/cinsiyet: teknisyen (erkek) mezuniyet durumu ve kpss puan türü: ortaöğretim (kpss p94) aranan nitelikler: 1-ortaöğretim kurumlarının inşaat teknolojisi alanı ve dallarından mezun olmak."
+}
+},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"kisi": 1
+}
+],
+"ver": 5
+},
+"ilg-2345704": {
+"id": "ilg-2345704",
+"kurum": "İnönü Üniversitesi",
+"unvan": "Sağlık Teknikeri (Ağız ve Diş Sağlığı), Teknisyen (Elektrik-Elektronik Teknisyeni) ve 1 kadro daha",
+"kisi": 5,
+"tur": "Sözleşmeli (4/B)",
+"req": [
+{
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"min": null
+},
+{
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60
+}
+],
+"puan": "Puan türü: P93, P94; en az 60 puan.",
+"bas": "2026-12-31",
+"bit": "2027-01-14",
+"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+"basvuru": "https://kariyerkapisi.gov.tr/isealim",
+"sinav": "Sınavsız",
+"sartlar": [
+"-Ağız Diş Sağlığı, Ağız ve Diş Sağlığı, Diş Hekimliği-Hijyen, Diş Teknik Sekreterliği ön lisans programlarının birinden mezun olmak.",
+"a) Ortaöğretim Kurumlarının Elektrik-Elektronik Teknolojisi Alanı ve Dallarından, Endüstriyel Otomasyon Teknolojileri Alanı-Endüstriyel Elektronik Dalından veya Endüstriyel Otomasyon Teknolojileri Alanı- Endüstriyel…",
+"a) Ortaöğretim kurumlarının herhangi bir alanından mezun olmak.",
+"c) Yapılacak görev gereği mesai saatleri dışında ve hafta sonları çalışmaya engel herhangi bir durumu olmamak. ç) Temizlik hizmeti ile ilgili en az 90 (doksan) gün tecrübe sahibi olduğunu belgelendirmek.",
+"g) 2026 yılı Kamu Personeli Seçme Sınavından P94 puan türünden en az 60 (altmış) puan almış olmak."
+],
+"pl": "kk",
+"sv": "Sınavsız",
+"kosul": {
+"bolum": [
+"Diş Hekimliği",
+"Elektronik Teknolojisi"
+],
+"bolumKismi": true,
+"kanit": {
+"bolum": "Diş Hekimliği Fakültesi"
+}
+},
+"il": "Malatya",
+"kaynak": "https://www.ilan.gov.tr/ilan/2345704/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-inonu universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+"kAd": "ilan.gov.tr",
+"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+"oto": true,
+"kadrolar": [
+{
+"ad": "Sağlık Teknikeri (Ağız ve Diş Sağlığı)",
+"kosul": {
+"bolum": [
+"Diş Hekimliği"
+],
+"kanit": {
+"bolum": "sıra: 1 ünvan/bölüm: sağlık teknikeri (ağız ve diş sağlığı) görev yeri: diş hekimliği fakültesi aranan nitelik: -ağız diş sağlığı, ağız ve diş sağlığı, diş hekimliği-hijyen, diş teknik sekreterliği ön lisans programlarının birinden mezun olmak."
+}
+},
+"o": "Önlisans",
+"pt": [
+"P93"
+],
+"kisi": 3
+},
+{
+"ad": "Teknisyen (Elektrik-Elektronik Teknisyeni)",
+"kosul": {
+"bolum": [
+"Elektronik Teknolojisi"
+],
+"kanit": {
+"bolum": "sıra: 2 ünvan/bölüm: teknisyen (elektrik-elektronik teknisyeni) görev yeri: turgut özal tıp merkezi başhekimliği aranan nitelik: a) ortaöğretim kurumlarının elektrik-elektronik teknolojisi alanı ve dallarından, endüstriyel otomasyon teknolojileri alanı-endüstriyel elektronik dalından veya…"
+}
+},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"kisi": 1
+},
+{
+"ad": "Destek Personeli (Hizmetli)",
+"kosul": {},
+"o": "Lise",
+"pt": [
+"P94"
+],
+"min": 60,
+"kisi": 1
+}
+],
+"ver": 5
 }
 },
 "sonYeni": "2026-12-31",
@@ -17627,12 +17915,12 @@
 "sonRG": "2026-12-31T12:54+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798728896,
+"memSonraki": 1798739463,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2026-12-31T11:54:56+03:00",
+"zaman": "2026-12-31T14:51:03+03:00",
 "baglanti": 50,
-"alinan": 0,
+"alinan": 1,
 "kontrolHata": 3
 },
 "memSonDogrudanHata": "robots.txt HTTP 403",
