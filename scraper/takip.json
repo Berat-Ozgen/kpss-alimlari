@@ -17624,7 +17624,7 @@
 }
 }
 },
-"sonRG": "2026-12-31T08:58+03:00",
+"sonRG": "2026-12-31T12:54+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
 "memSonraki": 1798728896,
@@ -17639,7 +17639,7 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
 "basari": "2026-12-29T11:50+03:00",
 "ok": false,
 "hata": "Tercih tarihleri belirsiz"
@@ -17699,12 +17699,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -17724,8 +17724,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -17738,8 +17738,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
@@ -17770,8 +17770,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -17796,23 +17796,22 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T05:27+03:00",
-"ok": false,
-"hata": "ReadTimeout"
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
+"ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-31T08:58+03:00",
-"basari": "2026-12-31T08:58+03:00",
+"deneme": "2026-12-31T12:54+03:00",
+"basari": "2026-12-31T12:54+03:00",
 "ok": true
 }
 }
