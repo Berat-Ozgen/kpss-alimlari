@@ -139,20 +139,36 @@
 "ozet": "Kurum bu ilanla ilgili bir iptal duyurusu yayımladı. İlanın tamamı mı, yalnızca bazı kadrolar mı iptal edildi, duyurudan kontrol et.",
 "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-6.pdf"
 }
+],
+"m87239": [
+{
+"t": "2027-01-02",
+"tip": "duzeltme",
+"ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+"link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-1.pdf"
+}
+],
+"m87236": [
+{
+"t": "2027-01-02",
+"tip": "duzeltme",
+"ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+"link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-2.pdf"
+}
 ]
 },
 "erisim": {
-"memurlar.net": "2027-01-01",
-"Resmî Gazete": "2027-01-01",
-"ilan.gov.tr": "2027-01-01",
-"ÖSYM": "2027-01-01",
-"İŞKUR": "2027-01-01",
-"Adalet Bakanlığı PGM": "2027-01-01",
-"Ceza ve Tevkifevleri": "2027-01-01",
-"Sağlık Bakanlığı YHGM": "2027-01-01",
-"Strateji ve Bütçe Başkanlığı": "2027-01-01",
+"memurlar.net": "2027-01-02",
+"Resmî Gazete": "2027-01-02",
+"ilan.gov.tr": "2027-01-02",
+"ÖSYM": "2027-01-02",
+"İŞKUR": "2027-01-02",
+"Adalet Bakanlığı PGM": "2027-01-02",
+"Ceza ve Tevkifevleri": "2027-01-02",
+"Sağlık Bakanlığı YHGM": "2027-01-02",
+"Strateji ve Bütçe Başkanlığı": "2027-01-02",
 "Çukurova Üniversitesi": "2026-12-31",
-"Adana Büyükşehir Belediyesi": "2027-01-01"
+"Adana Büyükşehir Belediyesi": "2027-01-02"
 },
 "h": {
 "tob24": {
@@ -256,7 +272,7 @@
 "2027-02-08",
 "2027-02-27"
 ],
-"k": "2026-12-31T11:55+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "karatay9": {
 "p": "262d668781a9",
@@ -475,7 +491,7 @@
 "2027-01-08",
 "2027-04-11"
 ],
-"k": "2026-12-31T11:55+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "munzur10": {
 "p": "21eb598bc372",
@@ -591,7 +607,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2027-01-01T23:51+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -602,7 +618,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2027-01-01T23:51+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -677,7 +693,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2027-01-01T23:51+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -1112,7 +1128,7 @@
 "2027-03-18",
 "2027-03-19"
 ],
-"k": "2026-12-31T05:55+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "m87469": {
 "p": "6e7eae721245",
@@ -1121,7 +1137,7 @@
 "2026-12-31",
 "2027-01-04"
 ],
-"k": "2026-12-31T05:55+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "m87468": {
 "p": "6e7eae721245",
@@ -1130,7 +1146,7 @@
 "2026-12-31",
 "2027-01-04"
 ],
-"k": "2026-12-31T08:50+03:00"
+"k": "2027-01-02T02:50+03:00"
 },
 "m87532": {
 "p": "a8e7ce3a0e0e",
@@ -18277,13 +18293,13 @@
 }
 }
 },
-"sonRG": "2027-01-01T20:57+03:00",
+"sonRG": "2027-01-02T02:52+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798858263,
+"memSonraki": 1798868993,
 "memSonBasari": {
 "ortam": "Harici tarama",
-"zaman": "2027-01-01T23:51:03+03:00",
+"zaman": "2027-01-02T02:49:53+03:00",
 "baglanti": 50,
 "alinan": 0,
 "kontrolHata": 3
@@ -18292,8 +18308,8 @@
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 },
 "İŞKUR": {
@@ -18351,12 +18367,12 @@
 "adet": 1
 }
 },
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -18376,8 +18392,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -18390,8 +18406,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
@@ -18422,8 +18438,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -18448,14 +18464,14 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
 "basari": "2026-12-31T23:49+03:00",
 "ok": false,
 "hata": "Duyuru listesi okunamadı"
@@ -18463,8 +18479,8 @@
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2027-01-01T20:57+03:00",
-"basari": "2027-01-01T20:57+03:00",
+"deneme": "2027-01-02T02:52+03:00",
+"basari": "2027-01-02T02:52+03:00",
 "ok": true
 }
 }

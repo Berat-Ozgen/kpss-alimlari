@@ -1,8 +1,8 @@
 {
- "guncelleme": "2027-01-01 23:52",
+ "guncelleme": "2027-01-02 02:53",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2027-01-01 23:52",
+  "tarih": "2027-01-02 02:50",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -26,7 +26,7 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2027-01-01T23:51:03+03:00",
+   "zaman": "2027-01-02T02:49:53+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 3
@@ -35,8 +35,8 @@
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -94,12 +94,12 @@
       "adet": 1
      }
     },
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -119,8 +119,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -133,8 +133,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -165,8 +165,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -191,14 +191,14 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
     "basari": "2026-12-31T23:49+03:00",
     "ok": false,
     "hata": "Duyuru listesi okunamadı"
@@ -206,8 +206,8 @@
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2027-01-01T20:57+03:00",
-    "basari": "2027-01-01T20:57+03:00",
+    "deneme": "2027-01-02T02:52+03:00",
+    "basari": "2027-01-02T02:52+03:00",
     "ok": true
    }
   },
@@ -220,24 +220,24 @@
    "Adana Büyükşehir Belediyesi": "https://www.adana.bel.tr/tr/duyuru"
   },
   "sonErisim": {
-   "memurlar.net": "2027-01-01",
-   "Resmî Gazete": "2027-01-01",
-   "ilan.gov.tr": "2027-01-01",
-   "ÖSYM": "2027-01-01",
-   "İŞKUR": "2027-01-01",
-   "Adalet Bakanlığı PGM": "2027-01-01",
-   "Ceza ve Tevkifevleri": "2027-01-01",
-   "Sağlık Bakanlığı YHGM": "2027-01-01",
-   "Strateji ve Bütçe Başkanlığı": "2027-01-01",
+   "memurlar.net": "2027-01-02",
+   "Resmî Gazete": "2027-01-02",
+   "ilan.gov.tr": "2027-01-02",
+   "ÖSYM": "2027-01-02",
+   "İŞKUR": "2027-01-02",
+   "Adalet Bakanlığı PGM": "2027-01-02",
+   "Ceza ve Tevkifevleri": "2027-01-02",
+   "Sağlık Bakanlığı YHGM": "2027-01-02",
+   "Strateji ve Bütçe Başkanlığı": "2027-01-02",
    "Çukurova Üniversitesi": "2026-12-31",
-   "Adana Büyükşehir Belediyesi": "2027-01-01"
+   "Adana Büyükşehir Belediyesi": "2027-01-02"
   },
   "basariSaatleri": {
-   "memurlar.net": "2027-01-01T23:51:03+03:00",
-   "ilan.gov.tr": "2027-01-01T23:52+03:00",
-   "Resmî Gazete": "2027-01-01T20:57+03:00"
+   "memurlar.net": "2027-01-02T02:49:53+03:00",
+   "ilan.gov.tr": "2027-01-02T02:51+03:00",
+   "Resmî Gazete": "2027-01-02T02:52+03:00"
   },
-  "duyuru": 0,
+  "duyuru": 2,
   "sonYeni": "2027-01-01",
   "hata": 3
  },
@@ -624,384 +624,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "iuc59",
-   "kurum": "İstanbul Üniversitesi-Cerrahpaşa",
-   "unvan": "Hemşire (56), makine bakım-onarım teknisyeni (2), destek personeli (1)",
-   "kisi": 59,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "2026 KPSS (B) puan sıralaması; puan türü ve taban puan pozisyona göre ilanda.",
-   "bas": "2026-12-05 09:00",
-   "bit": "2026-12-22 13:00",
-   "yer": "Kariyer Kapısı; ardından başvuru belgesi şahsen teslim",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html",
-   "kAd": "memurlar.net",
-   "sinav": "Sınav yok; KPSS sıralaması.",
-   "sartlar": [
-    "Kariyer Kapısı'ndan alınan \"Aday Başvuru Bilgileri\" belgesi en geç 25 Aralık 17.00'ye kadar Personel Daire Başkanlığına şahsen teslim edilmeli.",
-    "Daha önce sözleşmeli çalışanlar için yeniden istihdam şartları."
-   ],
-   "not": "Bazı özetlerde son gün 19 Aralık yazıyor; ilana göre çevrim içi başvuru 22 Aralık 13.00'te kapanıyor.",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {
-    "yasMax": 35,
-    "bolum": [
-     "Makine",
-     "Hemşirelik"
-    ],
-    "bolumAcik": true,
-    "bolumKismi": true,
-    "kanit": {
-     "yas": "14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
-     "bolum": "12- Destek Personeli kadrolarına başvuran adaylar için 2026 KPSS-P94 puanı esas alındığından başvuru tarihi itibariyle herhangi bir önlisans veya lisans programlarında kayıtlı öğrenci ve…"
-    }
-   },
-   "il": "İstanbul"
-  },
-  {
-   "id": "alku23",
-   "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
-   "unvan": "Sağlık teknikeri, büro personeli, psikolog, mühendis, tekniker, temizlik",
-   "kisi": 23,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": null
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": null
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": null
-    }
-   ],
-   "puan": "2026 KPSS (B); kadroya göre en az 60 ya da 70.",
-   "bas": "2026-12-08",
-   "bit": "2026-12-22 13:00",
-   "yer": "Kariyer Kapısı (e-Devlet)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://www.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html",
-   "kAd": "memurlar.net",
-   "sinav": "Yazılı ve sözlü sınav yok; KPSS sıralaması.",
-   "sartlar": [
-    "Dağılım: sağlık teknikeri 9, büro personeli 6; kalanlar psikolog, mühendis, tekniker ve temizlik personeli."
-   ],
-   "not": "",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya alaaddin keykubat universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
-   "k2Ad": "ilan.gov.tr",
-   "kadrolar": [
-    {
-     "ad": "Psikolog",
-     "kosul": {
-      "bolum": [
-       "Psikoloji"
-      ],
-      "kanit": {
-       "bolum": "ünvan kodu: pso1 unvanı: psikolog kpss puan türü: 2026 kpss p3 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının psikoloji lisans mezunu olmak."
-      }
-     },
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "kisi": 1
-    },
-    {
-     "ad": "Mühendis",
-     "kosul": {
-      "yasMax": 35,
-      "bolum": [
-       "Makine Mühendisliği",
-       "Metalurji ve Malzeme Mühendisliği"
-      ],
-      "kanit": {
-       "yas": "ünvan kodu: müh01 unvanı: mühendis kpss puan türü: 2026 kpss p3 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının makine mühendisliği, makine ve imalat mühendisliği, makine ve malzeme…",
-       "bolum": "ünvan kodu: müh01 unvanı: mühendis kpss puan türü: 2026 kpss p3 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının makine mühendisliği, makine ve imalat mühendisliği, makine ve malzeme mühendisliği lisans programlarının birinden mezun olmak, - son başvuru tarihi itibariyle 35 yaşını…"
-      }
-     },
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "kisi": 1
-    },
-    {
-     "ad": "Tekniker",
-     "kosul": {
-      "yasMax": 35,
-      "bolum": [
-       "Biyomedikal Mühendisliği"
-      ],
-      "kanit": {
-       "yas": "ünvan kodu: tk01 unvanı: tekniker kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının biyomedikal cihaz teknolojisi, biyomedikal bilimler ön lisans…",
-       "bolum": "ünvan kodu: tk01 unvanı: tekniker kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının biyomedikal cihaz teknolojisi, biyomedikal bilimler ön lisans programından mezun olmak, - son başvuru tarihi itibariyle 35 yaşını doldurmamış olmak, - 2026 yılı kamu…"
-      }
-     },
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "kisi": 1
-    },
-    {
-     "ad": "Sağlık Teknikeri",
-     "kosul": {
-      "yasMax": 35,
-      "kanit": {
-       "yas": "ünvan kodu: st01 unvanı: sağlık teknikeri kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının ağız ve diş sağlığı ön lisans programından mezun olmak, - son…"
-      }
-     },
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "kisi": 6
-    },
-    {
-     "ad": "Sağlık Teknikeri",
-     "kosul": {
-      "yasMax": 35,
-      "bolum": [
-       "Tıbbi Laboratuvar Teknikleri"
-      ],
-      "kanit": {
-       "yas": "ünvan kodu: st02 unvanı: sağlık teknikeri kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının tıbbi laboratuvar teknikleri, sağlık laboratuvarı, tıbbi…",
-       "bolum": "ünvan kodu: st02 unvanı: sağlık teknikeri kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının tıbbi laboratuvar teknikleri, sağlık laboratuvarı, tıbbi laboratuvar, tıbbi laboratuvar teknikerliği, tıbbi laboratuvar teknolojisi ön lisans programından mezun…"
-      }
-     },
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "kisi": 2
-    },
-    {
-     "ad": "Sağlık Teknikeri",
-     "kosul": {
-      "yasMax": 35,
-      "bolum": [
-       "İlk ve Acil Yardım"
-      ],
-      "kanit": {
-       "yas": "ünvan kodu: st03 unvanı: sağlık teknikeri kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının ilk ve acil yardım, acil bakım teknikerliği, acil tıp…",
-       "bolum": "ünvan kodu: st03 unvanı: sağlık teknikeri kpss puan türü: 2026 kpss p93 aranılan nitelikler/görev tanımı: - yükseköğretim kurumlarının ilk ve acil yardım, acil bakım teknikerliği, acil tıp teknikerliği, acil yardım, acil yardım teknikerliği, ambulans ve acil bakım teknikerliği, ambulans ve acil…"
-      }
-     },
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "kisi": 1
-    },
-    {
-     "ad": "Büro Personeli",
-     "kosul": {
-      "bolum": [
-       "İktisat",
-       "İşletme",
-       "Kamu Yönetimi",
-       "Siyaset Bilimi",
-       "Uluslararası İlişkiler",
-       "Maliye",
-       "Çalışma Ekonomisi"
-      ],
-      "kanit": {
-       "bolum": "ünvan kodu: br01 unvanı: büro personeli kpss puan türü: 2026 kpss p3 aranılan nitelikler/görev tanımı: - kamu yönetimi, uluslararası ilişkiler, iktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, siyaset bilimi ve kamu yönetimi bölümlerinin herhangi birinden lisans mezunu olmak."
-      }
-     },
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "kisi": 5
-    },
-    {
-     "ad": "Büro Personeli",
-     "kosul": {
-      "bolum": [
-       "İktisat",
-       "İşletme",
-       "Kamu Yönetimi",
-       "Siyaset Bilimi",
-       "Uluslararası İlişkiler",
-       "Maliye",
-       "Çalışma Ekonomisi"
-      ],
-      "kanit": {
-       "bolum": "ünvan kodu: br02 unvanı: büro personeli kpss puan türü: 2026 kpss p3 aranılan nitelikler/görev tanımı: - kamu yönetimi, uluslararası ilişkiler, iktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, siyaset bilimi ve kamu yönetimi bölümlerinin herhangi birinden lisans mezunu olmak."
-      }
-     },
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "kisi": 1
-    },
-    {
-     "ad": "Destek Personeli (Temizlik) (Kadın)",
-     "kosul": {
-      "cinsiyet": "kadin"
-     },
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "kisi": 5
-    }
-   ],
-   "il": "Antalya",
-   "kosul": {
-    "yasMax": 35,
-    "bolum": [
-     "Psikoloji",
-     "Makine Mühendisliği",
-     "Metalurji ve Malzeme Mühendisliği",
-     "Biyomedikal Mühendisliği",
-     "Tıbbi Laboratuvar Teknikleri",
-     "İlk ve Acil Yardım",
-     "İktisat",
-     "İşletme",
-     "Kamu Yönetimi",
-     "Siyaset Bilimi",
-     "Uluslararası İlişkiler",
-     "Maliye",
-     "Çalışma Ekonomisi"
-    ],
-    "bolumKismi": true,
-    "cinsiyet": "kadin",
-    "cinsiyetKismi": true,
-    "kanit": {
-     "yas": "- son başvuru tarihi itibariyle 35 yaşını doldurmamış olmak,",
-     "bolum": "- yükseköğretim kurumlarının psikoloji lisans mezunu olmak."
-    }
-   }
-  },
-  {
-   "id": "m87194",
-   "kurum": "Sivas Bilim ve Teknoloji Üniversitesi",
-   "unvan": "Sözleşmeli personel",
-   "kisi": 2,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P94"
-     ],
-     "min": 60
-    }
-   ],
-   "puan": "Puan türü: P94; en az 60 puan.",
-   "bas": "2026-12-08",
-   "bit": "2026-12-22 13:00",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "sinav": "Sınavsız",
-   "sartlar": [
-    "7- Asıl veya yedek olarak atanmaya hak kazanan adaylar hakkında atama işlemlerine esas olmak üzere, 7/4/2021 tarihli ve 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu'nun 3'üncü maddesi gereği arşiv…"
-   ],
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {
-    "yasMax": 35,
-    "bolum": [
-     "Makine"
-    ],
-    "bolumKismi": true,
-    "kanit": {
-     "yas": "- Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
-     "bolum": "- Ortaöğretim kurumlarının “Makine Teknolojisi” veya “Makine ve Tasarım Teknolojisi” alanlarının birinden mezun olmak."
-    }
-   },
-   "il": "Sivas",
-   "kaynak": "https://www.memurlar.net/ilan/87194/",
-   "kAd": "memurlar.net",
-   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true,
-   "ver": 5,
-   "ocr": true,
-   "kaynak2": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "k2Ad": "ilan.gov.tr",
-   "kadrolar": [
-    {
-     "ad": "Teknisyen",
-     "kosul": {
-      "yasMax": 35,
-      "bolum": [
-       "Makine"
-      ],
-      "kanit": {
-       "yas": "- Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
-       "bolum": "ilan kodu: ts1 pozisyon: teknisyen öğrenim durumu: ortaöğretim cinsiyet: erkek nitelik açıklaması*: - ortaöğretim kurumlarının “makine teknolojisi” veya “makine ve tasarım teknolojisi” alanlarının birinden mezun olmak."
-      }
-     },
-     "o": "Önlisans",
-     "pt": [
-      "P94"
-     ],
-     "min": 60,
-     "kisi": 1
-    },
-    {
-     "ad": "Teknisyen",
-     "kosul": {
-      "yasMax": 35,
-      "bolum": [
-       "Makine"
-      ],
-      "kanit": {
-       "yas": "- Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.",
-       "bolum": "ilan kodu: ts2 pozisyon: teknisyen öğrenim durumu: ortaöğretim cinsiyet: erkek nitelik açıklaması*: - ortaöğretim kurumlarının “makine teknolojisi” veya “makine ve tasarım teknolojisi” alanlarının birinden mezun olmak."
-      }
-     },
-     "o": "Önlisans",
-     "pt": [
-      "P94"
-     ],
-     "min": 60,
-     "kisi": 1
-    }
-   ]
-  },
   {
    "id": "ktb20",
    "kurum": "Kültür ve Turizm Bakanlığı",
@@ -2622,6 +2244,14 @@
      "min": 50,
      "kisi": 1
     }
+   ],
+   "degisim": [
+    {
+     "t": "2027-01-02",
+     "tip": "duzeltme",
+     "ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+     "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-2.pdf"
+    }
    ]
   },
   {
@@ -2657,7 +2287,15 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "degisim": [
+    {
+     "t": "2027-01-02",
+     "tip": "duzeltme",
+     "ozet": "Kurum ilanda düzeltme yaptı; değişen bilgileri duyurudan kontrol et.",
+     "link": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2027/01/20270102-4-1.pdf"
+    }
+   ]
   },
   {
    "id": "m87227",
