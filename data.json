@@ -1,8 +1,8 @@
 {
- "guncelleme": "2027-01-01 08:50",
+ "guncelleme": "2027-01-01 11:53",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2027-01-01 08:50",
+  "tarih": "2027-01-01 11:51",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -17,26 +17,26 @@
    "Sağlık Bakanlığı YHGM": true,
    "Strateji ve Bütçe Başkanlığı": true,
    "Çukurova Üniversitesi": false,
-   "Adana Büyükşehir Belediyesi": true
+   "Adana Büyükşehir Belediyesi": false
   },
   "baglanti": 50,
   "kontrol": 8,
-  "kontrolHata": 3,
+  "kontrolHata": 5,
   "degisen": 0,
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2027-01-01T08:47:24+03:00",
+   "zaman": "2027-01-01T11:49:28+03:00",
    "baglanti": 50,
    "alinan": 0,
-   "kontrolHata": 3
+   "kontrolHata": 5
   },
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2027-01-01T05:57+03:00",
-    "basari": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
+    "basari": "2027-01-01T11:53+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -94,12 +94,12 @@
       "adet": 1
      }
     },
-    "deneme": "2027-01-01T05:57+03:00",
-    "basari": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
+    "basari": "2027-01-01T11:53+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -119,8 +119,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2027-01-01T05:57+03:00",
-    "basari": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
+    "basari": "2027-01-01T11:53+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -133,8 +133,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2027-01-01T05:57+03:00",
-    "basari": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
+    "basari": "2027-01-01T11:53+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -165,8 +165,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2027-01-01T05:57+03:00",
-    "basari": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
+    "basari": "2027-01-01T11:53+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -191,14 +191,14 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2027-01-01T05:57+03:00",
-    "basari": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
+    "basari": "2027-01-01T11:53+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
     "basari": "2026-12-31T23:49+03:00",
     "ok": false,
     "hata": "Duyuru listesi okunamadı"
@@ -206,9 +206,10 @@
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2027-01-01T05:57+03:00",
+    "deneme": "2027-01-01T11:53+03:00",
     "basari": "2027-01-01T05:57+03:00",
-    "ok": true
+    "ok": false,
+    "hata": "ReadTimeout"
    }
   },
   "panolar": {
@@ -233,13 +234,13 @@
    "Adana Büyükşehir Belediyesi": "2027-01-01"
   },
   "basariSaatleri": {
-   "memurlar.net": "2027-01-01T08:47:24+03:00",
-   "ilan.gov.tr": "2027-01-01T08:50+03:00",
-   "Resmî Gazete": "2027-01-01T05:57+03:00"
+   "memurlar.net": "2027-01-01T11:49:28+03:00",
+   "ilan.gov.tr": "2027-01-01T11:51+03:00",
+   "Resmî Gazete": "2027-01-01T11:53+03:00"
   },
   "duyuru": 0,
   "sonYeni": "2027-01-01",
-  "hata": 3
+  "hata": 5
  },
  "bolumler": [
   {
