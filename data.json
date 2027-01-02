@@ -1,8 +1,8 @@
 {
- "guncelleme": "2027-01-02 02:53",
+ "guncelleme": "2027-01-02 05:51",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2027-01-02 02:50",
+  "tarih": "2027-01-02 05:51",
   "ulasildi": true,
   "yeni": 0,
   "kaynaklar": {
@@ -26,7 +26,7 @@
   "ocrSayfa": 0,
   "memSonBasari": {
    "ortam": "Harici tarama",
-   "zaman": "2027-01-02T02:49:53+03:00",
+   "zaman": "2027-01-02T05:50:26+03:00",
    "baglanti": 50,
    "alinan": 0,
    "kontrolHata": 3
@@ -233,11 +233,11 @@
    "Adana Büyükşehir Belediyesi": "2027-01-02"
   },
   "basariSaatleri": {
-   "memurlar.net": "2027-01-02T02:49:53+03:00",
-   "ilan.gov.tr": "2027-01-02T02:51+03:00",
+   "memurlar.net": "2027-01-02T05:50:26+03:00",
+   "ilan.gov.tr": "2027-01-02T05:51+03:00",
    "Resmî Gazete": "2027-01-02T02:52+03:00"
   },
-  "duyuru": 2,
+  "duyuru": 0,
   "sonYeni": "2027-01-01",
   "hata": 3
  },
